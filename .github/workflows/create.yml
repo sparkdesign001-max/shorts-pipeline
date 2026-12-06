@@ -1,0 +1,72 @@
+name: Create daily short
+on:
+  schedule:
+    - cron: '30 3 * * *' # 9:00 AM India time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: create-short
+
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Google Cloud credentials
+        env: { KEY: '${{ secrets.GCP_SA_KEY }}' }
+        run: printf '%s' "$KEY" > "$RUNNER_TEMP/gcp.json"
+      - name: Make the video (does not publish)
+        id: create
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
+          TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+        run: npm run create
+      - name: Private review link
+        id: link
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
+          GCS_BUCKET: ${{ secrets.GCS_BUCKET }}
+        run: npx tsx src/tools/review-link.ts "${{ steps.create.outputs.id }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ steps.create.outputs.id }}
+          path: output/${{ steps.create.outputs.id }}
+          retention-days: 14
+      - name: Save topic history
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add state/history.json
+          git commit -m "Add ${{ steps.create.outputs.id }} to history" || true
+          git push
+      - name: Open review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ID: ${{ steps.create.outputs.id }}
+          URL: ${{ steps.link.outputs.review_url }}
+        run: |
+          {
+            echo "<!-- short-id: $ID -->"
+            echo "<!-- run-id: ${{ github.run_id }} -->"
+            echo "▶️ **[Watch the video]($URL)** (private link, works for 7 days)"
+            echo
+            cat "output/$ID/review.md"
+            echo
+            echo "---"
+            echo "**To publish**, comment \`/publish\` (both), \`/publish youtube\` or \`/publish instagram\`."
+            echo "**To reject**, just close this issue. Nothing is posted without your comment."
+          } > body.md
+          TITLE=$(jq -r .title "output/$ID/meta.json")
+          gh api repos/${{ github.repository }}/labels -f name=review -f color=FFD43B >/dev/null 2>&1 || true
+          gh api repos/${{ github.repository }}/issues -f title="Review: $TITLE" -F body=@body.md -f "labels[]=review"
