@@ -19,10 +19,13 @@ You create every key yourself and save it as a **GitHub repository secret** (rep
 https://aistudio.google.com/apikey → Create API key (free tier).
 → Secret **`GEMINI_API_KEY`**
 
-## 3. Pexels (stock video)
+## 3. Pixabay (stock video)
 
-https://www.pexels.com/api/ → sign up → your API key.
-→ Secret **`PEXELS_API_KEY`**
+1. Sign up for free at https://pixabay.com/accounts/register/
+2. Open https://pixabay.com/api/docs/ while logged in. Your key is shown in the **Parameters** section, next to `key`.
+   → Secret **`PIXABAY_API_KEY`**
+
+This step is optional. Without a key, videos use animated colour backgrounds instead of stock clips. (Pexels also works via `PEXELS_API_KEY` if you ever get a key, but Pexels has paused new keys.)
 
 ## 4. YouTube
 

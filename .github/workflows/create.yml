@@ -27,6 +27,7 @@ jobs:
         env:
           GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
           TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}

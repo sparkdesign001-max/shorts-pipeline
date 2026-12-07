@@ -5,7 +5,7 @@ import { config } from './config.js';
 import { fetchTrends } from './trends.js';
 import { writeScript } from './script.js';
 import { synthesize } from './voice.js';
-import { findClip } from './visuals.js';
+import { findClip, stockSource } from './visuals.js';
 import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
@@ -37,15 +37,15 @@ async function main() {
   console.log('Generating voiceover...');
   const voice = await synthesize(parts.map((p) => p.text), dir);
 
-  console.log('Finding visuals...');
-  const used = new Set<number>();
-  const credits: { credit: string; url: string }[] = [];
+  console.log(`Finding visuals (${stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
+  const used = new Set<string>();
+  const credits: { credit: string; url: string; source: string }[] = [];
   const clips: (string | null)[] = [];
   for (const [i, p] of parts.entries()) {
     try {
       const clip = await findClip(p.visual, dir, i, used);
       clips.push(clip?.file ?? null);
-      if (clip) credits.push({ credit: clip.credit, url: clip.pexelsUrl });
+      if (clip) credits.push({ credit: clip.credit, url: clip.url, source: clip.source });
     } catch (e) {
       console.warn(`No clip for "${p.visual}": ${(e as Error).message}`);
       clips.push(null);
@@ -73,7 +73,7 @@ async function main() {
     '### Script', '', `> ${parts.map((p) => p.text).join('\n>\n> ')}`, '',
     '### Caption', '', caption, '',
     '### Fact sources', '', ...(script.sources.length ? script.sources.map((s) => `- [${s.title || s.url}](${s.url})`) : ['- None returned. Check the facts by hand.']), '',
-    '### Stock footage (Pexels)', '', ...credits.map((c) => `- ${c.credit}: ${c.url}`),
+    '### Stock footage', '', ...(credits.length ? credits.map((c) => `- ${c.credit} on ${c.source}: ${c.url}`) : ['- None (animated backgrounds)']),
   ].join('\n'));
   await upsertHistory({ id, topic: script.topic, createdAt: new Date().toISOString() });
   console.log(`Done. Review ${path.join(dir, 'video.mp4')} then run: npm run publish -- ${id}`);

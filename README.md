@@ -5,7 +5,7 @@ Every day it picks a trending topic in India, writes a 35 to 45 second explainer
 ```
 Google Trends (India) ─▶ Gemini script (fact-checked with Google Search)
   ─▶ Google Cloud Text-to-Speech (Chirp 3 HD, en-IN)
-  ─▶ Pexels stock clips + Remotion animation and captions
+  ─▶ Pixabay stock clips + Remotion animation and captions
   ─▶ Review issue on GitHub  ──(you comment /publish)──▶ YouTube + Instagram
 ```
 

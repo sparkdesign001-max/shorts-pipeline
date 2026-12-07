@@ -19,7 +19,6 @@ export const config = {
   height: 1920,
   // Lazily read secrets so steps that do not need them still run.
   geminiKey: () => env('GEMINI_API_KEY'),
-  pexelsKey: () => env('PEXELS_API_KEY'),
   gcsBucket: () => env('GCS_BUCKET'),
   youtube: () => ({
     clientId: env('YT_CLIENT_ID'),
