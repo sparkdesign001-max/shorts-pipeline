@@ -4,6 +4,7 @@ import path from 'node:path';
 import { config } from './config.js';
 import { fetchTrends } from './trends.js';
 import { writeScript } from './script.js';
+import { formatScore } from './hookscore.js';
 import { synthesize } from './voice.js';
 import { findClip, stockSource } from './visuals.js';
 import { renderShort } from './render.js';
@@ -66,11 +67,13 @@ async function main() {
   await renderShort(props, dir, path.join(dir, 'video.mp4'));
 
   const caption = `${script.description}\n\n${script.hashtags.join(' ')}`;
-  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds: frame / config.fps };
+  const meta = { id, topic: script.topic, title: script.title, hook: script.hook, hookScore: script.hookScores[0].verdict, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds: frame / config.fps };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [
     `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${meta.seconds.toFixed(0)}s`, '',
     '### Script', '', `> ${parts.map((p) => p.text).join('\n>\n> ')}`, '',
+    '### Hook scores (yt-script)', '',
+    ...script.hookScores.slice(0, 3).map((h, i) => `${i === 0 ? '**Used:** ' : ''}"${h.hook}"  \n${formatScore(h)}. Weakest: ${h.weakest}, ${h.fix}.`), '',
     '### Caption', '', caption, '',
     '### Fact sources', '', ...(script.sources.length ? script.sources.map((s) => `- [${s.title || s.url}](${s.url})`) : ['- None returned. Check the facts by hand.']), '',
     '### Stock footage', '', ...(credits.length ? credits.map((c) => `- ${c.credit} on ${c.source}: ${c.url}`) : ['- None (animated backgrounds)']),
