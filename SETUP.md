@@ -16,7 +16,9 @@ You create every key yourself and save it as a **GitHub repository secret** (rep
 
 ## 2. Gemini (script writing)
 
-https://aistudio.google.com/apikey → Create API key (free tier).
+The key must come from a Google Cloud project **with no billing attached**. A key from a billed project (like the one in step 1) uses the paid tier and fails with "prepayment credits are depleted".
+
+https://aistudio.google.com/apikey → Create API key → choose **Create API key in new project** (or a project you never added billing to).
 → Secret **`GEMINI_API_KEY`**
 
 ## 3. Pixabay (stock video)
