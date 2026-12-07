@@ -61,19 +61,34 @@ Return ONLY JSON with this shape:
 }
 Use 4-6 beats. Do not include the hook or cta inside beats.`;
 
-  let res;
-  try {
-    res = await ai.models.generateContent({
-      model: config.geminiModel,
-      contents: prompt,
-      config: { tools: [{ googleSearch: {} }], temperature: 0.8 },
+  // Model names change over time; try the configured one, then newer aliases.
+  const models = [...new Set([config.geminiModel, 'gemini-flash-latest', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash', 'gemini-2.5-flash'])];
+  const generate = async (model: string, search: boolean) =>
+    ai.models.generateContent({
+      model, contents: prompt,
+      config: { temperature: 0.8, ...(search ? { tools: [{ googleSearch: {} }] } : {}) },
     });
-  } catch (e) {
-    // Search grounding can be unavailable on some tiers. Retry without it so the
-    // run still produces a video; the review issue then says facts are unchecked.
-    console.warn(`Gemini with Google Search failed (${(e as Error).message.slice(0, 200)}). Retrying without search.`);
-    res = await ai.models.generateContent({ model: config.geminiModel, contents: prompt, config: { temperature: 0.8 } });
+  let res;
+  let lastError: unknown;
+  for (const model of models) {
+    try {
+      try {
+        res = await generate(model, true);
+      } catch (e) {
+        if (/\b404\b|NOT_FOUND|not found/i.test((e as Error).message)) throw e;
+        // Search grounding can be unavailable; retry without it.
+        console.warn(`Gemini ${model} with Google Search failed (${(e as Error).message.slice(0, 200)}). Retrying without search.`);
+        res = await generate(model, false);
+      }
+      console.log(`Script written with ${model}`);
+      break;
+    } catch (e) {
+      lastError = e;
+      if (!/\b404\b|NOT_FOUND|not found/i.test((e as Error).message)) throw e;
+      console.warn(`Model ${model} not available, trying the next one.`);
+    }
   }
+  if (!res) throw lastError;
   const parsed = ScriptSchema.parse(extractJson(res.text ?? ''));
   const chunks = res.candidates?.[0]?.groundingMetadata?.groundingChunks ?? [];
   const sources = chunks
