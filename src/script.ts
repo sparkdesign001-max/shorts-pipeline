@@ -1,5 +1,6 @@
 import { GoogleGenAI } from '@google/genai';
 import { z } from 'zod';
+import { readFileSync } from 'node:fs';
 import { config } from './config.js';
 import type { Trend } from './trends.js';
 
@@ -23,8 +24,16 @@ const extractJson = (text: string): unknown => {
   return JSON.parse(raw);
 };
 
+function makeClient(): GoogleGenAI {
+  if (config.geminiBackend === 'studio') return new GoogleGenAI({ apiKey: config.geminiKey() });
+  // Vertex AI: uses the service account in GOOGLE_APPLICATION_CREDENTIALS.
+  const project = process.env.GOOGLE_CLOUD_PROJECT
+    || JSON.parse(readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS!, 'utf8')).project_id;
+  return new GoogleGenAI({ vertexai: true, project, location: config.vertexLocation });
+}
+
 export async function writeScript(trends: Trend[], avoidTopics: string[] = []): Promise<Script> {
-  const ai = new GoogleGenAI({ apiKey: config.geminiKey() });
+  const ai = makeClient();
   const candidates = trends.slice(0, 15).map((t, i) =>
     `${i + 1}. ${t.title} (~${t.traffic} searches). Headlines: ${t.news.map((n) => n.title).join(' | ')}`,
   ).join('\n');

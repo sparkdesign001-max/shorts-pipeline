@@ -13,6 +13,10 @@ export const config = {
   voiceName: opt('TTS_VOICE', 'en-IN-Chirp3-HD-Charon'),
   speakingRate: Number(opt('TTS_RATE', '1.08')),
   geminiModel: opt('GEMINI_MODEL', 'gemini-2.5-flash'),
+  // 'vertex' bills Gemini to the Google Cloud project (trial credit / card);
+  // 'studio' uses a GEMINI_API_KEY from AI Studio.
+  geminiBackend: opt('GEMINI_BACKEND', 'vertex') as 'vertex' | 'studio',
+  vertexLocation: opt('VERTEX_LOCATION', 'global'),
   outputDir: opt('OUTPUT_DIR', 'output'),
   fps: 30,
   width: 1080,
