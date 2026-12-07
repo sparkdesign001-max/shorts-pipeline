@@ -52,11 +52,19 @@ Return ONLY JSON with this shape:
 }
 Use 4-6 beats. Do not include the hook or cta inside beats.`;
 
-  const res = await ai.models.generateContent({
-    model: config.geminiModel,
-    contents: prompt,
-    config: { tools: [{ googleSearch: {} }], temperature: 0.8 },
-  });
+  let res;
+  try {
+    res = await ai.models.generateContent({
+      model: config.geminiModel,
+      contents: prompt,
+      config: { tools: [{ googleSearch: {} }], temperature: 0.8 },
+    });
+  } catch (e) {
+    // Search grounding can be unavailable on some tiers. Retry without it so the
+    // run still produces a video; the review issue then says facts are unchecked.
+    console.warn(`Gemini with Google Search failed (${(e as Error).message.slice(0, 200)}). Retrying without search.`);
+    res = await ai.models.generateContent({ model: config.geminiModel, contents: prompt, config: { temperature: 0.8 } });
+  }
   const parsed = ScriptSchema.parse(extractJson(res.text ?? ''));
   const chunks = res.candidates?.[0]?.groundingMetadata?.groundingChunks ?? [];
   const sources = chunks
