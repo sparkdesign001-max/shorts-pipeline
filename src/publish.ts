@@ -6,6 +6,16 @@ import { uploadToYouTube } from './publish/youtube.js';
 import { uploadToInstagram } from './publish/instagram.js';
 import { upsertHistory } from './history.js';
 
+// Google/Meta errors often say only "Unauthorized"; the response body names the real cause
+// (e.g. invalid_client = wrong client ID/secret, invalid_grant = expired or revoked refresh token).
+function describe(e: unknown): string {
+  const err = e as { message?: string; response?: { data?: any } };
+  const d = err.response?.data;
+  const detail = d?.error_description ?? d?.error?.message ?? (typeof d?.error === 'string' ? d.error : undefined);
+  const code = typeof d?.error === 'string' ? d.error : undefined;
+  return [err.message, code && code !== detail ? code : undefined, detail].filter(Boolean).join(' | ');
+}
+
 async function main() {
   const id = process.argv[2];
   const targets = (process.argv[3] ?? 'youtube,instagram').split(',');
@@ -18,11 +28,11 @@ async function main() {
 
   if (targets.includes('youtube')) {
     try { result.youtube = await uploadToYouTube(video, meta); console.log('YouTube:', result.youtube); }
-    catch (e) { errors.push(`YouTube: ${(e as Error).message}`); }
+    catch (e) { errors.push(`YouTube: ${describe(e)}`); }
   }
   if (targets.includes('instagram')) {
     try { result.instagram = await uploadToInstagram(video, id, meta.caption); console.log('Instagram:', result.instagram); }
-    catch (e) { errors.push(`Instagram: ${(e as Error).message}`); }
+    catch (e) { errors.push(`Instagram: ${describe(e)}`); }
   }
   await writeFile(path.join(dir, 'published.json'), JSON.stringify({ ...result, errors, at: new Date().toISOString() }, null, 2));
   await upsertHistory({ id, topic: meta.topic, createdAt: meta.createdAt ?? new Date().toISOString(), publishedAt: new Date().toISOString(),
