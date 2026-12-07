@@ -33,7 +33,7 @@ You can also run **Create daily short** by hand from the Actions tab.
 |---|---|
 | `TRENDS_GEO` | `IN` |
 | `TTS_VOICE` | `en-IN-Chirp3-HD-Charon` (try `-Kore`, `-Puck`, `-Aoede`) |
-| `GEMINI_MODEL` | `gemini-2.5-flash` |
+| `GEMINI_MODEL` | `gemini-3.5-flash` |
 | `YT_PRIVACY` | `public` |
 
 Caption timing is estimated from each sentence's audio length, so no speech recognition model is needed.
