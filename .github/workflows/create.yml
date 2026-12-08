@@ -33,6 +33,7 @@ jobs:
           TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
           GEMINI_BACKEND: ${{ vars.GEMINI_BACKEND || 'vertex' }}
+          BACKGROUND_STYLE: ${{ vars.BACKGROUND_STYLE || 'mix' }}
         run: npm run create
       - name: Private review link
         id: link

@@ -2,25 +2,56 @@ import {
   AbsoluteFill, Audio, OffthreadVideo, Sequence, interpolate, spring,
   staticFile, useCurrentFrame, useVideoConfig, Loop,
 } from 'remotion';
-import type { SegmentProps, ShortProps, Word } from './types';
+import { LOOKS, MotionBackground, MotionOverlay, StatCallout, Wipe } from './motion';
+import { SCENES, type SceneName } from './skillStyles';
+import type { BackgroundStyle, SegmentProps, ShortProps, Theme, Word } from './types';
 
 const ACCENT = '#FFD43B';
-const palette = ['#1e3a8a', '#7c2d12', '#14532d', '#581c87', '#0f766e', '#9d174d'];
-
-const Background: React.FC<{ clip: string | null; index: number; frames: number }> = ({ clip, index, frames }) => {
+// Stock footage for one segment, faded in, with on-brand graphics laid over it.
+const ClipBackground: React.FC<{ clip: string; frames: number; theme: Theme; globalFrame: number }> = ({ clip, frames, theme, globalFrame }) => {
   const frame = useCurrentFrame();
   const scale = interpolate(frame, [0, frames], [1.05, 1.18]);
-  if (!clip) {
-    const a = palette[index % palette.length];
-    const b = palette[(index + 2) % palette.length];
-    const angle = interpolate(frame, [0, frames], [120, 200]);
-    return <AbsoluteFill style={{ background: `linear-gradient(${angle}deg, ${a}, ${b})` }} />;
-  }
+  const fade = interpolate(frame, [0, 8], [0, 1], { extrapolateRight: 'clamp' });
   return (
-    <AbsoluteFill style={{ transform: `scale(${scale})` }}>
-      <Loop durationInFrames={Math.max(frames, 1)}>
-        <OffthreadVideo src={staticFile(clip)} muted style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-      </Loop>
+    <AbsoluteFill style={{ opacity: fade }}>
+      <AbsoluteFill style={{ transform: `scale(${scale})` }}>
+        <Loop durationInFrames={Math.max(frames, 1)}>
+          <OffthreadVideo src={staticFile(clip)} muted style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+        </Loop>
+      </AbsoluteFill>
+      <MotionOverlay theme={theme} frame={globalFrame} />
+    </AbsoluteFill>
+  );
+};
+
+// Which animation-skill scene each beat gets, in turn. null = the theme's own motion graphics
+// (or, in mix mode, the stock clip with graphics over it).
+const SCENE_ROTATION: Record<Theme, (SceneName | null)[]> = {
+  space: ['kurzgesagt', null, 'dan-koe', 'kurzgesagt'],
+  finance: ['graph', null, 'steps'],
+  tech: ['steps', null, 'graph'],
+  sports: ['steps', null, 'graph'],
+  nature: ['dan-koe', null],
+  entertainment: [null, 'dan-koe', null, 'steps'],
+  general: ['dan-koe', null, 'steps', 'graph'],
+};
+
+export const sceneFor = (seg: SegmentProps, beatIndex: number, theme: Theme, style: BackgroundStyle): SceneName | null => {
+  if (seg.kind !== 'beat' || style === 'stock') return null;
+  const rot = SCENE_ROTATION[theme];
+  return rot[beatIndex % rot.length];
+};
+
+const showClip = (seg: SegmentProps, style: BackgroundStyle, scene: SceneName | null) =>
+  Boolean(seg.clip) && !scene && (style === 'stock' || (style === 'mix' && seg.kind === 'beat'));
+
+const SceneBackground: React.FC<{ scene: SceneName; theme: Theme; seed: number }> = ({ scene, theme, seed }) => {
+  const frame = useCurrentFrame();
+  const Scene = SCENES[scene];
+  const fade = interpolate(frame, [0, 6], [0, 1], { extrapolateRight: 'clamp' });
+  return (
+    <AbsoluteFill style={{ opacity: fade }}>
+      <Scene frame={frame} look={LOOKS[theme]} seed={seed} />
     </AbsoluteFill>
   );
 };
@@ -77,15 +108,28 @@ const TitleCard: React.FC<{ title: string }> = ({ title }) => {
   );
 };
 
-const Segment: React.FC<{ seg: SegmentProps; index: number; title: string }> = ({ seg, index, title }) => (
-  <AbsoluteFill>
-    <Background clip={seg.clip} index={index} frames={seg.durationFrames} />
-    <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0.1) 40%, rgba(0,0,0,0.6) 100%)' }} />
-    {seg.kind === 'hook' && <TitleCard title={title} />}
-    <Captions words={seg.words} emphasis={seg.emphasis} />
-    <Audio src={staticFile(seg.audio)} />
-  </AbsoluteFill>
-);
+const Segment: React.FC<{ seg: SegmentProps; index: number; title: string; theme: Theme; style: BackgroundStyle; scene: SceneName | null }> = ({ seg, index, title, theme, style, scene }) => {
+  const frame = useCurrentFrame();
+  const globalFrame = seg.startFrame + frame;
+  return (
+    <AbsoluteFill>
+      {scene && <SceneBackground scene={scene} theme={theme} seed={index} />}
+      {showClip(seg, style, scene) && <ClipBackground clip={seg.clip!} frames={seg.durationFrames} theme={theme} globalFrame={globalFrame} />}
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.35) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,0.45) 100%)' }} />
+      {seg.kind === 'hook' && <TitleCard title={title} />}
+      {seg.kind === 'beat' && seg.stat && <StatCallout stat={seg.stat} theme={theme} frame={frame} frames={seg.durationFrames} />}
+      <Captions words={seg.words} emphasis={seg.emphasis} />
+      {index > 0 && <Wipe theme={theme} frame={frame} />}
+      <Audio src={staticFile(seg.audio)} />
+    </AbsoluteFill>
+  );
+};
+
+// The motion graphics run for the whole video so they flow across cuts.
+const GlobalBackground: React.FC<{ theme: Theme }> = ({ theme }) => {
+  const frame = useCurrentFrame();
+  return <MotionBackground theme={theme} frame={frame} />;
+};
 
 const Progress: React.FC<{ total: number }> = ({ total }) => {
   const frame = useCurrentFrame();
@@ -96,11 +140,13 @@ const Progress: React.FC<{ total: number }> = ({ total }) => {
   );
 };
 
-export const Short: React.FC<ShortProps> = ({ title, segments, totalFrames }) => (
+export const Short: React.FC<ShortProps> = ({ title, segments, totalFrames, theme = 'general', backgroundStyle = 'mix' }) => (
   <AbsoluteFill style={{ background: 'black' }}>
+    <GlobalBackground theme={theme} />
     {segments.map((seg, i) => (
       <Sequence key={i} from={seg.startFrame} durationInFrames={seg.durationFrames}>
-        <Segment seg={seg} index={i} title={title} />
+        <Segment seg={seg} index={i} title={title} theme={theme} style={backgroundStyle}
+          scene={sceneFor(seg, segments.slice(0, i).filter((s) => s.kind === 'beat').length, theme, backgroundStyle)} />
       </Sequence>
     ))}
     <Progress total={totalFrames} />

@@ -18,6 +18,9 @@ export const config = {
   geminiBackend: opt('GEMINI_BACKEND', 'vertex') as 'vertex' | 'studio',
   vertexLocation: opt('VERTEX_LOCATION', 'global'),
   outputDir: opt('OUTPUT_DIR', 'output'),
+  // Background look: 'mix' (motion graphics + animation-skill scenes, with some stock clips),
+  // 'graphics' (no stock footage at all) or 'stock' (stock footage on every segment).
+  backgroundStyle: opt('BACKGROUND_STYLE', 'mix') as 'mix' | 'graphics' | 'stock',
   fps: 30,
   width: 1080,
   height: 1920,
