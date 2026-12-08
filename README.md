@@ -5,7 +5,7 @@ Every day it picks a trending topic in India, writes a 35 to 45 second explainer
 ```
 Google Trends (India) ─▶ Gemini script (fact-checked with Google Search)
   ─▶ Google Cloud Text-to-Speech (Chirp 3 HD, en-IN)
-  ─▶ Pixabay stock clips + Remotion animation and captions
+  ─▶ Animated graphic backgrounds + Pixabay stock clips, Remotion captions
   ─▶ Review issue on GitHub  ──(you comment /publish)──▶ YouTube + Instagram
 ```
 
@@ -35,6 +35,16 @@ You can also run **Create daily short** by hand from the Actions tab.
 | `TTS_VOICE` | `en-IN-Chirp3-HD-Charon` (try `-Kore`, `-Puck`, `-Aoede`) |
 | `GEMINI_MODEL` | `gemini-3.5-flash` |
 | `YT_PRIVACY` | `public` |
+| `BACKGROUND_STYLE` | `mix` (graphics with some stock clips), `graphics` (no stock footage) or `stock` |
+
+## Background animations
+
+Every short gets code-drawn motion graphics behind the captions, so nothing needs downloading or paying for:
+
+- **A theme per topic** (`src/theme.ts`): finance, sports, tech, space, nature, entertainment or general, picked from the script's words. Each has its own colours and animation (chart lines and candlesticks, stadium lights and speed streaks, circuit traces and a moving grid, and so on).
+- **Scenes from [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills)** (MIT, `remotion/skillStyles.tsx`): the Kurzgesagt-style planets, the Dan Koe line-art tree, the minimal steps and the self-drawing graph, ported to Remotion and recoloured per theme. Beats take turns between these, the theme graphics and stock clips.
+- **Number callouts**: a beat that mentions a figure ("48%", "₹1,500", "5 sixes") gets an animated counter at the top.
+- A colour wipe between beats.
 
 Caption timing is estimated from each sentence's audio length, so no speech recognition model is needed.
 

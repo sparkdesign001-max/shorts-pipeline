@@ -6,6 +6,7 @@ import { fetchTrends } from './trends.js';
 import { writeScript } from './script.js';
 import { synthesize } from './voice.js';
 import { findClip, stockSource } from './visuals.js';
+import { findStat, pickTheme } from './theme.js';
 import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
@@ -37,13 +38,15 @@ async function main() {
   console.log('Generating voiceover...');
   const voice = await synthesize(parts.map((p) => p.text), dir);
 
-  console.log(`Finding visuals (${stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
+  console.log(`Finding visuals (${config.backgroundStyle === 'graphics' ? 'graphics only, skipping stock footage' : stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
   const used = new Set<string>();
   const credits: { credit: string; url: string; source: string }[] = [];
   const clips: (string | null)[] = [];
   for (const [i, p] of parts.entries()) {
     try {
-      const clip = await findClip(p.visual, dir, i, used);
+      // Stock footage only shows on beats in mix mode, so don't download clips that won't be used.
+      const wanted = config.backgroundStyle === 'stock' || (config.backgroundStyle === 'mix' && p.kind === 'beat');
+      const clip = wanted ? await findClip(p.visual, dir, i, used) : null;
       clips.push(clip?.file ?? null);
       if (clip) credits.push({ credit: clip.credit, url: clip.url, source: clip.source });
     } catch (e) {
@@ -55,11 +58,14 @@ async function main() {
   let frame = 0;
   const segments: SegmentProps[] = parts.map((p, i) => {
     const durationFrames = Math.ceil((voice[i].seconds + GAP_SECONDS) * config.fps);
-    const seg = { kind: p.kind, audio: voice[i].file, clip: clips[i], startFrame: frame, durationFrames, words: voice[i].words, emphasis: p.emphasis };
+    const seg = { kind: p.kind, audio: voice[i].file, clip: clips[i], startFrame: frame, durationFrames, words: voice[i].words, emphasis: p.emphasis,
+      stat: p.kind === 'beat' ? findStat(p.text) : null };
     frame += durationFrames;
     return seg;
   });
-  const props: ShortProps = { title: script.title, segments, totalFrames: frame };
+  const theme = pickTheme({ topic: script.topic, title: script.title, text: parts.map((p) => p.text), hashtags: script.hashtags });
+  console.log(`Background graphics: ${theme} theme, ${config.backgroundStyle} style`);
+  const props: ShortProps = { title: script.title, segments, totalFrames: frame, theme, backgroundStyle: config.backgroundStyle };
   await writeFile(path.join(dir, 'props.json'), JSON.stringify(props, null, 2));
 
   console.log(`Rendering ${(frame / config.fps).toFixed(1)}s video...`);
