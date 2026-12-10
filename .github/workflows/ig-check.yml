@@ -7,11 +7,17 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - name: Read-only call to Instagram API
+      - name: Read-only calls to Instagram / Facebook Graph API
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: |
-          curl -sS -G "https://graph.instagram.com/me" --data-urlencode "fields=user_id,username,account_type" --data-urlencode "access_token=$IG_ACCESS_TOKEN" -o me.json
-          python3 -c "import json,os;d=json.load(open('me.json'));print('me:', {k:d.get(k) for k in ('user_id','username','account_type','error')});uid=d.get('user_id') or d.get('id');print('IG_USER_ID matches:', str(uid)==os.environ['IG_USER_ID']);exit(0 if 'error' not in d else 1)"
-          curl -sS -G "https://graph.instagram.com/$IG_USER_ID/content_publishing_limit" --data-urlencode "access_token=$IG_ACCESS_TOKEN" | python3 -c "import json,sys;print('publishing_limit:', json.load(sys.stdin))"
+          T="$(printf %s "$IG_ACCESS_TOKEN" | tr -d '[:space:]')"
+          echo "token length raw=${#IG_ACCESS_TOKEN} trimmed=${#T} prefix=${T:0:3} has_quotes=$([[ "$T" == *\"* ]] && echo yes || echo no)"
+          echo "user id length=${#IG_USER_ID}"
+          for host in graph.instagram.com graph.facebook.com; do
+            echo "== $host /me"
+            curl -sS -G "https://$host/v23.0/me" --data-urlencode "fields=id,username" --data-urlencode "access_token=$T"; echo
+            echo "== $host /IG_USER_ID"
+            curl -sS -G "https://$host/v23.0/$IG_USER_ID" --data-urlencode "fields=id,username" --data-urlencode "access_token=$T"; echo
+          done
