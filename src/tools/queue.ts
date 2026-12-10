@@ -8,7 +8,7 @@ import { appendFile, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { PlanSchema } from '../plans.js';
+import { parseAnyPlan } from '../plans.js';
 
 const repo = process.env.GITHUB_REPOSITORY || 'sparkdesign001-max/shorts-pipeline';
 const run = promisify(execFile);
@@ -32,7 +32,7 @@ async function queued(): Promise<Issue[]> {
 }
 
 function check(i: Issue): string | null {
-  try { PlanSchema.parse(planFromBody(i.body ?? '')); return null; }
+  try { parseAnyPlan(planFromBody(i.body ?? '')); return null; }
   catch (e) { return e instanceof Error && 'issues' in e ? (e as { issues: { path: unknown[]; message: string }[] }).issues.map((x) => `${x.path.join('.')}: ${x.message}`).join('; ') : String(e); }
 }
 

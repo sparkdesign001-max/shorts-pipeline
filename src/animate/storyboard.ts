@@ -17,6 +17,9 @@ const STYLE_GUIDE: Record<Style, string> = {
   'minimal-graphics': 'clean shapes and moving dots: spread, flow (steps), cycle, converge, compare. Fits how-it-works, processes, causes and comparisons.',
   'map-route': 'a real 3D map with a route drawing between two pins. Fits journeys, trips, launches, races, events at a real place in a real city. Needs two real, findable places.',
   breakdown: 'a product turning in 3D and pulling apart into labelled layers. Fits a new phone, car, gadget, device or product launch.',
+  'line-tree': 'black-and-white hairline art: one dot grows into a branching tree while one or two short lowercase lines swap. Fits a hook, a takeaway or a closing line about choices, growth or things multiplying.',
+  'line-steps': 'black-and-white line art: steps rise one by one and a dot hops up them, with one or two short lowercase lines. Fits progress, step-by-step or "small things add up" lines.',
+  'line-graph': 'a smooth line draws itself while one big number counts up to the final value. Fits one headline number with a trend (growth, a record, a price rise). Needs real numbers.',
 };
 const SUPPORT: Style[] = ['graph', 'minimal-graphics'];
 // 3D styles show one place or one product and are slow to render: use them for the key shots only.

@@ -98,3 +98,6 @@ function wav(x: Float32Array): Buffer {
   for (let i = 0; i < x.length; i++) b.writeInt16LE(Math.round(Math.max(-1, Math.min(1, x[i] * g)) * 32767), 44 + i * 2);
   return b;
 }
+
+// Shared with the satisfying videos (src/satisfying.ts).
+export { SR, rng, biquad, buf, place, midi, noise, pop, chime, sparkle, thud, glock, wav };

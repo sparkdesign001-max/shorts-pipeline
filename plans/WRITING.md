@@ -28,12 +28,14 @@ Across any 8 shorts in a row (a day), aim for roughly:
 - **3 explainers** (`"kind": "explainer"`, series "How It Works"): how a simple everyday thing works: a dam, a ceiling
   fan, an electric motor, a fridge. From `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism,
   explained so a 12-year-old gets it, with a satisfying "oh, that's how" moment.
-- **3 trends** (`"kind": "trend"`, series "India Explained" or "In One Minute"): what India is searching and talking
+- **2 trends** (`"kind": "trend"`, series "India Explained" or "In One Minute"): what India is searching and talking
   about right now, explained: the story, the number, the why. Skip deaths, crime, tragedies, elections, religion and
-  anything about a private person. Use graph when there are real numbers.
-- **2 rotating** (`"kind": "other"`): "Why does India...?" everyday mysteries, numbered lists ("3 things..."), money in
+  anything about a private person. Use graph or line-graph when there are real numbers.
+- **1 rotating** (`"kind": "other"`): "Why does India...?" everyday mysteries, numbered lists ("3 things..."), money in
   one minute (how something works, never personal advice), cricket or football rules explained, "what if" stick-figure
   scenarios, and in late December, 2026 recaps.
+- **2 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
+  (format in section 4b). Spread them out, never two in a row, and never the same scene twice in a row.
 
 No two shorts in a row of the same kind or the same main style. Rotate hook types (a question, a surprising number, a
 bold claim, "you've been doing X wrong"). YouTube demonetizes repetitive, template-like uploads, so sameness is the
@@ -85,7 +87,7 @@ The animation (`shots`): exactly one shot per spoken part, in order: hook, each 
 line takes to say (about 2.6 words a second, plus a quarter second). The first shot should be moving at once, with
 big text that states the hook.
 
-Styles and what they're for. Read `animate/<style>/SKILL.md` section 2 for the spec format and look at
+Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spec" for the line-* styles) for the spec format and look at
 `animate/<style>/examples/*.json`:
 - `stick-figure`: cartoon figures, pets and props acting it out. Good for people, everyday life, "why" and "what if".
   Keep all beat times (`at` + `for`) inside the shot's length.
@@ -94,6 +96,16 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` section 2 for the s
 - `graph`: a bar or line chart that builds itself. Only with at least two real numbers that the script says out loud.
 - `breakdown`: a device turning in 3D and pulling apart into labelled parts. Great for "what's inside a fan / motor /
   phone". 1 or 2 shots at most (it is slow to render), with stick-figure or minimal-graphics for the rest.
+- `line-tree`: black-and-white hairline art, one dot grows into a branching tree while 1 or 2 short lowercase `lines`
+  swap (`{"lines": ["one choice.", "then the next."]}`, optional `"light": true` for white). Strong for a hook or the
+  closing line: choices, growth, things multiplying.
+- `line-steps`: black-and-white steps rise and a dot hops up them, with 1 or 2 short lowercase `lines`
+  (`{"lines": ["every step feels small.", "until you look back."], "steps": 5}`). For progress or "it adds up".
+- `line-graph`: a line draws itself while one big number counts up (`{"label": "UPI payments a month", "values": [...],
+  "labels": [one per value, optional], "final": 20, "prefix": "₹", "suffix": " bn", "decimals": 0}`). One headline
+  number with real values the script says.
+- The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
+  the main style for every shot. Keep each line under about 28 characters.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
 Pick one main style per short (`style`) and use it for the first shot and at least half of the shots (breakdown: 1 or
@@ -105,6 +117,32 @@ Rules for every spec:
 - Only numbers the script says. No real people's faces or names on figures, no logos. Generic names ("Fan", "You").
 - Keep props and where figures end up between x 0.12 and 0.88.
 - Leave out `size`, `fps` and `duration`: the pipeline sets them.
+
+## 4b. Satisfying shorts
+
+No script and no research: pick a scene, a palette and a short on-screen line. Format:
+
+```json
+{
+  "kind": "satisfying",
+  "topic": "Bouncing ball fills the circle",
+  "title": "Wait for the last bounce #satisfying #shorts",
+  "overlay": "wait for the last bounce",
+  "scene": "ring",
+  "seconds": 15,
+  "spec": { "palette": "night", "balls": 1, "seed": 42 },
+  "description": "One ball, one circle, and every bounce makes it bigger. Sound on.",
+  "hashtags": ["#satisfying", "#asmr", "#oddlysatisfying", "#shorts"]
+}
+```
+
+- `scene`: `ring` (a ball bouncing inside a circle, a note on every bounce, growing until it fills it; `balls` 1 to 3),
+  `galton` (balls dropping through pegs and piling into a bell curve, soft ticks), `slice` (a layered block of kinetic
+  sand cut slice by slice, crunchy), `dominoes` (a spiral of dominoes falling to the centre, clicks).
+- `palette`: `pastel`, `night`, `sunset` or `ocean`. `seed` (any whole number) changes the motion, so use a new one
+  each time. `seconds`: 10 to 20.
+- `overlay`: a short lowercase line shown at the top, like "wait for the end" or "sound on". Vary it. Leave it empty
+  for none. The `topic` must differ from earlier satisfying shorts (scene + palette + overlay together).
 
 ## 5. Check and queue
 

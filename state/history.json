@@ -25,7 +25,7 @@
   },
   {
     "id": "2026-12-08-pau-cubars",
-    "topic": "pau cubarsí",
+    "topic": "pau cubars\u00ed",
     "createdAt": "2026-12-08T21:13:15.274Z"
   },
   {
@@ -56,6 +56,13 @@
     "publishedAt": "2026-12-10T06:46:07.334Z",
     "youtube": "https://youtube.com/shorts/8i__aevNXFM",
     "instagram": "https://www.instagram.com/reel/Dgwipi1SsMG/"
+  },
+  {
+    "id": "2026-12-10-bouncing-ball-fills-the-circle",
+    "topic": "Bouncing ball fills the circle",
+    "createdAt": "2026-12-10T07:04:17.823Z",
+    "style": "satisfying-ring",
+    "kind": "satisfying"
   },
   {
     "id": "2026-12-10-how-a-hydroelectric-dam-makes-electricit",
