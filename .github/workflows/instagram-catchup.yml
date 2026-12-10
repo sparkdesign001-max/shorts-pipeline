@@ -1,0 +1,75 @@
+name: Catch up Instagram posts
+# Finds reels that reached YouTube but failed on Instagram and retries them, a few times at most.
+on:
+  schedule:
+    - cron: '0 1-23/3 * * *' # 90 minutes after each create run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency: instagram-catchup
+
+env:
+  MAX_TRIES: 4   # catch-up attempts per reel before giving up
+  PER_RUN: 2     # reels retried per run
+
+jobs:
+  catchup:
+    if: vars.AUTO_PUBLISH != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Retry Instagram
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_UPLOAD_MODE: ${{ vars.IG_UPLOAD_MODE || 'auto' }}
+          R: ${{ github.repository }}
+        run: |
+          [ -n "$IG_USER_ID" ] && [ -n "$IG_ACCESS_TOKEN" ] || { echo "Instagram keys not set"; exit 0; }
+          MARK='<!-- ig-catchup -->'
+          # Open review issues whose post failed on Instagram (newest last, so older reels go first).
+          gh api "repos/$R/issues?labels=review&state=open&per_page=50" \
+            --jq '[.[] | select(.pull_request | not) | select(.body | test("⚠️ Instagram"))] | sort_by(.number) | .[].number' > todo.txt
+          done=0
+          for N in $(cat todo.txt); do
+            [ "$done" -ge "$PER_RUN" ] && break
+            BODY=$(gh api "repos/$R/issues/$N" --jq .body)
+            ID=$(echo "$BODY" | sed -n 's/.*short-id: \([^ ]*\) -->.*/\1/p' | head -1)
+            RUN=$(echo "$BODY" | sed -n 's/.*run-id: \([0-9]*\) -->.*/\1/p' | head -1)
+            [ -n "$ID" ] && [ -n "$RUN" ] || continue
+            COMMENTS=$(gh api "repos/$R/issues/$N/comments?per_page=100" --jq '[.[].body]')
+            # Skip if someone already posted it with /publish (a success comment has an instagram url).
+            if echo "$COMMENTS" | grep -q 'instagram.com/reel'; then continue; fi
+            TRIES=$(echo "$COMMENTS" | jq --arg m "$MARK" '[.[] | select(contains($m))] | length')
+            [ "$TRIES" -ge "$MAX_TRIES" ] && { echo "#$N: gave up after $TRIES tries"; continue; }
+            rm -rf "output/$ID"
+            gh run download "$RUN" -n "short-$ID" -D "output/$ID" -R "$R" || { echo "#$N: artifact gone"; continue; }
+            done=$((done+1))
+            if npm run publish -- "$ID" instagram; then OK=1; else OK=0; fi
+            URL=$(jq -r '.instagram.url // empty' "output/$ID/published.json" 2>/dev/null)
+            if [ "$OK" = 1 ] && [ -n "$URL" ]; then
+              printf '%s\nInstagram caught up: %s\n' "$MARK" "$URL" > c.md
+              gh api "repos/$R/issues/$N/comments" -F body=@c.md > /dev/null
+              # Only close when YouTube also went out (its link is in the issue body).
+              if echo "$BODY" | grep -q 'youtube.com/shorts'; then gh api -X PATCH "repos/$R/issues/$N" -f state=closed > /dev/null; fi
+            else
+              ERR=$(jq -r '.errors | join("; ")' "output/$ID/published.json" 2>/dev/null || echo "see the workflow log")
+              printf '%s\nInstagram catch-up try %s of %s failed: %s\n' "$MARK" "$((TRIES+1))" "$MAX_TRIES" "$ERR" > c.md
+              gh api "repos/$R/issues/$N/comments" -F body=@c.md > /dev/null
+            fi
+          done
+      - name: Save history
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add state/history.json && git commit -m "Instagram catch-up" && git pull --rebase && git push || true

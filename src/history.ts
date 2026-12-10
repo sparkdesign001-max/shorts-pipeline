@@ -8,6 +8,8 @@ export async function readHistory(): Promise<HistoryEntry[]> {
   try { return JSON.parse(await readFile(FILE, 'utf8')); } catch { return []; }
 }
 export async function upsertHistory(entry: HistoryEntry) {
+  // A retry of one platform must not wipe the other platform's link.
+  entry = Object.fromEntries(Object.entries(entry).filter(([, v]) => v !== undefined)) as HistoryEntry;
   const all = await readHistory();
   const i = all.findIndex((e) => e.id === entry.id);
   if (i >= 0) all[i] = { ...all[i], ...entry }; else all.push(entry);

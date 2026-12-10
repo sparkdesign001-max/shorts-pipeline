@@ -16,7 +16,7 @@ every 3 h   Create daily shorts takes the oldest script:
 
 1. **Save today's trends** stores trending searches from the US, UK, Canada and Australia in `plans/trends.json` on the `daily-plans` branch.
 2. A scheduled Claude task follows [plans/WRITING.md](plans/WRITING.md): it picks the mix, checks the facts on the web and queues each script as an issue labelled `queued`, with the plan as JSON in the body.
-3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry).
+3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry). **Catch up Instagram posts** runs 90 minutes after each create run and retries reels that reached YouTube but not Instagram, up to 4 times each. If Meta refuses the direct upload, the video is parked briefly on an `ig-uploads` prerelease and Instagram fetches it from there (set `IG_UPLOAD_MODE` to `resumable` or `url` to force one way).
 
 Run **Create daily shorts** by hand from the Actions tab to post the next queued short now (`count` makes several). Add explainer ideas to `plans/explainers.md` any time.
 

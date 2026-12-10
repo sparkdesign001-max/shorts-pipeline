@@ -97,6 +97,8 @@ jobs:
           YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_UPLOAD_MODE: ${{ vars.IG_UPLOAD_MODE || 'auto' }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           # Instagram is skipped until its keys are set.
           T=youtube
