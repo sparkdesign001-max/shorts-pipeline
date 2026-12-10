@@ -7,6 +7,7 @@ import { z } from 'zod';
 import { STYLES } from './animate/clip.js';
 import { SCENES } from './satisfying.js';
 import { scoreHook, formatScore } from './hookscore.js';
+import { checkTitle, formatTitle, queryTest } from './titlelint.js';
 
 const Spec = z.record(z.string(), z.unknown());
 export const PlanSchema = z.object({
@@ -22,6 +23,12 @@ export const PlanSchema = z.object({
   cta: z.string().min(3),
   description: z.string().min(10),
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
+  // yt-seo: YouTube tags, for spellings and names people type (no "#"). Up to 15, under 500 characters in all.
+  tags: z.array(z.string().min(2).max(30)).max(15).refine((t) => t.join(',').length <= 450, 'tags: under 450 characters in all').optional(),
+  // yt-seo's query test: up to 3 searches this short should win. Their words belong in the title or description's first line.
+  searchQueries: z.array(z.string().min(3)).max(3).optional(),
+  // The title's score from npm run titlecheck (yt-package's title linter).
+  titleScore: z.number().min(0).max(100).optional(),
   sources: z.array(z.object({ title: z.string().default(''), url: z.string().url() })).min(1),
   style: z.enum(STYLES),
   why: z.string().default(''),
@@ -72,12 +79,26 @@ export const SatisfyingSchema = z.object({
   spec: z.object({ palette: z.enum(['pastel', 'night', 'sunset', 'ocean']).default('pastel'), balls: z.number().int().min(1).max(3).optional(), seed: z.number().int().optional() }).default({ palette: 'pastel' }),
   description: z.string().min(10),
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
+  // yt-seo: YouTube tags, for spellings and names people type (no "#"). Up to 15, under 500 characters in all.
+  tags: z.array(z.string().min(2).max(30)).max(15).refine((t) => t.join(',').length <= 450, 'tags: under 450 characters in all').optional(),
+  // yt-seo's query test: up to 3 searches this short should win. Their words belong in the title or description's first line.
+  searchQueries: z.array(z.string().min(3)).max(3).optional(),
+  // The title's score from npm run titlecheck (yt-package's title linter).
+  titleScore: z.number().min(0).max(100).optional(),
 });
 export type SatisfyingPlan = z.infer<typeof SatisfyingSchema>;
 export const AnyPlanSchema = z.union([SatisfyingSchema, PlanSchema]);
 export const parseAnyPlan = (raw: unknown) => ((raw as { kind?: string })?.kind === 'satisfying' ? SatisfyingSchema.parse(raw) : PlanSchema.parse(raw));
 export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan> {
   return parseAnyPlan(JSON.parse(await readFile(file, 'utf8')));
+}
+
+// The big text on a plan's first shot, which is what the Shorts feed shows before anyone taps.
+export function firstFrameText(p: Plan): string {
+  const spec = p.shots[0]?.spec ?? {};
+  for (const k of ['title', 'headline', 'chapter', 'text', 'label']) if (typeof spec[k] === 'string') return spec[k] as string;
+  if (Array.isArray(spec.lines) && typeof spec.lines[0] === 'string') return spec.lines[0];
+  return '';
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -87,6 +108,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
       const p = await loadAnyPlan(f);
       console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`);
       if (p.kind !== 'satisfying') { const s = scoreHook(p.hook); console.log(`    hook ${formatScore(s)}${s.verdict < 55 ? `\n    note: below 55; consider: ${s.fix} (only if it still sounds natural)` : ''}`); }
+      const thumb = p.kind === 'satisfying' ? p.overlay : firstFrameText(p);
+      const t = checkTitle(p.title, thumb || undefined);
+      console.log(`    title ${formatTitle(t).replace(/\n/g, '\n    ')}`);
+      for (const q of queryTest(p.searchQueries ?? [], p.title, p.description)) {
+        console.log(`    query "${q.query}": ${q.missing.length ? `missing ${q.missing.join(', ')} in the title and first line of the description` : 'ok'}`);
+      }
     }
     catch (e) { bad++; console.log(`BAD ${f}\n${e instanceof z.ZodError ? e.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n') : (e as Error).message}`); }
   }

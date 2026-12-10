@@ -22,7 +22,8 @@ This step is optional. Without a key, videos use animated colour backgrounds ins
 
 ## 4. YouTube
 
-1. In the same Google Cloud project: APIs & Services → OAuth consent screen. User type **External**, add your email as a test user, add the scope `youtube.upload`.
+1. In the same Google Cloud project: APIs & Services → OAuth consent screen. User type **External**, add your email as a test user, add the scopes `youtube.upload`, `youtube.readonly` and `yt-analytics.readonly`.
+   Also APIs & Services → Library → enable **YouTube Analytics API** (free; the Save performance workflow reads views and retention with it).
 2. Then **Publish app** (move to "In production"). Otherwise your sign-in expires every 7 days. Google will show an "unverified app" warning when you sign in; that's expected for your own use.
 3. Credentials → Create credentials → OAuth client ID → **Desktop app**.
    → Secrets **`YT_CLIENT_ID`** and **`YT_CLIENT_SECRET`**
@@ -33,6 +34,9 @@ This step is optional. Without a key, videos use animated colour backgrounds ins
    ```
    Open the link, sign in with the Google account that owns the channel, and copy the printed value.
    → Secret **`YT_REFRESH_TOKEN`**
+
+   On Windows PowerShell: `$env:YT_CLIENT_ID="..."; $env:YT_CLIENT_SECRET="..."; npm run youtube-auth`.
+   A token made before 2026-12-10 only has upload access: run this again so **Save performance** can read your stats.
 
 Note: Google may lock uploads from new, unaudited API projects to **private**. If your first test upload lands as private, request the free audit at https://support.google.com/youtube/contact/yt_api_form, and publish videos by hand until it's approved.
 
