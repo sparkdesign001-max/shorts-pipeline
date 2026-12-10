@@ -7,15 +7,16 @@ the same kind) and skips anything already in state/history.json. Add ideas any t
 - How a ceiling fan moves air (and why it feels cooler)
 - How a refrigerator keeps food cold
 - How a pressure cooker cooks faster
+- How an air fryer cooks without oil
 - How a microwave heats food
-- How an inverter and battery keep the lights on in a power cut
-- How a water purifier (RO) cleans water
-- How a mixer grinder's motor spins so fast
+- How a home battery keeps the lights on in a blackout
+- How a water filter cleans water
+- How a blender spins so fast
 - How an LED bulb makes light
 - How an induction stove heats only the pan
 - How a geyser heats water
 - How a washing machine spins clothes dry
-- How a mosquito repellent machine works
+- How a smoke detector senses smoke
 
 ## Machines and power
 - How a hydroelectric dam makes electricity
@@ -30,12 +31,12 @@ the same kind) and skips anything already in state/history.json. Add ideas any t
 - How a lift (elevator) works
 
 ## Everyday tech
-- How UPI moves money in seconds
+- How a tap-to-pay card pays in a second
 - How a phone touchscreen knows where you touch
 - How GPS knows where you are
 - How Wi-Fi sends data through the air
 - How a QR code stores information
-- How a metro train knows where to stop
+- How a subway train knows where to stop
 - How a fingerprint sensor works
 
 ## Nature and the body
@@ -46,4 +47,4 @@ the same kind) and skips anything already in state/history.json. Add ideas any t
 - Why we get brain freeze
 - How vaccines teach the body
 - Why onions make you cry
-- How a monsoon starts
+- How a hurricane forms

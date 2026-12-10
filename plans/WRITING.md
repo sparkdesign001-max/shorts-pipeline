@@ -16,23 +16,32 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
 2. What's been done: `state/history.json` on main (`git pull` first) and the titles of issues labelled `queued`, `made`
    or `failed` (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=all&per_page=100" --jq '.[].title'`).
    Never repeat a topic from the last 100 shorts, and look at the `kind`, `series` and `style` of the last 8 to vary them.
-3. India's trending searches, refreshed every 6 hours:
+3. Trending searches in the US, UK, Canada and Australia, refreshed every 6 hours (each trend lists its countries in
+   `geos`; ones trending in several countries come first):
    `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/trends.json?ref=daily-plans" --jq .content | base64 -d`.
-   Also check with web search: Google News India, Wikipedia's most-read pages yesterday, what's trending on YouTube
-   India, upcoming fixtures, festivals and releases.
+   Also check with web search: Google News (US and world), Wikipedia's most-read pages yesterday, what's trending on
+   YouTube in the US, upcoming global events, launches, sports finals and releases.
 4. Read `plans/explainers.md` for explainer ideas.
 
-## 2. Pick the mix
+## 2. Audience
+
+The channel is for a **global English-speaking audience**, mainly the US, UK, Canada and Australia. Pick topics that
+make sense to anyone there, with no country-specific background needed. Skip stories that only matter to one country
+other than the US (local politics, regional rules, local brands). Use US spelling, US dollars for money (convert
+other currencies), and give metric with imperial where people expect it ("100 meters, about 330 feet"). The voice
+reads American English.
+
+## 2a. Pick the mix
 
 Across any 8 shorts in a row (a day), aim for roughly:
 - **3 explainers** (`"kind": "explainer"`, series "How It Works"): how a simple everyday thing works: a dam, a ceiling
   fan, an electric motor, a fridge. From `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism,
   explained so a 12-year-old gets it, with a satisfying "oh, that's how" moment.
-- **2 trends** (`"kind": "trend"`, series "India Explained" or "In One Minute"): what India is searching and talking
+- **2 trends** (`"kind": "trend"`, series "Explained in 60 Seconds" or "In One Minute"): what the English-speaking world is searching and talking
   about right now, explained: the story, the number, the why. Skip deaths, crime, tragedies, elections, religion and
   anything about a private person. Use graph or line-graph when there are real numbers.
-- **1 rotating** (`"kind": "other"`): "Why does India...?" everyday mysteries, numbered lists ("3 things..."), money in
-  one minute (how something works, never personal advice), cricket or football rules explained, "what if" stick-figure
+- **1 rotating** (`"kind": "other"`): "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
+  one minute (how something works, never personal advice), sports rules explained (NFL, NBA, soccer, F1), "what if" stick-figure
   scenarios, and in late December, 2026 recaps.
 - **2 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
   (format in section 4b). Spread them out, never two in a row, and never the same scene twice in a row.
@@ -102,7 +111,7 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
 - `line-steps`: black-and-white steps rise and a dot hops up them, with 1 or 2 short lowercase `lines`
   (`{"lines": ["every step feels small.", "until you look back."], "steps": 5}`). For progress or "it adds up".
 - `line-graph`: a line draws itself while one big number counts up (`{"label": "UPI payments a month", "values": [...],
-  "labels": [one per value, optional], "final": 20, "prefix": "₹", "suffix": " bn", "decimals": 0}`). One headline
+  "labels": [one per value, optional], "final": 20, "prefix": "$", "suffix": " bn", "decimals": 0}`). One headline
   number with real values the script says.
 - The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
   the main style for every shot. Keep each line under about 28 characters.

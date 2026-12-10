@@ -1,5 +1,5 @@
 name: Save today's trends
-# Saves India's trending searches to plans/trends.json on the daily-plans branch every 6 hours. The Claude
+# Saves trending searches (US, UK, Canada, Australia by default) to plans/trends.json on the daily-plans branch every 6 hours. The Claude
 # writing task reads it when it tops up the queue of scripts that Create daily shorts posts from.
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
       - run: npm ci
       - name: Fetch trends
         env:
-          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
+          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'US,GB,CA,AU' }}
         run: |
           npx tsx src/tools/save-trends.ts "$RUNNER_TEMP/trends.json"
       - name: Save to the daily-plans branch

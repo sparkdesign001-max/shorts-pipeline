@@ -8,7 +8,7 @@ const env = (name: string, fallback?: string): string => {
 const opt = (name: string, fallback = ''): string => process.env[name] || fallback;
 
 export const config = {
-  region: opt('TRENDS_GEO', 'IN'),
+  region: opt('TRENDS_GEO', 'US').split(',')[0].trim(),
   languageCode: opt('TTS_LANGUAGE', 'en-IN'),
   voiceName: opt('TTS_VOICE', 'en-IN-Chirp3-HD-Charon'),
   speakingRate: Number(opt('TTS_RATE', '1.08')),
