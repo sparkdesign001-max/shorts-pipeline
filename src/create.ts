@@ -1,6 +1,6 @@
 // Step 1 of 2: make a video and stop for human review. Never publishes.
 //   npm run create                      picks today's best trend and makes one short
-//   TREND_JSON='{...}' npm run create   makes a short about that trend (set by the daily plan job)
+//   TREND_JSON='{...}' npm run create   makes a short about that trend (the daily workflow uses TRENDS_B64 + SLOT)
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -112,6 +112,8 @@ export async function createShort(focus?: Trend): Promise<string> {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const focus = process.env.TREND_JSON ? JSON.parse(process.env.TREND_JSON) as Trend : undefined;
+  // The daily workflow passes all of today's picks (base64 JSON) and this job's slot number.
+  let focus = process.env.TREND_JSON ? JSON.parse(process.env.TREND_JSON) as Trend : undefined;
+  if (!focus && process.env.TRENDS_B64) focus = (JSON.parse(Buffer.from(process.env.TRENDS_B64, 'base64').toString('utf8')) as Trend[])[Number(process.env.SLOT || 0)];
   createShort(focus).catch((e) => { console.error(e); process.exit(1); });
 }

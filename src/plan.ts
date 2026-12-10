@@ -22,7 +22,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const daily = process.argv.includes('--make');
   (async () => {
     const picks = await planDay();
-    if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `trends=${JSON.stringify(picks)}\n`);
+    // GitHub hides any job output that contains a line of a secret (the service account key has lines like "{"),
+    // so the trends travel base64-encoded, with a plain list of slot numbers for the job matrix.
+    if (process.env.GITHUB_OUTPUT) {
+      await appendFile(process.env.GITHUB_OUTPUT, `trends_b64=${Buffer.from(JSON.stringify(picks)).toString('base64')}\n`);
+      await appendFile(process.env.GITHUB_OUTPUT, `slots=${JSON.stringify(picks.map((_, i) => i))}\n`);
+    }
     if (daily) {
       const { createShort } = await import('./create.js');
       for (const t of picks) {

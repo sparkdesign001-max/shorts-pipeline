@@ -27,7 +27,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     outputs:
-      trends: ${{ steps.plan.outputs.trends }}
+      trends_b64: ${{ steps.plan.outputs.trends_b64 }}
+      slots: ${{ steps.plan.outputs.slots }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -52,7 +53,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        trend: ${{ fromJSON(needs.plan.outputs.trends) }}
+        slot: ${{ fromJSON(needs.plan.outputs.slots) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -76,7 +77,8 @@ jobs:
           VIDEO_STYLE: ${{ vars.VIDEO_STYLE || 'animated' }}
           ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,map-route,breakdown' }}
           FORCE_STYLE: ${{ inputs.style || vars.FORCE_STYLE || '' }}
-          TREND_JSON: ${{ toJSON(matrix.trend) }}
+          TRENDS_B64: ${{ needs.plan.outputs.trends_b64 }}
+          SLOT: ${{ matrix.slot }}
         run: npm run create
       - name: Private review link
         id: link
