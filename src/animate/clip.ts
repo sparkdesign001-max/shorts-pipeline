@@ -96,6 +96,7 @@ export async function renderClip(browser: Browser, style: Style, spec: Record<st
     for (let i = 0; i < n; i++) {
       if (Date.now() > deadline) { ff.stdin.destroy(); ff.kill(); throw new Error(`${style} shot took longer than ${o.maxSeconds ?? 600}s`); }
       const buf = await frame(i / drawFps);
+      if (i && i % (drawFps * 2) === 0 && style === 'map-route') console.log(`    map frame ${i}/${n}, ${((Date.now() - deadline) / 1000 + (o.maxSeconds ?? 600)).toFixed(0)}s`);
       if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
     }
     ff.stdin.end();
