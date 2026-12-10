@@ -87,7 +87,7 @@ jobs:
         run: npm run create
       - name: Post to YouTube and Instagram
         id: publish
-        if: vars.AUTO_PUBLISH != 'false' && inputs.publish != false
+        if: vars.AUTO_PUBLISH != 'false' && (github.event_name != 'workflow_dispatch' || inputs.publish)
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -130,7 +130,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           ID: ${{ steps.create.outputs.id }}
-          AUTO: ${{ vars.AUTO_PUBLISH != 'false' && inputs.publish != false }}
+          AUTO: ${{ vars.AUTO_PUBLISH != 'false' && (github.event_name != 'workflow_dispatch' || inputs.publish) }}
         run: |
           TITLE=$(jq -r .title "output/$ID/meta.json")
           P="output/$ID/published.json"
