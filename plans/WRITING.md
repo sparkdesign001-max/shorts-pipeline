@@ -7,17 +7,20 @@ facts right.
 
 ## 1. Get your bearings
 
-1. In the shorts-pipeline repo: `git fetch origin daily-plans main`, then
-   `git worktree add ../daily -B daily-plans origin/daily-plans`. (If the branch doesn't exist, create it as an orphan
-   branch with a README and an empty `plans/queue/`.)
-2. Count the plans in `../daily/plans/queue/*.json`. **Top the queue up to 4 plans**; if it already has 4 or more, stop.
-   If any queued plan fails `npm run check-plan`, fix it or delete it.
-3. Read `state/history.json` on main and the file names in `../daily/plans/done/*/` and `../daily/plans/queue/`: never
-   repeat a topic from the last 100 shorts, and look at the `kind`, `series` and `style` of the last 8 to vary them.
-4. Read `../daily/plans/trends.json` (India's trending searches, refreshed every 6 hours). Also check with web search:
-   Google News India, Wikipedia's most-read pages yesterday, what's trending on YouTube India, upcoming fixtures,
-   festivals and releases.
-5. Read `plans/explainers.md` on main for explainer ideas.
+Work in the shorts-pipeline repo (main). You don't commit or push anything: the queue is GitHub issues.
+
+1. `npm ci`, then `npx tsx src/tools/queue.ts check`: it lists the open issues labelled `queued` (the scripts waiting
+   to be made, oldest first). **Top the queue up to 4 usable scripts**; if it already has 4 or more, stop. If one is
+   BAD, fix it by editing that issue's body (`gh api -X PATCH repos/sparkdesign001-max/shorts-pipeline/issues/N -F body=@file`)
+   or close it.
+2. What's been done: `state/history.json` on main (`git pull` first) and the titles of issues labelled `queued`, `made`
+   or `failed` (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=all&per_page=100" --jq '.[].title'`).
+   Never repeat a topic from the last 100 shorts, and look at the `kind`, `series` and `style` of the last 8 to vary them.
+3. India's trending searches, refreshed every 6 hours:
+   `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/trends.json?ref=daily-plans" --jq .content | base64 -d`.
+   Also check with web search: Google News India, Wikipedia's most-read pages yesterday, what's trending on YouTube
+   India, upcoming fixtures, festivals and releases.
+4. Read `plans/explainers.md` for explainer ideas.
 
 ## 2. Pick the mix
 
@@ -41,10 +44,9 @@ main thing to avoid.
 Use web search for every fact. Each plan lists at least one source URL you actually read. Numbers, dates and names
 must come from those sources. If you can't confirm a fact, leave it out.
 
-## 4. Write one file per short
+## 4. Write one plan per short
 
-File name: `../daily/plans/queue/YYYYMMDD-HHMM-short-slug.json`, with the current India time, adding a minute per file
-so they keep the order you want them posted in. Format (checked by `src/plans.ts`):
+Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.json`). Format (checked by `src/plans.ts`):
 
 ```json
 {
@@ -104,9 +106,17 @@ Rules for every spec:
 - Keep props and where figures end up between x 0.12 and 0.88.
 - Leave out `size`, `fps` and `duration`: the pipeline sets them.
 
-## 5. Check and save
+## 5. Check and queue
 
-1. `npm ci` once, then `npm run check-plan -- ../daily/plans/queue/*.json`. Fix anything it reports.
-2. Commit on `daily-plans` ("Queue: topic 1, topic 2") and push to `origin daily-plans`. If the push is rejected,
-   `git pull --rebase origin daily-plans` and push again (the render workflow moves files out of the queue as it
-   goes). Never push to main.
+1. `npm run check-plan -- /tmp/plans/*.json`. Fix anything it reports.
+2. Queue each one, in the order they should be posted, as an issue labelled `queued` whose title is
+   `Queued: <topic>` and whose body is the plan inside a json code block:
+   ```bash
+   f=/tmp/plans/1-how-a-dam-works.json
+   { echo "Kind: $(jq -r .kind $f) · Style: $(jq -r .style $f)"; echo; echo '```json'; cat $f; echo '```'; } > /tmp/body.md
+   gh api repos/sparkdesign001-max/shorts-pipeline/issues -f title="Queued: $(jq -r .topic $f)" -F body=@/tmp/body.md -f "labels[]=queued"
+   ```
+3. Run `npx tsx src/tools/queue.ts check` once more: every new one should be OK.
+
+Every 3 hours **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made`
+or `failed`).

@@ -4,7 +4,7 @@ Every 3 hours it posts a 20 to 55 second short to YouTube Shorts and Instagram R
 
 ```
 every 6 h   Save today's trends (Google Trends RSS) ─▶ daily-plans branch, plans/trends.json
-every 6 h   Claude writing task: researches and tops up plans/queue/ to 4 scripts, each with one animation spec per shot
+every 6 h   Claude writing task: researches and tops up the queue (issues labelled "queued") to 4 scripts, each with one animation spec per shot
 every 3 h   Create daily shorts takes the oldest script:
               Kokoro voice (free, runs on the GitHub machine)
               ─▶ animate/ templates (stick-figure, graph, minimal-graphics, breakdown, map-route)
@@ -15,8 +15,8 @@ every 3 h   Create daily shorts takes the oldest script:
 ## How it runs on GitHub
 
 1. **Save today's trends** stores India's trending searches in `plans/trends.json` on the `daily-plans` branch.
-2. A scheduled Claude task follows [plans/WRITING.md](plans/WRITING.md): it picks the mix, checks the facts on the web and writes one plan file per short to `plans/queue/` on `daily-plans`.
-3. **Create daily shorts** makes the oldest queued plan, posts it, and moves the plan to `plans/done/<date>/` (or `plans/failed/<date>/`). Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry).
+2. A scheduled Claude task follows [plans/WRITING.md](plans/WRITING.md): it picks the mix, checks the facts on the web and queues each script as an issue labelled `queued`, with the plan as JSON in the body.
+3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry).
 
 Run **Create daily shorts** by hand from the Actions tab to post the next queued short now (`count` makes several). Add explainer ideas to `plans/explainers.md` any time.
 

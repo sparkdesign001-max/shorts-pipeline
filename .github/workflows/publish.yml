@@ -39,13 +39,8 @@ jobs:
           path: output/${{ steps.ids.outputs.id }}
           run-id: ${{ steps.ids.outputs.run }}
           github-token: ${{ github.token }}
-      - name: Google Cloud credentials
-        env: { KEY: '${{ secrets.GCP_SA_KEY }}' }
-        run: printf '%s' "$KEY" > "$RUNNER_TEMP/gcp.json"
       - name: Publish
         env:
-          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
-          GCS_BUCKET: ${{ secrets.GCS_BUCKET }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}

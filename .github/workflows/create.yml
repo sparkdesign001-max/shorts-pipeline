@@ -1,6 +1,6 @@
 name: Create daily shorts
-# Every 3 hours: takes the oldest script in the queue the Claude writing task fills (daily-plans branch,
-# plans/queue/*.json), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
+# Every 3 hours: takes the oldest script in the queue the Claude writing task fills (open issues labelled
+# "queued", see plans/WRITING.md), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
 on:
   schedule:
     - cron: '30 */3 * * *' # 2:00, 5:00, 8:00, 11:00 AM, 2:00, 5:00, 8:00, 11:00 PM India time
@@ -29,17 +29,14 @@ jobs:
       plans: ${{ steps.plan.outputs.plans }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { ref: daily-plans, path: daily }
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - name: Find today's written plans
+      - name: Pick the next queued script
         id: plan
         env:
-          PLANS_DIR: daily/plans
-          PLAN_COUNT: ${{ inputs.count || '1' }}
-        run: npm run plan
+          GH_TOKEN: ${{ github.token }}
+        run: npx tsx src/tools/queue.ts next "${{ inputs.count || '1' }}"
 
   create:
     needs: plan
@@ -52,8 +49,6 @@ jobs:
         plan: ${{ fromJSON(needs.plan.outputs.plans) }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { ref: daily-plans, path: daily }
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - uses: actions/setup-python@v5
@@ -72,10 +67,14 @@ jobs:
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do
             [ -s "$f" ] || curl -sSfL -o "$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
           done
+      - name: Fetch the script
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npx tsx src/tools/queue.ts fetch "${{ matrix.plan }}" "$RUNNER_TEMP/plan.json"
       - name: Make the video
         id: create
         env:
-          PLAN_FILE: ${{ matrix.plan }}
+          PLAN_FILE: ${{ runner.temp }}/plan.json
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE || 'kokoro' }}
           KOKORO_VOICE: ${{ vars.KOKORO_VOICE || 'af_heart' }}
           ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown' }}
@@ -121,6 +120,7 @@ jobs:
           done
           echo "Could not save history after 5 tries" && exit 1
       - name: Record what was posted (or open a review issue)
+        id: issue
         env:
           GH_TOKEN: ${{ github.token }}
           ID: ${{ steps.create.outputs.id }}
@@ -157,23 +157,24 @@ jobs:
           gh api repos/${{ github.repository }}/labels -f name=$LABEL -f color=FFD43B >/dev/null 2>&1 || true
           N=$(gh api repos/${{ github.repository }}/issues -f title="$PREFIX: $TITLE" -F body=@body.md -f "labels[]=$LABEL" --jq .number)
           if [ "$LABEL" = posted ]; then gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null; fi
+          echo "number=$N" >> "$GITHUB_OUTPUT"
       - name: Take the script out of the queue
         if: always()
         env:
-          PLAN: ${{ matrix.plan }}
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ matrix.plan }}
           OK: ${{ steps.create.outcome == 'success' }}
+          POST: ${{ steps.issue.outputs.number }}
         run: |
-          # Made shorts go to plans/done/<date>/, failed ones to plans/failed/<date>/, so a broken script isn't retried forever.
-          cd daily
-          git config user.name "shorts-bot"
-          git config user.email "shorts-bot@users.noreply.github.com"
-          NAME=$(basename "$PLAN"); DEST=plans/$([ "$OK" = true ] && echo done || echo failed)/$(TZ=Asia/Kolkata date +%F)
-          for i in 1 2 3 4 5; do
-            git fetch -q origin daily-plans && git reset -q --hard origin/daily-plans
-            [ -f "plans/queue/$NAME" ] || exit 0
-            mkdir -p "$DEST" && git mv "plans/queue/$NAME" "$DEST/$NAME"
-            git commit -qm "$([ "$OK" = true ] && echo Made || echo Failed): $NAME"
-            git push -q origin HEAD:daily-plans && exit 0
-            sleep $((RANDOM % 10 + 5))
-          done
-          exit 1
+          # Closed either way, so a broken script isn't retried forever.
+          R=repos/${{ github.repository }}/issues/$N
+          if [ "$OK" = true ]; then
+            gh api $R/comments -f body="Made in run ${{ github.run_id }}${POST:+, see #$POST}." >/dev/null
+            gh api -X DELETE "$R/labels/queued" >/dev/null || true
+            gh api $R/labels -f "labels[]=made" >/dev/null
+          else
+            gh api $R/comments -f body="Failed in run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Reopen and relabel \`queued\` to retry." >/dev/null
+            gh api -X DELETE "$R/labels/queued" >/dev/null || true
+            gh api $R/labels -f "labels[]=failed" >/dev/null
+          fi
+          gh api -X PATCH $R -f state=closed >/dev/null
