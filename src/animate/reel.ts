@@ -5,6 +5,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import path from 'node:path';
 import { launchBrowser, renderClip, stopServer, animateDir, type Style } from './clip.js';
+import type { Browser } from 'playwright';
 import { writeStoryboard, fitSpec, fallbackSpec, type Shot, type Storyboard } from './storyboard.js';
 import { routeSpec } from './route.js';
 import { makeMusicAndSfx } from './audio.js';
@@ -98,6 +99,54 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
   }).filter(Boolean).join('\n') + '\n';
 }
 
+// --- "pill" captions (the diorama look): one word at a time, as spoken, white on a black rounded pill near the top ---
+const PILL_Y = Number(process.env.PILL_CAPTION_Y || 370);
+const PILL_PX = 66;
+const pillText = (s: string) => s.replace(/["“”]/g, '').replace(/\s+/g, ' ').trim();
+// Word widths come from the real font in the browser, so each pill fits its word.
+async function measure(browser: Browser, texts: string[]): Promise<number[]> {
+  const font = (await readFile(path.join(animateDir, 'fonts', 'Nunito-Black.ttf'))).toString('base64');
+  const page = await browser.newPage();
+  try {
+    return await page.evaluate(async ({ font, texts, px }) => {
+      const f = new FontFace('PillFont', `url(data:font/ttf;base64,${font})`); await f.load(); (document.fonts as any).add(f);
+      const g = document.createElement('canvas').getContext('2d')!; g.font = `${px}px PillFont`;
+      return texts.map((t) => g.measureText(t).width);
+    }, { font, texts, px: PILL_PX });
+  } finally { await page.close(); }
+}
+function roundRect(w: number, h: number, r: number): string {
+  const k = 0.5523 * r; const n = (x: number) => Math.round(x);
+  return [`m ${n(r)} 0`, `l ${n(w - r)} 0`, `b ${n(w - r + k)} 0 ${n(w)} ${n(r - k)} ${n(w)} ${n(r)}`, `l ${n(w)} ${n(h - r)}`,
+    `b ${n(w)} ${n(h - r + k)} ${n(w - r + k)} ${n(h)} ${n(w - r)} ${n(h)}`, `l ${n(r)} ${n(h)}`, `b ${n(r - k)} ${n(h)} 0 ${n(h - r + k)} 0 ${n(h - r)}`,
+    `l 0 ${n(r)}`, `b 0 ${n(r - k)} ${n(r - k)} 0 ${n(r)} 0`].join(' ');
+}
+export async function pillCaptionsAss(words: Word[], browser: Browser): Promise<string> {
+  const items = words.map((w, i) => ({ t: pillText(w.w), s: w.s, e: words[i + 1] && words[i + 1].s - w.e < 0.6 ? words[i + 1].s : w.e + 0.3 })).filter((x) => x.t);
+  const widths = await measure(browser, items.map((x) => x.t));
+  const head = `[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Word,Nunito Black,${PILL_PX},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,40,40,0,1
+Style: Pill,Nunito Black,${PILL_PX},&H1A18161A,&H1A18161A,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+`;
+  const h = Math.round(PILL_PX * 1.42);
+  return head + items.map((x, i) => {
+    const w = Math.round(widths[i] + PILL_PX * 0.95);
+    const pop = '\\fscx86\\fscy86\\t(0,90,\\fscx100\\fscy100)';
+    return `Dialogue: 0,${assTime(x.s)},${assTime(x.e)},Pill,,0,0,0,,{\\an5\\pos(540,${PILL_Y})${pop}\\p1}${roundRect(w, h, h * 0.3)}{\\p0}\n` +
+      `Dialogue: 1,${assTime(x.s)},${assTime(x.e)},Word,,0,0,0,,{\\an5\\pos(540,${PILL_Y + 3})${pop}}${x.t.replace(/[{}\\]/g, '')}`;
+  }).join('\n') + '\n';
+}
+
 async function pool<T>(items: T[], n: number, fn: (x: T, i: number) => Promise<void>) {
   let next = 0;
   await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (next < items.length) { const i = next++; await fn(items[i], i); } }));
@@ -134,13 +183,14 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
 
   const browser = await launchBrowser();
   const clips: string[] = [];
+  let assText = '';
   const lengths = shots.map((s, i) => (s.end - s.start) + (i < shots.length - 1 ? XF : 0));
   try {
     await pool(board.shots, Number(process.env.RENDER_WORKERS || 3), async (sh, i) => {
       const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
       const t0 = Date.now();
       try {
-        await renderClip(browser, sh.style, fitSpec(sh.style, sh.spec, lengths[i]), out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || 420) });
+        await renderClip(browser, sh.style, { ...fitSpec(sh.style, sh.spec, lengths[i]), ...(sh.style === 'diorama' ? { t0: shots[i].start } : {}) }, out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || 420) });
       } catch (e) {
         console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
         sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);
@@ -149,6 +199,9 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
       clips[i] = out;
       console.log(`  shot ${i + 1}/${shots.length} ${sh.style} ${lengths[i].toFixed(1)}s rendered in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
     });
+    // The diorama look uses one-word pill captions near the top (CAPTION_STYLE=pill or classic overrides it).
+    const capStyle = process.env.CAPTION_STYLE || (board.style === 'diorama' ? 'pill' : 'classic');
+    assText = capStyle === 'pill' ? await pillCaptionsAss(voice.words, browser) : captionsAss(voice.words);
   } finally {
     await browser.close(); stopServer();
   }
@@ -171,7 +224,7 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
   const cuts = shots.slice(1).map((s) => s.start);
   const musicFile = path.join(work, 'music.wav'), sfxFile = path.join(work, 'sfx.wav'), assFile = path.join(work, 'captions.ass');
   await makeMusicAndSfx({ seconds: total, cuts, seed: o.seed, musicFile, sfxFile });
-  await writeFile(assFile, captionsAss(voice.words));
+  await writeFile(assFile, assText || captionsAss(voice.words));
   const out = path.join(o.dir, 'video.mp4');
   const esc = (p: string) => p.replace(/\\/g, '/').replace(/:/g, '\\:').replace(/'/g, "\\'");
   await run('ffmpeg', ['-v', 'error', '-y', '-i', joined, '-i', voice.file, '-i', musicFile, '-i', sfxFile, '-filter_complex', [

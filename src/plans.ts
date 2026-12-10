@@ -42,6 +42,12 @@ export const PlanSchema = z.object({
       if (Array.isArray(l) && l.length && Array.isArray(v) && l.length !== v.length) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'labels'], message: 'line-graph labels: one per value, or leave them out' });
     }
     if ((s.style === 'line-tree' || s.style === 'line-steps') && !(Array.isArray(s.spec.lines) && s.spec.lines.length >= 1 && s.spec.lines.length <= 2)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'lines'], message: `${s.style} needs 1 or 2 short lines` });
+    if (s.style === 'diorama') {
+      const first = p.shots.findIndex((x) => x.style === 'diorama') === i;
+      const w = s.spec.world as { parts?: unknown[] } | undefined;
+      if (first && !(w && Array.isArray(w.parts) && w.parts.length)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'world'], message: 'the first diorama shot needs a world with parts (later shots reuse it)' });
+      if (s.spec.cams != null && !Array.isArray(s.spec.cams)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'cams'], message: 'cams must be a list of camera moves' });
+    }
     if (s.style === 'stick-figure' && !Array.isArray(s.spec.beats)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'beats'], message: 'stick-figure needs beats' });
   });
 });
