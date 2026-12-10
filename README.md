@@ -1,6 +1,6 @@
 # Trending Shorts Pipeline
 
-Every day it picks several trending topics in India (3 by default), writes a 35 to 45 second explainer for each, voices it, animates it in one of five cartoon and graphic styles, and **waits for your approval** before posting each one to YouTube Shorts and Instagram Reels.
+Every day it picks several trending topics in India (3 by default), writes a 35 to 45 second explainer for each, voices it, animates it in one of five cartoon and graphic styles, and posts each one to YouTube Shorts and Instagram Reels as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first).
 
 ```
 Google Trends (India) ─▶ Gemini script (fact-checked with Google Search)
@@ -40,6 +40,7 @@ You can also run **Create daily shorts** by hand from the Actions tab, with an o
 | `GEMINI_MODEL` | `gemini-3.5-flash` |
 | `YT_PRIVACY` | `public` |
 | `SHORTS_PER_DAY` | `3` (up to 10) |
+| `AUTO_PUBLISH` | on: each short posts to YouTube (and Instagram once its keys are set) as soon as it's made, and a closed `posted` issue records it. Set to `false` to go back to approving each one with `/publish` |
 | `VIDEO_STYLE` | `animated` (the five styles below); `remotion` for the older stock-footage look |
 | `ANIMATION_STYLES` | `stick-figure,graph,minimal-graphics,breakdown` (the styles Gemini may pick from). `map-route` works but is off by default: its 3D map takes over 7 minutes a shot on GitHub's CPU-only machines, so turn it on once this runs on a machine with a GPU |
 | `FORCE_STYLE` | empty (set one style to use it for every short) |

@@ -8,5 +8,9 @@ import { upsertHistory } from '../history.js';
 const id = process.argv[2];
 if (!id) throw new Error('usage: record-history.ts <short id>');
 const meta = JSON.parse(await readFile(path.resolve(config.outputDir, id, 'meta.json'), 'utf8'));
-await upsertHistory({ id, topic: meta.topic, createdAt: new Date().toISOString(), style: meta.style });
+const pub = await readFile(path.resolve(config.outputDir, id, 'published.json'), 'utf8').then(JSON.parse).catch(() => null);
+await upsertHistory({
+  id, topic: meta.topic, createdAt: new Date().toISOString(), style: meta.style,
+  ...(pub && (pub.youtube || pub.instagram) ? { publishedAt: pub.at, youtube: pub.youtube?.url, instagram: pub.instagram?.url } : {}),
+});
 console.log(`Recorded ${id} (${meta.style})`);
