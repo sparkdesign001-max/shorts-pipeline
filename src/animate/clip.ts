@@ -37,8 +37,8 @@ async function serve(): Promise<number> {
     const html = pages.get(url);
     if (html) { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(html); return; }
     if (url === '/vendor/gsap.min.js') { res.writeHead(200, { 'content-type': 'text/javascript' }).end(await readFile(path.join(root, 'node_modules/gsap/dist/gsap.min.js'))); return; }
-    const font = url.match(/^\/fonts\/([\w.-]+\.woff2)$/);
-    if (font) { try { res.writeHead(200, { 'content-type': 'font/woff2' }).end(await readFile(path.join(animateDir, 'fonts', font[1]))); } catch { res.writeHead(404).end(); } return; }
+    const font = url.match(/^\/fonts\/([\w.-]+\.(woff2|ttf))$/);
+    if (font) { try { res.writeHead(200, { 'content-type': font[2] === 'ttf' ? 'font/ttf' : 'font/woff2' }).end(await readFile(path.join(animateDir, 'fonts', font[1]))); } catch { res.writeHead(404).end(); } return; }
     // three.js and MapLibre come from node_modules instead of a CDN, so renders don't depend on one.
     const m = url.match(/^\/vendor\/(three|maplibre-gl)\/(.+)$/);
     const file = m && path.resolve(root, 'node_modules', m[1], m[2]);
@@ -55,9 +55,12 @@ async function serve(): Promise<number> {
 }
 export function stopServer() { server?.close(); server = null; }
 
+// Sound cues a template can list in window.EVENTS (the satisfying scenes do).
+export type ClipEvent = { t: number; type: string; v: number };
+
 let counter = 0;
 export async function renderClip(browser: Browser, style: Style, spec: Record<string, unknown>, out: string,
-  o: { fps?: number; still?: number; maxSeconds?: number } = {}): Promise<{ seconds: number }> {
+  o: { fps?: number; still?: number; maxSeconds?: number } = {}): Promise<{ seconds: number; events: ClipEvent[] }> {
   const fps = o.fps ?? 30;
   const template = await readFile(path.join(animateDir, style, 'template.html'), 'utf8');
   const id = `/${style}-${++counter}.html`;
@@ -101,7 +104,7 @@ export async function renderClip(browser: Browser, style: Style, spec: Record<st
     if (o.still != null) {
       const { writeFile } = await import('node:fs/promises');
       await writeFile(out, await frame(Math.min(o.still, duration), 'png'));
-      return { seconds: duration };
+      return { seconds: duration, events: [] };
     }
     // The 3D map waits for map tiles on every frame, which is slow on CPU-only machines: draw it at 15 fps
     // and let ffmpeg repeat frames. Every style gets a time cap so one slow shot can't sink the whole run.
@@ -120,7 +123,8 @@ export async function renderClip(browser: Browser, style: Style, spec: Record<st
     ff.stdin.end();
     if ((await done) !== 0) throw new Error(`ffmpeg failed for ${out}`);
     if (errors.length) console.warn(`  ${style} page warnings: ${errors.slice(0, 3).join(' | ')}`);
-    return { seconds: n / drawFps };
+    const events = (await page.evaluate('window.EVENTS || []')) as ClipEvent[];
+    return { seconds: n / drawFps, events };
   } finally {
     pages.delete(id);
     await context.close();

@@ -15,14 +15,41 @@ import { readHistory, upsertHistory } from './history.js';
 import { makeReel } from './animate/reel.js';
 import { STYLES, type Style } from './animate/clip.js';
 import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
-import { loadPlan } from './plans.js';
+import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
+import { readFile } from 'node:fs/promises';
+import { makeSatisfying } from './satisfying.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const hash = (s: string) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
 
+async function createSatisfying(plan: SatisfyingPlan): Promise<string> {
+  const id = `${new Date().toISOString().slice(0, 10)}-${slug(plan.topic)}`;
+  const dir = path.resolve(config.outputDir, id);
+  await mkdir(dir, { recursive: true });
+  console.log(`Satisfying short: ${plan.topic} (${plan.scene}, ${plan.seconds}s) -> ${dir}`);
+  const r = await makeSatisfying({ dir, scene: plan.scene, seconds: plan.seconds, spec: plan.spec, overlay: plan.overlay, seed: plan.spec.seed ?? hash(id) });
+  console.log(`Rendered ${r.seconds.toFixed(1)}s with ${r.events} sound cues`);
+  const caption = `${plan.description}\n\n${plan.hashtags.join(' ')}`;
+  const style = `satisfying-${plan.scene}`;
+  const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: [], credits: [], seconds: r.seconds, style, kind: 'satisfying' };
+  await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
+  await writeFile(path.join(dir, 'review.md'), [
+    `## ${plan.title}`, '', `**Topic:** ${plan.topic} · **Length:** ${r.seconds.toFixed(0)}s · **Kind:** satisfying · **Scene:** ${plan.scene}`, '',
+    '### On screen', '', plan.overlay || '(no text)', '', '### Caption', '', caption, '',
+    '### Sound', '', `- ${r.events} sound cues made in code from the animation, over a soft pad`,
+  ].join('\n'));
+  await upsertHistory({ id, topic: plan.topic, createdAt: new Date().toISOString(), style, kind: 'satisfying' });
+  if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `id=${id}\n`, { flag: 'a' });
+  return id;
+}
+
 export async function createShort(focus?: Trend, planFile?: string): Promise<string> {
+  if (planFile) {
+    const raw = JSON.parse(await readFile(planFile, 'utf8'));
+    if (raw?.kind === 'satisfying') return createSatisfying(SatisfyingSchema.parse(raw));
+  }
   const history = await readHistory();
   const recent = history.slice(-30).map((h) => h.topic);
 

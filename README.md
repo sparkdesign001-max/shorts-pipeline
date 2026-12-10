@@ -1,6 +1,6 @@
 # Trending Shorts Pipeline
 
-Every 3 hours it posts a 20 to 55 second short to YouTube Shorts and Instagram Reels (8 a day): a mix of "how does it work" explainers (how a dam, a fan or a motor works), today's trending topics in India, and rotating formats. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
+Every 3 hours it posts a 10 to 55 second short to YouTube Shorts and Instagram Reels (8 a day): a mix of "how does it work" explainers (how a dam, a fan or a motor works), today's trending topics in India, rotating formats, and wordless satisfying/ASMR loops (a ball filling a ring, a bell curve of falling balls, kinetic sand slicing, a domino spiral) with sound made from the animation itself. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
 
 ```
 every 6 h   Save today's trends (Google Trends RSS) ─▶ daily-plans branch, plans/trends.json

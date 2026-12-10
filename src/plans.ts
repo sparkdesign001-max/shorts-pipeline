@@ -5,6 +5,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { STYLES } from './animate/clip.js';
+import { SCENES } from './satisfying.js';
 
 const Spec = z.record(z.string(), z.unknown());
 export const PlanSchema = z.object({
@@ -50,10 +51,30 @@ export async function loadPlan(file: string): Promise<Plan> {
   return PlanSchema.parse(JSON.parse(await readFile(file, 'utf8')));
 }
 
+// A satisfying / ASMR short: one scene, no voice, sound effects from the animation itself.
+export const SatisfyingSchema = z.object({
+  kind: z.literal('satisfying'),
+  series: z.string().default('Oddly Satisfying'),
+  topic: z.string().min(2),
+  title: z.string().min(5).max(100),
+  overlay: z.string().max(40).default(''),
+  scene: z.enum(SCENES),
+  seconds: z.number().min(8).max(25),
+  spec: z.object({ palette: z.enum(['pastel', 'night', 'sunset', 'ocean']).default('pastel'), balls: z.number().int().min(1).max(3).optional(), seed: z.number().int().optional() }).default({ palette: 'pastel' }),
+  description: z.string().min(10),
+  hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
+});
+export type SatisfyingPlan = z.infer<typeof SatisfyingSchema>;
+export const AnyPlanSchema = z.union([SatisfyingSchema, PlanSchema]);
+export const parseAnyPlan = (raw: unknown) => ((raw as { kind?: string })?.kind === 'satisfying' ? SatisfyingSchema.parse(raw) : PlanSchema.parse(raw));
+export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan> {
+  return parseAnyPlan(JSON.parse(await readFile(file, 'utf8')));
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   let bad = 0;
   for (const f of process.argv.slice(2)) {
-    try { const p = await loadPlan(f); console.log(`OK  ${f}  (${p.style}, ${p.shots.length} shots)`); }
+    try { const p = await loadAnyPlan(f); console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`); }
     catch (e) { bad++; console.log(`BAD ${f}\n${e instanceof z.ZodError ? e.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n') : (e as Error).message}`); }
   }
   process.exit(bad ? 1 : 0);

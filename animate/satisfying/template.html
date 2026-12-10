@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- Satisfying loops for the shorts pipeline (original code, MIT like the rest of the repo).
+     Same protocol as the other templates: the spec replaces the SPEC placeholder, window.render(t) draws time t,
+     window.DURATION is the length and window.EVENTS lists the sound cues ({t, type, v}) for the sound design. -->
+<style>
+@font-face{font-family:'Poppins';font-weight:700;src:url(fonts/Poppins-Bold.ttf) format('truetype')}
+html,body{margin:0;background:#000;overflow:hidden}
+canvas{display:block}
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const SPEC = Object.assign({ scene: 'ring', seed: 7, duration: 15, palette: 'pastel', title: '' }, /*SPEC*/null || {});
+const W = 1080, H = 1920, T = Math.max(6, Math.min(30, Number(SPEC.duration) || 15));
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+let seed = (SPEC.seed | 0) || 7;
+const rnd = () => { seed ^= seed << 13; seed ^= seed >>> 17; seed ^= seed << 5; return ((seed >>> 0) % 1e6) / 1e6; };
+const PALETTES = {
+  pastel: { bg: ['#fde2e4', '#e2ece9'], cols: ['#ff8fab', '#ffb703', '#8ecae6', '#90be6d', '#cdb4db', '#f4a261', '#43aa8b', '#f28482'] },
+  night: { bg: ['#0b0b1e', '#1b1036'], cols: ['#ff4d6d', '#ffd166', '#06d6a0', '#4cc9f0', '#b5179e', '#f77f00', '#80ffdb', '#e0aaff'] },
+  sunset: { bg: ['#ffd6a5', '#ffadad'], cols: ['#e63946', '#f4a261', '#2a9d8f', '#264653', '#e9c46a', '#ff006e', '#8338ec', '#3a86ff'] },
+  ocean: { bg: ['#caf0f8', '#90e0ef'], cols: ['#03045e', '#0077b6', '#00b4d8', '#ff006e', '#ffbe0b', '#fb5607', '#8338ec', '#06d6a0'] },
+};
+const P = PALETTES[SPEC.palette] || PALETTES.pastel;
+const EVENTS = [];
+const ev = (t, type, v = 0) => { if (t >= 0 && t <= T) EVENTS.push({ t: +t.toFixed(3), type, v }); };
+const ease = (x) => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x);
+const lerp = (a, b, k) => a + (b - a) * k;
+
+function background(t) {
+  const gr = g.createLinearGradient(0, 0, W, H);
+  gr.addColorStop(0, P.bg[0]); gr.addColorStop(1, P.bg[1]);
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+}
+function title(t) {
+  if (!SPEC.title) return;
+  const dark = SPEC.palette === 'night';
+  g.save();
+  g.globalAlpha = Math.min(1, t / 0.4);
+  g.font = '700 64px Poppins'; g.textAlign = 'center'; g.textBaseline = 'middle';
+  g.lineWidth = 12; g.strokeStyle = dark ? 'rgba(0,0,0,.6)' : 'rgba(255,255,255,.85)';
+  g.fillStyle = dark ? '#fff' : '#1d1d1f';
+  const words = String(SPEC.title).split(' '); const lines = []; let cur = '';
+  for (const w of words) { if ((cur + ' ' + w).trim().length > 22) { lines.push(cur.trim()); cur = w; } else cur += ' ' + w; }
+  lines.push(cur.trim());
+  lines.slice(0, 2).forEach((l, i) => { g.strokeText(l, W / 2, 300 + i * 80); g.fillText(l, W / 2, 300 + i * 80); });
+  g.restore();
+}
+
+// ---------- ring: a ball bouncing inside a circle, growing with every second until it fills it ----------
+function makeRing() {
+  const cx = W / 2, cy = H / 2 + 60, R = 420, n = Math.max(1, Math.min(3, SPEC.balls | 0 || 1));
+  const balls = [...Array(n)].map((_, i) => ({ x: cx + (i - (n - 1) / 2) * 120, y: cy - 200 + i * 30, vx: 260 * (rnd() - 0.5) + 120 * (i % 2 ? -1 : 1), vy: 0, r: 26, col: P.cols[i * 3 % P.cols.length], hits: 0 }));
+  const rEnd = n === 1 ? R - 8 : R * 0.42;
+  const FPS = 60, dt = 1 / 960, frames = [];
+  let t = 0, k = 0, lastEv = -1;
+  for (let f = 0; f <= T * FPS; f++) {
+    const target = f / FPS;
+    while (t < target) {
+      t += dt;
+      const grow = 26 + (rEnd - 26) * Math.pow(Math.min(1, t / (T * 0.88)), 1.6);
+      if (n === 1 && grow >= rEnd - 1) { const b = balls[0]; b.r = rEnd; b.x = lerp(b.x, cx, 0.02); b.y = lerp(b.y, cy, 0.02); b.vx = b.vy = 0; continue; }
+      for (const b of balls) {
+        b.r = grow; b.vy += 1700 * dt; b.x += b.vx * dt; b.y += b.vy * dt;
+        const dx = b.x - cx, dy = b.y - cy, d = Math.hypot(dx, dy);
+        if (d + b.r > R) {
+          const nx = dx / d, ny = dy / d, dot = b.vx * nx + b.vy * ny;
+          if (dot > 0) {
+            b.vx -= 2 * dot * nx; b.vy -= 2 * dot * ny;
+            // a little kick keeps it lively instead of settling at the bottom
+            const sp = Math.hypot(b.vx, b.vy), want = Math.max(sp, 1100);
+            b.vx *= want / sp; b.vy *= want / sp;
+            b.hits++;
+            if (t - lastEv > 0.035) { ev(t, 'note', k++); lastEv = t; }
+          }
+          b.x = cx + nx * (R - b.r); b.y = cy + ny * (R - b.r);
+        }
+      }
+      for (let i = 0; i < balls.length; i++) for (let j = i + 1; j < balls.length; j++) {
+        const a = balls[i], b = balls[j], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy), m = a.r + b.r;
+        if (d < m && d > 0) {
+          const nx = dx / d, ny = dy / d, rel = (b.vx - a.vx) * nx + (b.vy - a.vy) * ny;
+          if (rel < 0) { a.vx += rel * nx; a.vy += rel * ny; b.vx -= rel * nx; b.vy -= rel * ny; if (t - lastEv > 0.035) { ev(t, 'note', k++); lastEv = t; } }
+          const push = (m - d) / 2; a.x -= nx * push; a.y -= ny * push; b.x += nx * push; b.y += ny * push;
+        }
+      }
+    }
+    frames.push(balls.map((b) => [b.x, b.y, b.r, k]));
+  }
+  ev(T * 0.88, 'finale');
+  return (tt) => {
+    background(tt);
+    const f = Math.min(frames.length - 1, Math.round(tt * FPS));
+    g.save();
+    g.lineWidth = 14; g.strokeStyle = P.cols[4]; g.beginPath(); g.arc(cx, cy, R + 7, 0, Math.PI * 2); g.stroke();
+    balls.forEach((b, i) => {
+      for (let k2 = 24; k2 >= 1; k2--) {
+        const s = frames[Math.max(0, f - k2 * 2)][i];
+        g.globalAlpha = 0.25 * (1 - k2 / 25); g.fillStyle = b.col;
+        g.beginPath(); g.arc(s[0], s[1], s[2], 0, Math.PI * 2); g.fill();
+      }
+      const s = frames[f][i];
+      g.globalAlpha = 1; g.fillStyle = b.col; g.beginPath(); g.arc(s[0], s[1], s[2], 0, Math.PI * 2); g.fill();
+      g.lineWidth = 6; g.strokeStyle = 'rgba(255,255,255,.8)'; g.stroke();
+    });
+    g.restore();
+    const hits = frames[f][0][3];
+    g.save(); g.font = '700 120px Poppins'; g.textAlign = 'center'; g.fillStyle = SPEC.palette === 'night' ? 'rgba(255,255,255,.9)' : 'rgba(0,0,0,.75)';
+    g.fillText(String(hits), W / 2, cy + R + 200); g.restore();
+    title(tt);
+  };
+}
+
+// ---------- galton: balls drop through pegs and pile into a bell curve ----------
+function makeGalton() {
+  const rows = 12, gap = 62, top = 560, cx = W / 2, n = Math.round(Math.min(160, T * 9)), hop = 0.085;
+  const bins = new Array(rows + 1).fill(0), balls = [];
+  const dropEvery = (T * 0.72) / n, binTop = top + rows * gap * 0.87 + 70, br = 13;
+  for (let i = 0; i < n; i++) {
+    const t0 = 0.4 + i * dropEvery, path = [0];
+    let col = 0;
+    for (let r = 0; r < rows; r++) { col += rnd() < 0.5 ? 0 : 1; path.push(col); }
+    const bin = col, h = bins[bin]++;
+    balls.push({ t0, path, bin, h, c: P.cols[i % P.cols.length] });
+    for (let r = 1; r <= rows; r++) if (i % 2 === 0 || r > rows - 3) ev(t0 + r * hop, 'tick', r);
+    ev(t0 + rows * hop + 0.25, 'land', bin);
+  }
+  const pegX = (r, c) => cx + (c - r / 2) * gap, pegY = (r) => top + r * gap * 0.87;
+  return (tt) => {
+    background(tt);
+    g.save();
+    g.fillStyle = SPEC.palette === 'night' ? 'rgba(255,255,255,.55)' : 'rgba(0,0,0,.35)';
+    for (let r = 0; r < rows; r++) for (let c = 0; c <= r; c++) { g.beginPath(); g.arc(pegX(r, c), pegY(r), 7, 0, Math.PI * 2); g.fill(); }
+    g.strokeStyle = g.fillStyle; g.lineWidth = 5;
+    for (let b = 0; b <= rows + 1; b++) { const x = cx + (b - (rows + 1) / 2) * gap; g.beginPath(); g.moveTo(x, binTop); g.lineTo(x, H - 260); g.stroke(); }
+    for (const b of balls) {
+      const a = tt - b.t0; if (a < 0) continue;
+      let x, y;
+      const fall = rows * hop;
+      if (a < fall) {
+        const r = Math.floor(a / hop), k = (a - r * hop) / hop;
+        const x0 = pegX(r, b.path[r]), x1 = pegX(r + 1, b.path[r + 1] ?? b.path[r]);
+        x = lerp(x0, x1, k); y = lerp(pegY(r), pegY(r + 1), k) - Math.sin(k * Math.PI) * 26 - 20;
+      } else {
+        const k = Math.min(1, (a - fall) / 0.25);
+        x = cx + (b.bin - rows / 2) * gap; const yEnd = H - 260 - br - b.h * (br * 2 - 1);
+        y = lerp(pegY(rows) - 20, yEnd, k * k);
+      }
+      g.fillStyle = b.c; g.beginPath(); g.arc(x, y, br, 0, Math.PI * 2); g.fill();
+    }
+    g.restore();
+    title(tt);
+  };
+}
+
+// ---------- slice: a block of layered kinetic sand, cut slice by slice ----------
+function makeSlice() {
+  const bw = 640, bh = 640, bx = (W - bw) / 2, by = 820, layers = 7, th = 44, cut = 0.42;
+  const n = Math.floor(bw / th) - 1, every = Math.max(0.62, (T - 1.4) / n), cols = [...Array(layers)].map((_, i) => P.cols[(i * 3 + (SPEC.seed | 0)) % P.cols.length]);
+  const slices = [...Array(n)].map((_, i) => ({ t0: 0.5 + i * every, x: bx + bw - (i + 1) * th, dir: 1, crumbs: [...Array(18)].map(() => [rnd(), rnd(), rnd()]) }));
+  slices.forEach((s) => { ev(s.t0, 'crunch', cut); ev(s.t0 + cut + 0.32, 'thud'); });
+  const layerAt = (y0, h, x, w, alpha = 1) => { for (let l = 0; l < layers; l++) { g.globalAlpha = alpha; g.fillStyle = cols[l]; g.fillRect(x, y0 + l * h / layers, w, h / layers + 1); } g.globalAlpha = 1; };
+  const grain = (x, y, w, h) => { g.save(); g.globalAlpha = 0.12; g.fillStyle = '#000'; let s2 = 99; for (let i = 0; i < w * h / 160; i++) { s2 = (s2 * 16807) % 2147483647; const px = x + (s2 % 1000) / 1000 * w; s2 = (s2 * 16807) % 2147483647; const py = y + (s2 % 1000) / 1000 * h; g.fillRect(px, py, 3, 3); } g.restore(); };
+  return (tt) => {
+    background(tt);
+    g.save();
+    g.fillStyle = 'rgba(0,0,0,.12)'; g.fillRect(bx - 60, by + bh, bw + 260, 30);
+    const done = slices.filter((s) => tt >= s.t0 + cut).length;
+    const remain = bw - done * th;
+    layerAt(by, bh, bx, remain); grain(bx, by, remain, bh);
+    for (const s of slices) {
+      const a = tt - s.t0; if (a < 0) continue;
+      if (a < cut) {
+        // the knife goes down through the block
+        const k = ease(a / cut), ky = by - 160 + k * (bh + 160);
+        g.fillStyle = '#d9dde3'; g.fillRect(s.x - 4, ky - 420, 10, 420);
+        g.fillStyle = '#4a4e57'; g.fillRect(s.x - 18, ky - 520, 38, 110);
+        g.fillStyle = 'rgba(255,255,255,.7)'; g.fillRect(s.x - 1, ky - 420, 3, 420);
+        continue;
+      }
+      // the slice tips over to the right and settles, shedding crumbs
+      const k = Math.min(1, (a - cut) / 0.32), ang = ease(k) * Math.PI / 2;
+      const fade = 1 - Math.min(1, Math.max(0, (a - cut - 0.5) / 0.4));
+      if (fade <= 0) continue;
+      g.save(); g.globalAlpha = fade; g.translate(s.x + th, by + bh); g.rotate(ang);
+      for (let l = 0; l < layers; l++) { g.fillStyle = cols[l]; g.fillRect(-th, -bh + l * bh / layers, th, bh / layers + 1); }
+      g.restore();
+      for (const [u, v, w2] of s.crumbs) {
+        const ca = a - cut - 0.25; if (ca < 0 || ca > 0.6) continue;
+        g.fillStyle = cols[Math.floor(v * layers)]; g.globalAlpha = 1 - ca / 0.6;
+        g.fillRect(s.x + th + u * 60 + ca * 120 * w2, by + bh - 40 + ca * ca * 300 - v * 30, 8, 8); g.globalAlpha = 1;
+      }
+    }
+    g.restore();
+    title(tt);
+  };
+}
+
+// ---------- dominoes: a spiral of dominoes falling one after another ----------
+function makeDominoes() {
+  const cx = W / 2, cy = H / 2 + 80, pts = [];
+  for (let th2 = 0, r = 440; r > 110; ) { pts.push({ x: cx + Math.cos(th2) * r, y: cy + Math.sin(th2) * r, a: th2 + Math.PI / 2 }); th2 += 52 / r; r = 440 - 14 * th2; }
+  const n = pts.length;
+  const step = Math.min(0.11, (T * 0.82) / n), fallT = 0.18;
+  pts.forEach((p, i) => ev(0.6 + i * step + fallT, 'click', i));
+  ev(0.6 + n * step + fallT + 0.1, 'finale');
+  return (tt) => {
+    background(tt);
+    g.save();
+    pts.forEach((p, i) => {
+      const k = ease((tt - 0.6 - i * step) / fallT);
+      g.save(); g.translate(p.x, p.y); g.rotate(p.a);
+      // from above: a standing domino is a thin bar across the path; falling, it tips forward to its full height
+      const len = lerp(14, 70, k), wid = 54;
+      g.fillStyle = 'rgba(0,0,0,.18)'; g.fillRect(-7 + 8 * (1 - k), -wid / 2 + 8, len, wid);
+      g.fillStyle = P.cols[Math.floor(i / 4) % P.cols.length]; g.fillRect(-7, -wid / 2, len, wid);
+      g.fillStyle = k < 1 ? 'rgba(255,255,255,.45)' : 'rgba(255,255,255,.25)'; g.fillRect(-7, -wid / 2, 5, wid);
+      g.restore();
+    });
+    g.restore();
+    title(tt);
+  };
+}
+
+const SCENES = { ring: makeRing, galton: makeGalton, slice: makeSlice, dominoes: makeDominoes };
+let draw = null;
+try {
+  draw = (SCENES[SPEC.scene] || makeRing)();
+  EVENTS.sort((a, b) => a.t - b.t);
+} catch (e) { window.renderError = String(e && e.stack || e); }
+window.DURATION = T;
+window.EVENTS = EVENTS;
+window.render = (t) => { if (draw) draw(Math.max(0, Math.min(T, t))); };
+document.fonts.load('700 64px Poppins').catch(() => {}).then(() => { window.render(0); window.ready = true; });
+</script>
+</body>
+</html>

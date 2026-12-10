@@ -28,12 +28,14 @@ Across any 8 shorts in a row (a day), aim for roughly:
 - **3 explainers** (`"kind": "explainer"`, series "How It Works"): how a simple everyday thing works: a dam, a ceiling
   fan, an electric motor, a fridge. From `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism,
   explained so a 12-year-old gets it, with a satisfying "oh, that's how" moment.
-- **3 trends** (`"kind": "trend"`, series "India Explained" or "In One Minute"): what India is searching and talking
+- **2 trends** (`"kind": "trend"`, series "India Explained" or "In One Minute"): what India is searching and talking
   about right now, explained: the story, the number, the why. Skip deaths, crime, tragedies, elections, religion and
-  anything about a private person. Use graph when there are real numbers.
-- **2 rotating** (`"kind": "other"`): "Why does India...?" everyday mysteries, numbered lists ("3 things..."), money in
+  anything about a private person. Use graph or line-graph when there are real numbers.
+- **1 rotating** (`"kind": "other"`): "Why does India...?" everyday mysteries, numbered lists ("3 things..."), money in
   one minute (how something works, never personal advice), cricket or football rules explained, "what if" stick-figure
   scenarios, and in late December, 2026 recaps.
+- **2 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
+  (format in section 4b). Spread them out, never two in a row, and never the same scene twice in a row.
 
 No two shorts in a row of the same kind or the same main style. Rotate hook types (a question, a surprising number, a
 bold claim, "you've been doing X wrong"). YouTube demonetizes repetitive, template-like uploads, so sameness is the
@@ -115,6 +117,32 @@ Rules for every spec:
 - Only numbers the script says. No real people's faces or names on figures, no logos. Generic names ("Fan", "You").
 - Keep props and where figures end up between x 0.12 and 0.88.
 - Leave out `size`, `fps` and `duration`: the pipeline sets them.
+
+## 4b. Satisfying shorts
+
+No script and no research: pick a scene, a palette and a short on-screen line. Format:
+
+```json
+{
+  "kind": "satisfying",
+  "topic": "Bouncing ball fills the circle",
+  "title": "Wait for the last bounce #satisfying #shorts",
+  "overlay": "wait for the last bounce",
+  "scene": "ring",
+  "seconds": 15,
+  "spec": { "palette": "night", "balls": 1, "seed": 42 },
+  "description": "One ball, one circle, and every bounce makes it bigger. Sound on.",
+  "hashtags": ["#satisfying", "#asmr", "#oddlysatisfying", "#shorts"]
+}
+```
+
+- `scene`: `ring` (a ball bouncing inside a circle, a note on every bounce, growing until it fills it; `balls` 1 to 3),
+  `galton` (balls dropping through pegs and piling into a bell curve, soft ticks), `slice` (a layered block of kinetic
+  sand cut slice by slice, crunchy), `dominoes` (a spiral of dominoes falling to the centre, clicks).
+- `palette`: `pastel`, `night`, `sunset` or `ocean`. `seed` (any whole number) changes the motion, so use a new one
+  each time. `seconds`: 10 to 20.
+- `overlay`: a short lowercase line shown at the top, like "wait for the end" or "sound on". Vary it. Leave it empty
+  for none. The `topic` must differ from earlier satisfying shorts (scene + palette + overlay together).
 
 ## 5. Check and queue
 

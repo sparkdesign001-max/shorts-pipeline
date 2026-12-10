@@ -34,7 +34,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const daily = process.argv.includes('--make');
   (async () => {
     if (process.env.PLANS_DIR) {
-      const { loadPlan } = await import('./plans.js');
+      const { loadAnyPlan: loadPlan } = await import('./plans.js');
       const want = Number(process.env.PLAN_COUNT || (daily ? 99 : 1));
       const files: string[] = [];
       for (const f of await queuedPlans(process.env.PLANS_DIR)) {
