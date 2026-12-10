@@ -8,6 +8,7 @@ import { launchBrowser, renderClip, stopServer, animateDir, type Style } from '.
 import { writeStoryboard, fitSpec, fallbackSpec, type Shot, type Storyboard } from './storyboard.js';
 import { routeSpec } from './route.js';
 import { makeMusicAndSfx } from './audio.js';
+import type { MusicCredit } from './music.js';
 
 export type VoicedPart = { text: string; file: string; seconds: number; words: { word: string; start: number; end: number }[] };
 type Word = { w: string; s: number; e: number; line: number };
@@ -103,7 +104,7 @@ async function pool<T>(items: T[], n: number, fn: (x: T, i: number) => Promise<v
   await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (next < items.length) { const i = next++; await fn(items[i], i); } }));
 }
 
-export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[] };
+export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[]; music: MusicCredit | null };
 
 // One shot per spoken part (used with a ready-made plan, whose specs are written per part).
 export function partShots(parts: VoicedPart[], total: number): Shot[] {
@@ -170,7 +171,7 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
   // Music, sound effects, captions and the final mix.
   const cuts = shots.slice(1).map((s) => s.start);
   const musicFile = path.join(work, 'music.wav'), sfxFile = path.join(work, 'sfx.wav'), assFile = path.join(work, 'captions.ass');
-  await makeMusicAndSfx({ seconds: total, cuts, seed: o.seed, musicFile, sfxFile });
+  const music = await makeMusicAndSfx({ seconds: total, cuts, seed: o.seed, musicFile, sfxFile });
   await writeFile(assFile, captionsAss(voice.words));
   const out = path.join(o.dir, 'video.mp4');
   const esc = (p: string) => p.replace(/\\/g, '/').replace(/:/g, '\\:').replace(/'/g, "\\'");
@@ -182,5 +183,5 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
     `[3:a]aresample=48000,volume=0.8[fx]`,
     `[vo][duck][fx]amix=inputs=3:duration=first:normalize=0,atrim=0:${total.toFixed(2)},afade=t=out:st=${Math.max(0, total - 0.5).toFixed(2)}:d=0.5,alimiter=limit=0.8,loudnorm=I=-14:TP=-1.5:LRA=9[a]`,
   ].join(';'), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', total.toFixed(2), '-movflags', '+faststart', out]);
-  return { file: out, seconds: total, storyboard: board, shots };
+  return { file: out, seconds: total, storyboard: board, shots, music };
 }

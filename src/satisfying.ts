@@ -5,6 +5,7 @@ import { spawn } from 'node:child_process';
 import path from 'node:path';
 import { launchBrowser, renderClip, stopServer, type ClipEvent } from './animate/clip.js';
 import { SR, rng, biquad, buf, place, midi, noise, pop, sparkle, thud, glock, wav } from './animate/audio.js';
+import { sample } from './animate/samples.js';
 
 export const SCENES = ['ring', 'galton', 'slice', 'dominoes'] as const;
 export type Scene = (typeof SCENES)[number];
@@ -40,12 +41,13 @@ export function satisfyingAudio(events: ClipEvent[], seconds: number, seed: numb
   for (const e of events) {
     switch (e.type) {
       case 'note': { const m = root + 12 + SCALE[e.v % SCALE.length] + 12 * Math.floor((e.v % 22) / 11); place(out, glock(m, 0.9), e.t, 0.5); break; }
-      case 'tick': if (e.t - lastTick > 0.03) { place(out, click(R, 0.8 + e.v * 0.05), e.t, 0.25); lastTick = e.t; } break;
-      case 'land': place(out, pop(500 + e.v * 40), e.t, 0.35); break;
-      case 'crunch': place(out, crunch(e.v || 0.4, R), e.t, 0.7); break;
-      case 'thud': place(out, thud(90, 0.3, R), e.t, 0.6); break;
-      case 'click': place(out, click(R, 0.9 + (e.v % 12) * 0.03), e.t, 0.6); place(out, thud(160, 0.08, R), e.t, 0.15); break;
-      case 'finale': place(out, sparkle(), e.t, 0.6); break;
+      // recorded-style takes from assets/sfx where there are some; the code-made sound otherwise
+      case 'tick': if (e.t - lastTick > 0.03) { place(out, sample('tick', R) ?? click(R, 0.8 + e.v * 0.05), e.t, 0.22); lastTick = e.t; } break;
+      case 'land': place(out, sample('land', R) ?? pop(500 + e.v * 40), e.t, 0.3); break;
+      case 'crunch': { const c = sample('crunch', R); place(out, c ?? crunch(e.v || 0.4, R), e.t, c ? 0.8 : 0.7); if (c) place(out, crunch(e.v || 0.4, R), e.t, 0.35); break; }
+      case 'thud': place(out, sample('thud', R) ?? thud(90, 0.3, R), e.t, 0.6); break;
+      case 'click': { const c = sample('click', R); place(out, c ?? click(R, 0.9 + (e.v % 12) * 0.03), e.t, c ? 0.55 : 0.6); if (!c) place(out, thud(160, 0.08, R), e.t, 0.15); break; }
+      case 'finale': place(out, sample('sparkle', R) ?? sparkle(), e.t, 0.6); break;
     }
   }
   return out;
