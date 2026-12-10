@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 
 export type MusicCredit = { source: string; title: string; creator: string; license: string; url: string };
 const assets = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../assets/music');
-const MOODS = ['lofi', 'ambient', 'piano', 'acoustic guitar', 'chill', 'calm electronic', 'ukulele'];
+const MOODS = ['lofi', 'ambient', 'piano', 'guitar', 'chill', 'electronic', 'beat', 'calm'];
 
 const ffmpeg = (args: string[]) => new Promise<void>((res, rej) => {
   const p = spawn('ffmpeg', ['-v', 'error', '-y', ...args], { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -26,16 +26,23 @@ async function fit(src: string, seconds: number, out: string) {
 
 type Hit = { title?: string; creator?: string; license?: string; url?: string; foreign_landing_url?: string; duration?: number | null; source?: string };
 
-async function fromOpenverse(seconds: number, seed: number, out: string, work: string): Promise<MusicCredit | null> {
-  const q = MOODS[seed % MOODS.length];
+async function search(q: string): Promise<Hit[]> {
+  // Anonymous requests are limited to 20 results a page; more returns 401.
   const api = `https://api.openverse.org/v1/audio/?q=${encodeURIComponent(q)}&license=cc0&category=music&page_size=20`;
   const res = await fetch(api, { headers: { 'User-Agent': 'shorts-pipeline/1.0 (automated video renderer)' }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`Openverse ${res.status}`);
   const hits = ((await res.json()) as { results?: Hit[] }).results ?? [];
-  // (Anonymous requests are limited to 20 results a page; more returns 401.)
-  // Only tracks long enough to sit under a short without looping too obviously, and only CC0.
-  const ok = hits.filter((h) => h.url && h.license === 'cc0' && (h.duration ?? 0) >= 20_000 && (h.duration ?? 0) <= 600_000);
-  if (!ok.length) throw new Error(`no CC0 music for "${q}"`);
+  // Only CC0, and long enough to sit under a short without looping too obviously.
+  return hits.filter((h) => h.url && h.license === 'cc0' && (h.duration ?? 0) >= 12_000 && (h.duration ?? 0) <= 600_000);
+}
+
+async function fromOpenverse(seconds: number, seed: number, out: string, work: string): Promise<MusicCredit | null> {
+  // CC0 music is scarce, so try a few moods (starting from this short's) before giving up.
+  let ok: Hit[] = [], q = '';
+  for (let k = 0; k < 4 && !ok.length; k++) { q = MOODS[(seed + k) % MOODS.length]; ok = await search(q); }
+  if (!ok.length) ok = await search('music');
+  if (!ok.length) throw new Error('no CC0 music found');
+  console.log(`Openverse: ${ok.length} CC0 tracks for "${q}"`);
   const h = ok[seed % ok.length];
   const file = path.join(work, 'music-src' + (path.extname(new URL(h.url!).pathname) || '.mp3'));
   const dl = await fetch(h.url!, { headers: { 'User-Agent': 'shorts-pipeline/1.0' }, signal: AbortSignal.timeout(60_000) });
