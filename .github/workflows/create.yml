@@ -3,7 +3,7 @@ name: Create daily shorts
 # "queued", see plans/WRITING.md), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
 on:
   schedule:
-    - cron: '30 */3 * * *' # 2:00, 5:00, 8:00, 11:00 AM, 2:00, 5:00, 8:00, 11:00 PM India time
+    - cron: '30 */3 * * *' # 12, 3, 6 and 9, AM and PM, India time
   workflow_dispatch:
     inputs:
       count:
