@@ -51,8 +51,9 @@ Note: Google may lock uploads from new, unaudited API projects to **private**. I
 
 1. In the Instagram app: Settings → Account type and tools → **Switch to professional account** → Creator (free).
 2. https://developers.facebook.com → My apps → Create app → use case **Manage messaging & content on Instagram**.
-3. In the app: Instagram → **API setup with Instagram login** → Add account → sign in with your Instagram → Generate token.
-   → Secret **`IG_ACCESS_TOKEN`** (lasts about 60 days; generate a new one before then)
+3. In the app: Use cases → Customize → **API setup with Unified login** (new apps no longer get "Instagram login"). It asks you to connect a business portfolio: create a free one, no verification needed.
+   Then under "2. Generate access tokens" → Add account → give your Instagram the Instagram Tester role, accept the invite at instagram.com/accounts/manage_access (Tester invites), and click **Generate token**.
+   → Secret **`IG_ACCESS_TOKEN`** (generate a new one if posting starts failing with an expired token error)
    → Secret **`IG_USER_ID`** (the numeric ID shown next to the account)
 4. The app can stay in development mode since it only posts to your own account.
 

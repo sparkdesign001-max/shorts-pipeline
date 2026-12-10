@@ -2,13 +2,20 @@ import { Storage } from '@google-cloud/storage';
 import path from 'node:path';
 import { config } from '../config.js';
 
-const API = `https://graph.instagram.com${process.env.IG_API_VERSION ? '/' + process.env.IG_API_VERSION : ''}`;
+// Tokens from "API setup with Instagram login" start with IG and use
+// graph.instagram.com. Newer apps only offer "Unified login", whose tokens
+// (EAA...) work on graph.facebook.com with the same endpoints.
+function apiBase(token: string) {
+  const host = token.startsWith('IG') ? 'graph.instagram.com' : 'graph.facebook.com';
+  const version = process.env.IG_API_VERSION ?? (host === 'graph.facebook.com' ? 'v23.0' : '');
+  return `https://${host}${version ? '/' + version : ''}`;
+}
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function call(method: 'GET' | 'POST', p: string, params: Record<string, string>) {
   const { accessToken } = config.instagram();
   const qs = new URLSearchParams({ ...params, access_token: accessToken });
-  const res = await fetch(`${API}/${p}?${qs}`, { method });
+  const res = await fetch(`${apiBase(accessToken)}/${p}?${qs}`, { method });
   const body = (await res.json()) as any;
   if (!res.ok || body.error) throw new Error(`Instagram API: ${JSON.stringify(body.error ?? body)}`);
   return body;
