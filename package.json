@@ -11,7 +11,8 @@
     "test": "tsx --test test/*.test.ts",
     "plan": "tsx src/plan.ts",
     "daily": "tsx src/plan.ts --make",
-    "check-plan": "tsx src/plans.ts"
+    "check-plan": "tsx src/plans.ts",
+    "hookscore": "tsx src/hookscore.ts"
   },
   "keywords": [],
   "author": "",

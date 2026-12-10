@@ -27,7 +27,8 @@ Limits to know: YouTube's default API quota is 10,000 units a day, and an upload
 | Command | What it does |
 |---|---|
 | `npm run create` | Makes one video in `output/<id>/` (never publishes). `PLAN_FILE=path` renders a written plan |
-| `npm run check-plan -- files` | Checks plan files against the format in `src/plans.ts` |
+| `npm run check-plan -- files` | Checks plan files against the format in `src/plans.ts` (and prints each hook's score) |
+| `npm run hookscore -- "hook 1" "hook 2"` | Ranks hook lines with the yt-script hook scorer (`.claude/skills/yt-script`, MIT) |
 | `npm run plan` | Lists today's written plans (`PLANS_DIR`), or picks topics with Gemini when no plans folder is set |
 | `npm run daily` | Makes every short for today, one after another (for Docker on the NAS) |
 | `npm run publish -- <id> [youtube,instagram]` | Publishes an approved video |
