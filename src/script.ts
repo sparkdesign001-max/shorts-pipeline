@@ -31,7 +31,7 @@ ${listTrends(trends)}
 Recently covered (do not repeat): ${avoidTopics.join(', ') || 'none'}
 
 Pick the ${count} trends that make the most interesting, positive or curious 35-45 second explainers. ${RULES}
-Pick trends about different subjects (not two about the same match or company).
+Pick trends of different kinds (for example not two share prices, two matches or two films), so the shorts feel varied.
 Return ONLY JSON: {"picks": ["exact trend title", ...]} with up to ${count} titles copied exactly from the list, best first.`;
   const res = await generate(prompt, { temperature: 0.4, json: true });
   const picks = z.object({ picks: z.array(z.string()) }).parse(extractJson(res.text ?? '')).picks;

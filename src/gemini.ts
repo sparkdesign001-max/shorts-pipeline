@@ -17,16 +17,31 @@ function makeClient(): GoogleGenAI {
 }
 
 const notFound = (e: unknown) => /\b404\b|NOT_FOUND|not found/i.test((e as Error).message);
+// Vertex sometimes answers a valid request with 403/429/5xx for a moment; those are worth a retry.
+const transient = (e: unknown) => /\b(403|429|500|502|503|504)\b|PERMISSION_DENIED|RESOURCE_EXHAUSTED|UNAVAILABLE|INTERNAL|fetch failed/i.test((e as Error).message);
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 // Calls Gemini, trying the configured model and then newer aliases (model names change over time).
 // With search, Google Search grounding is used when available and dropped if it fails.
 export async function generate(prompt: string, o: { search?: boolean; temperature?: number; json?: boolean } = {}): Promise<GenerateContentResponse> {
   const ai = makeClient();
   const models = [...new Set([config.geminiModel, 'gemini-flash-latest', 'gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3-flash', 'gemini-2.5-flash'])];
-  const call = (model: string, search: boolean) => ai.models.generateContent({
+  const once = (model: string, search: boolean, json: boolean) => ai.models.generateContent({
     model, contents: prompt,
-    config: { temperature: o.temperature ?? 0.7, ...(search ? { tools: [{ googleSearch: {} }] } : {}), ...(o.json && !search ? { responseMimeType: 'application/json' } : {}) },
+    config: { temperature: o.temperature ?? 0.7, ...(search ? { tools: [{ googleSearch: {} }] } : {}), ...(json && !search ? { responseMimeType: 'application/json' } : {}) },
   });
+  const call = async (model: string, search: boolean) => {
+    for (let attempt = 1; ; attempt++) {
+      try {
+        // Later attempts drop JSON mode, in case that is what the endpoint refused.
+        return await once(model, search, !!o.json && attempt < 3);
+      } catch (e) {
+        if (notFound(e) || !transient(e) || attempt >= 4) throw e;
+        console.warn(`Gemini ${model} attempt ${attempt} failed (${(e as Error).message.slice(0, 160)}). Retrying in ${attempt * 15}s.`);
+        await sleep(attempt * 15_000);
+      }
+    }
+  };
   let lastError: unknown;
   for (const model of models) {
     try {

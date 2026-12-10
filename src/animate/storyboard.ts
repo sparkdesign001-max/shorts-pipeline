@@ -64,7 +64,7 @@ At least half of the shots (and the first shot) must use the main style. ${suppo
 Rules for every spec:
 - Show what the voiceover line says, so the picture and the words match. One idea per shot.
 - On-screen text is short: a title up to ~36 characters (the question or the point of that shot), labels up to 4 words. The voiceover is captioned separately at the bottom, so don't repeat whole sentences on screen.
-- Facts and numbers must be true and match the script. If you are not sure of a number, don't show it (use a stick-figure or minimal-graphics shot instead of a graph).
+- Only show numbers that are stated in the shot lines above. Never add new ones (prices, dates, counts, percentages) even if you think you know them. A graph needs at least two such numbers; otherwise use stick-figure or minimal-graphics.
 - Leave out "size", "fps" and "duration": the pipeline sets them. For stick-figure, all beat times ("at" + "for") must fit inside the shot's length; start a beat at 0.0 and keep something moving.
 - No real person's face or likeness, no logos. Characters are generic ("Fan", "Player", "You").
 - Keep everything inside the frame: props and where figures end up between x 0.12 and 0.88 (walking in from off-screen is fine), at most 4 steps in a flow.
