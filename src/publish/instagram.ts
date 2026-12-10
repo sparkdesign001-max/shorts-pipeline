@@ -11,7 +11,7 @@ function apiBase(token: string) {
 }
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-async function call(method: 'GET' | 'POST', p: string, params: Record<string, string>) {
+export async function call(method: 'GET' | 'POST', p: string, params: Record<string, string>) {
   const { accessToken } = config.instagram();
   const qs = new URLSearchParams({ ...params, access_token: accessToken });
   const res = await fetch(`${apiBase(accessToken)}/${p}?${qs}`, { method });

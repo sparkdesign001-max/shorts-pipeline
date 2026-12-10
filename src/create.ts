@@ -18,6 +18,7 @@ import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
 import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
 import { readFile } from 'node:fs/promises';
 import { makeSatisfying } from './satisfying.js';
+import { instagramCaption } from './igcaption.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
@@ -31,7 +32,7 @@ async function createSatisfying(plan: SatisfyingPlan): Promise<string> {
   console.log(`Satisfying short: ${plan.topic} (${plan.scene}, ${plan.seconds}s) -> ${dir}`);
   const r = await makeSatisfying({ dir, scene: plan.scene, seconds: plan.seconds, spec: plan.spec, overlay: plan.overlay, seed: plan.spec.seed ?? hash(id) });
   console.log(`Rendered ${r.seconds.toFixed(1)}s with ${r.events} sound cues`);
-  const caption = `${plan.description}\n\n${plan.hashtags.join(' ')}`;
+  const caption = instagramCaption(plan); // what Instagram posts (YouTube uses title/description)
   const style = `satisfying-${plan.scene}`;
   const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: [], credits: [], seconds: r.seconds, style, kind: 'satisfying' };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
@@ -136,7 +137,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     visualsNote = credits.length ? credits.map((c) => `- Stock footage: ${c.credit} on ${c.source}: ${c.url}`) : ['- Animated gradient backgrounds'];
   }
 
-  const caption = `${script.description}\n\n${script.hashtags.join(' ')}`;
+  const caption = instagramCaption(script); // what Instagram posts (YouTube uses title/description)
   const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style, kind };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [

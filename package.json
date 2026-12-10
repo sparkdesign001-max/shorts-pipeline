@@ -12,7 +12,9 @@
     "plan": "tsx src/plan.ts",
     "daily": "tsx src/plan.ts --make",
     "check-plan": "tsx src/plans.ts",
-    "hookscore": "tsx src/hookscore.ts"
+    "hookscore": "tsx src/hookscore.ts",
+    "igcaption": "tsx src/igcaption.ts",
+    "ig-stats": "tsx src/tools/ig-stats.ts"
   },
   "keywords": [],
   "author": "",
