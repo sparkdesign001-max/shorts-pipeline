@@ -38,6 +38,20 @@
     "topic": "Trident share price jump and US patent",
     "createdAt": "2026-12-10T04:57:37.811Z",
     "publishedAt": "2026-12-10T04:57:37.811Z",
-    "instagram": "https://www.instagram.com/reel/DgwWOJEhbJ-/"
+    "instagram": "https://www.instagram.com/reel/DgwWOJEhbJ-/",
+    "style": "stick-figure"
+  },
+  {
+    "id": "2026-12-10-sabarimala-s-new-high-tech-and-postal-tr",
+    "topic": "Sabarimala's new high-tech and postal trends",
+    "createdAt": "2026-12-10T05:44:37.859Z",
+    "style": "map-route"
+  },
+  {
+    "id": "2026-12-10-how-a-ceiling-fan-works",
+    "topic": "How a ceiling fan works",
+    "createdAt": "2026-12-10T06:43:31.922Z",
+    "style": "breakdown",
+    "kind": "explainer"
   }
 ]

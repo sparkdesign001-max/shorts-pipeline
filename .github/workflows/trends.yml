@@ -1,0 +1,38 @@
+name: Save today's trends
+# Saves India's trending searches to plans/trends.json on the daily-plans branch every 6 hours. The Claude
+# writing task reads it when it tops up the queue of scripts that Create daily shorts posts from.
+on:
+  schedule:
+    - cron: '50 1,7,13,19 * * *' # 7:20 AM, 1:20 PM, 7:20 PM, 1:20 AM India time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: daily-plans
+
+jobs:
+  trends:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Fetch trends
+        env:
+          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
+        run: |
+          npx tsx src/tools/save-trends.ts "$RUNNER_TEMP/trends.json"
+      - name: Save to the daily-plans branch
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin daily-plans >/dev/null; then
+            git fetch -q origin daily-plans && git checkout -q -B daily-plans origin/daily-plans
+          else
+            git checkout -q --orphan daily-plans && git rm -rqf . && printf '# Daily plans\n\nWritten by the daily Claude task, read by the Create daily shorts workflow. See plans/WRITING.md on main.\n' > README.md
+          fi
+          mkdir -p plans && cp "$RUNNER_TEMP/trends.json" plans/trends.json
+          git add -A && { git commit -qm "Trends $(TZ=Asia/Kolkata date '+%F %H:%M')" || exit 0; } && git push -q origin daily-plans

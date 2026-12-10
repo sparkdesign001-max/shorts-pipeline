@@ -1,8 +1,19 @@
-name: Create daily short
+name: Create daily shorts
+# Every 3 hours: takes the oldest script in the queue the Claude writing task fills (open issues labelled
+# "queued", see plans/WRITING.md), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
 on:
   schedule:
-    - cron: '30 3 * * *' # 9:00 AM India time
-  workflow_dispatch: {}
+    - cron: '30 */3 * * *' # 2:00, 5:00, 8:00, 11:00 AM, 2:00, 5:00, 8:00, 11:00 PM India time
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many queued scripts to make now
+        required: false
+        default: '1'
+      publish:
+        description: Post the shorts automatically (untick to get review issues instead)
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -11,64 +22,159 @@ permissions:
 concurrency: create-short
 
 jobs:
-  create:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
+    outputs:
+      plans: ${{ steps.plan.outputs.plans }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
-      - name: Google Cloud credentials
-        env: { KEY: '${{ secrets.GCP_SA_KEY }}' }
-        run: printf '%s' "$KEY" > "$RUNNER_TEMP/gcp.json"
-      - name: Make the video (does not publish)
+      - name: Pick the next queued script
+        id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npx tsx src/tools/queue.ts next "${{ inputs.count || '1' }}"
+
+  create:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        plan: ${{ fromJSON(needs.plan.outputs.plans) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12', cache: pip, cache-dependency-path: tools/requirements.txt }
+      - run: npm ci && pip install -q -r tools/requirements.txt
+      - name: Kokoro voice model (cached)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro
+          key: kokoro-v1.0
+      - name: Install ffmpeg, the render browser and the voice model
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx playwright install --with-deps --only-shell chromium
+          mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
+          for f in kokoro-v1.0.onnx voices-v1.0.bin; do
+            [ -s "$f" ] || curl -sSfL -o "$f" "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f"
+          done
+      - name: Fetch the script
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: npx tsx src/tools/queue.ts fetch "${{ matrix.plan }}" "$RUNNER_TEMP/plan.json"
+      - name: Make the video
         id: create
         env:
-          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
-          TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
-          GEMINI_BACKEND: ${{ vars.GEMINI_BACKEND || 'vertex' }}
+          PLAN_FILE: ${{ runner.temp }}/plan.json
+          VOICE_ENGINE: ${{ vars.VOICE_ENGINE || 'kokoro' }}
+          KOKORO_VOICE: ${{ vars.KOKORO_VOICE || 'af_heart' }}
+          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown' }}
         run: npm run create
-      - name: Private review link
-        id: link
+      - name: Post to YouTube and Instagram
+        id: publish
+        if: vars.AUTO_PUBLISH != 'false' && inputs.publish != false
+        continue-on-error: true
         env:
-          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
-          GCS_BUCKET: ${{ secrets.GCS_BUCKET }}
-        run: npx tsx src/tools/review-link.ts "${{ steps.create.outputs.id }}"
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          # Instagram is skipped until its keys are set.
+          T=youtube
+          if [ -n "$IG_USER_ID" ] && [ -n "$IG_ACCESS_TOKEN" ]; then T=youtube,instagram; fi
+          npm run publish -- "${{ steps.create.outputs.id }}" "$T"
       - uses: actions/upload-artifact@v4
         with:
           name: short-${{ steps.create.outputs.id }}
-          path: output/${{ steps.create.outputs.id }}
+          path: |
+            output/${{ steps.create.outputs.id }}
+            !output/${{ steps.create.outputs.id }}/shots
           retention-days: 14
-      - name: Save topic history
+      - name: Save history
+        env:
+          ID: ${{ steps.create.outputs.id }}
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add state/history.json
-          git commit -m "Add ${{ steps.create.outputs.id }} to history" || true
-          git push
-      - name: Open review issue
+          # Parallel jobs all add to history.json: start from the latest copy each try.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$BRANCH" && git reset -q --hard "origin/$BRANCH"
+            npx tsx src/tools/record-history.ts "$ID"
+            git add state/history.json
+            git commit -qm "Add $ID to history" || exit 0
+            git push -q origin "HEAD:$BRANCH" && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          echo "Could not save history after 5 tries" && exit 1
+      - name: Record what was posted (or open a review issue)
+        id: issue
         env:
           GH_TOKEN: ${{ github.token }}
           ID: ${{ steps.create.outputs.id }}
-          URL: ${{ steps.link.outputs.review_url }}
+          AUTO: ${{ vars.AUTO_PUBLISH != 'false' && inputs.publish != false }}
         run: |
+          TITLE=$(jq -r .title "output/$ID/meta.json")
+          P="output/$ID/published.json"
           {
             echo "<!-- short-id: $ID -->"
             echo "<!-- run-id: ${{ github.run_id }} -->"
-            echo "▶️ **[Watch the video]($URL)** (private link, works for 7 days)"
-            echo
+            if [ "$AUTO" = "true" ] && [ -f "$P" ]; then
+              echo "**Posted automatically.**"
+              Y=$(jq -r '.youtube.url // empty' "$P"); I=$(jq -r '.instagram.url // empty' "$P")
+              [ -n "$Y" ] && echo "- YouTube: $Y"
+              [ -n "$I" ] && echo "- Instagram: $I"
+              jq -r '.errors[]? | "- ⚠️ " + .' "$P"
+              echo
+            fi
             cat "output/$ID/review.md"
             echo
             echo "---"
-            echo "**To publish**, comment \`/publish\` (both), \`/publish youtube\` or \`/publish instagram\`."
-            echo "**To reject**, just close this issue. Nothing is posted without your comment."
+            if [ "$AUTO" = "true" ]; then
+              echo "Auto-posting is on (repository variable \`AUTO_PUBLISH\`). If a post failed, comment \`/publish youtube\` or \`/publish instagram\` to retry it."
+            else
+              echo "**To publish**, comment \`/publish\` (both), \`/publish youtube\` or \`/publish instagram\`. The video is in this run's artifacts."
+              echo "**To reject**, just close this issue. Nothing is posted without your comment."
+            fi
           } > body.md
-          TITLE=$(jq -r .title "output/$ID/meta.json")
-          gh api repos/${{ github.repository }}/labels -f name=review -f color=FFD43B >/dev/null 2>&1 || true
-          gh api repos/${{ github.repository }}/issues -f title="Review: $TITLE" -F body=@body.md -f "labels[]=review"
+          if [ "$AUTO" = "true" ] && [ -f "$P" ] && [ "$(jq '.errors | length' "$P")" = "0" ]; then
+            LABEL=posted; PREFIX="Posted"
+          else
+            LABEL=review; PREFIX="Review"
+          fi
+          gh api repos/${{ github.repository }}/labels -f name=$LABEL -f color=FFD43B >/dev/null 2>&1 || true
+          N=$(gh api repos/${{ github.repository }}/issues -f title="$PREFIX: $TITLE" -F body=@body.md -f "labels[]=$LABEL" --jq .number)
+          if [ "$LABEL" = posted ]; then gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null; fi
+          echo "number=$N" >> "$GITHUB_OUTPUT"
+      - name: Take the script out of the queue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          N: ${{ matrix.plan }}
+          OK: ${{ steps.create.outcome == 'success' }}
+          POST: ${{ steps.issue.outputs.number }}
+        run: |
+          # Closed either way, so a broken script isn't retried forever.
+          R=repos/${{ github.repository }}/issues/$N
+          if [ "$OK" = true ]; then
+            gh api $R/comments -f body="Made in run ${{ github.run_id }}${POST:+, see #$POST}." >/dev/null
+            gh api -X DELETE "$R/labels/queued" >/dev/null || true
+            gh api $R/labels -f "labels[]=made" >/dev/null
+          else
+            gh api $R/comments -f body="Failed in run ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}. Reopen and relabel \`queued\` to retry." >/dev/null
+            gh api -X DELETE "$R/labels/queued" >/dev/null || true
+            gh api $R/labels -f "labels[]=failed" >/dev/null
+          fi
+          gh api -X PATCH $R -f state=closed >/dev/null

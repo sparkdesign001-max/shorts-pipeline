@@ -8,7 +8,10 @@
     "youtube-auth": "tsx src/tools/youtube-auth.ts",
     "preview": "remotion studio remotion/index.ts",
     "typecheck": "tsc",
-    "test": "tsx --test test/*.test.ts"
+    "test": "tsx --test test/*.test.ts",
+    "plan": "tsx src/plan.ts",
+    "daily": "tsx src/plan.ts --make",
+    "check-plan": "tsx src/plans.ts"
   },
   "keywords": [],
   "author": "",
@@ -23,9 +26,12 @@
     "@remotion/renderer": "^4.0.548",
     "fast-xml-parser": "^5.12.1",
     "googleapis": "^191.0.0",
+    "maplibre-gl": "^5.20.1",
+    "playwright": "^1.63.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "remotion": "^4.0.548",
+    "three": "^0.180.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {

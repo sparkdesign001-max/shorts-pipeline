@@ -1,4 +1,5 @@
-// Step 2 of 2: run ONLY after a human approved this specific video.
+// Step 2 of 2: posts a finished video. Runs right after creation when AUTO_PUBLISH is on (default),
+// or when the owner comments /publish on its issue.
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { config } from './config.js';

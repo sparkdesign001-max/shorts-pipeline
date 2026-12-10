@@ -1,5 +1,4 @@
-import { Storage } from '@google-cloud/storage';
-import path from 'node:path';
+import { readFile } from 'node:fs/promises';
 import { config } from '../config.js';
 
 // Tokens from "API setup with Instagram login" start with IG and use
@@ -21,26 +20,27 @@ async function call(method: 'GET' | 'POST', p: string, params: Record<string, st
   return body;
 }
 
-// Instagram fetches the video from a URL, so host it briefly on Google Cloud
-// Storage behind a 1 hour signed link and delete it after publishing.
-export async function uploadToInstagram(file: string, id: string, caption: string) {
-  const { userId } = config.instagram();
-  const bucket = new Storage().bucket(config.gcsBucket());
-  const object = bucket.file(`reels/${id}${path.extname(file)}`);
-  await bucket.upload(file, { destination: object.name, contentType: 'video/mp4' });
-  try {
-    const [videoUrl] = await object.getSignedUrl({ version: 'v4', action: 'read', expires: Date.now() + 3600_000 });
-    const container = await call('POST', `${userId}/media`, { media_type: 'REELS', video_url: videoUrl, caption, share_to_feed: 'true' });
-    for (let i = 0; i < 60; i++) {
-      const { status_code } = await call('GET', container.id, { fields: 'status_code' });
-      if (status_code === 'FINISHED') break;
-      if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram processing ${status_code}`);
-      await sleep(10_000);
-    }
-    const published = await call('POST', `${userId}/media_publish`, { creation_id: container.id });
-    const { permalink } = await call('GET', published.id, { fields: 'permalink' });
-    return { id: published.id as string, url: permalink as string };
-  } finally {
-    await object.delete({ ignoreNotFound: true });
+// Resumable upload: the video goes straight to Meta's upload server, so no public hosting is needed.
+// https://developers.facebook.com/docs/instagram-platform/content-publishing/resumable-uploads/
+export async function uploadToInstagram(file: string, _id: string, caption: string) {
+  const { userId, accessToken } = config.instagram();
+  const container = await call('POST', `${userId}/media`, { media_type: 'REELS', upload_type: 'resumable', caption, share_to_feed: 'true' });
+  const uri: string = container.uri ?? `https://rupload.facebook.com/ig-api-upload/${process.env.IG_API_VERSION ?? 'v23.0'}/${container.id}`;
+  const video = await readFile(file);
+  const up = await fetch(uri, {
+    method: 'POST',
+    headers: { Authorization: `OAuth ${accessToken}`, offset: '0', file_size: String(video.length), 'Content-Type': 'application/octet-stream' },
+    body: video,
+  });
+  const upBody = await up.json().catch(() => ({})) as any;
+  if (!up.ok || upBody.success === false || upBody.error) throw new Error(`Instagram upload: ${up.status} ${JSON.stringify(upBody.error ?? upBody).slice(0, 300)}`);
+  for (let i = 0; i < 60; i++) {
+    const { status_code, status } = await call('GET', container.id, { fields: 'status_code,status' });
+    if (status_code === 'FINISHED') break;
+    if (status_code === 'ERROR' || status_code === 'EXPIRED') throw new Error(`Instagram processing ${status_code}: ${status ?? ''}`);
+    await sleep(10_000);
   }
+  const published = await call('POST', `${userId}/media_publish`, { creation_id: container.id });
+  const { permalink } = await call('GET', published.id, { fields: 'permalink' });
+  return { id: published.id as string, url: permalink as string };
 }

@@ -2,26 +2,15 @@
 
 You create every key yourself and save it as a **GitHub repository secret** (repo → Settings → Secrets and variables → Actions). Never paste keys into chat.
 
-## 1. Google Cloud (voice, video hosting, YouTube)
+## 1. Google Cloud (YouTube sign-in only)
 
-1. Go to https://console.cloud.google.com and create a project, e.g. `shorts-pipeline`.
-2. Turn on billing for it. Google needs a card for the free tier, but this pipeline stays inside the free limits (1M characters of Chirp 3 HD voice a month; 5 GB of storage in US regions).
-   - Recommended: Billing → Budgets & alerts → create a ₹100 budget alert so you hear about any charge.
-3. APIs & Services → Library: enable **Cloud Text-to-Speech API**, **Cloud Storage**, **YouTube Data API v3**, and **Vertex AI API**.
-4. Cloud Storage → Create bucket: region `us-central1`, standard class, uniform access, public access prevention **on**. Add a lifecycle rule: delete objects older than 8 days.
-   → Secret **`GCS_BUCKET`** = the bucket name.
-5. IAM & Admin → Service accounts → Create: name `shorts-bot`. Then on your bucket → Permissions → grant `shorts-bot` the **Storage Object Admin** role.
-   Back in the service account → Keys → Add key → JSON. Open the downloaded file and paste its whole content as
-   → Secret **`GCP_SA_KEY`**. Delete the file afterwards.
+Scripts are written by a daily Claude task and the voice is Kokoro, which runs on the GitHub machine, so Google Cloud is only used for the YouTube OAuth client in step 4. No billing is needed.
 
-## 2. Gemini (script writing) via Vertex AI
+## 2. The daily Claude task
 
-Gemini runs through Vertex AI in the same Google Cloud project, so it is billed to your Cloud billing account (free trial credit first). A daily script costs well under a cent. No extra key is needed.
+A scheduled Claude task runs every morning at about 8:00 AM India time and follows `plans/WRITING.md`. It is set up from Claude (claude.ai/code → Scheduled), on this repository. Nothing to configure here.
 
-1. Enable the **Vertex AI API**: https://console.cloud.google.com/apis/library/aiplatform.googleapis.com
-2. IAM & Admin → IAM → find `shorts-bot` → Edit → Add role **Vertex AI User** → Save.
-
-(Alternative: set the repo variable `GEMINI_BACKEND=studio` and the secret `GEMINI_API_KEY` to use an AI Studio key instead.)
+(The older Gemini path still works if you set `GCP_SA_KEY` and run without plans, but Vertex AI needs an eligible paid billing account.)
 
 ## 3. Pixabay (stock video)
 
