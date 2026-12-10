@@ -73,5 +73,12 @@
     "publishedAt": "2026-12-10T13:20:17.133Z",
     "youtube": "https://youtube.com/shorts/uemj7rOrqws",
     "instagram": "https://www.instagram.com/reel/DgxPwsBPMJD/"
+  },
+  {
+    "id": "2026-12-10-test-music-how-a-dam-works",
+    "topic": "TEST music: how a dam works",
+    "createdAt": "2026-12-10T14:03:39.186Z",
+    "style": "minimal-graphics",
+    "kind": "explainer"
   }
 ]
