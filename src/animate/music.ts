@@ -28,10 +28,11 @@ type Hit = { title?: string; creator?: string; license?: string; url?: string; f
 
 async function fromOpenverse(seconds: number, seed: number, out: string, work: string): Promise<MusicCredit | null> {
   const q = MOODS[seed % MOODS.length];
-  const api = `https://api.openverse.org/v1/audio/?q=${encodeURIComponent(q)}&license=cc0&category=music&page_size=30`;
+  const api = `https://api.openverse.org/v1/audio/?q=${encodeURIComponent(q)}&license=cc0&category=music&page_size=20`;
   const res = await fetch(api, { headers: { 'User-Agent': 'shorts-pipeline/1.0 (automated video renderer)' }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`Openverse ${res.status}`);
   const hits = ((await res.json()) as { results?: Hit[] }).results ?? [];
+  // (Anonymous requests are limited to 20 results a page; more returns 401.)
   // Only tracks long enough to sit under a short without looping too obviously, and only CC0.
   const ok = hits.filter((h) => h.url && h.license === 'cc0' && (h.duration ?? 0) >= 20_000 && (h.duration ?? 0) <= 600_000);
   if (!ok.length) throw new Error(`no CC0 music for "${q}"`);
