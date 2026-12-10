@@ -36,9 +36,9 @@ export async function generate(prompt: string, o: { search?: boolean; temperatur
         // Later attempts drop JSON mode, in case that is what the endpoint refused.
         return await once(model, search, !!o.json && attempt < 3);
       } catch (e) {
-        if (notFound(e) || !transient(e) || attempt >= 4) throw e;
-        console.warn(`Gemini ${model} attempt ${attempt} failed (${(e as Error).message.slice(0, 160)}). Retrying in ${attempt * 15}s.`);
-        await sleep(attempt * 15_000);
+        if (notFound(e) || !transient(e) || attempt >= 6) throw e;
+        console.warn(`Gemini ${model} attempt ${attempt} failed (${(e as Error).message.slice(0, 160)}). Retrying in ${attempt * 20}s.`);
+        await sleep(attempt * 20_000);
       }
     }
   };
