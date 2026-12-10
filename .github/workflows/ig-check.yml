@@ -1,0 +1,17 @@
+name: Instagram token check
+on:
+  push:
+    branches: [claude/project-thread-n85kee]
+    paths: [.github/workflows/ig-check.yml]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Read-only call to Instagram API
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          curl -sS -G "https://graph.instagram.com/me" --data-urlencode "fields=user_id,username,account_type" --data-urlencode "access_token=$IG_ACCESS_TOKEN" -o me.json
+          python3 -c "import json,os;d=json.load(open('me.json'));print('me:', {k:d.get(k) for k in ('user_id','username','account_type','error')});uid=d.get('user_id') or d.get('id');print('IG_USER_ID matches:', str(uid)==os.environ['IG_USER_ID']);exit(0 if 'error' not in d else 1)"
+          curl -sS -G "https://graph.instagram.com/$IG_USER_ID/content_publishing_limit" --data-urlencode "access_token=$IG_ACCESS_TOKEN" | python3 -c "import json,sys;print('publishing_limit:', json.load(sys.stdin))"
