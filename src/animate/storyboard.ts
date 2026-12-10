@@ -126,3 +126,15 @@ export function fitSpec(style: Style, spec: Record<string, unknown>, seconds: nu
   if (style === 'minimal-graphics') out.speed = Number(out.speed) || (seconds < 4.5 ? 1.3 : 1);
   return out;
 }
+
+// Turns a written plan's shots into render plans (map shots carry their route ask).
+export function boardFromPlan(p: { style: Style; why?: string; shots: { style: Style; spec: Record<string, unknown> }[] }): Storyboard {
+  return {
+    style: p.style, why: p.why ?? '',
+    shots: p.shots.map((s) => {
+      if (s.style !== 'map-route') return { style: s.style, spec: { ...s.spec } };
+      const r = s.spec.route as RouteAsk;
+      return { style: s.style, spec: { ...s.spec }, route: { ...r, title: (s.spec.title as string) ?? r.title, style: (s.spec.style as RouteAsk['style']) ?? 'light' } };
+    }),
+  };
+}

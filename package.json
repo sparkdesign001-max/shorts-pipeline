@@ -10,7 +10,8 @@
     "typecheck": "tsc",
     "test": "tsx --test test/*.test.ts",
     "plan": "tsx src/plan.ts",
-    "daily": "tsx src/plan.ts --make"
+    "daily": "tsx src/plan.ts --make",
+    "check-plan": "tsx src/plans.ts"
   },
   "keywords": [],
   "author": "",

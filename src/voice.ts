@@ -1,5 +1,7 @@
 import { TextToSpeechClient } from '@google-cloud/text-to-speech';
-import { writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
+import { spawn } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { config } from './config.js';
 
@@ -22,8 +24,32 @@ export function estimateWordTimes(text: string, seconds: number) {
   });
 }
 
-// Uses Google Cloud credentials from GOOGLE_APPLICATION_CREDENTIALS.
+// VOICE_ENGINE=kokoro (default): the free Kokoro voice via tools/tts_kokoro.py (Python, runs on the CPU).
+// VOICE_ENGINE=google: Google Cloud Text-to-Speech with GOOGLE_APPLICATION_CREDENTIALS (needs billing).
 export async function synthesize(texts: string[], dir: string): Promise<Segment[]> {
+  return (process.env.VOICE_ENGINE ?? 'kokoro') === 'google' ? synthesizeGoogle(texts, dir) : synthesizeKokoro(texts, dir);
+}
+
+async function synthesizeKokoro(texts: string[], dir: string): Promise<Segment[]> {
+  const py = process.env.PYTHON || 'python3';
+  const script = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../tools/tts_kokoro.py');
+  await new Promise<void>((resolve, reject) => {
+    const p = spawn(py, [script, dir], { stdio: ['pipe', 'inherit', 'inherit'] });
+    p.on('error', reject);
+    p.on('close', (code) => code === 0 ? resolve() : reject(new Error(`Kokoro voice failed (exit ${code})`)));
+    p.stdin.end(JSON.stringify(texts));
+  });
+  const out: Segment[] = [];
+  for (const [i, text] of texts.entries()) {
+    const file = `voice-${String(i).padStart(2, '0')}.wav`;
+    const audio = await readFile(path.join(dir, file));
+    const seconds = (audio.length - 44) / (2 * SAMPLE_RATE);
+    out.push({ text, file, seconds, words: estimateWordTimes(text, seconds) });
+  }
+  return out;
+}
+
+async function synthesizeGoogle(texts: string[], dir: string): Promise<Segment[]> {
   const client = new TextToSpeechClient();
   const out: Segment[] = [];
   for (const [i, text] of texts.entries()) {

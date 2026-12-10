@@ -105,14 +105,21 @@ async function pool<T>(items: T[], n: number, fn: (x: T, i: number) => Promise<v
 
 export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[] };
 
-export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: string; title: string; allowed: Style[]; avoid: Style[]; forced?: Style; seed: number }): Promise<ReelResult> {
+// One shot per spoken part (used with a ready-made plan, whose specs are written per part).
+export function partShots(parts: VoicedPart[], total: number): Shot[] {
+  let t = 0;
+  const starts = parts.map((p) => { const s = t; t += p.seconds + GAP; return s; });
+  return parts.map((p, i) => ({ text: p.text, start: i === 0 ? 0 : starts[i] - 0.05, end: i < parts.length - 1 ? starts[i + 1] - 0.05 : total + TAIL }));
+}
+
+export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: string; title: string; allowed: Style[]; avoid: Style[]; forced?: Style; seed: number; board?: Storyboard }): Promise<ReelResult> {
   const work = path.join(o.dir, 'shots'); await mkdir(work, { recursive: true });
   const voice = await joinVoice(o.parts, o.dir);
-  const shots = planShots(voice.words, voice.seconds);
+  const shots = o.board ? partShots(o.parts, voice.seconds) : planShots(voice.words, voice.seconds);
   const total = shots.at(-1)!.end;
   console.log(`Planned ${shots.length} shots over ${total.toFixed(1)}s`);
 
-  const board = await writeStoryboard({ topic: o.topic, title: o.title, shots, allowed: o.allowed, avoid: o.avoid, forced: o.forced });
+  const board = o.board ?? await writeStoryboard({ topic: o.topic, title: o.title, shots, allowed: o.allowed, avoid: o.avoid, forced: o.forced });
   console.log(`Style: ${board.style} (${board.why})`);
   await writeFile(path.join(o.dir, 'storyboard.json'), JSON.stringify({ ...board, shots: board.shots.map((s, i) => ({ ...s, ...shots[i] })) }, null, 2));
 

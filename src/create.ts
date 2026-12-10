@@ -1,5 +1,6 @@
 // Step 1 of 2: make a video and stop for human review. Never publishes.
 //   npm run create                      picks today's best trend and makes one short
+//   PLAN_FILE=plans/<date>/<n>.json npm run create   voices and renders a plan written by the daily Claude task
 //   TREND_JSON='{...}' npm run create   makes a short about that trend (the daily workflow uses TRENDS_B64 + SLOT)
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -13,26 +14,39 @@ import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
 import { makeReel } from './animate/reel.js';
 import { STYLES, type Style } from './animate/clip.js';
+import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
+import { loadPlan } from './plans.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const hash = (s: string) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
 
-export async function createShort(focus?: Trend): Promise<string> {
+export async function createShort(focus?: Trend, planFile?: string): Promise<string> {
   const history = await readHistory();
   const recent = history.slice(-30).map((h) => h.topic);
 
-  let trends: Trend[];
-  if (focus) trends = [focus];
-  else {
-    console.log(`Fetching trends for ${config.region}...`);
-    trends = await fetchTrends();
-    if (!trends.length) throw new Error('No usable trends found');
+  let script: Awaited<ReturnType<typeof writeScript>>;
+  let board: Storyboard | undefined;
+  let kind = 'trend';
+  if (planFile) {
+    // Written ahead by the daily Claude task (plans/WRITING.md): script, sources and animation specs.
+    const plan = await loadPlan(planFile);
+    console.log(`Using the written plan ${planFile}`);
+    script = { ...plan, beats: plan.beats.map((b) => ({ text: b.text, visual: '' })) };
+    board = boardFromPlan(plan);
+    kind = plan.kind;
+  } else {
+    let trends: Trend[];
+    if (focus) trends = [focus];
+    else {
+      console.log(`Fetching trends for ${config.region}...`);
+      trends = await fetchTrends();
+      if (!trends.length) throw new Error('No usable trends found');
+    }
+    console.log('Writing script with Gemini...');
+    script = await writeScript(trends, recent, focus?.title);
   }
-
-  console.log('Writing script...');
-  const script = await writeScript(trends, recent, focus?.title);
   const id = `${new Date().toISOString().slice(0, 10)}-${slug(script.topic)}`;
   const dir = path.resolve(config.outputDir, id);
   await mkdir(dir, { recursive: true });
@@ -55,13 +69,13 @@ export async function createShort(focus?: Trend): Promise<string> {
     const allowed = config.animationStyles.filter((s): s is Style => (STYLES as readonly string[]).includes(s));
     const forced = (STYLES as readonly string[]).includes(config.forceStyle) ? config.forceStyle as Style : undefined;
     const avoid = [...new Set(history.slice(-3).map((h) => h.style).filter((s): s is Style => !!s && (STYLES as readonly string[]).includes(s)))];
-    const reel = await makeReel({ parts: voice, dir, topic: script.topic, title: script.title, allowed, avoid, forced, seed: hash(id) });
+    const reel = await makeReel({ parts: voice, dir, topic: script.topic, title: script.title, allowed, avoid, forced, seed: hash(id), board });
     seconds = reel.seconds;
     style = reel.storyboard.style;
     const used = [...new Set(reel.storyboard.shots.map((s) => s.style))];
     visualsNote = [
       `- Style: **${style}**${used.length > 1 ? ` (with ${used.filter((s) => s !== style).join(', ')} shots)` : ''}. ${reel.storyboard.why}`,
-      `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). Music and sound effects are made in code.`,
+      `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). ${board ? 'Script and animation plan written by Claude. ' : ''}Music and sound effects are made in code.`,
       ...(used.includes('map-route') ? ['- Map data © OpenStreetMap contributors, tiles by OpenFreeMap (credited on the map).'] : []),
     ];
   } else {
@@ -95,16 +109,16 @@ export async function createShort(focus?: Trend): Promise<string> {
   }
 
   const caption = `${script.description}\n\n${script.hashtags.join(' ')}`;
-  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style };
+  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style, kind };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [
-    `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${seconds.toFixed(0)}s · **Style:** ${style}`, '',
+    `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${seconds.toFixed(0)}s · **Kind:** ${kind} · **Style:** ${style}`, '',
     '### Script', '', `> ${parts.map((p) => p.text).join('\n>\n> ')}`, '',
     '### Caption', '', caption, '',
     '### Fact sources', '', ...(script.sources.length ? script.sources.map((s) => `- [${s.title || s.url}](${s.url})`) : ['- None returned. Check the facts by hand.']), '',
     '### Visuals', '', ...visualsNote,
   ].join('\n'));
-  await upsertHistory({ id, topic: script.topic, createdAt: new Date().toISOString(), style });
+  await upsertHistory({ id, topic: script.topic, createdAt: new Date().toISOString(), style, kind });
   console.log(`Done. Review ${path.join(dir, 'video.mp4')} then run: npm run publish -- ${id}`);
   // Expose the id to GitHub Actions.
   if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `id=${id}\n`, { flag: 'a' });
@@ -115,5 +129,5 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   // The daily workflow passes all of today's picks (base64 JSON) and this job's slot number.
   let focus = process.env.TREND_JSON ? JSON.parse(process.env.TREND_JSON) as Trend : undefined;
   if (!focus && process.env.TRENDS_B64) focus = (JSON.parse(Buffer.from(process.env.TRENDS_B64, 'base64').toString('utf8')) as Trend[])[Number(process.env.SLOT || 0)];
-  createShort(focus).catch((e) => { console.error(e); process.exit(1); });
+  createShort(focus, process.env.PLAN_FILE || undefined).catch((e) => { console.error(e); process.exit(1); });
 }

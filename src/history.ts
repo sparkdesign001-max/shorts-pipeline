@@ -2,7 +2,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 
 const FILE = path.join(process.env.STATE_DIR || 'state', 'history.json');
-export type HistoryEntry = { id: string; topic: string; createdAt: string; publishedAt?: string; style?: string; youtube?: string; instagram?: string };
+export type HistoryEntry = { id: string; topic: string; createdAt: string; publishedAt?: string; style?: string; kind?: string; youtube?: string; instagram?: string };
 
 export async function readHistory(): Promise<HistoryEntry[]> {
   try { return JSON.parse(await readFile(FILE, 'utf8')); } catch { return []; }

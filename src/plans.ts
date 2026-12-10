@@ -1,0 +1,52 @@
+// Daily plans written by the scheduled Claude task (see plans/WRITING.md): one JSON file per short with the
+// script, the post text and one animation spec per spoken part. The pipeline voices and renders them.
+//   npm run check-plan -- plans/2026-12-11/1-some-topic.json [more files]
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { z } from 'zod';
+import { STYLES } from './animate/clip.js';
+
+const Spec = z.record(z.string(), z.unknown());
+export const PlanSchema = z.object({
+  // trend: today's news or a trending search. explainer: an evergreen "how does X work" short.
+  kind: z.enum(['trend', 'explainer']).default('trend'),
+  topic: z.string().min(2),
+  title: z.string().min(5).max(100),
+  hook: z.string().min(5),
+  beats: z.array(z.object({ text: z.string().min(5) })).min(3).max(8),
+  cta: z.string().min(3),
+  description: z.string().min(10),
+  hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
+  sources: z.array(z.object({ title: z.string().default(''), url: z.string().url() })).min(1),
+  style: z.enum(STYLES),
+  why: z.string().default(''),
+  // One shot per spoken part, in order: the hook, each beat, then the cta.
+  shots: z.array(z.object({ style: z.enum(STYLES), spec: Spec })),
+}).superRefine((p, ctx) => {
+  const parts = p.beats.length + 2;
+  if (p.shots.length !== parts) ctx.addIssue({ code: 'custom', path: ['shots'], message: `needs exactly ${parts} shots (hook + ${p.beats.length} beats + cta), got ${p.shots.length}` });
+  const words = [p.hook, ...p.beats.map((b) => b.text), p.cta].join(' ').split(/\s+/).length;
+  if (words < 70 || words > 140) ctx.addIssue({ code: 'custom', path: ['beats'], message: `spoken words should be 90-120, got ${words}` });
+  p.shots.forEach((s, i) => {
+    if (s.style === 'map-route') {
+      const r = s.spec.route as { from?: string; to?: string } | undefined;
+      if (!r?.from || !r?.to) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'route'], message: 'map-route needs route.from and route.to' });
+    }
+    if (s.style === 'graph' && !(Array.isArray(s.spec.data) && s.spec.data.length >= 2)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'data'], message: 'graph needs at least 2 data points' });
+    if (s.style === 'stick-figure' && !Array.isArray(s.spec.beats)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'beats'], message: 'stick-figure needs beats' });
+  });
+});
+export type Plan = z.infer<typeof PlanSchema>;
+
+export async function loadPlan(file: string): Promise<Plan> {
+  return PlanSchema.parse(JSON.parse(await readFile(file, 'utf8')));
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  let bad = 0;
+  for (const f of process.argv.slice(2)) {
+    try { const p = await loadPlan(f); console.log(`OK  ${f}  (${p.style}, ${p.shots.length} shots)`); }
+    catch (e) { bad++; console.log(`BAD ${f}\n${e instanceof z.ZodError ? e.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n') : (e as Error).message}`); }
+  }
+  process.exit(bad ? 1 : 0);
+}
