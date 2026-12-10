@@ -14,7 +14,9 @@ async function main() {
   const dir = path.resolve(config.outputDir, id);
   const meta = JSON.parse(await readFile(path.join(dir, 'meta.json'), 'utf8'));
   const video = path.join(dir, 'video.mp4');
-  const result: Record<string, unknown> = {};
+  // Keep links from earlier runs, so retrying one platform doesn't drop the other.
+  const prev = JSON.parse(await readFile(path.join(dir, 'published.json'), 'utf8').catch(() => '{}'));
+  const result: Record<string, unknown> = { youtube: prev.youtube, instagram: prev.instagram };
   const errors: string[] = [];
 
   if (targets.includes('youtube')) {
