@@ -20,6 +20,7 @@ const STYLE_GUIDE: Record<Style, string> = {
   'line-tree': 'black-and-white hairline art: one dot grows into a branching tree while one or two short lowercase lines swap. Fits a hook, a takeaway or a closing line about choices, growth or things multiplying.',
   'line-steps': 'black-and-white line art: steps rise one by one and a dot hops up them, with one or two short lowercase lines. Fits progress, step-by-step or "small things add up" lines.',
   'line-graph': 'a smooth line draws itself while one big number counts up to the final value. Fits one headline number with a trend (growth, a record, a price rise). Needs real numbers.',
+  cinematic: 'a narrated documentary film: archive photos from Wikimedia Commons pinned to a cork wall, red string, stamps, counters, one continuous camera. Needs photo specs written ahead (plans/WRITING.md), so it is never picked here.',
   diorama: 'a soft, toy-like 3D world (ground with a cut-away, houses, rivers, pylons, pipes, gears, coils, wheels) where the machine really moves, glowing flows show energy or water travelling, and black pill labels point at parts. Fits "how it works" explainers of physical things. One world for the whole short; each shot is a camera move through it.',
 };
 const SUPPORT: Style[] = ['graph', 'minimal-graphics'];
@@ -48,7 +49,8 @@ const Answer = z.object({
 });
 
 export async function writeStoryboard(o: { topic: string; title: string; shots: Shot[]; allowed: Style[]; avoid: Style[]; forced?: Style }): Promise<Storyboard> {
-  const allowed = o.allowed.length ? o.allowed : [...STYLES];
+  // cinematic needs photos and specs written ahead by the writing task (plans/WRITING.md), not by Gemini.
+  const allowed: Style[] = (o.allowed.length ? o.allowed : [...STYLES]).filter((s) => s !== 'cinematic');
   const candidates = o.forced ? [o.forced] : allowed;
   const support = SUPPORT.filter((s) => allowed.includes(s));
   const docs = await Promise.all([...new Set([...candidates, ...support, ...(allowed.includes('stick-figure') ? ['stick-figure' as Style] : [])])].map(async (s) => `### Style "${s}"\n${await skillDocs(s)}`));

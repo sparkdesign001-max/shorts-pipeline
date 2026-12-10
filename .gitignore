@@ -4,3 +4,4 @@ scratch/
 *.json.key
 gcp*.json
 .env
+__pycache__/

@@ -13,6 +13,7 @@ import { findClip, stockSource } from './visuals.js';
 import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
 import { makeReel } from './animate/reel.js';
+import { creditLine } from './animate/cinematic.js';
 import { STYLES, type Style } from './animate/clip.js';
 import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
 import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
@@ -91,6 +92,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
   let seconds: number;
   let visualsNote: string[];
   let style: string;
+  let creditNote = '';
   const credits: { credit: string; url: string; source: string }[] = [];
   if (config.videoStyle === 'animated') {
     const allowed = config.animationStyles.filter((s): s is Style => (STYLES as readonly string[]).includes(s));
@@ -105,7 +107,17 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
       `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). ${board ? 'Script and animation plan written by Claude. ' : ''}Sound effects from earshot (public-domain recordings) and code.`,
       `- Music: ${reel.music ? `"${reel.music.title}" by ${reel.music.creator}, ${reel.music.license} (${reel.music.source}) ${reel.music.url}` : 'made in code'}`,
       ...(used.includes('map-route') ? ['- Map data © OpenStreetMap contributors, tiles by OpenFreeMap (credited on the map).'] : []),
+      ...(reel.credits ? [
+        '- Film engine: cinematic-film (github.com/Moh4696/cinematic-skill, MIT).',
+        ...reel.credits.photos.map((p) => `- Photo ${p.id}: ${p.what}. ${p.credit || 'Unknown author'}, ${p.license} (${p.source})`),
+        ...reel.credits.recreations.map((r) => `- Recreation: ${r}`),
+        ...(reel.credits.photos.length ? [] : ['- No free photos were found, so the film used type and cards only.']),
+      ] : []),
     ];
+    if (reel.credits) {
+      creditNote = creditLine(reel.credits);
+      for (const p of reel.credits.photos) credits.push({ credit: `${p.credit} (${p.license})`, url: p.source, source: 'Wikimedia Commons' });
+    }
   } else {
     console.log(`Finding visuals (${stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
     const usedClips = new Set<string>();
@@ -136,8 +148,10 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     visualsNote = credits.length ? credits.map((c) => `- Stock footage: ${c.credit} on ${c.source}: ${c.url}`) : ['- Animated gradient backgrounds'];
   }
 
-  const caption = `${script.description}\n\n${script.hashtags.join(' ')}`;
-  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style, kind };
+  // Photos under CC BY / BY-SA need their credit where the post is shown: it goes into the description.
+  const description = creditNote ? `${script.description}\n\n${creditNote}` : script.description;
+  const caption = `${description}\n\n${script.hashtags.join(' ')}`;
+  const meta = { id, topic: script.topic, title: script.title, description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style, kind };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [
     `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${seconds.toFixed(0)}s · **Kind:** ${kind} · **Style:** ${style}`, '',

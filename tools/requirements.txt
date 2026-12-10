@@ -1,2 +1,7 @@
 kokoro-onnx==0.6.1
 soundfile==0.14.0
+# cinematic style (animate/cinematic, the cinematic-film engine)
+skia-python==144.1
+numpy>=1.24
+pillow>=10
+scipy>=1.10
