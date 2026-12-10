@@ -9,7 +9,8 @@ import { STYLES } from './animate/clip.js';
 const Spec = z.record(z.string(), z.unknown());
 export const PlanSchema = z.object({
   // trend: today's news or a trending search. explainer: an evergreen "how does X work" short.
-  kind: z.enum(['trend', 'explainer']).default('trend'),
+  kind: z.enum(['trend', 'explainer', 'other']).default('trend'),
+  series: z.string().default(''),
   topic: z.string().min(2),
   title: z.string().min(5).max(100),
   hook: z.string().min(5),
@@ -26,7 +27,7 @@ export const PlanSchema = z.object({
   const parts = p.beats.length + 2;
   if (p.shots.length !== parts) ctx.addIssue({ code: 'custom', path: ['shots'], message: `needs exactly ${parts} shots (hook + ${p.beats.length} beats + cta), got ${p.shots.length}` });
   const words = [p.hook, ...p.beats.map((b) => b.text), p.cta].join(' ').split(/\s+/).length;
-  if (words < 70 || words > 140) ctx.addIssue({ code: 'custom', path: ['beats'], message: `spoken words should be 90-120, got ${words}` });
+  if (words < 50 || words > 150) ctx.addIssue({ code: 'custom', path: ['beats'], message: `spoken words should be 50-150, got ${words}` });
   p.shots.forEach((s, i) => {
     if (s.style === 'map-route') {
       const r = s.spec.route as { from?: string; to?: string } | undefined;

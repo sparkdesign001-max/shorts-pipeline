@@ -1,14 +1,15 @@
 name: Create daily shorts
-# Renders the scripts the daily Claude task wrote to the daily-plans branch (plans/<date>/*.json),
-# voices them with Kokoro, and posts each one as soon as it's ready (AUTO_PUBLISH, on by default).
+# Every 3 hours: takes the oldest script in the queue the Claude writing task fills (daily-plans branch,
+# plans/queue/*.json), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
 on:
   schedule:
-    - cron: '30 3 * * *' # 9:00 AM India time
+    - cron: '30 */3 * * *' # 2:00, 5:00, 8:00, 11:00 AM, 2:00, 5:00, 8:00, 11:00 PM India time
   workflow_dispatch:
     inputs:
-      date:
-        description: Plan date to render (YYYY-MM-DD, default today in India)
+      count:
+        description: How many queued scripts to make now
         required: false
+        default: '1'
       publish:
         description: Post the shorts automatically (untick to get review issues instead)
         type: boolean
@@ -37,8 +38,7 @@ jobs:
         id: plan
         env:
           PLANS_DIR: daily/plans
-          PLAN_DATE: ${{ inputs.date }}
-          SHORTS_PER_DAY: ${{ vars.SHORTS_PER_DAY || '3' }}
+          PLAN_COUNT: ${{ inputs.count || '1' }}
         run: npm run plan
 
   create:
@@ -157,3 +157,23 @@ jobs:
           gh api repos/${{ github.repository }}/labels -f name=$LABEL -f color=FFD43B >/dev/null 2>&1 || true
           N=$(gh api repos/${{ github.repository }}/issues -f title="$PREFIX: $TITLE" -F body=@body.md -f "labels[]=$LABEL" --jq .number)
           if [ "$LABEL" = posted ]; then gh api -X PATCH repos/${{ github.repository }}/issues/$N -f state=closed >/dev/null; fi
+      - name: Take the script out of the queue
+        if: always()
+        env:
+          PLAN: ${{ matrix.plan }}
+          OK: ${{ steps.create.outcome == 'success' }}
+        run: |
+          # Made shorts go to plans/done/<date>/, failed ones to plans/failed/<date>/, so a broken script isn't retried forever.
+          cd daily
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          NAME=$(basename "$PLAN"); DEST=plans/$([ "$OK" = true ] && echo done || echo failed)/$(TZ=Asia/Kolkata date +%F)
+          for i in 1 2 3 4 5; do
+            git fetch -q origin daily-plans && git reset -q --hard origin/daily-plans
+            [ -f "plans/queue/$NAME" ] || exit 0
+            mkdir -p "$DEST" && git mv "plans/queue/$NAME" "$DEST/$NAME"
+            git commit -qm "$([ "$OK" = true ] && echo Made || echo Failed): $NAME"
+            git push -q origin HEAD:daily-plans && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          exit 1

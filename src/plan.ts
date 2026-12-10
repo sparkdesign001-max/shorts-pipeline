@@ -1,6 +1,7 @@
-// Picks today's topics, one per short: SHORTS_PER_DAY different trends (default 3).
-//   npm run plan            prints the picks; on GitHub Actions also writes them as a job matrix
-//   npm run daily           picks and makes all of today's shorts one after another (for Docker on a NAS)
+// With PLANS_DIR set: lists the next plan(s) in the queue the Claude task writes (PLAN_COUNT, default 1).
+// Without it (older Gemini path): picks SHORTS_PER_DAY trending topics.
+//   npm run plan            prints them; on GitHub Actions also writes them as a job matrix
+//   npm run daily           makes every queued short one after another (for Docker on a NAS)
 import { appendFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,14 +20,14 @@ export async function planDay(count = config.shortsPerDay): Promise<Trend[]> {
   return picks.map((p) => trends.find((t) => t.title === p)!).filter(Boolean);
 }
 
-// Today's date in India, which names the folder the daily Claude task writes to.
+// Today's date in India.
 export const todayIST = () => new Date(Date.now() + 5.5 * 3600_000).toISOString().slice(0, 10);
 
-// Lists the plans the Claude task wrote for today (PLANS_DIR/<date>/*.json, trends.json excluded).
-export async function writtenPlans(dir: string, date = todayIST()): Promise<string[]> {
-  const folder = path.join(dir, date);
+// The plans the Claude task queued (PLANS_DIR/queue/*.json), oldest first: file names start with the time they were written.
+export async function queuedPlans(dir: string): Promise<string[]> {
+  const folder = path.join(dir, 'queue');
   const names = await readdir(folder).catch(() => [] as string[]);
-  return names.filter((n) => n.endsWith('.json') && n !== 'trends.json').sort().slice(0, config.shortsPerDay).map((n) => path.join(folder, n));
+  return names.filter((n) => n.endsWith('.json')).sort().map((n) => path.join(folder, n));
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -34,13 +35,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   (async () => {
     if (process.env.PLANS_DIR) {
       const { loadPlan } = await import('./plans.js');
+      const want = Number(process.env.PLAN_COUNT || (daily ? 99 : 1));
       const files: string[] = [];
-      for (const f of await writtenPlans(process.env.PLANS_DIR, process.env.PLAN_DATE || undefined)) {
-        // A plan that doesn't pass the checks is skipped so the others still get made.
+      for (const f of await queuedPlans(process.env.PLANS_DIR)) {
+        if (files.length >= want) break;
+        // A plan that doesn't pass the checks is skipped (and left for the Claude task to fix or remove).
         try { await loadPlan(f); files.push(f); } catch (e) { console.error(`Skipping ${f}: it fails the plan checks.\n${(e as Error).message}`); }
       }
-      if (!files.length) throw new Error(`No plans written for ${process.env.PLAN_DATE || todayIST()} in ${process.env.PLANS_DIR}. Did the daily Claude task run?`);
-      console.log(`Today's ${files.length} written plans:\n${files.map((f) => '  ' + f).join('\n')}`);
+      if (!files.length) throw new Error(`No usable plans queued in ${process.env.PLANS_DIR}/queue. Is the Claude writing task running?`);
+      console.log(`Next ${files.length} plan(s):\n${files.map((f) => '  ' + f).join('\n')}`);
       if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `plans=${JSON.stringify(files)}\n`);
       if (daily) {
         const { createShort } = await import('./create.js');
