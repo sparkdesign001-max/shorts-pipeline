@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { STYLES } from './animate/clip.js';
 import { SCENES } from './satisfying.js';
+import { scoreHook, formatScore } from './hookscore.js';
 
 const Spec = z.record(z.string(), z.unknown());
 export const PlanSchema = z.object({
@@ -15,6 +16,8 @@ export const PlanSchema = z.object({
   topic: z.string().min(2),
   title: z.string().min(5).max(100),
   hook: z.string().min(5),
+  // The hook's score from npm run hookscore (yt-script's hook scorer), kept to compare against how shorts perform.
+  hookScore: z.number().min(0).max(100).optional(),
   beats: z.array(z.object({ text: z.string().min(5) })).min(3).max(8),
   cta: z.string().min(3),
   description: z.string().min(10),
@@ -80,7 +83,11 @@ export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan> 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   let bad = 0;
   for (const f of process.argv.slice(2)) {
-    try { const p = await loadAnyPlan(f); console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`); }
+    try {
+      const p = await loadAnyPlan(f);
+      console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`);
+      if (p.kind !== 'satisfying') { const s = scoreHook(p.hook); console.log(`    hook ${formatScore(s)}${s.verdict < 55 ? `\n    note: below 55; consider: ${s.fix} (only if it still sounds natural)` : ''}`); }
+    }
     catch (e) { bad++; console.log(`BAD ${f}\n${e instanceof z.ZodError ? e.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n') : (e as Error).message}`); }
   }
   process.exit(bad ? 1 : 0);

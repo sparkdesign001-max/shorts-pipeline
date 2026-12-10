@@ -66,6 +66,7 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
   "topic": "How a hydroelectric dam works",
   "title": "How does a dam make electricity? #shorts",
   "hook": "This wall of concrete is secretly a power station.",
+  "hookScore": 41,
   "beats": [{ "text": "..." }, { "text": "..." }, { "text": "..." }, { "text": "..." }],
   "cta": "Send this to someone who still thinks dams just store water.",
   "description": "Two or three plain sentences for the post.",
@@ -83,8 +84,15 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
 The script:
 - Length: trends and lists 60 to 90 spoken words (20 to 35 seconds); explainers 110 to 140 words (40 to 55 seconds).
   3 to 8 beats.
-- The hook comes first, under 2 seconds to say (8 words or fewer), with the payoff, a number or a question. No intro,
-  no "hey guys", no "in this video".
+- The hook comes first, under 4 seconds to say (about 15 words at most), with the payoff, a number or a question. No
+  intro, no "hey guys", no "in this video".
+- **Pick the hook with the hook scorer** (from the yt-script skill in `.claude/skills/yt-script`): draft 5 hooks of
+  different types (a question, a surprising number, a bold claim, "you've been doing X wrong", a before/after), then
+  run `npm run hookscore -- "hook 1" "hook 2" "hook 3" "hook 4" "hook 5"`. It scores specificity, talking to "you",
+  stakes, curiosity and length, and ranks them. Take the highest-scoring one **that still sounds like something a
+  person would say out loud**. If the best is under 55, rewrite once using its `fix` hint. Never add fake stakes,
+  fear or clickbait just to raise the number: the scorer is tuned for advice videos, so an honest explainer hook at
+  45 beats a forced one at 70. Put the chosen hook's score in the plan as `"hookScore"`.
 - Then one idea per beat, in plain spoken English, short sentences, no jargon without explaining it. Explainers walk
   through the mechanism step by step (water falls, spins the turbine, the turbine turns a magnet, the magnet makes
   current).
