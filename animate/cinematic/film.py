@@ -67,6 +67,7 @@ def build_film(doc):
     ink = (34, 32, 30) if dark_ink else (244, 240, 232)
     film = Film(job["total"], fps=30, look=look)
     film.fade_in, film.fade_out = 0.0, 0.7
+    film.look["grain"] *= 0.6     # the grain is drawn at half size: coarse on a 1080-wide frame, and it costs bitrate
     n = len(clk.lines)
     photos = job.get("photos", {})
 
@@ -134,7 +135,7 @@ def build_film(doc):
             anchor = (cx, cy - size * 0.6)
 
         if title:
-            size = fit_size(res, title, 430, 2900)
+            size = fit_size(res, title, 430, 2600)
             bar = HILITE if sp.get("highlightTitle") or (i == 0 and not dark_ink) else None
             film.add(BigText(title, cx, top, size, t_in, rgb=(30, 26, 22) if bar else ink, bar=bar, bar_h=0.92 if bar else 0.42,
                              type_on=min(0.6, 0.03 * len(title)), shadow=not (dark_ink or bar), grunge=not dark_ink))

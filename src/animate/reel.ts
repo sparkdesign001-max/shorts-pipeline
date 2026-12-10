@@ -255,6 +255,6 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
     `[mu][key]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[duck]`,
     `[3:a]aresample=48000,${engineSfx ? 'pan=mono|c0=0.5*c0+0.5*c1,volume=0.7' : 'volume=0.8'}[fx]`,
     `[vo][duck][fx]amix=inputs=3:duration=first:normalize=0,atrim=0:${total.toFixed(2)},afade=t=out:st=${Math.max(0, total - 0.5).toFixed(2)}:d=0.5,alimiter=limit=0.8,loudnorm=I=-14:TP=-1.5:LRA=9[a]`,
-  ].join(';'), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', total.toFixed(2), '-movflags', '+faststart', out]);
+  ].join(';'), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', cine ? '22' : '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', total.toFixed(2), '-movflags', '+faststart', out]);
   return { file: out, seconds: total, storyboard: board, shots, music, credits };
 }

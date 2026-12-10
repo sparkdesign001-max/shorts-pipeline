@@ -22,7 +22,7 @@
   "style": "cinematic",
   "why": "A real event with public-domain NASA photos: a documentary wall fits.",
   "shots": [
-    { "style": "cinematic", "spec": { "look": "wall", "grade": "bw", "title": "JULY 20, 1969", "photo": { "wiki": "Apollo Lunar Module", "search": "Apollo 11 lunar module Eagle" }, "label": "LUNAR MODULE EAGLE", "labelAt": "computer" } },
+    { "style": "cinematic", "spec": { "look": "wall", "grade": "bw", "title": "JULY 20, 1969", "photo": { "wiki": "Apollo Lunar Module", "search": "Apollo 11 lunar module Eagle" }, "label": "APOLLO LUNAR MODULE", "labelAt": "computer" } },
     { "style": "cinematic", "spec": { "big": "1202", "stamp": { "text": "ALARM", "at": "1201" } } },
     { "style": "cinematic", "spec": { "photo": { "wiki": "Apollo Guidance Computer", "search": "Apollo guidance computer DSKY" }, "label": "APOLLO GUIDANCE COMPUTER", "counter": { "value": 4, "suffix": " KB", "caption": "WORKING MEMORY", "at": "kilobytes" }, "stamp": { "text": "OVERLOADED", "at": "overloaded" } } },
     { "style": "cinematic", "spec": { "photo": { "wiki": "Margaret Hamilton (software engineer)", "search": "Margaret Hamilton Apollo software" }, "label": "MARGARET HAMILTON", "labelAt": "Margaret", "title": "MIT" } },

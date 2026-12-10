@@ -40,7 +40,8 @@ Across any 8 shorts in a row (a day), aim for roughly:
 - **2 trends** (`"kind": "trend"`, series "Explained in 60 Seconds" or "In One Minute"): what the English-speaking world is searching and talking
   about right now, explained: the story, the number, the why. Skip deaths, crime, tragedies, elections, religion and
   anything about a private person. Use graph or line-graph when there are real numbers.
-- **1 rotating** (`"kind": "other"`): "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
+- **1 rotating** (`"kind": "other"`): history that almost went wrong and "the story of" a famous person or event
+  (cinematic style), "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
   one minute (how something works, never personal advice), sports rules explained (NFL, NBA, soccer, F1), "what if" stick-figure
   scenarios, and in late December, 2026 recaps.
 - **2 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
@@ -131,6 +132,34 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   Change the camera every 1.5 to 3 seconds, go close on the part each line talks about, and keep labels out of the top
   fifth. Full format: `animate/diorama/SKILL.md`; worked example: `animate/diorama/examples/hand-pump.json`. Render a
   still of each shot to check it before queueing.
+- `cinematic`: a narrated documentary film (the cinematic-film engine): real archive photos from Wikimedia Commons
+  pinned to a dark cork wall, red name bars, red string from one line's cluster to the next, stamps slamming down,
+  numbers rolling up and one continuous camera that whips between clusters and pulls back over the wall at the end.
+  Use it for trending people and events, history, "the story of" and "what really happened" shorts, roughly once a day.
+  It is a whole-reel style: `style` and every shot are `cinematic`. Each shot's spec is one cluster for that line:
+  - `photo`: how to find the picture. `{"wiki": "Neil Armstrong"}` (the lead image of that English Wikipedia
+    article, best for people, events, places, machines), `{"commons": "File:Exact name.jpg"}`, or
+    `{"search": "words for Commons search"}`. Give `wiki` plus a `search` fallback. The lead image may show a related thing (another mission's lander, an
+    older portrait), so keep labels general ("APOLLO LUNAR MODULE", not "EAGLE") unless you named the exact file. The pipeline keeps only public
+    domain, CC0, CC BY and CC BY-SA files (and credits them in the description); a line whose photo isn't found
+    shows its title or card instead, so the short never fails on a photo. Leave photo out for a type-only line.
+  - `label` (red name bar under the photo, up to 28 characters) and `labelAt` (the spoken word it lands on).
+  - `title`: big type above the cluster (a date, a place, the point), up to 28 characters. The first shot should
+    have one, it gets a yellow block.
+  - `big`: one huge word or number instead of a photo ("1202", "$50,000").
+  - `card`: `{"title": "PRIORITY", "lines": ["up to 3 short lines"]}`, a clean panel instead of a photo.
+  - `counter`: `{"value": 30, "prefix": "$", "suffix": " SEC", "caption": "FUEL CALL", "at": "30"}`, a number
+    that rolls up on the spoken word (`at` is the word as written in the script, digits included).
+  - `stamp`: `{"text": "FAILED", "at": "river"}`, slammed onto the photo on that word. `mark`: `"circle"` or
+    `"underline"` drawn on the photo.
+  - `quote`: `{"text": "the real words", "source": "THE NEW YORK TIMES", "date": "OCT 9, 1903", "highlight": "ten million years", "at": "million"}`,
+    a typeset document. Only words that were really written; it is credited as a recreation.
+  - First shot only: `look` (`wall` default; `slate` for business and politics, `night` for tech and space,
+    `charcoal` for colour photos) and `grade` (`bw` default; `natural` keeps colour, for modern stories).
+  Real, public people in real photos are fine here (that is the point), but never private people, and the rule about
+  no faces applies to the other styles only. One idea per line, 5 to 8 lines. Worked example:
+  `animate/cinematic/examples/apollo-1202.json`. You don't need to reach Wikimedia yourself; the render looks up and fetches
+  the photos.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
 Pick one main style per short (`style`) and use it for the first shot and at least half of the shots (breakdown: 1 or
