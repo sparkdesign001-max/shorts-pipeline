@@ -10,6 +10,9 @@ on:
         description: How many queued scripts to make now
         required: false
         default: '1'
+      issue:
+        description: Make this queued issue number instead of the oldest (optional)
+        required: false
       publish:
         description: Post the shorts automatically (untick to get review issues instead)
         type: boolean
@@ -36,7 +39,10 @@ jobs:
         id: plan
         env:
           GH_TOKEN: ${{ github.token }}
-        run: npx tsx src/tools/queue.ts next "${{ inputs.count || '1' }}"
+          ISSUE: ${{ inputs.issue }}
+        run: |
+          if [[ "$ISSUE" =~ ^[0-9]+$ ]]; then echo "plans=[$ISSUE]" >> "$GITHUB_OUTPUT"; exit 0; fi
+          npx tsx src/tools/queue.ts next "${{ inputs.count || '1' }}"
 
   create:
     needs: plan
