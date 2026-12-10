@@ -1,4 +1,6 @@
-// Background music for a short, in this order (MUSIC_SOURCE picks where to start; default openverse):
+// Background music for a short. MUSIC_SOURCE (default mix):
+//   mix        rotates by seed: two of three shorts get an earshot loop, one gets the code-made underscore.
+// Or start from one of these and fall back down the list:
 //   openverse  a CC0 music track from Openverse (api.openverse.org): public domain, no credit needed and the lowest
 //              risk of a copyright claim. Looped or cut to length.
 //   earshot    one of the loops in assets/music (rendered with earshot from public-domain recordings).
@@ -62,7 +64,9 @@ async function fromEarshot(seconds: number, seed: number, out: string): Promise<
 
 // Writes music to `out` and returns its credit, or returns null when the caller should make its own.
 export async function pickMusic(o: { seconds: number; seed: number; out: string }): Promise<MusicCredit | null> {
-  const start = (process.env.MUSIC_SOURCE || 'openverse').toLowerCase();
+  let start = (process.env.MUSIC_SOURCE || 'mix').toLowerCase();
+  // Openverse turned out to hold almost no CC0 music (December 2026 tests found none), so it's opt-in.
+  if (start === 'mix') { if (o.seed % 3 === 0) return null; start = 'earshot'; }
   const work = path.dirname(o.out);
   await mkdir(work, { recursive: true });
   if (start === 'openverse') {

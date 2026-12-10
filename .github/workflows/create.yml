@@ -83,7 +83,7 @@ jobs:
           PLAN_FILE: ${{ runner.temp }}/plan.json
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE || 'kokoro' }}
           KOKORO_VOICE: ${{ vars.KOKORO_VOICE || 'af_heart' }}
-          MUSIC_SOURCE: ${{ vars.MUSIC_SOURCE || 'openverse' }}
+          MUSIC_SOURCE: ${{ vars.MUSIC_SOURCE || 'mix' }}
           ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown,line-tree,line-steps,line-graph' }}
         run: npm run create
       - name: Post to YouTube and Instagram
