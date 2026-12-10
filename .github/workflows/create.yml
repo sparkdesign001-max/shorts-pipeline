@@ -1,8 +1,15 @@
-name: Create daily short
+name: Create daily shorts
 on:
   schedule:
     - cron: '30 3 * * *' # 9:00 AM India time
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      count:
+        description: How many shorts to make (default SHORTS_PER_DAY, or 3)
+        required: false
+      style:
+        description: Force one animation style (stick-figure, graph, minimal-graphics, map-route, breakdown)
+        required: false
 
 permissions:
   contents: write
@@ -10,15 +17,51 @@ permissions:
 
 concurrency: create-short
 
+env:
+  GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
+  GEMINI_BACKEND: ${{ vars.GEMINI_BACKEND || 'vertex' }}
+  TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
+
 jobs:
-  create:
+  plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 10
+    outputs:
+      trends: ${{ steps.plan.outputs.trends }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
       - run: npm ci
+      - name: Google Cloud credentials
+        env: { KEY: '${{ secrets.GCP_SA_KEY }}' }
+        run: printf '%s' "$KEY" > "$RUNNER_TEMP/gcp.json"
+      - name: Pick today's topics
+        id: plan
+        env:
+          GOOGLE_APPLICATION_CREDENTIALS: ${{ runner.temp }}/gcp.json
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SHORTS_PER_DAY: ${{ inputs.count || vars.SHORTS_PER_DAY || '3' }}
+        run: npm run plan
+
+  create:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        trend: ${{ fromJSON(needs.plan.outputs.trends) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Install ffmpeg and the render browser
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx playwright install --with-deps --only-shell chromium
       - name: Google Cloud credentials
         env: { KEY: '${{ secrets.GCP_SA_KEY }}' }
         run: printf '%s' "$KEY" > "$RUNNER_TEMP/gcp.json"
@@ -29,10 +72,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          TRENDS_GEO: ${{ vars.TRENDS_GEO || 'IN' }}
           TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash' }}
-          GEMINI_BACKEND: ${{ vars.GEMINI_BACKEND || 'vertex' }}
+          VIDEO_STYLE: ${{ vars.VIDEO_STYLE || 'animated' }}
+          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,map-route,breakdown' }}
+          FORCE_STYLE: ${{ inputs.style || vars.FORCE_STYLE || '' }}
+          TREND_JSON: ${{ toJSON(matrix.trend) }}
         run: npm run create
       - name: Private review link
         id: link
@@ -43,15 +87,27 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: short-${{ steps.create.outputs.id }}
-          path: output/${{ steps.create.outputs.id }}
+          path: |
+            output/${{ steps.create.outputs.id }}
+            !output/${{ steps.create.outputs.id }}/shots
           retention-days: 14
       - name: Save topic history
+        env:
+          ID: ${{ steps.create.outputs.id }}
+          BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
-          git add state/history.json
-          git commit -m "Add ${{ steps.create.outputs.id }} to history" || true
-          git push
+          # Parallel jobs all add to history.json: start from the latest copy each try.
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "$BRANCH" && git reset -q --hard "origin/$BRANCH"
+            npx tsx src/tools/record-history.ts "$ID"
+            git add state/history.json
+            git commit -qm "Add $ID to history" || exit 0
+            git push -q origin "HEAD:$BRANCH" && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done
+          echo "Could not save history after 5 tries" && exit 1
       - name: Open review issue
         env:
           GH_TOKEN: ${{ github.token }}

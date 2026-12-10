@@ -18,6 +18,12 @@ export const config = {
   geminiBackend: opt('GEMINI_BACKEND', 'vertex') as 'vertex' | 'studio',
   vertexLocation: opt('VERTEX_LOCATION', 'global'),
   outputDir: opt('OUTPUT_DIR', 'output'),
+  // 'animated' (default): the claude-animate-skills styles (animate/). 'remotion': the older stock-footage look.
+  videoStyle: opt('VIDEO_STYLE', 'animated') as 'animated' | 'remotion',
+  // Which animation styles Gemini may pick from, comma separated. FORCE_STYLE makes every short use one.
+  animationStyles: opt('ANIMATION_STYLES', 'stick-figure,graph,minimal-graphics,map-route,breakdown').split(',').map((s) => s.trim()).filter(Boolean),
+  forceStyle: opt('FORCE_STYLE'),
+  shortsPerDay: Math.max(1, Math.min(10, Number(opt('SHORTS_PER_DAY', '3')) || 3)),
   fps: 30,
   width: 1080,
   height: 1920,

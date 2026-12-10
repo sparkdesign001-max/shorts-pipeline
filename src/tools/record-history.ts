@@ -1,0 +1,12 @@
+// Adds a finished short to state/history.json from its meta.json. The daily workflow runs this after
+// resetting to the latest history, so parallel jobs never overwrite each other's entries.
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
+import { config } from '../config.js';
+import { upsertHistory } from '../history.js';
+
+const id = process.argv[2];
+if (!id) throw new Error('usage: record-history.ts <short id>');
+const meta = JSON.parse(await readFile(path.resolve(config.outputDir, id, 'meta.json'), 'utf8'));
+await upsertHistory({ id, topic: meta.topic, createdAt: new Date().toISOString(), style: meta.style });
+console.log(`Recorded ${id} (${meta.style})`);

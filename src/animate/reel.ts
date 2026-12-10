@@ -1,0 +1,179 @@
+// Turns a voiced script into an animated short: plans shots on the voiceover, asks Gemini for one template
+// spec per shot, renders the shots, joins them with whip slides, burns in word-by-word captions and mixes
+// the voice with music and sound effects made in code.
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { spawn } from 'node:child_process';
+import path from 'node:path';
+import { launchBrowser, renderClip, stopServer, animateDir, type Style } from './clip.js';
+import { writeStoryboard, fitSpec, fallbackSpec, type Shot, type Storyboard } from './storyboard.js';
+import { routeSpec } from './route.js';
+import { makeMusicAndSfx } from './audio.js';
+
+export type VoicedPart = { text: string; file: string; seconds: number; words: { word: string; start: number; end: number }[] };
+type Word = { w: string; s: number; e: number; line: number };
+
+const GAP = 0.25;      // silence between script parts
+const XF = 0.25;       // whip transition length
+const TAIL = 0.9;      // picture after the last word
+const CAPTION_Y = Number(process.env.CAPTION_Y || 1600);
+
+function run(cmd: string, args: string[]): Promise<void> {
+  return new Promise((resolve, reject) => {
+    const p = spawn(cmd, args, { stdio: ['ignore', 'inherit', 'pipe'] });
+    let err = ''; p.stderr.on('data', (d) => { err += d; });
+    p.on('close', (code) => code === 0 ? resolve() : reject(new Error(`${cmd} failed (${code}): ${err.slice(-1500)}`)));
+  });
+}
+
+// --- voice: join the parts into one track and put every word on one clock ---
+export async function joinVoice(parts: VoicedPart[], dir: string): Promise<{ file: string; words: Word[]; seconds: number }> {
+  const pcm: Buffer[] = []; let rate = 24000; const words: Word[] = []; let t = 0;
+  for (const [i, p] of parts.entries()) {
+    const wavBuf = await readFile(path.join(dir, p.file));
+    rate = wavBuf.readUInt32LE(24);
+    pcm.push(wavBuf.subarray(44));
+    for (const w of p.words) words.push({ w: w.word, s: t + w.start, e: t + w.end, line: i });
+    t += p.seconds;
+    if (i < parts.length - 1) { pcm.push(Buffer.alloc(Math.round(GAP * rate) * 2)); t += GAP; }
+  }
+  const data = Buffer.concat(pcm);
+  const head = Buffer.alloc(44);
+  head.write('RIFF', 0); head.writeUInt32LE(36 + data.length, 4); head.write('WAVEfmt ', 8); head.writeUInt32LE(16, 16);
+  head.writeUInt16LE(1, 20); head.writeUInt16LE(1, 22); head.writeUInt32LE(rate, 24); head.writeUInt32LE(rate * 2, 28); head.writeUInt16LE(2, 32); head.writeUInt16LE(16, 34);
+  head.write('data', 36); head.writeUInt32LE(data.length, 40);
+  const file = path.join(dir, 'voice.wav');
+  await writeFile(file, Buffer.concat([head, data]));
+  return { file, words, seconds: t };
+}
+
+// --- shots: sentences grouped into 3.5-7 s shots, cut where a sentence starts ---
+export function planShots(words: Word[], total: number): Shot[] {
+  const sentences: { text: string; s: number; e: number }[] = [];
+  let cur: Word[] = [];
+  words.forEach((w, i) => {
+    cur.push(w);
+    const next = words[i + 1];
+    if (!next || /[.!?]["'”’)]*$/.test(w.w) || next.line !== w.line) {
+      sentences.push({ text: cur.map((x) => x.w).join(' '), s: cur[0].s, e: w.e }); cur = [];
+    }
+  });
+  const shots: { text: string; s: number }[] = [];
+  for (const [i, sen] of sentences.entries()) {
+    const last = shots.at(-1);
+    const len = last ? sen.s - last.s : 0;
+    const merged = last ? sen.e - last.s : 0;
+    if (!last || (i === 1 && len >= 2.2) || (len >= 3.5 || merged > 7)) shots.push({ text: sen.text, s: sen.s });
+    else last.text += ' ' + sen.text;
+  }
+  return shots.map((sh, i) => ({ text: sh.text, start: i === 0 ? 0 : sh.s - 0.05, end: i < shots.length - 1 ? shots[i + 1].s - 0.05 : total + TAIL }));
+}
+
+// --- captions: 1-2 words, lowercase, no punctuation, popping in (same rules as the stick-figure engine) ---
+const capText = (s: string) => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[^\p{L}\p{N}%₹$ ]/gu, '').replace(/\s+/g, ' ').trim();
+function assTime(t: number) { const cs = Math.max(0, Math.round(t * 100)); const h = Math.floor(cs / 360000), m = Math.floor(cs / 6000) % 60, s = Math.floor(cs / 100) % 60; return `${h}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}.${String(cs % 100).padStart(2, '0')}`; }
+export function captionsAss(words: Word[]): string {
+  const chunks: { text: string; s: number; e: number }[] = []; let cur: { words: Word[]; text: string; s: number; e: number } | null = null;
+  words.forEach((w, i) => {
+    const prev = words[i - 1];
+    const brk = !cur || cur.words.length >= 2 || (cur.text + ' ' + w.w).length > 13 || /[.,?!;:]$/.test(prev?.w ?? '') || (prev && prev.line !== w.line);
+    if (brk) { cur = { words: [w], text: w.w, s: w.s, e: w.e }; chunks.push(cur); } else { cur!.words.push(w); cur!.text += ' ' + w.w; cur!.e = w.e; }
+  });
+  chunks.forEach((c, i) => { const n = chunks[i + 1]; c.e = n && n.s - c.e < 0.5 ? n.s : c.e + 0.25; });
+  const head = `[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Poppins,88,&H00FFFFFF,&H00FFFFFF,&H00221C22,&H8C000000,-1,0,0,0,100,100,0,0,1,9,5,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+`;
+  return head + chunks.map((c) => {
+    const t = capText(c.text); if (!t) return '';
+    return `Dialogue: 0,${assTime(c.s)},${assTime(c.e)},Cap,,0,0,0,,{\\pos(540,${CAPTION_Y})\\fscx82\\fscy82\\t(0,100,\\fscx100\\fscy100)}${t}`;
+  }).filter(Boolean).join('\n') + '\n';
+}
+
+async function pool<T>(items: T[], n: number, fn: (x: T, i: number) => Promise<void>) {
+  let next = 0;
+  await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (next < items.length) { const i = next++; await fn(items[i], i); } }));
+}
+
+export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[] };
+
+export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: string; title: string; allowed: Style[]; avoid: Style[]; forced?: Style; seed: number }): Promise<ReelResult> {
+  const work = path.join(o.dir, 'shots'); await mkdir(work, { recursive: true });
+  const voice = await joinVoice(o.parts, o.dir);
+  const shots = planShots(voice.words, voice.seconds);
+  const total = shots.at(-1)!.end;
+  console.log(`Planned ${shots.length} shots over ${total.toFixed(1)}s`);
+
+  const board = await writeStoryboard({ topic: o.topic, title: o.title, shots, allowed: o.allowed, avoid: o.avoid, forced: o.forced });
+  console.log(`Style: ${board.style} (${board.why})`);
+  await writeFile(path.join(o.dir, 'storyboard.json'), JSON.stringify({ ...board, shots: board.shots.map((s, i) => ({ ...s, ...shots[i] })) }, null, 2));
+
+  // Map shots need their places and route looked up first (one at a time: community servers).
+  for (const sh of board.shots) {
+    if (sh.style !== 'map-route' || !sh.route) continue;
+    try { sh.spec = await routeSpec(sh.route); } catch (e) {
+      console.warn(`  map shot failed (${(e as Error).message}); using a stick-figure shot instead`);
+      sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[board.shots.indexOf(sh)].text);
+    }
+  }
+
+  const browser = await launchBrowser();
+  const clips: string[] = [];
+  const lengths = shots.map((s, i) => (s.end - s.start) + (i < shots.length - 1 ? XF : 0));
+  try {
+    await pool(board.shots, Number(process.env.RENDER_WORKERS || 3), async (sh, i) => {
+      const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
+      const t0 = Date.now();
+      try {
+        await renderClip(browser, sh.style, fitSpec(sh.style, sh.spec, lengths[i]), out);
+      } catch (e) {
+        console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
+        sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);
+        await renderClip(browser, 'stick-figure', fitSpec('stick-figure', sh.spec, lengths[i]), out);
+      }
+      clips[i] = out;
+      console.log(`  shot ${i + 1}/${shots.length} ${sh.style} ${lengths[i].toFixed(1)}s rendered in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+    });
+  } finally {
+    await browser.close(); stopServer();
+  }
+
+  // Join the shots with whip slides (each clip is XF longer than its shot, so cuts land on the voice).
+  const joined = path.join(work, 'joined.mp4');
+  if (clips.length === 1) await run('ffmpeg', ['-v', 'error', '-y', '-i', clips[0], '-c', 'copy', joined]);
+  else {
+    const inputs = clips.flatMap((c) => ['-i', c]);
+    const f: string[] = []; let prev = '[0:v]'; let acc = lengths[0];
+    for (let i = 1; i < clips.length; i++) {
+      const outLabel = i === clips.length - 1 ? '[v]' : `[x${i}]`;
+      f.push(`${prev}[${i}:v]xfade=transition=${i % 3 === 2 ? 'slideup' : 'slideleft'}:duration=${XF}:offset=${(acc - XF).toFixed(3)}${outLabel}`);
+      acc += lengths[i] - XF; prev = outLabel;
+    }
+    await run('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', f.join(';'), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '30', joined]);
+  }
+
+  // Music, sound effects, captions and the final mix.
+  const cuts = shots.slice(1).map((s) => s.start);
+  const musicFile = path.join(work, 'music.wav'), sfxFile = path.join(work, 'sfx.wav'), assFile = path.join(work, 'captions.ass');
+  await makeMusicAndSfx({ seconds: total, cuts, seed: o.seed, musicFile, sfxFile });
+  await writeFile(assFile, captionsAss(voice.words));
+  const out = path.join(o.dir, 'video.mp4');
+  const esc = (p: string) => p.replace(/\\/g, '/').replace(/:/g, '\\:').replace(/'/g, "\\'");
+  await run('ffmpeg', ['-v', 'error', '-y', '-i', joined, '-i', voice.file, '-i', musicFile, '-i', sfxFile, '-filter_complex', [
+    `[0:v]ass='${esc(assFile)}':fontsdir='${esc(path.join(animateDir, 'fonts'))}'[v]`,
+    `[1:a]aresample=48000,highpass=f=90,acompressor=threshold=0.125:ratio=3:attack=5:release=80,apad,asplit=2[vo][key]`,
+    `[2:a]aresample=48000,volume=0.30[mu]`,
+    `[mu][key]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[duck]`,
+    `[3:a]aresample=48000,volume=0.8[fx]`,
+    `[vo][duck][fx]amix=inputs=3:duration=first:normalize=0,atrim=0:${total.toFixed(2)},afade=t=out:st=${Math.max(0, total - 0.5).toFixed(2)}:d=0.5,alimiter=limit=0.8,loudnorm=I=-14:TP=-1.5:LRA=9[a]`,
+  ].join(';'), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', total.toFixed(2), '-movflags', '+faststart', out]);
+  return { file: out, seconds: total, storyboard: board, shots };
+}

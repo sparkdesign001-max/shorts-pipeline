@@ -1,28 +1,38 @@
 // Step 1 of 2: make a video and stop for human review. Never publishes.
+//   npm run create                      picks today's best trend and makes one short
+//   TREND_JSON='{...}' npm run create   makes a short about that trend (set by the daily plan job)
 import { mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { config } from './config.js';
-import { fetchTrends } from './trends.js';
+import { fetchTrends, type Trend } from './trends.js';
 import { writeScript } from './script.js';
 import { synthesize } from './voice.js';
 import { findClip, stockSource } from './visuals.js';
 import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
+import { makeReel } from './animate/reel.js';
+import { STYLES, type Style } from './animate/clip.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+const hash = (s: string) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
 
-async function main() {
+export async function createShort(focus?: Trend): Promise<string> {
   const history = await readHistory();
   const recent = history.slice(-30).map((h) => h.topic);
 
-  console.log(`Fetching trends for ${config.region}...`);
-  const trends = await fetchTrends();
-  if (!trends.length) throw new Error('No usable trends found');
+  let trends: Trend[];
+  if (focus) trends = [focus];
+  else {
+    console.log(`Fetching trends for ${config.region}...`);
+    trends = await fetchTrends();
+    if (!trends.length) throw new Error('No usable trends found');
+  }
 
   console.log('Writing script...');
-  const script = await writeScript(trends, recent);
+  const script = await writeScript(trends, recent, focus?.title);
   const id = `${new Date().toISOString().slice(0, 10)}-${slug(script.topic)}`;
   const dir = path.resolve(config.outputDir, id);
   await mkdir(dir, { recursive: true });
@@ -37,48 +47,71 @@ async function main() {
   console.log('Generating voiceover...');
   const voice = await synthesize(parts.map((p) => p.text), dir);
 
-  console.log(`Finding visuals (${stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
-  const used = new Set<string>();
+  let seconds: number;
+  let visualsNote: string[];
+  let style: string;
   const credits: { credit: string; url: string; source: string }[] = [];
-  const clips: (string | null)[] = [];
-  for (const [i, p] of parts.entries()) {
-    try {
-      const clip = await findClip(p.visual, dir, i, used);
-      clips.push(clip?.file ?? null);
-      if (clip) credits.push({ credit: clip.credit, url: clip.url, source: clip.source });
-    } catch (e) {
-      console.warn(`No clip for "${p.visual}": ${(e as Error).message}`);
-      clips.push(null);
+  if (config.videoStyle === 'animated') {
+    const allowed = config.animationStyles.filter((s): s is Style => (STYLES as readonly string[]).includes(s));
+    const forced = (STYLES as readonly string[]).includes(config.forceStyle) ? config.forceStyle as Style : undefined;
+    const avoid = [...new Set(history.slice(-3).map((h) => h.style).filter((s): s is Style => !!s && (STYLES as readonly string[]).includes(s)))];
+    const reel = await makeReel({ parts: voice, dir, topic: script.topic, title: script.title, allowed, avoid, forced, seed: hash(id) });
+    seconds = reel.seconds;
+    style = reel.storyboard.style;
+    const used = [...new Set(reel.storyboard.shots.map((s) => s.style))];
+    visualsNote = [
+      `- Style: **${style}**${used.length > 1 ? ` (with ${used.filter((s) => s !== style).join(', ')} shots)` : ''}. ${reel.storyboard.why}`,
+      `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). Music and sound effects are made in code.`,
+      ...(used.includes('map-route') ? ['- Map data © OpenStreetMap contributors, tiles by OpenFreeMap (credited on the map).'] : []),
+    ];
+  } else {
+    console.log(`Finding visuals (${stockSource() ?? 'no stock key set, using animated backgrounds'})...`);
+    const usedClips = new Set<string>();
+    const clips: (string | null)[] = [];
+    for (const [i, p] of parts.entries()) {
+      try {
+        const clip = await findClip(p.visual, dir, i, usedClips);
+        clips.push(clip?.file ?? null);
+        if (clip) credits.push({ credit: clip.credit, url: clip.url, source: clip.source });
+      } catch (e) {
+        console.warn(`No clip for "${p.visual}": ${(e as Error).message}`);
+        clips.push(null);
+      }
     }
+    let frame = 0;
+    const segments: SegmentProps[] = parts.map((p, i) => {
+      const durationFrames = Math.ceil((voice[i].seconds + GAP_SECONDS) * config.fps);
+      const seg = { kind: p.kind, audio: voice[i].file, clip: clips[i], startFrame: frame, durationFrames, words: voice[i].words, emphasis: p.emphasis };
+      frame += durationFrames;
+      return seg;
+    });
+    const props: ShortProps = { title: script.title, segments, totalFrames: frame };
+    await writeFile(path.join(dir, 'props.json'), JSON.stringify(props, null, 2));
+    console.log(`Rendering ${(frame / config.fps).toFixed(1)}s video...`);
+    await renderShort(props, dir, path.join(dir, 'video.mp4'));
+    seconds = frame / config.fps;
+    style = 'remotion';
+    visualsNote = credits.length ? credits.map((c) => `- Stock footage: ${c.credit} on ${c.source}: ${c.url}`) : ['- Animated gradient backgrounds'];
   }
 
-  let frame = 0;
-  const segments: SegmentProps[] = parts.map((p, i) => {
-    const durationFrames = Math.ceil((voice[i].seconds + GAP_SECONDS) * config.fps);
-    const seg = { kind: p.kind, audio: voice[i].file, clip: clips[i], startFrame: frame, durationFrames, words: voice[i].words, emphasis: p.emphasis };
-    frame += durationFrames;
-    return seg;
-  });
-  const props: ShortProps = { title: script.title, segments, totalFrames: frame };
-  await writeFile(path.join(dir, 'props.json'), JSON.stringify(props, null, 2));
-
-  console.log(`Rendering ${(frame / config.fps).toFixed(1)}s video...`);
-  await renderShort(props, dir, path.join(dir, 'video.mp4'));
-
   const caption = `${script.description}\n\n${script.hashtags.join(' ')}`;
-  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds: frame / config.fps };
+  const meta = { id, topic: script.topic, title: script.title, description: script.description, hashtags: script.hashtags, caption, sources: script.sources, credits, seconds, style };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [
-    `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${meta.seconds.toFixed(0)}s`, '',
+    `## ${script.title}`, '', `**Topic:** ${script.topic} · **Length:** ${seconds.toFixed(0)}s · **Style:** ${style}`, '',
     '### Script', '', `> ${parts.map((p) => p.text).join('\n>\n> ')}`, '',
     '### Caption', '', caption, '',
     '### Fact sources', '', ...(script.sources.length ? script.sources.map((s) => `- [${s.title || s.url}](${s.url})`) : ['- None returned. Check the facts by hand.']), '',
-    '### Stock footage', '', ...(credits.length ? credits.map((c) => `- ${c.credit} on ${c.source}: ${c.url}`) : ['- None (animated backgrounds)']),
+    '### Visuals', '', ...visualsNote,
   ].join('\n'));
-  await upsertHistory({ id, topic: script.topic, createdAt: new Date().toISOString() });
+  await upsertHistory({ id, topic: script.topic, createdAt: new Date().toISOString(), style });
   console.log(`Done. Review ${path.join(dir, 'video.mp4')} then run: npm run publish -- ${id}`);
   // Expose the id to GitHub Actions.
   if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `id=${id}\n`, { flag: 'a' });
+  return id;
 }
 
-main().catch((e) => { console.error(e); process.exit(1); });
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const focus = process.env.TREND_JSON ? JSON.parse(process.env.TREND_JSON) as Trend : undefined;
+  createShort(focus).catch((e) => { console.error(e); process.exit(1); });
+}
