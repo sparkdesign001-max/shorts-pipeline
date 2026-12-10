@@ -85,7 +85,7 @@ The animation (`shots`): exactly one shot per spoken part, in order: hook, each 
 line takes to say (about 2.6 words a second, plus a quarter second). The first shot should be moving at once, with
 big text that states the hook.
 
-Styles and what they're for. Read `animate/<style>/SKILL.md` section 2 for the spec format and look at
+Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spec" for the line-* styles) for the spec format and look at
 `animate/<style>/examples/*.json`:
 - `stick-figure`: cartoon figures, pets and props acting it out. Good for people, everyday life, "why" and "what if".
   Keep all beat times (`at` + `for`) inside the shot's length.
@@ -94,6 +94,16 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` section 2 for the s
 - `graph`: a bar or line chart that builds itself. Only with at least two real numbers that the script says out loud.
 - `breakdown`: a device turning in 3D and pulling apart into labelled parts. Great for "what's inside a fan / motor /
   phone". 1 or 2 shots at most (it is slow to render), with stick-figure or minimal-graphics for the rest.
+- `line-tree`: black-and-white hairline art, one dot grows into a branching tree while 1 or 2 short lowercase `lines`
+  swap (`{"lines": ["one choice.", "then the next."]}`, optional `"light": true` for white). Strong for a hook or the
+  closing line: choices, growth, things multiplying.
+- `line-steps`: black-and-white steps rise and a dot hops up them, with 1 or 2 short lowercase `lines`
+  (`{"lines": ["every step feels small.", "until you look back."], "steps": 5}`). For progress or "it adds up".
+- `line-graph`: a line draws itself while one big number counts up (`{"label": "UPI payments a month", "values": [...],
+  "labels": [one per value, optional], "final": 20, "prefix": "₹", "suffix": " bn", "decimals": 0}`). One headline
+  number with real values the script says.
+- The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
+  the main style for every shot. Keep each line under about 28 characters.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
 Pick one main style per short (`style`) and use it for the first shot and at least half of the shots (breakdown: 1 or

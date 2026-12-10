@@ -45,7 +45,7 @@ Limits to know: YouTube's default API quota is 10,000 units a day, and an upload
 | `YT_PRIVACY` | `public` |
 | `AUTO_PUBLISH` | on: each short posts to YouTube (and Instagram once its keys are set) as soon as it's made, and a closed `posted` issue records it. Set to `false` to go back to approving each one with `/publish` |
 | `VIDEO_STYLE` | `animated` (the five styles below); `remotion` for the older stock-footage look |
-| `ANIMATION_STYLES` | `stick-figure,graph,minimal-graphics,breakdown` (the styles the shorts may use). `map-route` works but is off by default: its 3D map takes over 7 minutes a shot on GitHub's CPU-only machines, so turn it on once this runs on a machine with a GPU |
+| `ANIMATION_STYLES` | `stick-figure,graph,minimal-graphics,breakdown,line-tree,line-steps,line-graph` (the styles the shorts may use). `map-route` works but is off by default: its 3D map takes over 7 minutes a shot on GitHub's CPU-only machines, so turn it on once this runs on a machine with a GPU |
 | `FORCE_STYLE` | empty (set one style to use it for every short) |
 
 ## Animation styles
@@ -59,8 +59,11 @@ Each short has one main style, chosen to fit the topic when the script is writte
 | `minimal-graphics` | Clean shapes and moving dots | How something works, processes, comparisons |
 | `map-route` | A 3D map with a route drawing between two pins | Journeys, events at a real place |
 | `breakdown` | A product pulling apart into labelled 3D layers | Phones, cars, gadgets, product launches |
+| `line-tree` | Black-and-white hairline tree growing from one dot, one or two short lines | Hooks and closing lines |
+| `line-steps` | Line-art steps rising, a dot hopping up | Progress, "small steps add up" |
+| `line-graph` | A line drawing itself as one big number counts up | One headline number |
 
-The templates in `animate/` come from [claude-animate-skills](https://github.com/maverickmaltin/claude-animate-skills) (MIT, see `animate/LICENSE`); fonts are under the SIL Open Font License. Maps use OpenStreetMap data (ODbL) with OpenFreeMap tiles and the FOSSGIS/OSRM routing servers, credited on the map. three.js (MIT) and MapLibre GL (BSD-3) are installed from npm. The voice is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) through kokoro-onnx (MIT). The older Gemini path (topic picking, scripts and storyboards through Vertex AI) still works when `PLANS_DIR` isn't set, but needs Google Cloud billing.
+The templates in `animate/` come from [claude-animate-skills](https://github.com/maverickmaltin/claude-animate-skills) (MIT, see `animate/LICENSE`); fonts are under the SIL Open Font License. Maps use OpenStreetMap data (ODbL) with OpenFreeMap tiles and the FOSSGIS/OSRM routing servers, credited on the map. The line-* templates come from [claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) (MIT, see `animate/LICENSE-artemnovitckii`) and use GSAP (free standard license). three.js (MIT) and MapLibre GL (BSD-3) are installed from npm. The voice is [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) through kokoro-onnx (MIT). The older Gemini path (topic picking, scripts and storyboards through Vertex AI) still works when `PLANS_DIR` isn't set, but needs Google Cloud billing.
 
 Caption timing is estimated from each sentence's audio length, so no speech recognition model is needed.
 

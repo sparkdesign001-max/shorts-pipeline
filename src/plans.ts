@@ -34,6 +34,13 @@ export const PlanSchema = z.object({
       if (!r?.from || !r?.to) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'route'], message: 'map-route needs route.from and route.to' });
     }
     if (s.style === 'graph' && !(Array.isArray(s.spec.data) && s.spec.data.length >= 2)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'data'], message: 'graph needs at least 2 data points' });
+    if (s.style === 'line-graph') {
+      const v = s.spec.values;
+      if (!(Array.isArray(v) && v.length >= 2 && v.every((x) => typeof x === 'number' && x >= 0))) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'values'], message: 'line-graph needs 2 or more numbers, all 0 or above' });
+      const l = s.spec.labels;
+      if (Array.isArray(l) && l.length && Array.isArray(v) && l.length !== v.length) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'labels'], message: 'line-graph labels: one per value, or leave them out' });
+    }
+    if ((s.style === 'line-tree' || s.style === 'line-steps') && !(Array.isArray(s.spec.lines) && s.spec.lines.length >= 1 && s.spec.lines.length <= 2)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'lines'], message: `${s.style} needs 1 or 2 short lines` });
     if (s.style === 'stick-figure' && !Array.isArray(s.spec.beats)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'beats'], message: 'stick-figure needs beats' });
   });
 });
