@@ -1,0 +1,33 @@
+{
+ "photos": [
+  {
+   "id": "P01",
+   "what": "LUNAR MODULE EAGLE",
+   "credit": "NASA",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg"
+  },
+  {
+   "id": "P03",
+   "what": "APOLLO GUIDANCE COMPUTER",
+   "credit": "The original uploader was Grabert at German Wikipedia.",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Agc_view.jpg"
+  },
+  {
+   "id": "P04",
+   "what": "MARGARET HAMILTON",
+   "credit": "Daphne Weld Nichols",
+   "license": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg"
+  },
+  {
+   "id": "P06",
+   "what": "TRANQUILITY BASE",
+   "credit": "Neil A. Armstrong",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg"
+  }
+ ],
+ "recreations": []
+}

@@ -1,0 +1,58 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "LUNAR MODULE EAGLE",
+   "kind": "photo",
+   "commons": "File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+   "file": "P01_Apollo_14_Lunar_Module_LM_on_the_moon.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+   "credit": "NASA",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1971-02-05",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "APOLLO GUIDANCE COMPUTER",
+   "kind": "photo",
+   "commons": "File:Agc_view.jpg",
+   "file": "P03_Agc_view.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Agc_view.jpg",
+   "credit": "The original uploader was Grabert at German Wikipedia.",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "26 July 2005 (original upload date)",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "MARGARET HAMILTON",
+   "kind": "photo",
+   "commons": "File:Margaret_Hamilton_1995.jpg",
+   "file": "P04_Margaret_Hamilton_1995.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg",
+   "credit": "Daphne Weld Nichols",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "1995date QS:P571,+1995-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "TRANQUILITY BASE",
+   "kind": "photo",
+   "commons": "File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+   "file": "P06_A_Man_on_the_Moon_AS11_40_5903_cropped_.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+   "credit": "Neil A. Armstrong",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1969-07-20",
+   "license_ok": true
+  }
+ ],
+ "recreations": []
+}

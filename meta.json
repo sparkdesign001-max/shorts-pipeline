@@ -1,0 +1,53 @@
+{
+  "id": "2026-12-10-apollo-11-s-1202-alarm-during-the-moon-l",
+  "topic": "Apollo 11's 1202 alarm during the Moon landing",
+  "title": "The Moon landing almost got cancelled by a computer alarm #shorts",
+  "description": "During the final descent on July 20, 1969, Apollo 11's computer threw 1202 and 1201 alarms. Its software shed low-priority work and kept the landing going.\n\nImages via Wikimedia Commons: NASA (Public domain); The original uploader was Grabert at German Wikipedia. (Public domain); Daphne Weld Nichols (CC BY-SA 3.0); Neil A. Armstrong (Public domain).",
+  "hashtags": [
+    "#apollo11",
+    "#nasa",
+    "#history",
+    "#space",
+    "#shorts"
+  ],
+  "caption": "During the final descent on July 20, 1969, Apollo 11's computer threw 1202 and 1201 alarms. Its software shed low-priority work and kept the landing going.\n\nImages via Wikimedia Commons: NASA (Public domain); The original uploader was Grabert at German Wikipedia. (Public domain); Daphne Weld Nichols (CC BY-SA 3.0); Neil A. Armstrong (Public domain).\n\n#apollo11 #nasa #history #space #shorts",
+  "sources": [
+    {
+      "title": "NASA: Apollo 11 Mission Overview",
+      "url": "https://www.nasa.gov/mission/apollo-11/"
+    },
+    {
+      "title": "Apollo Lunar Surface Journal: The First Lunar Landing",
+      "url": "https://www.nasa.gov/history/alsj/a11/a11.landing.html"
+    },
+    {
+      "title": "Wikipedia: Apollo Guidance Computer",
+      "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer"
+    }
+  ],
+  "credits": [
+    {
+      "credit": "NASA (Public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Apollo_14_Lunar_Module_(LM)_on_the_moon.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "credit": "The original uploader was Grabert at German Wikipedia. (Public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:Agc_view.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "credit": "Daphne Weld Nichols (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_1995.jpg",
+      "source": "Wikimedia Commons"
+    },
+    {
+      "credit": "Neil A. Armstrong (Public domain)",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg",
+      "source": "Wikimedia Commons"
+    }
+  ],
+  "seconds": 39.700125,
+  "style": "cinematic",
+  "kind": "other"
+}
