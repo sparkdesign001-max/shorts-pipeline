@@ -1,0 +1,486 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!--
+  diorama: a soft, toy-like 3D world built from code, with a camera that glides through it, machines that actually
+  move, glowing flows (energy, water, air) and black pill labels with leader lines that point at parts.
+  Written for the shorts pipeline (src/animate/clip.ts inlines the spec where it says SPEC, then calls
+  window.render(t) for every frame). Spec format: animate/diorama/SKILL.md. Deterministic: no timers, no Math.random.
+-->
+<style>
+  @font-face { font-family: 'Nunito'; src: url(/fonts/nunito-latin-900-normal.woff2) format('woff2'); font-weight: 900; }
+  html, body { margin: 0; background: #cfe3f5; overflow: hidden; }
+  canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+</style>
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<canvas id="ui" width="1080" height="1920"></canvas>
+<script>
+window.SPEC = /*SPEC*/null;
+addEventListener('error', e => { if (!window.ready) window.renderError = String(e.message || e); });
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const W = 1080, H = 1920;
+const S = window.SPEC || {};
+const WORLD = S.world || {};
+window.DURATION = Number(S.duration) || 6;
+const T0 = Number(S.t0) || 0;            // where this shot starts in the reel, so turning things carry on across cuts
+
+// ---------- small helpers ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const ease = {
+  linear: k => k,
+  in: k => k * k * k,
+  out: k => 1 - Math.pow(1 - k, 3),
+  inOut: k => k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2,
+  back: k => { const c = 1.9; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); },
+};
+const v3 = (a, d = [0, 0, 0]) => new THREE.Vector3(...(Array.isArray(a) ? [a[0] ?? d[0], a[1] ?? d[1], a[2] ?? d[2]] : d));
+let seed = Number(WORLD.seed) || 7;
+const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const col = (c, d) => new THREE.Color(c || d);
+
+// ---------- renderer, scene, light ----------
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
+// The 3D layer can be drawn smaller and stretched (labels stay sharp): "quality" 0.5 to 1, default 0.75, for CPU-only runners.
+const Q = clamp(Number(S.quality ?? WORLD.quality ?? 0.75), 0.4, 1);
+renderer.setPixelRatio(1); renderer.setSize(Math.round(W * Q), Math.round(H * Q), false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+renderer.shadowMap.enabled = WORLD.shadows !== false; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+const sky = WORLD.sky || ['#9cc9ee', '#e9f2fb'];
+{
+  const c = document.createElement('canvas'); c.width = 4; c.height = 256; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, sky[0]); gr.addColorStop(1, sky[1] || sky[0]);
+  g.fillStyle = gr; g.fillRect(0, 0, 4, 256);
+  const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; scene.background = tex;
+}
+scene.fog = new THREE.Fog(sky[1] || sky[0], Number(WORLD.fogNear) || 60, Number(WORLD.fogFar) || 170);
+scene.add(new THREE.HemisphereLight(0xf4f8ff, 0x8a7a5a, 1.35));
+const sun = new THREE.DirectionalLight(0xfff2dc, 2.4);
+const sunDir = v3(WORLD.sunDir, [-0.55, 1, 0.65]).normalize();
+const SPAN = Number(WORLD.span) || 30;
+sun.position.copy(sunDir.clone().multiplyScalar(SPAN * 2));
+sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.03;
+Object.assign(sun.shadow.camera, { left: -SPAN, right: SPAN, top: SPAN, bottom: -SPAN, near: 1, far: SPAN * 5 });
+scene.add(sun, sun.target);
+const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 400);
+
+// ---------- materials ----------
+const mats = new Map();
+function mat(color, o = {}) {
+  const key = JSON.stringify([color, o]);
+  if (!o.unique && mats.has(key)) return mats.get(key);
+  const m = new THREE.MeshStandardMaterial({ color: col(color, '#cccccc'), roughness: o.rough ?? 0.82, metalness: o.metal ?? 0,
+    transparent: !!o.opacity && o.opacity < 1, opacity: o.opacity ?? 1, emissive: col(o.emissive || '#000000'), emissiveIntensity: o.emissiveIntensity ?? 1,
+    depthWrite: !(o.opacity && o.opacity < 1), side: o.side ?? THREE.FrontSide, flatShading: !!o.flat });
+  if (!o.unique) mats.set(key, m);
+  return m;
+}
+const NAMED = { // material names a spec can use instead of a colour
+  grass: ['#6fb33f'], dirt: ['#8a5a36'], wood: ['#9a5b2e'], darkwood: ['#6b3d1f'], brick: ['#e9e4dc'], stone: ['#b9b4ab'],
+  roof: ['#e0703c'], copper: ['#d99a4e', { metal: 0.6, rough: 0.35 }], steel: ['#9aa3ad', { metal: 0.7, rough: 0.35 }],
+  iron: ['#5c6168', { metal: 0.5, rough: 0.5 }], water: ['#3e8fd6', { opacity: 0.82, rough: 0.15 }], glass: ['#cfe8ff', { opacity: 0.28, rough: 0.05 }],
+  concrete: ['#c9c6bf'], asphalt: ['#4a4d52'], white: ['#f4f1ea'], black: ['#26262a'], red: ['#d8453b'], blue: ['#3f6fd8'],
+  yellow: ['#f4c430'], green: ['#4f9a3a'], orange: ['#ef8a2f'], plastic: ['#e8e8e8', { rough: 0.5 }], rubber: ['#2c2c2e', { rough: 0.9 }],
+};
+function M(p, fallback) {
+  const name = p.material || p.color || fallback;
+  const n = NAMED[name];
+  const o = { ...(n ? n[1] : {}), ...(p.opacity != null ? { opacity: p.opacity } : {}), ...(p.glow ? { emissive: p.glow, emissiveIntensity: 0.9 } : {}) };
+  if (p.anim?.some?.(a => a.type === 'glow' || a.type === 'color')) o.unique = true;
+  return mat(n ? n[0] : name, o);
+}
+function mesh(geo, m, o = {}) { const x = new THREE.Mesh(geo, m); x.castShadow = o.cast !== false; x.receiveShadow = o.receive !== false; return x; }
+const rbox = (w, h, d, r = 0.08) => new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 2.01, h / 2.01, d / 2.01));
+
+function canvasTex(w, h, draw) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t;
+}
+
+// ---------- the kit: each kind builds one Object3D from its props ----------
+const KIT = {};
+const sz = (p, d) => { const s = p.size; return Array.isArray(s) ? [s[0] ?? d[0], s[1] ?? d[1], s[2] ?? d[2]] : typeof s === 'number' ? d.map(x => x * s / d[0]) : d; };
+
+// Primitives. "anchor": "bottom" puts the base at y 0 (handy for things that grow).
+KIT.box = p => { const [w, h, d] = sz(p, [1, 1, 1]); const g = rbox(w, h, d, p.radius ?? 0.06); if (p.anchor === 'bottom') g.translate(0, h / 2, 0); return mesh(g, M(p, '#d8d2c4')); };
+KIT.cylinder = p => { const [d, h] = sz(p, [1, 1]); const g = new THREE.CylinderGeometry(p.top != null ? p.top : d / 2, d / 2, h, p.sides || 28); if (p.anchor === 'bottom') g.translate(0, h / 2, 0); return mesh(g, M(p, '#bdbdbd')); };
+KIT.sphere = p => mesh(new THREE.SphereGeometry((sz(p, [1])[0]) / 2, 28, 18), M(p, '#dddddd'));
+KIT.cone = p => { const [d, h] = sz(p, [1, 1]); const g = new THREE.ConeGeometry(d / 2, h, p.sides || 24); if (p.anchor === 'bottom') g.translate(0, h / 2, 0); return mesh(g, M(p, '#dddddd')); };
+KIT.torus = p => { const [d, t] = sz(p, [1, 0.15]); return mesh(new THREE.TorusGeometry(d / 2, t / 2, 14, 48, (p.arc ?? 360) * Math.PI / 180), M(p, '#888888')); };
+KIT.panel = p => { // flat sign with text
+  const [w, h] = sz(p, [2, 1]);
+  const t = canvasTex(512, Math.round(512 * h / w), (g, cw, ch) => {
+    g.fillStyle = p.bg || '#26262a'; g.beginPath(); g.roundRect(0, 0, cw, ch, 28); g.fill();
+    g.fillStyle = p.fg || '#ffffff'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    let fs = ch * 0.5; g.font = `900 ${fs}px Nunito, sans-serif`; while (g.measureText(p.text || '').width > cw * 0.86 && fs > 12) { fs -= 2; g.font = `900 ${fs}px Nunito, sans-serif`; }
+    g.fillText(p.text || '', cw / 2, ch / 2 + fs * 0.06);
+  });
+  return mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: t, transparent: true, side: THREE.DoubleSide, toneMapped: false }), { cast: false });
+};
+
+// The diorama slab: a block of earth with grass on top and layers on the cut face (front is +z). Top is y 0.
+// "cut": {"x": 0, "width": 1.6, "depth": 1.4} carves a slot into the front face so a pipe or shaft can be seen going down.
+KIT.ground = p => {
+  const [w, d] = sz(p, [40, 30]); const depth = p.depth ?? 4; const g = new THREE.Group();
+  const layers = p.layers || ['#8a5a36', '#7a4c2c', '#9b7a55', '#6e655c'];
+  const lh = depth / layers.length;
+  // Split the slab into blocks around the slot (or one block with no slot).
+  const c = p.cut; const blocks = [];
+  if (c) {
+    const cw = c.width ?? 1.6, cd = c.depth ?? 1.4, cx = c.x ?? 0;
+    const l = cx - cw / 2 + w / 2, r = w / 2 - (cx + cw / 2);
+    blocks.push([l, d, -w / 2 + l / 2, 0], [r, d, w / 2 - r / 2, 0], [cw, d - cd, cx, -cd / 2]);
+    const back = mesh(new THREE.BoxGeometry(cw, depth + 0.5, 0.02), M({ color: '#4a3020' })); back.position.set(cx, -(depth + 0.5) / 2, d / 2 - cd); g.add(back);
+  } else blocks.push([w, d, 0, 0]);
+  for (const [bw, bd, bx, bz] of blocks) {
+    if (bw <= 0.01) continue;
+    const top = mesh(rbox(bw, 0.5, bd, c ? 0.04 : 0.2), M({ color: p.grass || '#6fb33f' })); top.position.set(bx, -0.25, bz); g.add(top);
+    layers.forEach((col, i) => { const b = mesh(new THREE.BoxGeometry(bw - 0.02, lh, bd - 0.02), M({ color: col })); b.position.set(bx, -0.5 - lh * (i + 0.5), bz); g.add(b); });
+  }
+  return g;
+};
+// A river or canal along a path of [x, z] points, sunk into the grass, with ripples that flow.
+const flowMats = [];
+KIT.river = p => {
+  const pts = (p.path || [[-20, 0], [20, 0]]).map(q => new THREE.Vector3(q[0], 0, q[1]));
+  const curve = new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0.2); const n = Math.max(24, pts.length * 20);
+  const w = p.width ?? 3; const pos = [], uv = [], idx = [];
+  for (let i = 0; i <= n; i++) {
+    const u = i / n, c = curve.getPointAt(u), tn = curve.getTangentAt(u), side = new THREE.Vector3(-tn.z, 0, tn.x).normalize();
+    for (const s of [-1, 1]) { const q = c.clone().addScaledVector(side, s * w / 2); pos.push(q.x, 0.04, q.z); uv.push(s < 0 ? 0 : 1, u * curve.getLength() / w); }
+    if (i < n) { const a = i * 2; idx.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
+  }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); geo.setIndex(idx); geo.computeVertexNormals();
+  const tex = canvasTex(128, 256, (g, cw, ch) => {
+    g.fillStyle = p.color || '#3e8fd6'; g.fillRect(0, 0, cw, ch);
+    for (let i = 0; i < 26; i++) { g.strokeStyle = `rgba(255,255,255,${0.25 + rnd() * 0.45})`; g.lineWidth = 2 + rnd() * 3; const x = rnd() * cw, y = rnd() * ch, l = 10 + rnd() * 30; g.beginPath(); g.moveTo(x, y); g.lineTo(x + (rnd() - 0.5) * 6, y + l); g.stroke(); }
+  });
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+  const m = new THREE.MeshStandardMaterial({ map: tex, roughness: 0.2, metalness: 0.05 });
+  flowMats.push({ tex, speed: (p.speed ?? 1) * -0.25 });
+  const river = mesh(geo, m, { cast: false });
+  const g = new THREE.Group(); g.add(river);
+  const bank = mesh(geo.clone(), M({ color: p.bank || '#5f8f3a' }), { cast: false }); bank.position.y = -0.03; bank.scale.set(1, 1, 1); g.add(bank);
+  return g;
+};
+KIT.road = p => {
+  const [l, w] = sz(p, [30, 3]);
+  const tex = canvasTex(64, 512, (g, cw, ch) => { g.fillStyle = '#4a4d52'; g.fillRect(0, 0, cw, ch); g.fillStyle = '#f2f2f2'; for (let y = 0; y < ch; y += 64) g.fillRect(cw / 2 - 2, y, 4, 32); });
+  tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(1, l / (w * 4));
+  const r = mesh(new THREE.PlaneGeometry(w, l), new THREE.MeshStandardMaterial({ map: tex, roughness: 0.9 }), { cast: false }); r.rotation.x = -Math.PI / 2; r.position.y = 0.03; return r;
+};
+KIT.house = p => {
+  const [w, h, d] = sz(p, [3, 2.4, 3]); const g = new THREE.Group();
+  const body = mesh(rbox(w, h, d, 0.05), M({ color: p.wall || '#f4efe4' })); body.position.y = h / 2; g.add(body);
+  const rh = h * 0.55; const shape = new THREE.Shape(); shape.moveTo(-w / 2 - 0.25, 0); shape.lineTo(w / 2 + 0.25, 0); shape.lineTo(0, rh); shape.closePath();
+  const roof = mesh(new THREE.ExtrudeGeometry(shape, { depth: d + 0.4, bevelEnabled: false }), M({ color: p.roof || '#e0703c' })); roof.position.set(0, h, -d / 2 - 0.2); g.add(roof);
+  const win = (x, y) => { const f = mesh(new THREE.BoxGeometry(w * 0.2, h * 0.26, 0.06), M({ color: '#2f4f6f', rough: 0.2 })); f.position.set(x, y, d / 2 + 0.03); g.add(f);
+    for (const s of [-1, 1]) { const sh = mesh(new THREE.BoxGeometry(w * 0.09, h * 0.28, 0.05), M({ color: p.shutter || '#2f5fb5' })); sh.position.set(x + s * w * 0.15, y, d / 2 + 0.04); g.add(sh); } };
+  win(-w * 0.26, h * 0.6); win(w * 0.26, h * 0.6);
+  const door = mesh(new THREE.BoxGeometry(w * 0.2, h * 0.42, 0.06), M({ color: p.door || '#2e6b3a' })); door.position.set(0, h * 0.21, d / 2 + 0.03); g.add(door);
+  if (p.light) { const b = mesh(new THREE.SphereGeometry(0.14, 16, 12), mat('#fff3b0', { emissive: '#ffd84a', emissiveIntensity: 0, unique: true }), { cast: false }); b.position.set(-w * 0.26, h * 0.6, d / 2 + 0.1); b.userData.bulb = true; g.add(b); g.userData.lamp = b; }
+  return g;
+};
+KIT.mill = p => { // a brick building with an open side so you can see in
+  const [w, h, d] = sz(p, [5, 4, 4]); const g = new THREE.Group(); const m = M({ color: p.wall || '#e9e4dc' });
+  const back = mesh(rbox(w, h, 0.4, 0.05), m); back.position.set(0, h / 2, -d / 2 + 0.2); g.add(back);
+  for (const s of [-1, 1]) { const side = mesh(rbox(0.4, h, d, 0.05), m); side.position.set(s * (w / 2 - 0.2), h / 2, 0); g.add(side); }
+  const floor = mesh(rbox(w, 0.3, d, 0.04), M({ color: '#d8d2c4' })); floor.position.y = 0.15; g.add(floor);
+  for (let i = 0; i < 5; i++) { const beam = mesh(new THREE.BoxGeometry(0.22, 0.22, d + 0.3), M({ color: 'darkwood' })); beam.position.set(-w / 2 + (i + 0.5) * w / 5, h + 0.05, 0); g.add(beam); }
+  return g;
+};
+KIT.tree = p => {
+  const s = p.size ?? 1; const g = new THREE.Group();
+  const trunk = mesh(new THREE.CylinderGeometry(0.12 * s, 0.18 * s, 1.2 * s, 8), M({ color: '#7a4f2a' })); trunk.position.y = 0.6 * s; g.add(trunk);
+  const leaf = M({ color: p.color || '#4f9a3a' });
+  [[0, 1.75, 0, 0.85], [0.35, 1.5, 0.2, 0.6], [-0.35, 1.55, -0.15, 0.62]].forEach(([x, y, z, r]) => { const b = mesh(new THREE.IcosahedronGeometry(r * s, 1), leaf); b.position.set(x * s, y * s, z * s); g.add(b); });
+  return g;
+};
+KIT.bush = p => { const s = p.size ?? 1; const g = new THREE.Group(); const m = M({ color: p.color || '#5aa53f' }); [[0, 0.35, 0, 0.45], [0.4, 0.3, 0.1, 0.35], [-0.4, 0.28, -0.1, 0.33]].forEach(([x, y, z, r]) => { const b = mesh(new THREE.IcosahedronGeometry(r * s, 1), m); b.position.set(x * s, y * s, z * s); g.add(b); }); return g; };
+KIT.forest = p => { const g = new THREE.Group(); const [w, d] = sz(p, [10, 4]); const n = p.count ?? 8; for (let i = 0; i < n; i++) { const t = KIT.tree({ size: 0.7 + rnd() * 0.6 }); t.position.set((rnd() - 0.5) * w, 0, (rnd() - 0.5) * d); t.rotation.y = rnd() * 6; g.add(t); } return g; };
+KIT.skyline = p => { // distant city blocks
+  const g = new THREE.Group(); const n = p.count ?? 14; const w = p.width ?? 40; const m = M({ color: p.color || '#c9d3de' });
+  const winTex = canvasTex(64, 128, (x, cw, ch) => { x.fillStyle = '#d4dce6'; x.fillRect(0, 0, cw, ch); x.fillStyle = '#a9b6c6'; for (let y = 6; y < ch; y += 12) for (let xx = 6; xx < cw; xx += 12) x.fillRect(xx, y, 6, 7); });
+  winTex.wrapS = winTex.wrapT = THREE.RepeatWrapping;
+  for (let i = 0; i < n; i++) { const bw = 1.5 + rnd() * 2.5, bh = (p.height ?? 6) * (0.4 + rnd() * 0.6); const b = mesh(new THREE.BoxGeometry(bw, bh, bw), new THREE.MeshStandardMaterial({ map: winTex, roughness: 0.9 }), { cast: false }); b.position.set(-w / 2 + (i + rnd() * 0.6) * w / n, bh / 2, rnd() * 3); g.add(b); }
+  return g;
+};
+KIT.cloud = p => { const g = new THREE.Group(); const m = mat('#ffffff', { rough: 1 }); const s = p.size ?? 1; [[0, 0, 1], [1.1, -0.2, 0.75], [-1.1, -0.25, 0.7], [0.4, 0.45, 0.7]].forEach(([x, y, r]) => { const b = mesh(new THREE.SphereGeometry(r * s, 16, 12), m, { cast: false }); b.position.set(x * s, y * s, 0); g.add(b); }); return g; };
+KIT.pylon = p => { // lattice tower
+  const h = p.height ?? 9; const g = new THREE.Group(); const m = M({ color: p.color || '#8f979f', metal: 0.4 }); const base = h * 0.16, topw = h * 0.035;
+  const corners = [[1, 1], [1, -1], [-1, -1], [-1, 1]];
+  const beam = (a, b, r = 0.05) => { const d = b.clone().sub(a); const c = mesh(new THREE.CylinderGeometry(r, r, d.length(), 5), m); c.position.copy(a).add(b).multiplyScalar(0.5); c.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); g.add(c); };
+  const at = (k, cx, cz) => new THREE.Vector3(cx * lerp(base, topw, k), h * k, cz * lerp(base, topw, k));
+  corners.forEach(([x, z]) => beam(at(0, x, z), at(1, x, z), 0.07));
+  for (let k = 0; k < 6; k++) { const a = k / 6, b = (k + 1) / 6; corners.forEach(([x, z], i) => { const [x2, z2] = corners[(i + 1) % 4]; beam(at(a, x, z), at(b, x2, z2)); beam(at(b, x, z), at(b, x2, z2)); }); }
+  for (const y of [0.72, 0.9]) { const arm = mesh(new THREE.BoxGeometry(h * 0.42 * (y === 0.9 ? 0.7 : 1), 0.12, 0.12), m); arm.position.y = h * y; g.add(arm); }
+  g.userData.tips = [[-h * 0.21, h * 0.72], [h * 0.21, h * 0.72], [-h * 0.147, h * 0.9], [h * 0.147, h * 0.9]].map(([x, y]) => [x, y - 0.25, 0]);
+  return g;
+};
+KIT.pole = p => { const h = p.height ?? 5; const g = new THREE.Group(); const c = mesh(new THREE.CylinderGeometry(0.1, 0.14, h, 8), M({ color: p.color || 'wood' })); c.position.y = h / 2; g.add(c); const a = mesh(new THREE.BoxGeometry(1.2, 0.1, 0.1), M({ color: 'darkwood' })); a.position.y = h - 0.3; g.add(a); return g; };
+KIT.waterwheel = p => { // turns around its local z axis
+  const d = p.size ?? 4; const g = new THREE.Group(); const wood = M({ color: p.color || '#9a5b2e' }); const width = d * 0.32;
+  for (const s of [-1, 1]) { const rim = mesh(new THREE.TorusGeometry(d / 2, d * 0.03, 8, 40), wood); rim.position.z = s * width / 2; g.add(rim);
+    for (let i = 0; i < 8; i++) { const sp = mesh(new THREE.BoxGeometry(d * 0.04, d, d * 0.04), wood); sp.rotation.z = i * Math.PI / 8; sp.position.z = s * width / 2; g.add(sp); } }
+  for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8; const pad = mesh(new THREE.BoxGeometry(d * 0.2, d * 0.03, width), wood); pad.position.set(Math.cos(a) * d * 0.45, Math.sin(a) * d * 0.45, 0); pad.rotation.z = a; g.add(pad); }
+  const hub = mesh(new THREE.CylinderGeometry(d * 0.07, d * 0.07, width * 1.6, 16), M({ color: 'iron' })); hub.rotation.x = Math.PI / 2; g.add(hub);
+  return g;
+};
+KIT.gear = p => { // turns around its local z axis
+  const r = (p.size ?? 1) / 2; const n = p.teeth ?? 14; const sh = new THREE.Shape();
+  for (let i = 0; i < n * 4; i++) { const a = i / (n * 4) * Math.PI * 2; const rr = (i % 4 < 2) ? r : r * 0.84; i ? sh.lineTo(Math.cos(a) * rr, Math.sin(a) * rr) : sh.moveTo(Math.cos(a) * rr, Math.sin(a) * rr); }
+  const hole = new THREE.Path(); hole.absarc(0, 0, r * 0.18, 0, Math.PI * 2, true); sh.holes.push(hole);
+  const th = p.thick ?? r * 0.3; const geo = new THREE.ExtrudeGeometry(sh, { depth: th, bevelEnabled: true, bevelSize: r * 0.02, bevelThickness: r * 0.02, bevelSegments: 1 }); geo.translate(0, 0, -th / 2);
+  return mesh(geo, M(p, 'steel'));
+};
+KIT.coil = p => { // copper helix along local y
+  const r = (p.size ?? 1) / 2, turns = p.turns ?? 8, len = p.length ?? 1.6, wire = p.wire ?? 0.06;
+  const curve = new THREE.Curve(); curve.getPoint = (u, out = new THREE.Vector3()) => out.set(Math.cos(u * turns * Math.PI * 2) * r, (u - 0.5) * len, Math.sin(u * turns * Math.PI * 2) * r);
+  return mesh(new THREE.TubeGeometry(curve, turns * 24, wire, 6, false), M(p, 'copper'));
+};
+KIT.magnet = p => { const [w, h, d] = sz(p, [1.2, 0.5, 0.5]); const g = new THREE.Group();
+  [['#d8453b', 'N', -1], ['#3f6fd8', 'S', 1]].forEach(([c, l, s]) => { const b = mesh(rbox(w / 2, h, d, 0.05), M({ color: c })); b.position.x = s * w / 4; g.add(b);
+    const lab = KIT.panel({ size: [h * 0.7, h * 0.7], text: l, bg: 'rgba(0,0,0,0)', fg: '#ffffff' }); lab.position.set(s * w / 4, 0, d / 2 + 0.01); g.add(lab); });
+  return g; };
+KIT.shaft = p => { const [d, l] = sz(p, [0.2, 3]); const c = mesh(new THREE.CylinderGeometry(d / 2, d / 2, l, 16), M(p, 'steel')); c.rotation.z = Math.PI / 2; const g = new THREE.Group(); g.add(c); return g; };
+KIT.blades = p => { // fan, propeller or turbine; turns around its local z axis
+  const r = (p.size ?? 2) / 2; const n = p.count ?? 3; const g = new THREE.Group(); const m = M(p, '#f2f2f2');
+  for (let i = 0; i < n; i++) { const b = mesh(rbox(r * 0.22, r, 0.05, 0.03), m); b.geometry.translate(0, r / 2 + r * 0.1, 0); b.rotation.z = i * Math.PI * 2 / n; b.rotation.y = p.pitch ?? 0.35; const holder = new THREE.Group(); holder.rotation.z = i * Math.PI * 2 / n; b.rotation.z = 0; holder.add(b); g.add(holder); }
+  const hub = mesh(new THREE.SphereGeometry(r * 0.14, 16, 12), M({ color: p.hub || '#b0b5bb', metal: 0.4 })); g.add(hub); return g;
+};
+KIT.bulb = p => { const s = p.size ?? 0.5; const g = new THREE.Group();
+  const glass = mesh(new THREE.SphereGeometry(s / 2, 24, 18), mat('#fff6cc', { emissive: '#ffd84a', emissiveIntensity: 0, unique: true, opacity: 0.92 }), { cast: false }); glass.position.y = s / 2; g.add(glass);
+  const cap = mesh(new THREE.CylinderGeometry(s * 0.22, s * 0.22, s * 0.3, 12), M({ color: 'steel' })); cap.position.y = 0; g.add(cap); g.userData.lamp = glass; return g; };
+KIT.pipe = p => { // tube through a list of points (local), straight segments with soft corners
+  const pts = (p.path || [[0, 0, 0], [0, 2, 0]]).map(q => v3(q));
+  const path = new THREE.CurvePath(); for (let i = 0; i < pts.length - 1; i++) path.add(new THREE.LineCurve3(pts[i], pts[i + 1]));
+  return mesh(new THREE.TubeGeometry(path, Math.max(8, pts.length * 12), (p.size ?? 0.4) / 2, 16, false), M(p, 'steel'));
+};
+KIT.wire = p => { // sagging cable between points (local)
+  const pts = (p.path || [[0, 5, 0], [10, 5, 0]]).map(q => v3(q)); const sag = p.sag ?? 0.6; const all = [];
+  for (let i = 0; i < pts.length - 1; i++) for (let k = 0; k <= 16; k++) { if (i && !k) continue; const u = k / 16; const q = pts[i].clone().lerp(pts[i + 1], u); q.y -= Math.sin(u * Math.PI) * sag; all.push(q); }
+  return mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(all), all.length * 2, p.width ?? 0.04, 5, false), M(p, '#2b2b2e'), { cast: false });
+};
+KIT.figure = p => { // a chunky little person, the viewer's stand-in
+  const s = p.size ?? 1; const g = new THREE.Group();
+  const body = mesh(new THREE.CapsuleGeometry(0.32 * s, 0.6 * s, 6, 14), M({ color: p.shirt || '#f2b632' })); body.position.y = 0.95 * s; g.add(body);
+  const head = mesh(new THREE.SphereGeometry(0.3 * s, 20, 16), M({ color: p.skin || '#c98b5e' })); head.position.y = 1.62 * s; g.add(head);
+  const hair = mesh(new THREE.SphereGeometry(0.31 * s, 20, 16, 0, Math.PI * 2, 0, Math.PI * 0.5), M({ color: p.hair || '#2a1d17' })); hair.position.y = 1.66 * s; g.add(hair);
+  for (const x of [-0.11, 0.11]) { const e = mesh(new THREE.SphereGeometry(0.045 * s, 10, 8), mat('#1a1a1a')); e.position.set(x * s, 1.64 * s, 0.27 * s); g.add(e); }
+  for (const x of [-0.15, 0.15]) { const l = mesh(new THREE.CapsuleGeometry(0.11 * s, 0.4 * s, 4, 8), M({ color: p.pants || '#3557a8' })); l.position.set(x * s, 0.32 * s, 0); g.add(l); }
+  return g;
+};
+KIT.car = p => { const g = new THREE.Group(); const c = M({ color: p.color || '#d8453b' });
+  const b = mesh(rbox(2, 0.6, 1.1, 0.15), c); b.position.y = 0.55; g.add(b); const t = mesh(rbox(1.1, 0.5, 1, 0.12), c); t.position.set(-0.1, 1.05, 0); g.add(t);
+  const gl = mesh(new THREE.BoxGeometry(1.12, 0.3, 1.02), mat('#2f4f6f', { rough: 0.2 })); gl.position.set(-0.1, 1.07, 0); g.add(gl);
+  for (const [x, z] of [[-0.6, 0.55], [0.6, 0.55], [-0.6, -0.55], [0.6, -0.55]]) { const w = mesh(new THREE.CylinderGeometry(0.25, 0.25, 0.2, 16), M({ color: 'rubber' })); w.rotation.x = Math.PI / 2; w.position.set(x, 0.27, z); g.add(w); }
+  return g; };
+KIT.tank = p => { const [d, h] = sz(p, [2, 2.5]); const g = new THREE.Group(); const c = mesh(new THREE.CylinderGeometry(d / 2, d / 2, h, 28), M(p, 'steel')); c.position.y = h / 2; g.add(c); const top = mesh(new THREE.SphereGeometry(d / 2, 28, 10, 0, Math.PI * 2, 0, Math.PI / 2), M(p, 'steel')); top.position.y = h; top.scale.y = 0.3; g.add(top); return g; };
+KIT.arrow = p => { // a solid 3D arrow pointing along local +x
+  const l = p.size ?? 1.5; const g = new THREE.Group(); const m = mat(p.color || '#4a90e2', { emissive: p.color || '#4a90e2', emissiveIntensity: 0.35 });
+  const s = mesh(new THREE.CylinderGeometry(l * 0.07, l * 0.07, l * 0.65, 12), m, { cast: false }); s.rotation.z = -Math.PI / 2; s.position.x = l * 0.325; g.add(s);
+  const h = mesh(new THREE.ConeGeometry(l * 0.17, l * 0.35, 16), m, { cast: false }); h.rotation.z = -Math.PI / 2; h.position.x = l * 0.82; g.add(h); return g; };
+
+// ---------- build the world (parts can nest with "parts") ----------
+const byId = {};
+const animated = [];   // [object, anims[]]
+function build(list, parent) {
+  for (const p of list || []) {
+    const make = KIT[p.kind] || KIT.box;
+    let o = p.kind === 'group' ? new THREE.Group() : make(p);
+    // Kits that turn their own mesh (a road lying flat, a shaft on its side) get wrapped, so "rot" adds to that.
+    if (o.rotation.x || o.rotation.y || o.rotation.z || o.position.lengthSq()) { const w = new THREE.Group(); w.add(o); w.userData = { ...o.userData }; o = w; }
+    o.position.copy(v3(p.pos)); const r = (p.rot || [0, 0, 0]).map(d => d * Math.PI / 180); o.rotation.set(r[0] || 0, r[1] || 0, r[2] || 0, 'YXZ');
+    if (p.scale != null) Array.isArray(p.scale) ? o.scale.set(...p.scale) : o.scale.setScalar(p.scale);
+    o.userData.base = { pos: o.position.clone(), rot: o.rotation.clone(), scale: o.scale.clone() };
+    o.userData.spec = p;
+    if (p.id) byId[p.id] = o;
+    parent.add(o);
+    if (p.parts) build(p.parts, o);
+  }
+}
+build(WORLD.parts || [], scene);
+// Wires that hang between pylons: {"kind": "lines", "from": "pylonA", "to": "pylonB"} uses the towers' cable tips.
+for (const L of WORLD.lines || []) {
+  const a = byId[L.from], b = byId[L.to]; if (!a || !b) continue; a.updateMatrixWorld(true); b.updateMatrixWorld(true);
+  const ta = a.userData.tips || [[0, (a.userData.spec.height ?? 5) - 0.3, 0]], tb = b.userData.tips || [[0, (b.userData.spec.height ?? 5) - 0.3, 0]];
+  for (let i = 0; i < Math.min(ta.length, tb.length, L.count ?? 4); i++) {
+    const pa = a.localToWorld(v3(ta[i])), pb = b.localToWorld(v3(tb[i]));
+    scene.add(KIT.wire({ path: [pa.toArray(), pb.toArray()], sag: L.sag ?? pa.distanceTo(pb) * 0.04 }));
+  }
+}
+
+// Shot animations are added to the world's own ("anim" on a part, or "anim": {"id": [...]} on the shot).
+const shotAnim = S.anim || {};
+for (const [id, o] of Object.entries(byId)) {
+  const list = [...(o.userData.spec.anim || []).map(a => ({ ...a, world: true })), ...(shotAnim[id] || [])];
+  if (list.length) animated.push([o, list]);
+}
+
+// Time for an animation: world anims and spins run on the reel's clock, so motion carries across cuts.
+function applyAnims(o, list, t) {
+  const b = o.userData.base; o.position.copy(b.pos); o.rotation.copy(b.rot); o.scale.copy(b.scale); o.visible = true;
+  const tg = t + T0;
+  for (const a of list) {
+    const tt = a.world ? tg : t; const ax = a.axis || 'z';
+    const on = clamp((tt - (a.at ?? -1e9)) / Math.max(0.01, a.dur ?? 0.6)); // 0 → 1 over [at, at + dur]
+    switch (a.type) {
+      case 'spin': { // rpm, optional speed-up from "from" rpm over [at, at + dur]
+        const rpm = a.rpm ?? 10; const w = rpm / 60 * Math.PI * 2; let ang;
+        if (a.at != null && !a.world) { const r0 = (a.from ?? 0) / 60 * Math.PI * 2; const d = Math.max(0.01, a.dur ?? 1.2); const k = clamp((t - a.at) / d); ang = t < a.at ? r0 * t : r0 * a.at + (r0 * (t - a.at)) + (w - r0) * (k * k / 2) * d + (t - a.at > d ? (w - r0) * (t - a.at - d) : 0); }
+        else ang = w * tg;
+        o.rotation[ax] += ang * (a.dir === -1 ? -1 : 1); break; }
+      case 'swing': o.rotation[ax] += Math.sin((tg * (a.hz ?? 0.5) + (a.phase ?? 0)) * Math.PI * 2) * (a.deg ?? 20) * Math.PI / 180; break;
+      case 'bob': o.position[ax === 'z' ? 'y' : ax] += Math.sin((tg * (a.hz ?? 0.5) + (a.phase ?? 0)) * Math.PI * 2) * (a.dist ?? 0.3); break;
+      case 'pop': if (tt < a.at) { o.visible = false; } else o.scale.multiplyScalar(Math.max(0.001, ease.back(clamp((tt - a.at) / (a.dur ?? 0.45))))); break;
+      case 'hide': if (tt >= a.at) o.visible = false; break;
+      case 'move': { const k = (ease[a.ease] || ease.inOut)(on); const to = v3(a.to, b.pos.toArray()); o.position.lerp(to, k); break; }
+      case 'rotate': { const k = (ease[a.ease] || ease.inOut)(on); o.rotation[ax] += (a.deg ?? 90) * Math.PI / 180 * k; break; }
+      case 'scale': { const k = (ease[a.ease] || ease.inOut)(on); const s = lerp(a.from ?? 0, a.to ?? 1, k); if (ax === 'all' || !a.axis) o.scale.multiplyScalar(Math.max(0.001, s)); else o.scale[ax] *= Math.max(0.001, s); break; }
+      case 'glow': case 'color': {
+        const k = (ease.out)(on); o.traverse(m => { if (!m.isMesh || !m.material.emissive) return; if (a.type === 'glow') { m.material.emissive.set(a.color || '#ffd84a'); m.material.emissiveIntensity = (a.intensity ?? 1.2) * k * (a.pulse ? 0.75 + 0.25 * Math.sin(tt * 8) : 1); }
+          else { m.userData.c0 = m.userData.c0 || m.material.color.clone(); m.material.color.copy(m.userData.c0).lerp(col(a.to), k); } });
+        break; }
+    }
+  }
+}
+
+// ---------- flows: glowing tubes with a pulse travelling along them ----------
+const flows = [];
+const FLOW = { energy: ['#ffd23f', '#fff3a6'], water: ['#3e8fd6', '#cfeaff'], air: ['#ffffff', '#ffffff'], heat: ['#ff7a3d', '#ffd0a0'], gas: ['#9fd36b', '#e5ffd0'] };
+function addFlow(f, local) {
+  const pts = (f.path || []).map(q => v3(q)); if (pts.length < 2) return;
+  const curve = f.smooth === false ? (() => { const c = new THREE.CurvePath(); for (let i = 0; i < pts.length - 1; i++) c.add(new THREE.LineCurve3(pts[i], pts[i + 1])); return c; })() : new THREE.CatmullRomCurve3(pts, false, 'catmullrom', 0.3);
+  const [c1, c2] = FLOW[f.kind || 'energy'] || [f.color, f.color];
+  const r = f.width ?? 0.12;
+  const uniforms = { uT: { value: 0 }, uReveal: { value: 1 }, uC1: { value: col(f.color || c1) }, uC2: { value: col(c2) }, uDash: { value: f.dashes ?? Math.max(2, curve.getLength() / 3) }, uA: { value: f.opacity ?? 1 } };
+  const sm = new THREE.ShaderMaterial({ uniforms, transparent: true, depthWrite: false, toneMapped: false,
+    vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+    fragmentShader: `uniform float uT, uReveal, uDash, uA; uniform vec3 uC1, uC2; varying vec2 vUv;
+      void main(){ if (vUv.x > uReveal) discard; float p = fract(vUv.x * uDash - uT); float pulse = smoothstep(0.0, 0.35, p) * (1.0 - smoothstep(0.55, 1.0, p));
+        float edge = 1.0 - smoothstep(0.0, 0.08, uReveal - vUv.x); vec3 c = mix(uC1, uC2, max(pulse * 0.85, edge)); gl_FragColor = vec4(c * 1.15, uA * (0.82 + 0.18 * pulse)); }` });
+  const core = new THREE.Mesh(new THREE.TubeGeometry(curve, Math.max(40, pts.length * 30), r, 10, false), sm);
+  const haloM = new THREE.ShaderMaterial({ uniforms, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, toneMapped: false,
+    vertexShader: 'varying vec2 vUv; varying vec3 vN, vV; void main(){ vUv = uv; vec4 mv = modelViewMatrix * vec4(position, 1.0); vN = normalize(normalMatrix * normal); vV = normalize(-mv.xyz); gl_Position = projectionMatrix * mv; }',
+    fragmentShader: 'uniform float uReveal, uA; uniform vec3 uC1; varying vec2 vUv; varying vec3 vN, vV; void main(){ if (vUv.x > uReveal) discard; float f = pow(max(dot(vN, vV), 0.0), 1.5); gl_FragColor = vec4(uC1, 0.35 * f * uA); }' });
+  const halo = new THREE.Mesh(new THREE.TubeGeometry(curve, Math.max(40, pts.length * 30), r * 2.6, 10, false), haloM);
+  const g = new THREE.Group(); g.add(core); if (f.kind !== 'air') g.add(halo); scene.add(g);
+  // Optional droplets/sparks riding the flow.
+  const beads = [];
+  if (f.beads) { const n = f.beads === true ? Math.round(curve.getLength() * 1.2) : f.beads; const bm = mat(c2, { emissive: f.color || c1, emissiveIntensity: 0.8 });
+    for (let i = 0; i < n; i++) { const b = new THREE.Mesh(new THREE.SphereGeometry(r * 1.4, 10, 8), bm); g.add(b); beads.push([b, i / n]); } }
+  flows.push({ f, g, uniforms, curve, beads, local });
+}
+for (const f of WORLD.flows || []) addFlow(f, false);
+for (const f of S.flows || []) addFlow(f, true);
+function updateFlows(t) {
+  for (const x of flows) {
+    const f = x.f; const tt = x.local ? t : t + T0; const at = f.at ?? (x.local ? 0 : -1e9);
+    x.g.visible = tt >= at && (f.until == null || tt < f.until);
+    const speed = (f.speed ?? 1) * (f.reverse ? -1 : 1);
+    x.uniforms.uT.value = (t + T0) * speed * 1.2;
+    x.uniforms.uReveal.value = f.reveal === false ? 1.0001 : clamp((tt - at) / (f.dur ?? 1.0)) * 1.0001;
+    const len = x.curve.getLength();
+    for (const [b, o] of x.beads) { const u = ((o + (t + T0) * speed * 2.2 / len) % 1 + 1) % 1; b.visible = u <= x.uniforms.uReveal.value; x.curve.getPointAt(u, b.position); }
+  }
+}
+
+// ---------- camera: hard cuts between moves; each move glides from → to ----------
+const cams = (S.cams && S.cams.length ? S.cams : [{ at: 0, orbit: { look: WORLD.center || [0, 1, 0], radius: SPAN * 0.9, height: SPAN * 0.45, from: -25, to: 10 } }])
+  .map(c => ({ ...c, at: Number(c.at) || 0 })).sort((a, b) => a.at - b.at);
+const tmpA = new THREE.Vector3(), tmpB = new THREE.Vector3();
+function placeCamera(t) {
+  let i = 0; while (i + 1 < cams.length && cams[i + 1].at <= t) i++;
+  const c = cams[i]; const end = i + 1 < cams.length ? cams[i + 1].at : window.DURATION;
+  const k = (ease[c.ease] || ease.inOut)(clamp((t - c.at) / Math.max(0.1, c.dur ?? (end - c.at))));
+  let pos, look;
+  if (c.orbit) {
+    const o = c.orbit; const ang = lerp(o.from ?? 0, o.to ?? 30, k) * Math.PI / 180; const r = lerp(o.radius ?? 10, o.radiusTo ?? o.radius ?? 10, k); const h = lerp(o.height ?? 4, o.heightTo ?? o.height ?? 4, k);
+    look = v3(o.look); pos = new THREE.Vector3(look.x + Math.sin(ang) * r, look.y + h, look.z + Math.cos(ang) * r);
+  } else if (c.path) {
+    const curve = new THREE.CatmullRomCurve3(c.path.map(q => v3(q))); pos = curve.getPointAt(k);
+    const looks = (c.looks || [c.look || [0, 0, 0]]); look = looks.length > 1 ? new THREE.CatmullRomCurve3(looks.map(q => v3(q))).getPointAt(k) : v3(looks[0]);
+  } else {
+    const from = c.from || {}, to = c.to || from;
+    pos = tmpA.copy(v3(from.pos, [0, 6, 18])).lerp(v3(to.pos, from.pos || [0, 6, 18]), k).clone();
+    look = tmpB.copy(v3(from.look, [0, 1, 0])).lerp(v3(to.look, from.look || [0, 1, 0]), k).clone();
+  }
+  if (c.shake) { pos.x += Math.sin(t * 37) * c.shake * 0.05; pos.y += Math.sin(t * 29 + 1) * c.shake * 0.05; }
+  camera.position.copy(pos); camera.fov = lerp(c.fov ?? 38, c.fovTo ?? c.fov ?? 38, k); camera.updateProjectionMatrix(); camera.lookAt(look);
+}
+
+// ---------- overlay: label pills with leader lines, and an optional chapter title ----------
+const ui = document.getElementById('ui').getContext('2d');
+const FONT = 'Nunito, "Arial Rounded MT Bold", sans-serif';
+const labels = (S.labels || []).map(l => ({ ...l, show: l.show || [l.at ?? 0.3, l.until ?? 1e9] }));
+function pill(x, y, text, size, a, scale = 1) {
+  ui.save(); ui.globalAlpha = a; ui.translate(x, y); ui.scale(scale, scale);
+  ui.font = `900 ${size}px ${FONT}`; const w = ui.measureText(text).width + size * 0.9, h = size * 1.45;
+  ui.fillStyle = 'rgba(22,22,24,0.94)'; ui.beginPath(); ui.roundRect(-w / 2, -h / 2, w, h, h * 0.3); ui.fill();
+  ui.fillStyle = '#ffffff'; ui.textAlign = 'center'; ui.textBaseline = 'middle'; ui.fillText(text, 0, size * 0.04); ui.restore();
+  return w;
+}
+function fmt(l, k) {
+  if (!l.count) return l.text || '';
+  const c = l.count; const v = lerp(c.from ?? 0, c.to ?? 0, k); const d = c.decimals ?? 0;
+  const s = v.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d });
+  return (l.text || '{n}').replace('{n}', (c.prefix || '') + s + (c.suffix || ''));
+}
+function anchorOf(l) {
+  if (typeof l.target === 'string' && byId[l.target]) { const o = byId[l.target]; o.updateMatrixWorld(true); return o.localToWorld(v3(l.offset)); }
+  return v3(l.target || l.point || [0, 0, 0]);
+}
+function drawUI(t) {
+  ui.clearRect(0, 0, W, H);
+  for (const l of labels) {
+    const [s0, s1] = l.show; if (t < s0 || t > s1) continue;
+    const a = clamp((t - s0) / 0.2) * clamp((s1 - t) / 0.2); const k = ease.back(clamp((t - s0) / 0.35));
+    const p = anchorOf(l).project(camera); if (p.z > 1) continue;
+    const ax = (p.x + 1) / 2 * W, ay = (1 - p.y) / 2 * H;
+    const dx = l.dx ?? (ax > W / 2 ? -170 : 170), dy = l.dy ?? -150;
+    const lx = clamp(ax + dx, 150, W - 150), ly = clamp(ay + dy, 520, H - 260); // the top fifth is for captions
+    ui.save(); ui.globalAlpha = a; ui.strokeStyle = 'rgba(22,22,24,0.9)'; ui.lineWidth = 4; ui.beginPath(); ui.moveTo(ax, ay); ui.lineTo(lerp(ax, lx, k), lerp(ay, ly, k)); ui.stroke();
+    ui.fillStyle = '#ffffff'; ui.strokeStyle = 'rgba(22,22,24,0.95)'; ui.lineWidth = 4; ui.beginPath(); ui.arc(ax, ay, 9, 0, Math.PI * 2); ui.fill(); ui.stroke(); ui.restore();
+    const ck = l.count ? ease.inOut(clamp((t - s0 - 0.2) / (l.count.dur ?? 1.5))) : 1;
+    pill(lx, ly, fmt(l, ck), l.size ?? 46, a, Math.max(0.01, k));
+  }
+  if (S.chapter) { // big rounded title, like a chapter card
+    const c = typeof S.chapter === 'string' ? { text: S.chapter } : S.chapter; const s0 = c.at ?? 0.1, s1 = c.until ?? s0 + 2.2;
+    if (t >= s0 && t <= s1) { const k = ease.back(clamp((t - s0) / 0.4)); const a = clamp((s1 - t) / 0.25);
+      ui.save(); ui.globalAlpha = a; ui.translate(W / 2, c.y ?? 600); ui.scale(k, k); ui.font = `900 ${c.size ?? 120}px ${FONT}`; ui.textAlign = 'center'; ui.textBaseline = 'middle';
+      ui.lineJoin = 'round'; ui.lineWidth = 26; ui.strokeStyle = '#1c1c20'; ui.strokeText(c.text, 0, 0); ui.fillStyle = c.color || '#ffd23f'; ui.fillText(c.text, 0, 0); ui.restore(); }
+  }
+}
+
+// ---------- frame ----------
+function frame(t) {
+  for (const [o, list] of animated) applyAnims(o, list, t);
+  for (const m of flowMats) m.tex.offset.y = (t + T0) * m.speed;
+  // Lamps switch on at "lightsOn" (shot time) or stay on when the world says so.
+  const lit = S.lightsOn != null ? clamp((t - S.lightsOn) / 0.3) : (WORLD.lightsOn ? 1 : 0);
+  scene.traverse(o => { if (o.userData.lamp) o.userData.lamp.material.emissiveIntensity = 1.6 * lit; });
+  updateFlows(t);
+  placeCamera(t);
+  scene.updateMatrixWorld(true);
+  renderer.render(scene, camera);
+  drawUI(t);
+}
+window.render = t => { frame(Math.max(0, Math.min(t, window.DURATION))); return true; };
+await Promise.race([document.fonts.load('900 40px Nunito'), new Promise(r => setTimeout(r, 4000))]).catch(() => {});
+// Two warm-up frames so shadows and shaders are compiled before the first real frame.
+frame(0); frame(0);
+window.ready = true;
+if (!window.__RENDERER__) { const t0 = performance.now(); const loop = () => { window.render(((performance.now() - t0) / 1000) % window.DURATION); requestAnimationFrame(loop); }; loop(); }
+</script>
+</body>
+</html>

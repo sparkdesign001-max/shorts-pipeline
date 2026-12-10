@@ -10,8 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { chromium, type Browser } from 'playwright';
 
 // The first five are from maverickmaltin/claude-animate-skills; the line-* ones are GSAP (HyperFrames) templates
-// from artemnovitckii/claude-animation-skills (MIT), drawn by seeking their timeline.
-export const STYLES = ['stick-figure', 'graph', 'minimal-graphics', 'map-route', 'breakdown', 'line-tree', 'line-steps', 'line-graph'] as const;
+// from artemnovitckii/claude-animation-skills (MIT), drawn by seeking their timeline. diorama is our own 3D world (animate/diorama).
+export const STYLES = ['stick-figure', 'graph', 'minimal-graphics', 'map-route', 'breakdown', 'line-tree', 'line-steps', 'line-graph', 'diorama'] as const;
 export type Style = (typeof STYLES)[number];
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');

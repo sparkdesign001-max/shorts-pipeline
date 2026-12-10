@@ -13,3 +13,7 @@ and MapLibre GL are served from `node_modules` instead of a CDN.
 ## line-tree, line-steps, line-graph
 
 From [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) (MIT, commit 53f914f, `animate/LICENSE-artemnovitckii`): the `dan-koe`, `minimalistic-graphics` and `graph` skills, renamed. Their HyperFrames templates are used unchanged; `defaults.json` holds each skill's default spec, and `src/animate/clip.ts` fills in `__SPEC__` and `__DURATION__` and seeks the GSAP timeline frame by frame. GSAP comes from npm (standard no-charge license). Fonts: Poppins and Inter (SIL OFL).
+
+## diorama
+
+Our own 3D style (`animate/diorama/template.html`, three.js from npm), modelled on the look of 3D "how it works" reels: a toy-like world built from code, machines that move, glowing flows and pill labels. Spec: `animate/diorama/SKILL.md`, example: `animate/diorama/examples/hand-pump.json`. Its captions (one word in a black pill near the top) use Nunito Black (`fonts/Nunito-Black.ttf` and `fonts/nunito-latin-900-normal.woff2`, SIL OFL, see `fonts/OFL-nunito.txt`).

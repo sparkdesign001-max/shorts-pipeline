@@ -20,6 +20,7 @@ const STYLE_GUIDE: Record<Style, string> = {
   'line-tree': 'black-and-white hairline art: one dot grows into a branching tree while one or two short lowercase lines swap. Fits a hook, a takeaway or a closing line about choices, growth or things multiplying.',
   'line-steps': 'black-and-white line art: steps rise one by one and a dot hops up them, with one or two short lowercase lines. Fits progress, step-by-step or "small things add up" lines.',
   'line-graph': 'a smooth line draws itself while one big number counts up to the final value. Fits one headline number with a trend (growth, a record, a price rise). Needs real numbers.',
+  diorama: 'a soft, toy-like 3D world (ground with a cut-away, houses, rivers, pylons, pipes, gears, coils, wheels) where the machine really moves, glowing flows show energy or water travelling, and black pill labels point at parts. Fits "how it works" explainers of physical things. One world for the whole short; each shot is a camera move through it.',
 };
 const SUPPORT: Style[] = ['graph', 'minimal-graphics'];
 // 3D styles show one place or one product and are slow to render: use them for the key shots only.
@@ -102,7 +103,18 @@ with exactly ${o.shots.length} shots, in order.`;
     }
     return { style, spec };
   });
-  return { style: main, why: ans.why, shots };
+  return { style: main, why: ans.why, shots: shareWorld(shots) };
+}
+
+// Diorama shots share one world: a shot without "world" (or with "world": "same") uses the last one given.
+export function shareWorld<T extends { style: Style; spec: Record<string, unknown> }>(shots: T[]): T[] {
+  let world: unknown;
+  for (const sh of shots) {
+    if (sh.style !== 'diorama') continue;
+    if (sh.spec.world && typeof sh.spec.world === 'object') world = sh.spec.world;
+    else if (world) sh.spec = { ...sh.spec, world };
+  }
+  return shots;
 }
 
 // Used when a shot has no usable spec or fails to render: a person explaining, with the line as a short title.
@@ -134,7 +146,7 @@ export function fitSpec(style: Style, spec: Record<string, unknown>, seconds: nu
 export function boardFromPlan(p: { style: Style; why?: string; shots: { style: Style; spec: Record<string, unknown> }[] }): Storyboard {
   return {
     style: p.style, why: p.why ?? '',
-    shots: p.shots.map((s) => {
+    shots: shareWorld(p.shots.map((s) => ({ ...s, spec: { ...s.spec } }))).map((s) => {
       if (s.style !== 'map-route') return { style: s.style, spec: { ...s.spec } };
       const r = s.spec.route as RouteAsk;
       return { style: s.style, spec: { ...s.spec }, route: { ...r, title: (s.spec.title as string) ?? r.title, style: (s.spec.style as RouteAsk['style']) ?? 'light' } };

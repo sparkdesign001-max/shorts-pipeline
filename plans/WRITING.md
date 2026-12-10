@@ -106,6 +106,14 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   number with real values the script says.
 - The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
   the main style for every shot. Keep each line under about 28 characters.
+- `diorama`: a soft, toy-like 3D world built from code (ground slab with a cut-away, houses, rivers, pylons, pipes, gears,
+  coils, wheels) where the machine really moves, glowing flows show water or energy travelling, and black pill labels point
+  at parts. Captions become one word at a time in a black pill near the top. This is the look Thejas wants most: use it
+  as the main style for explainers of physical things (pumps, dams, fans, motors, locks, engines). Write the `world` once
+  in the first shot; later shots reuse it and only give `cams`, `labels`, `flows`, `anim` and an optional `chapter`.
+  Change the camera every 1.5 to 3 seconds, go close on the part each line talks about, and keep labels out of the top
+  fifth. Full format: `animate/diorama/SKILL.md`; worked example: `animate/diorama/examples/hand-pump.json`. Render a
+  still of each shot to check it before queueing.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
 Pick one main style per short (`style`) and use it for the first shot and at least half of the shots (breakdown: 1 or
