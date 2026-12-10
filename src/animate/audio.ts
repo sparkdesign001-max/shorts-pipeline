@@ -1,6 +1,8 @@
 // Music and sound effects made in code (no samples, nothing to license), in the spirit of the stick-figure
 // engine's audio.py: a quiet plucked underscore, a whoosh on every transition, pops and a sparkle at the end.
 import { writeFile } from 'node:fs/promises';
+import { sample } from './samples.js';
+import { pickMusic, type MusicCredit } from './music.js';
 
 const SR = 44100;
 
@@ -62,7 +64,7 @@ const PROGS = [
   [[41, [65, 69, 72]], [38, [62, 65, 69]], [46, [62, 65, 70]], [36, [60, 64, 67]]],   // F Dm Bb C
 ] as [number, number[]][][];
 
-export async function makeMusicAndSfx(o: { seconds: number; cuts: number[]; seed: number; musicFile: string; sfxFile: string }) {
+export async function makeMusicAndSfx(o: { seconds: number; cuts: number[]; seed: number; musicFile: string; sfxFile: string }): Promise<MusicCredit | null> {
   const R = rng(o.seed);
   const N = Math.round(o.seconds * SR);
   const music = new Float32Array(N), sfx = new Float32Array(N);
@@ -80,12 +82,19 @@ export async function makeMusicAndSfx(o: { seconds: number; cuts: number[]; seed
   for (const m of lastChord) place(music, glock(m + 12 + shift, 1.4), Math.max(0, o.seconds - 1.6), 0.25);
   place(music, pizz(lastRoot + shift, 0.8, R), Math.max(0, o.seconds - 1.6), 0.8);
   // sfx: whoosh into every cut, a soft pop as the new shot lands, a thud on the hook, sparkle at the end
+  // Recorded-style takes from assets/sfx when there are some, otherwise the ones made in code.
   place(sfx, thud(65, 0.4, R), 0.05, 0.35);
-  for (const c of o.cuts) { place(sfx, whoosh(0.32, R), c - 0.2, 0.32); place(sfx, pop(520 + R() * 300), c + 0.12, 0.18); }
-  place(sfx, sparkle(), Math.max(0, o.seconds - 1.5), 0.3);
-  const lp = biquad(music, 'lp', 6000);
-  await writeFile(o.musicFile, wav(lp));
+  for (const c of o.cuts) {
+    const w = sample('whoosh', R), p = sample('pop', R);
+    place(sfx, w ?? whoosh(0.32, R), c - (w ? 0.15 : 0.2), w ? 0.45 : 0.32);
+    place(sfx, p ?? pop(520 + R() * 300), c + 0.12, p ? 0.25 : 0.18);
+  }
+  const sp = sample('sparkle', R);
+  place(sfx, sp ?? sparkle(), Math.max(0, o.seconds - 1.5), sp ? 0.4 : 0.3);
   await writeFile(o.sfxFile, wav(sfx));
+  const credit = await pickMusic({ seconds: o.seconds, seed: o.seed, out: o.musicFile }).catch(() => null);
+  if (!credit) await writeFile(o.musicFile, wav(biquad(music, 'lp', 6000)));
+  return credit;
 }
 
 function wav(x: Float32Array): Buffer {

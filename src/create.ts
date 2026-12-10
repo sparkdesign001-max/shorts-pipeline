@@ -102,7 +102,8 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     const used = [...new Set(reel.storyboard.shots.map((s) => s.style))];
     visualsNote = [
       `- Style: **${style}**${used.length > 1 ? ` (with ${used.filter((s) => s !== style).join(', ')} shots)` : ''}. ${reel.storyboard.why}`,
-      `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). ${board ? 'Script and animation plan written by Claude. ' : ''}Music and sound effects are made in code.`,
+      `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). ${board ? 'Script and animation plan written by Claude. ' : ''}Sound effects from earshot (public-domain recordings) and code.`,
+      `- Music: ${reel.music ? `"${reel.music.title}" by ${reel.music.creator}, ${reel.music.license} (${reel.music.source}) ${reel.music.url}` : 'made in code'}`,
       ...(used.includes('map-route') ? ['- Map data © OpenStreetMap contributors, tiles by OpenFreeMap (credited on the map).'] : []),
     ];
   } else {

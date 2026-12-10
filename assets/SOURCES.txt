@@ -1,0 +1,4 @@
+Takes rendered with earshot (https://github.com/Leonxlnx/earshot, MIT, commit 7a7f7c5).
+earshot: "Everything earshot renders belongs to whoever rendered it: free for any use, commercial too, without credit."
+Source recordings are CC0 / public domain (see earshot/data/*/CREDITS.md upstream).
+Ids: whoosh/soft whoosh/fast whoosh/airy whoosh/sweep pop/soft pop/bubble pop/pluck sparkle/burst tick/glass tock/glass tick/wood tock/wood knock/soft knife/slice sword/cut land/grass land/dirt; music loops bed/warm bed/playful.
