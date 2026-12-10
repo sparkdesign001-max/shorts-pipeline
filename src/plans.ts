@@ -32,7 +32,21 @@ export const PlanSchema = z.object({
   if (p.shots.length !== parts) ctx.addIssue({ code: 'custom', path: ['shots'], message: `needs exactly ${parts} shots (hook + ${p.beats.length} beats + cta), got ${p.shots.length}` });
   const words = [p.hook, ...p.beats.map((b) => b.text), p.cta].join(' ').split(/\s+/).length;
   if (words < 50 || words > 150) ctx.addIssue({ code: 'custom', path: ['beats'], message: `spoken words should be 50-150, got ${words}` });
+  // cinematic is one continuous film over the whole voiceover: all shots or none.
+  const cine = p.shots.filter((s) => s.style === 'cinematic').length;
+  if ((cine || p.style === 'cinematic') && (cine !== p.shots.length || p.style !== 'cinematic')) ctx.addIssue({ code: 'custom', path: ['shots'], message: 'cinematic is a whole-reel style: set style "cinematic" and use it for every shot' });
   p.shots.forEach((s, i) => {
+    if (s.style === 'cinematic') {
+      const ph = s.spec.photo as unknown;
+      if (ph != null && typeof ph !== 'string' && !(typeof ph === 'object' && ['commons', 'wiki', 'search'].some((k) => typeof (ph as Record<string, unknown>)[k] === 'string')))
+        ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'photo'], message: 'photo needs commons ("File:..."), wiki (an article title) or search (words)' });
+      for (const k of ['title', 'label', 'big'] as const) {
+        const v = s.spec[k]; if (v != null && (typeof v !== 'string' || v.length > 28)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', k], message: `${k}: a short string, 28 characters at most` });
+      }
+      const c = s.spec.counter as { value?: unknown } | undefined;
+      if (c != null && typeof c.value !== 'number') ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'counter', 'value'], message: 'counter.value must be a number' });
+      if (i === 0 && s.spec.look != null && !['wall', 'slate', 'charcoal', 'paper', 'studio', 'blueprint', 'night'].includes(String(s.spec.look))) ctx.addIssue({ code: 'custom', path: ['shots', 0, 'spec', 'look'], message: 'look: wall, slate, charcoal, paper, studio, blueprint or night' });
+    }
     if (s.style === 'map-route') {
       const r = s.spec.route as { from?: string; to?: string } | undefined;
       if (!r?.from || !r?.to) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'route'], message: 'map-route needs route.from and route.to' });

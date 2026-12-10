@@ -11,6 +11,7 @@ import { writeStoryboard, fitSpec, fallbackSpec, type Shot, type Storyboard } fr
 import { routeSpec } from './route.js';
 import { makeMusicAndSfx } from './audio.js';
 import type { MusicCredit } from './music.js';
+import { renderCinematic, type CinematicCredits } from './cinematic.js';
 
 export type VoicedPart = { text: string; file: string; seconds: number; words: { word: string; start: number; end: number }[] };
 type Word = { w: string; s: number; e: number; line: number };
@@ -154,7 +155,7 @@ async function pool<T>(items: T[], n: number, fn: (x: T, i: number) => Promise<v
   await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (next < items.length) { const i = next++; await fn(items[i], i); } }));
 }
 
-export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[]; music: MusicCredit | null };
+export type ReelResult = { file: string; seconds: number; storyboard: Storyboard; shots: Shot[]; music: MusicCredit | null; credits?: CinematicCredits };
 
 // One shot per spoken part (used with a ready-made plan, whose specs are written per part).
 export function partShots(parts: VoicedPart[], total: number): Shot[] {
@@ -183,63 +184,77 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
     }
   }
 
-  const browser = await launchBrowser();
-  const clips: string[] = [];
+  // The cinematic style is one continuous film over the whole voiceover, rendered by the Python engine.
+  const cine = board.style === 'cinematic' || board.shots.some((sh) => sh.style === 'cinematic');
+  let joined = path.join(work, 'joined.mp4');
   let assText = '';
-  const lengths = shots.map((s, i) => (s.end - s.start) + (i < shots.length - 1 ? XF : 0));
-  try {
-    // 3D diorama shots are CPU-heavy (WebGL on SwiftShader): on GitHub's 2-core runners, parallel browsers starve each
-    // other, so a short with diorama shots renders them two at a time with a longer time limit per shot.
-    const heavy = board.shots.some((s) => s.style === 'diorama');
-    const workers = Number(process.env.RENDER_WORKERS || (heavy ? Math.min(2, os.cpus().length) : 3));
-    await pool(board.shots, workers, async (sh, i) => {
-      const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
-      const t0 = Date.now();
-      try {
-        await renderClip(browser, sh.style, { ...fitSpec(sh.style, sh.spec, lengths[i]), ...(sh.style === 'diorama' ? { t0: shots[i].start } : {}) }, out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || (sh.style === 'diorama' ? 1200 : 420)) });
-      } catch (e) {
-        console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
-        sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);
-        await renderClip(browser, 'stick-figure', fitSpec('stick-figure', sh.spec, lengths[i]), out);
-      }
-      clips[i] = out;
-      console.log(`  shot ${i + 1}/${shots.length} ${sh.style} ${lengths[i].toFixed(1)}s rendered in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
-    });
-    // The diorama look uses one-word pill captions near the top (CAPTION_STYLE=pill or classic overrides it).
-    const capStyle = process.env.CAPTION_STYLE || (board.style === 'diorama' ? 'pill' : 'classic');
-    assText = capStyle === 'pill' ? await pillCaptionsAss(voice.words, browser) : captionsAss(voice.words);
-  } finally {
-    await browser.close(); stopServer();
-  }
-
-  // Join the shots with whip slides (each clip is XF longer than its shot, so cuts land on the voice).
-  const joined = path.join(work, 'joined.mp4');
-  if (clips.length === 1) await run('ffmpeg', ['-v', 'error', '-y', '-i', clips[0], '-c', 'copy', joined]);
-  else {
-    const inputs = clips.flatMap((c) => ['-i', c]);
-    const f: string[] = []; let prev = '[0:v]'; let acc = lengths[0];
-    for (let i = 1; i < clips.length; i++) {
-      const outLabel = i === clips.length - 1 ? '[v]' : `[x${i}]`;
-      f.push(`${prev}[${i}:v]xfade=transition=${i % 3 === 2 ? 'slideup' : 'slideleft'}:duration=${XF}:offset=${(acc - XF).toFixed(3)}${outLabel}`);
-      acc += lengths[i] - XF; prev = outLabel;
+  let engineSfx: string | null = null;
+  let credits: CinematicCredits | undefined;
+  if (cine) {
+    board.style = 'cinematic';
+    board.shots.forEach((sh) => { sh.style = 'cinematic'; });
+    const film = await renderCinematic({ shots, specs: board.shots.map((sh) => sh.spec), words: voice.words, total, dir: o.dir });
+    joined = film.video; engineSfx = film.sfx; credits = film.credits;
+    assText = captionsAss(voice.words);
+  } else {
+    const browser = await launchBrowser();
+    const clips: string[] = [];
+    const lengths = shots.map((s, i) => (s.end - s.start) + (i < shots.length - 1 ? XF : 0));
+    try {
+      // 3D diorama shots are CPU-heavy (WebGL on SwiftShader): on GitHub's 2-core runners, parallel browsers starve each
+      // other, so a short with diorama shots renders them two at a time with a longer time limit per shot.
+      const heavy = board.shots.some((s) => s.style === 'diorama');
+      const workers = Number(process.env.RENDER_WORKERS || (heavy ? Math.min(2, os.cpus().length) : 3));
+      await pool(board.shots, workers, async (sh, i) => {
+        const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
+        const t0 = Date.now();
+        try {
+          await renderClip(browser, sh.style, { ...fitSpec(sh.style, sh.spec, lengths[i]), ...(sh.style === 'diorama' ? { t0: shots[i].start } : {}) }, out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || (sh.style === 'diorama' ? 1200 : 420)) });
+        } catch (e) {
+          console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
+          sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);
+          await renderClip(browser, 'stick-figure', fitSpec('stick-figure', sh.spec, lengths[i]), out);
+        }
+        clips[i] = out;
+        console.log(`  shot ${i + 1}/${shots.length} ${sh.style} ${lengths[i].toFixed(1)}s rendered in ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+      });
+      // The diorama look uses one-word pill captions near the top (CAPTION_STYLE=pill or classic overrides it).
+      const capStyle = process.env.CAPTION_STYLE || (board.style === 'diorama' ? 'pill' : 'classic');
+      assText = capStyle === 'pill' ? await pillCaptionsAss(voice.words, browser) : captionsAss(voice.words);
+    } finally {
+      await browser.close(); stopServer();
     }
-    await run('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', f.join(';'), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '30', joined]);
+
+    // Join the shots with whip slides (each clip is XF longer than its shot, so cuts land on the voice).
+
+    if (clips.length === 1) await run('ffmpeg', ['-v', 'error', '-y', '-i', clips[0], '-c', 'copy', joined]);
+    else {
+      const inputs = clips.flatMap((c) => ['-i', c]);
+      const f: string[] = []; let prev = '[0:v]'; let acc = lengths[0];
+      for (let i = 1; i < clips.length; i++) {
+        const outLabel = i === clips.length - 1 ? '[v]' : `[x${i}]`;
+        f.push(`${prev}[${i}:v]xfade=transition=${i % 3 === 2 ? 'slideup' : 'slideleft'}:duration=${XF}:offset=${(acc - XF).toFixed(3)}${outLabel}`);
+        acc += lengths[i] - XF; prev = outLabel;
+      }
+      await run('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', f.join(';'), '-map', '[v]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-r', '30', joined]);
+    }
   }
 
   // Music, sound effects, captions and the final mix.
   const cuts = shots.slice(1).map((s) => s.start);
   const musicFile = path.join(work, 'music.wav'), sfxFile = path.join(work, 'sfx.wav'), assFile = path.join(work, 'captions.ass');
-  const music = await makeMusicAndSfx({ seconds: total, cuts, seed: o.seed, musicFile, sfxFile });
+  const music = await makeMusicAndSfx({ seconds: total, cuts: cine ? [] : cuts, seed: o.seed, musicFile, sfxFile: engineSfx ? path.join(work, 'sfx-unused.wav') : sfxFile });
+  const fxFile = engineSfx ?? sfxFile;
   await writeFile(assFile, assText || captionsAss(voice.words));
   const out = path.join(o.dir, 'video.mp4');
   const esc = (p: string) => p.replace(/\\/g, '/').replace(/:/g, '\\:').replace(/'/g, "\\'");
-  await run('ffmpeg', ['-v', 'error', '-y', '-i', joined, '-i', voice.file, '-i', musicFile, '-i', sfxFile, '-filter_complex', [
+  await run('ffmpeg', ['-v', 'error', '-y', '-i', joined, '-i', voice.file, '-i', musicFile, '-i', fxFile, '-filter_complex', [
     `[0:v]ass='${esc(assFile)}':fontsdir='${esc(path.join(animateDir, 'fonts'))}'[v]`,
     `[1:a]aresample=48000,highpass=f=90,acompressor=threshold=0.125:ratio=3:attack=5:release=80,apad,asplit=2[vo][key]`,
     `[2:a]aresample=48000,volume=0.30[mu]`,
     `[mu][key]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[duck]`,
-    `[3:a]aresample=48000,volume=0.8[fx]`,
+    `[3:a]aresample=48000,${engineSfx ? 'pan=mono|c0=0.5*c0+0.5*c1,volume=0.7' : 'volume=0.8'}[fx]`,
     `[vo][duck][fx]amix=inputs=3:duration=first:normalize=0,atrim=0:${total.toFixed(2)},afade=t=out:st=${Math.max(0, total - 0.5).toFixed(2)}:d=0.5,alimiter=limit=0.8,loudnorm=I=-14:TP=-1.5:LRA=9[a]`,
   ].join(';'), '-map', '[v]', '-map', '[a]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', total.toFixed(2), '-movflags', '+faststart', out]);
-  return { file: out, seconds: total, storyboard: board, shots, music };
+  return { file: out, seconds: total, storyboard: board, shots, music, credits };
 }

@@ -67,7 +67,7 @@ jobs:
           key: kokoro-v1.0
       - name: Install ffmpeg, the render browser and the voice model
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 > /dev/null
           npx playwright install --with-deps --only-shell chromium
           mkdir -p ~/.cache/kokoro && cd ~/.cache/kokoro
           for f in kokoro-v1.0.onnx voices-v1.0.bin; do

@@ -1,0 +1,33 @@
+{
+  "kind": "other",
+  "series": "History That Almost Went Wrong",
+  "topic": "Apollo 11's 1202 alarm during the Moon landing",
+  "title": "The Moon landing almost got cancelled by a computer alarm #shorts",
+  "hook": "Three minutes before landing on the Moon, Apollo 11's computer started flashing an alarm.",
+  "beats": [
+    { "text": "Program alarm 1202. Then 1201. Armstrong radioed down asking what it meant." },
+    { "text": "The guidance computer had about 4 kilobytes of working memory, and it was overloaded." },
+    { "text": "Its flight software came from a team at MIT led by Margaret Hamilton." },
+    { "text": "It was built to drop the small jobs and keep the landing running." },
+    { "text": "Mission Control said go. Fuel ran so low they got a 30 second call. Then: the Eagle has landed." }
+  ],
+  "cta": "Follow for more history that almost went wrong.",
+  "description": "During the final descent on July 20, 1969, Apollo 11's computer threw 1202 and 1201 alarms. Its software shed low-priority work and kept the landing going.",
+  "hashtags": ["#apollo11", "#nasa", "#history", "#space", "#shorts"],
+  "sources": [
+    { "title": "NASA: Apollo 11 Mission Overview", "url": "https://www.nasa.gov/mission/apollo-11/" },
+    { "title": "Apollo Lunar Surface Journal: The First Lunar Landing", "url": "https://www.nasa.gov/history/alsj/a11/a11.landing.html" },
+    { "title": "Wikipedia: Apollo Guidance Computer", "url": "https://en.wikipedia.org/wiki/Apollo_Guidance_Computer" }
+  ],
+  "style": "cinematic",
+  "why": "A real event with public-domain NASA photos: a documentary wall fits.",
+  "shots": [
+    { "style": "cinematic", "spec": { "look": "wall", "grade": "bw", "title": "JULY 20, 1969", "photo": { "wiki": "Apollo Lunar Module", "search": "Apollo 11 lunar module Eagle" }, "label": "LUNAR MODULE EAGLE", "labelAt": "computer" } },
+    { "style": "cinematic", "spec": { "big": "1202", "stamp": { "text": "ALARM", "at": "1201" } } },
+    { "style": "cinematic", "spec": { "photo": { "wiki": "Apollo Guidance Computer", "search": "Apollo guidance computer DSKY" }, "label": "APOLLO GUIDANCE COMPUTER", "counter": { "value": 4, "suffix": " KB", "caption": "WORKING MEMORY", "at": "kilobytes" }, "stamp": { "text": "OVERLOADED", "at": "overloaded" } } },
+    { "style": "cinematic", "spec": { "photo": { "wiki": "Margaret Hamilton (software engineer)", "search": "Margaret Hamilton Apollo software" }, "label": "MARGARET HAMILTON", "labelAt": "Margaret", "title": "MIT" } },
+    { "style": "cinematic", "spec": { "card": { "title": "PRIORITY", "lines": ["Drop the small jobs", "Keep the landing running"] } } },
+    { "style": "cinematic", "spec": { "photo": { "wiki": "Apollo 11", "search": "Aldrin Apollo 11 moon" }, "label": "TRANQUILITY BASE", "labelAt": "Eagle", "counter": { "value": 30, "suffix": " SEC", "caption": "FUEL CALL", "at": "30" }, "stamp": { "text": "LANDED", "at": "landed" } } },
+    { "style": "cinematic", "spec": { "title": "IT ALMOST WENT WRONG" } }
+  ]
+}
