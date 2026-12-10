@@ -41,7 +41,7 @@ You can also run **Create daily shorts** by hand from the Actions tab, with an o
 | `YT_PRIVACY` | `public` |
 | `SHORTS_PER_DAY` | `3` (up to 10) |
 | `VIDEO_STYLE` | `animated` (the five styles below); `remotion` for the older stock-footage look |
-| `ANIMATION_STYLES` | `stick-figure,graph,minimal-graphics,map-route,breakdown` (the styles Gemini may pick from) |
+| `ANIMATION_STYLES` | `stick-figure,graph,minimal-graphics,breakdown` (the styles Gemini may pick from). `map-route` works but is off by default: its 3D map takes over 7 minutes a shot on GitHub's CPU-only machines, so turn it on once this runs on a machine with a GPU |
 | `FORCE_STYLE` | empty (set one style to use it for every short) |
 
 ## Animation styles

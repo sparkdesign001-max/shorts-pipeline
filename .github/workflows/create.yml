@@ -75,7 +75,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           TTS_VOICE: ${{ vars.TTS_VOICE || 'en-IN-Chirp3-HD-Charon' }}
           VIDEO_STYLE: ${{ vars.VIDEO_STYLE || 'animated' }}
-          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,map-route,breakdown' }}
+          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown' }}
           FORCE_STYLE: ${{ inputs.style || vars.FORCE_STYLE || '' }}
           TRENDS_B64: ${{ needs.plan.outputs.trends_b64 }}
           SLOT: ${{ matrix.slot }}
