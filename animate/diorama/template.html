@@ -48,9 +48,9 @@ const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147
 const col = (c, d) => new THREE.Color(c || d);
 
 // ---------- renderer, scene, light ----------
-const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
-// The 3D layer can be drawn smaller and stretched (labels stay sharp): "quality" 0.5 to 1, default 0.75, for CPU-only runners.
-const Q = clamp(Number(S.quality ?? WORLD.quality ?? 0.75), 0.4, 1);
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: (S.antialias ?? WORLD.antialias) !== false, preserveDrawingBuffer: true });
+// The 3D layer can be drawn smaller and stretched (labels stay sharp): "quality" 0.5 to 1, default 0.65, for CPU-only runners.
+const Q = clamp(Number(S.quality ?? WORLD.quality ?? 0.65), 0.4, 1);
 renderer.setPixelRatio(1); renderer.setSize(Math.round(W * Q), Math.round(H * Q), false);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;

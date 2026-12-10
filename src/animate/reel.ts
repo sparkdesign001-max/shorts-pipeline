@@ -3,6 +3,7 @@
 // the voice with music and sound effects made in code.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
+import os from 'node:os';
 import path from 'node:path';
 import { launchBrowser, renderClip, stopServer, animateDir, type Style } from './clip.js';
 import type { Browser } from 'playwright';
@@ -187,11 +188,15 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
   let assText = '';
   const lengths = shots.map((s, i) => (s.end - s.start) + (i < shots.length - 1 ? XF : 0));
   try {
-    await pool(board.shots, Number(process.env.RENDER_WORKERS || 3), async (sh, i) => {
+    // 3D diorama shots are CPU-heavy (WebGL on SwiftShader): on GitHub's 2-core runners, parallel browsers starve each
+    // other, so a short with diorama shots renders them two at a time with a longer time limit per shot.
+    const heavy = board.shots.some((s) => s.style === 'diorama');
+    const workers = Number(process.env.RENDER_WORKERS || (heavy ? Math.min(2, os.cpus().length) : 3));
+    await pool(board.shots, workers, async (sh, i) => {
       const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
       const t0 = Date.now();
       try {
-        await renderClip(browser, sh.style, { ...fitSpec(sh.style, sh.spec, lengths[i]), ...(sh.style === 'diorama' ? { t0: shots[i].start } : {}) }, out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || 420) });
+        await renderClip(browser, sh.style, { ...fitSpec(sh.style, sh.spec, lengths[i]), ...(sh.style === 'diorama' ? { t0: shots[i].start } : {}) }, out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || (sh.style === 'diorama' ? 1200 : 420)) });
       } catch (e) {
         console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
         sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);
