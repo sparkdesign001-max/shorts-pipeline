@@ -133,7 +133,7 @@ export async function makeReel(o: { parts: VoicedPart[]; dir: string; topic: str
       const out = path.join(work, `shot-${String(i).padStart(2, '0')}.mp4`);
       const t0 = Date.now();
       try {
-        await renderClip(browser, sh.style, fitSpec(sh.style, sh.spec, lengths[i]), out);
+        await renderClip(browser, sh.style, fitSpec(sh.style, sh.spec, lengths[i]), out, { maxSeconds: Number(process.env.SHOT_TIME_LIMIT || 420) });
       } catch (e) {
         console.warn(`  shot ${i + 1} (${sh.style}) failed: ${(e as Error).message.slice(0, 300)}. Using a stick-figure shot instead.`);
         sh.style = 'stick-figure'; sh.spec = fallbackSpec(shots[i].text);

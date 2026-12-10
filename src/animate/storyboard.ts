@@ -19,6 +19,8 @@ const STYLE_GUIDE: Record<Style, string> = {
   breakdown: 'a product turning in 3D and pulling apart into labelled layers. Fits a new phone, car, gadget, device or product launch.',
 };
 const SUPPORT: Style[] = ['graph', 'minimal-graphics'];
+// 3D styles show one place or one product and are slow to render: use them for the key shots only.
+const KEY_ONLY: Partial<Record<Style, number>> = { 'map-route': 2, breakdown: 2 };
 
 async function skillDocs(style: Style): Promise<string> {
   if (style === 'map-route') {
@@ -45,7 +47,7 @@ export async function writeStoryboard(o: { topic: string; title: string; shots: 
   const allowed = o.allowed.length ? o.allowed : [...STYLES];
   const candidates = o.forced ? [o.forced] : allowed;
   const support = SUPPORT.filter((s) => allowed.includes(s));
-  const docs = await Promise.all([...new Set([...candidates, ...support])].map(async (s) => `### Style "${s}"\n${await skillDocs(s)}`));
+  const docs = await Promise.all([...new Set([...candidates, ...support, ...(allowed.includes('stick-figure') ? ['stick-figure' as Style] : [])])].map(async (s) => `### Style "${s}"\n${await skillDocs(s)}`));
   const shotList = o.shots.map((s, i) => `${i + 1}. (${(s.end - s.start).toFixed(1)} s) "${s.text}"`).join('\n');
 
   const prompt = `You are the animator for a faceless YouTube Shorts / Instagram Reels explainer channel (India, general audience).
@@ -59,7 +61,8 @@ ${shotList}
 Animation styles available (each shot is rendered from a JSON spec by a template):
 ${candidates.map((s) => `- ${s}: ${STYLE_GUIDE[s]}`).join('\n')}
 ${o.forced ? '' : `Pick the ONE main style that fits this topic best.${o.avoid.length ? ` Recent shorts used ${o.avoid.join(', ')}; prefer a different style if another fits about as well.` : ''}`}
-At least half of the shots (and the first shot) must use the main style. ${support.length ? `Other shots may use ${support.join(' or ')} when the line is about numbers or a process and the main style can't show it.` : ''}
+If the main style is stick-figure, graph or minimal-graphics, at least half of the shots (and the first shot) use it, and other shots may use ${[...new Set(['stick-figure', ...support])].filter((s) => allowed.includes(s as Style)).join(' or ')} where the main style can't show the line.
+If the main style is map-route or breakdown, use it for the 1 or 2 shots that show the place or the product (one of them early), and use stick-figure${support.length ? `, ${support.join(' or ')}` : ''} for the other shots.
 
 Rules for every spec:
 - Show what the voiceover line says, so the picture and the words match. One idea per shot.
@@ -80,10 +83,13 @@ with exactly ${o.shots.length} shots, in order.`;
     : (await generate(prompt, { temperature: 0.6, json: true })).text ?? '';
   const ans = Answer.parse(extractJson(raw));
   const main = o.forced ?? (allowed.includes(ans.style) ? ans.style : 'stick-figure');
+  const used: Partial<Record<Style, number>> = {};
   const shots: ShotPlan[] = o.shots.map((shot, i) => {
     const got = ans.shots[i];
     let style = got?.style ?? main;
     if (!allowed.includes(style) && style !== main) style = main;
+    used[style] = (used[style] ?? 0) + 1;
+    if (KEY_ONLY[style] && used[style]! > KEY_ONLY[style]!) return { style: 'stick-figure', spec: fallbackSpec(shot.text) };
     const spec = { ...(got?.spec ?? fallbackSpec(shot.text)) };
     if (!got) style = 'stick-figure';
     if (style === 'map-route') {

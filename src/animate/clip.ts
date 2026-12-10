@@ -52,7 +52,7 @@ export function stopServer() { server?.close(); server = null; }
 
 let counter = 0;
 export async function renderClip(browser: Browser, style: Style, spec: Record<string, unknown>, out: string,
-  o: { fps?: number; still?: number } = {}): Promise<{ seconds: number }> {
+  o: { fps?: number; still?: number; maxSeconds?: number } = {}): Promise<{ seconds: number }> {
   const fps = o.fps ?? 30;
   const template = await readFile(path.join(animateDir, style, 'template.html'), 'utf8');
   if (!template.includes('/*SPEC*/null')) throw new Error(`${style} template has no /*SPEC*/null placeholder`);
@@ -85,18 +85,23 @@ export async function renderClip(browser: Browser, style: Style, spec: Record<st
       await writeFile(out, await frame(Math.min(o.still, duration), 'png'));
       return { seconds: duration };
     }
-    const n = Math.round(duration * fps);
-    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(fps), '-c:v', 'mjpeg', '-i', '-',
+    // The 3D map waits for map tiles on every frame, which is slow on CPU-only machines: draw it at 15 fps
+    // and let ffmpeg repeat frames. Every style gets a time cap so one slow shot can't sink the whole run.
+    const drawFps = style === 'map-route' ? Math.min(15, fps) : fps;
+    const n = Math.round(duration * drawFps);
+    const deadline = Date.now() + (o.maxSeconds ?? 600) * 1000;
+    const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(drawFps), '-c:v', 'mjpeg', '-i', '-',
       '-vf', 'format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-r', String(fps), out], { stdio: ['pipe', 'inherit', 'inherit'] });
     const done = new Promise<number>((r) => ff.on('close', r));
     for (let i = 0; i < n; i++) {
-      const buf = await frame(i / fps);
+      if (Date.now() > deadline) { ff.stdin.destroy(); ff.kill(); throw new Error(`${style} shot took longer than ${o.maxSeconds ?? 600}s`); }
+      const buf = await frame(i / drawFps);
       if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
     }
     ff.stdin.end();
     if ((await done) !== 0) throw new Error(`ffmpeg failed for ${out}`);
     if (errors.length) console.warn(`  ${style} page warnings: ${errors.slice(0, 3).join(' | ')}`);
-    return { seconds: n / fps };
+    return { seconds: n / drawFps };
   } finally {
     pages.delete(id);
     await context.close();
