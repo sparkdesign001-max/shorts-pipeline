@@ -1,6 +1,6 @@
 # Trending Shorts Pipeline
 
-Every 3 hours it posts a 10 to 55 second short to YouTube Shorts and Instagram Reels (8 a day): a mix of "how does it work" explainers (how a dam, a fan or a motor works), today's trending topics in India, rotating formats, and wordless satisfying/ASMR loops (a ball filling a ring, a bell curve of falling balls, kinetic sand slicing, a domino spiral) with sound made from the animation itself. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
+Every 3 hours it posts a 10 to 55 second short to YouTube Shorts and Instagram Reels (8 a day): a mix of "how does it work" explainers (how a dam, a fan or a motor works), trending topics in the US, UK, Canada and Australia, rotating formats, and wordless satisfying/ASMR loops (a ball filling a ring, a bell curve of falling balls, kinetic sand slicing, a domino spiral) with sound made from the animation itself. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
 
 ```
 every 6 h   Save today's trends (Google Trends RSS) ─▶ daily-plans branch, plans/trends.json
@@ -14,7 +14,7 @@ every 3 h   Create daily shorts takes the oldest script:
 
 ## How it runs on GitHub
 
-1. **Save today's trends** stores India's trending searches in `plans/trends.json` on the `daily-plans` branch.
+1. **Save today's trends** stores trending searches from the US, UK, Canada and Australia in `plans/trends.json` on the `daily-plans` branch.
 2. A scheduled Claude task follows [plans/WRITING.md](plans/WRITING.md): it picks the mix, checks the facts on the web and queues each script as an issue labelled `queued`, with the plan as JSON in the body.
 3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry).
 
@@ -39,7 +39,7 @@ Limits to know: YouTube's default API quota is 10,000 units a day, and an upload
 
 | Variable | Default |
 |---|---|
-| `TRENDS_GEO` | `IN` |
+| `TRENDS_GEO` | `US,GB,CA,AU` (countries for the trend list) |
 | `VOICE_ENGINE` | `kokoro` (free, open voice). `google` switches back to Google Cloud Text-to-Speech (needs `GCP_SA_KEY` and billing) |
 | `KOKORO_VOICE` | `af_heart` (US). Try `am_michael`, `af_bella`, `bf_emma` (UK), `bm_george` (UK) |
 | `YT_PRIVACY` | `public` |
