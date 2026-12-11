@@ -1,0 +1,1193 @@
+{
+ "kind": "trend",
+ "series": "Explained in 60 Seconds",
+ "topic": "Why storms spin opposite ways on each side of the equator",
+ "title": "Why do these two storms spin opposite ways? #shorts",
+ "hook": "Two storms, one ocean, spinning in opposite directions. Here's why.",
+ "beats": [
+  {
+   "text": "North of the equator, storms spin counterclockwise. South of it, they spin clockwise."
+  },
+  {
+   "text": "Blame Earth's spin. Stand on the equator and you're moving east at about 1,000 miles an hour."
+  },
+  {
+   "text": "Near the poles you barely move at all. So air rushing toward a storm drifts sideways."
+  },
+  {
+   "text": "In the north it bends right, in the south it bends left. That twist is the Coriolis effect."
+  }
+ ],
+ "cta": "Send this to someone who thinks it decides how toilets flush.",
+ "description": "Storms north of the equator spin counterclockwise and storms south of it spin clockwise. Earth's spin bends the air rushing in, and that bend is the Coriolis effect.",
+ "hashtags": [
+  "#weather",
+  "#science",
+  "#coriolis",
+  "#shorts"
+ ],
+ "sources": [
+  {
+   "title": "A Powerful Force (NOAA SciJinks)",
+   "url": "https://scijinks.gov/coriolis"
+  },
+  {
+   "title": "Coriolis effect (National Geographic Education)",
+   "url": "https://education.nationalgeographic.org/resource/coriolis-effect-1/"
+  }
+ ],
+ "style": "diorama",
+ "why": "A trend told as a 3D scene: an ocean slab split by the equator, two storms visibly spinning opposite ways, and a spinning globe for the cause.",
+ "shots": [
+  {
+   "style": "diorama",
+   "spec": {
+    "world": {
+     "span": 20,
+     "center": [
+      0,
+      0,
+      0
+     ],
+     "seed": 7,
+     "sky": [
+      "#7fb6ea",
+      "#e6f1fb"
+     ],
+     "parts": [
+      {
+       "id": "ocean",
+       "kind": "ground",
+       "size": [
+        38,
+        28
+       ],
+       "depth": 5,
+       "grass": "#3e8fd6",
+       "layers": [
+        "#2f78bf",
+        "#2a68a6",
+        "#22578c",
+        "#1b4672"
+       ]
+      },
+      {
+       "id": "equator",
+       "kind": "box",
+       "color": "#ffd23f",
+       "glow": "#ffb800",
+       "size": [
+        38,
+        0.08,
+        0.4
+       ],
+       "pos": [
+        0,
+        0.03,
+        0
+       ]
+      },
+      {
+       "kind": "panel",
+       "text": "EQUATOR",
+       "size": [
+        4.2,
+        1.1
+       ],
+       "bg": "#26262a",
+       "pos": [
+        -13,
+        0.9,
+        0.4
+       ]
+      },
+      {
+       "kind": "panel",
+       "text": "NORTH",
+       "size": [
+        3.2,
+        0.9
+       ],
+       "bg": "#d8453b",
+       "pos": [
+        -13,
+        0.8,
+        -10
+       ]
+      },
+      {
+       "kind": "panel",
+       "text": "SOUTH",
+       "size": [
+        3.2,
+        0.9
+       ],
+       "bg": "#3f6fd8",
+       "pos": [
+        -13,
+        0.8,
+        10
+       ]
+      },
+      {
+       "id": "north",
+       "kind": "group",
+       "pos": [
+        -1.5,
+        0,
+        -6
+       ],
+       "anim": [
+        {
+         "type": "spin",
+         "axis": "y",
+         "rpm": 9,
+         "dir": 1
+        }
+       ],
+       "parts": [
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          5.6,
+          0.55
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          0.9,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          0
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          4.2,
+          0.48000000000000004
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          70
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          2.8,
+          0.41000000000000003
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          2.1,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          150
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          1.6,
+          0.34
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          2.6,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          230
+         ]
+        },
+        {
+         "kind": "cylinder",
+         "color": "#2a4f7a",
+         "size": [
+          0.9,
+          0.3
+         ],
+         "anchor": "bottom",
+         "pos": [
+          0,
+          0.02,
+          0
+         ]
+        },
+        {
+         "kind": "arrow",
+         "color": "#ffd23f",
+         "size": 1.8,
+         "pos": [
+          -0.9,
+          3.2,
+          3.0
+         ],
+         "rot": [
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "kind": "arrow",
+         "color": "#ffd23f",
+         "size": 1.8,
+         "pos": [
+          0.9,
+          3.2,
+          -3.0
+         ],
+         "rot": [
+          0,
+          180,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "id": "south",
+       "kind": "group",
+       "pos": [
+        2,
+        0,
+        6
+       ],
+       "anim": [
+        {
+         "type": "spin",
+         "axis": "y",
+         "rpm": 9,
+         "dir": -1
+        }
+       ],
+       "parts": [
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          5.6,
+          0.55
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          0.9,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          0
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          4.2,
+          0.48000000000000004
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          1.5,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          70
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          2.8,
+          0.41000000000000003
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          2.1,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          150
+         ]
+        },
+        {
+         "kind": "torus",
+         "color": "#ffffff",
+         "size": [
+          1.6,
+          0.34
+         ],
+         "arc": 270,
+         "pos": [
+          0,
+          2.6,
+          0
+         ],
+         "rot": [
+          90,
+          0,
+          230
+         ]
+        },
+        {
+         "kind": "cylinder",
+         "color": "#2a4f7a",
+         "size": [
+          0.9,
+          0.3
+         ],
+         "anchor": "bottom",
+         "pos": [
+          0,
+          0.02,
+          0
+         ]
+        },
+        {
+         "kind": "arrow",
+         "color": "#ffd23f",
+         "size": 1.8,
+         "pos": [
+          0.9,
+          3.2,
+          3.0
+         ],
+         "rot": [
+          0,
+          180,
+          0
+         ]
+        },
+        {
+         "kind": "arrow",
+         "color": "#ffd23f",
+         "size": 1.8,
+         "pos": [
+          -0.9,
+          3.2,
+          -3.0
+         ],
+         "rot": [
+          0,
+          0,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "id": "globe",
+       "kind": "group",
+       "pos": [
+        12,
+        0,
+        -7
+       ],
+       "parts": [
+        {
+         "kind": "cylinder",
+         "color": "#e9e4dc",
+         "size": [
+          2.4,
+          0.6
+         ],
+         "anchor": "bottom",
+         "pos": [
+          0,
+          0,
+          0
+         ]
+        },
+        {
+         "kind": "cylinder",
+         "color": "#8f979f",
+         "size": [
+          0.25,
+          1.2
+         ],
+         "anchor": "bottom",
+         "pos": [
+          0,
+          0.6,
+          0
+         ]
+        },
+        {
+         "id": "earth",
+         "kind": "group",
+         "pos": [
+          0,
+          4.2,
+          0
+         ],
+         "anim": [
+          {
+           "type": "spin",
+           "axis": "y",
+           "rpm": 8
+          }
+         ],
+         "parts": [
+          {
+           "kind": "sphere",
+           "color": "#3e8fd6",
+           "size": 5
+          },
+          {
+           "kind": "sphere",
+           "color": "#5fae3f",
+           "size": 2.0,
+           "pos": [
+            1.3,
+            1.0,
+            1.4
+           ]
+          },
+          {
+           "kind": "sphere",
+           "color": "#5fae3f",
+           "size": 1.6,
+           "pos": [
+            -1.7,
+            -0.6,
+            1.0
+           ]
+          },
+          {
+           "kind": "sphere",
+           "color": "#5fae3f",
+           "size": 1.8,
+           "pos": [
+            0.2,
+            -0.4,
+            -2.0
+           ]
+          },
+          {
+           "kind": "sphere",
+           "color": "#ffffff",
+           "size": 1.6,
+           "pos": [
+            0,
+            2.0,
+            0
+           ]
+          },
+          {
+           "kind": "torus",
+           "color": "#ffd23f",
+           "glow": "#ffb800",
+           "size": [
+            5.25,
+            0.14
+           ],
+           "rot": [
+            90,
+            0,
+            0
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "island",
+       "kind": "group",
+       "pos": [
+        -12,
+        0,
+        5
+       ],
+       "parts": [
+        {
+         "kind": "cylinder",
+         "color": "#e8d39a",
+         "size": [
+          4.5,
+          0.5
+         ],
+         "top": 1.8,
+         "pos": [
+          0,
+          0.2,
+          0
+         ]
+        },
+        {
+         "kind": "tree",
+         "pos": [
+          -0.5,
+          0.4,
+          0
+         ],
+         "size": 1.1,
+         "color": "#3f9a4a"
+        },
+        {
+         "kind": "tree",
+         "pos": [
+          0.8,
+          0.4,
+          0.6
+         ],
+         "size": 0.8,
+         "color": "#3f9a4a"
+        }
+       ]
+      },
+      {
+       "id": "boat",
+       "kind": "group",
+       "pos": [
+        11,
+        0,
+        8
+       ],
+       "anim": [
+        {
+         "type": "bob",
+         "axis": "y",
+         "dist": 0.12,
+         "hz": 0.6
+        }
+       ],
+       "parts": [
+        {
+         "kind": "box",
+         "color": "#ffffff",
+         "size": [
+          2.4,
+          0.6,
+          1.0
+         ],
+         "radius": 0.25,
+         "pos": [
+          0,
+          0.3,
+          0
+         ]
+        },
+        {
+         "kind": "box",
+         "color": "#d8453b",
+         "size": [
+          0.9,
+          0.7,
+          0.8
+         ],
+         "pos": [
+          -0.3,
+          0.95,
+          0
+         ]
+        }
+       ]
+      },
+      {
+       "kind": "cloud",
+       "pos": [
+        6,
+        8,
+        -12
+       ],
+       "size": 1.3
+      },
+      {
+       "kind": "cloud",
+       "pos": [
+        -9,
+        9,
+        -13
+       ],
+       "size": 1.0
+      }
+     ]
+    },
+    "cams": [
+     {
+      "at": 0,
+      "from": {
+       "pos": [
+        0.3,
+        23,
+        18
+       ],
+       "look": [
+        0.3,
+        0,
+        0.5
+       ]
+      },
+      "to": {
+       "pos": [
+        0.3,
+        20,
+        15
+       ],
+       "look": [
+        0.3,
+        0,
+        0.5
+       ]
+      }
+     },
+     {
+      "at": 2.4,
+      "from": {
+       "pos": [
+        -1.5,
+        9,
+        4.5
+       ],
+       "look": [
+        -1.5,
+        1.5,
+        -6
+       ]
+      },
+      "to": {
+       "pos": [
+        0.5,
+        8,
+        3.5
+       ],
+       "look": [
+        -1.5,
+        1.5,
+        -6
+       ]
+      }
+     }
+    ],
+    "labels": [
+     {
+      "text": "opposite spins",
+      "target": "north",
+      "offset": [
+       0,
+       3.4,
+       0
+      ],
+      "show": [
+       2.6,
+       4.6
+      ],
+      "dx": 160,
+      "dy": -120
+     }
+    ],
+    "chapter": {
+     "text": "twin storms",
+     "at": 0.2,
+     "until": 2.2
+    }
+   }
+  },
+  {
+   "style": "diorama",
+   "spec": {
+    "cams": [
+     {
+      "at": 0,
+      "from": {
+       "pos": [
+        -1.5,
+        14,
+        4.5
+       ],
+       "look": [
+        -1.5,
+        0.5,
+        -6
+       ]
+      },
+      "to": {
+       "pos": [
+        -0.5,
+        12,
+        2.5
+       ],
+       "look": [
+        -1.5,
+        0.5,
+        -6
+       ]
+      }
+     },
+     {
+      "at": 2.8,
+      "from": {
+       "pos": [
+        2,
+        14,
+        16.5
+       ],
+       "look": [
+        2,
+        0.5,
+        6
+       ]
+      },
+      "to": {
+       "pos": [
+        3,
+        12,
+        14.5
+       ],
+       "look": [
+        2,
+        0.5,
+        6
+       ]
+      }
+     }
+    ],
+    "labels": [
+     {
+      "text": "counterclockwise",
+      "target": "north",
+      "offset": [
+       0,
+       2.5,
+       0
+      ],
+      "show": [
+       0.4,
+       2.7
+      ],
+      "dx": 170,
+      "dy": -60
+     },
+     {
+      "text": "clockwise",
+      "target": "south",
+      "offset": [
+       0,
+       2.5,
+       0
+      ],
+      "show": [
+       3.1,
+       5.5
+      ],
+      "dx": -170,
+      "dy": -60
+     }
+    ]
+   }
+  },
+  {
+   "style": "diorama",
+   "spec": {
+    "cams": [
+     {
+      "at": 0,
+      "orbit": {
+       "look": [
+        12,
+        4.2,
+        -7
+       ],
+       "radius": 17,
+       "height": 6,
+       "from": -30,
+       "to": 15
+      }
+     },
+     {
+      "at": 3.4,
+      "from": {
+       "pos": [
+        14,
+        6,
+        4
+       ],
+       "look": [
+        12,
+        4.2,
+        -7
+       ]
+      },
+      "to": {
+       "pos": [
+        13,
+        5.5,
+        3
+       ],
+       "look": [
+        12,
+        4.2,
+        -7
+       ]
+      }
+     }
+    ],
+    "labels": [
+     {
+      "text": "Earth spins",
+      "target": "earth",
+      "offset": [
+       0,
+       2.6,
+       0
+      ],
+      "show": [
+       0.4,
+       3.2
+      ],
+      "dx": -160,
+      "dy": -110
+     },
+     {
+      "text": "{n} mph",
+      "target": "earth",
+      "offset": [
+       2.6,
+       0,
+       0
+      ],
+      "count": {
+       "from": 0,
+       "to": 1000
+      },
+      "show": [
+       3.6,
+       6.5
+      ],
+      "dx": -200,
+      "dy": 120
+     }
+    ],
+    "anim": {
+     "equator": [
+      {
+       "type": "glow",
+       "at": 3.5,
+       "color": "#ffd23f",
+       "pulse": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "style": "diorama",
+   "spec": {
+    "cams": [
+     {
+      "at": 0,
+      "from": {
+       "pos": [
+        12,
+        13,
+        3
+       ],
+       "look": [
+        12,
+        5.8,
+        -7
+       ]
+      },
+      "to": {
+       "pos": [
+        12,
+        11,
+        1
+       ],
+       "look": [
+        12,
+        5.6,
+        -7
+       ]
+      }
+     },
+     {
+      "at": 3.4,
+      "from": {
+       "pos": [
+        -1.5,
+        7,
+        -15
+       ],
+       "look": [
+        -1.5,
+        1.2,
+        -6
+       ]
+      },
+      "to": {
+       "pos": [
+        -2.5,
+        6,
+        -13
+       ],
+       "look": [
+        -1.5,
+        1.2,
+        -6
+       ]
+      }
+     }
+    ],
+    "labels": [
+     {
+      "text": "slower here",
+      "target": "earth",
+      "offset": [
+       0,
+       2.4,
+       0
+      ],
+      "show": [
+       0.4,
+       3.2
+      ],
+      "dx": 180,
+      "dy": -40
+     }
+    ],
+    "flows": [
+     {
+      "kind": "air",
+      "path": [
+       [
+        -0.5,
+        1.6,
+        -13
+       ],
+       [
+        -0.8,
+        1.6,
+        -10.5
+       ],
+       [
+        -2.1,
+        1.6,
+        -8.5
+       ],
+       [
+        -3.7,
+        1.6,
+        -7.1
+       ]
+      ],
+      "at": 3.6,
+      "dur": 2.2,
+      "beads": 8,
+      "width": 0.12
+     }
+    ]
+   }
+  },
+  {
+   "style": "diorama",
+   "spec": {
+    "cams": [
+     {
+      "at": 0,
+      "from": {
+       "pos": [
+        0.5,
+        15,
+        0
+       ],
+       "look": [
+        -1.5,
+        1,
+        -6
+       ]
+      },
+      "to": {
+       "pos": [
+        1.5,
+        13,
+        -1
+       ],
+       "look": [
+        -1.5,
+        1,
+        -6
+       ]
+      }
+     },
+     {
+      "at": 3.6,
+      "from": {
+       "pos": [
+        4,
+        15,
+        14.5
+       ],
+       "look": [
+        2,
+        1,
+        6
+       ]
+      },
+      "to": {
+       "pos": [
+        3,
+        13,
+        13.5
+       ],
+       "look": [
+        2,
+        1,
+        6
+       ]
+      }
+     }
+    ],
+    "labels": [
+     {
+      "text": "bends right",
+      "point": [
+       -3.7,
+       1.6,
+       -7.1
+      ],
+      "show": [
+       0.5,
+       3.3
+      ],
+      "dx": -150,
+      "dy": -120
+     },
+     {
+      "text": "bends left",
+      "point": [
+       0.8,
+       1.6,
+       7.1
+      ],
+      "show": [
+       4.0,
+       6.8
+      ],
+      "dx": -150,
+      "dy": -120
+     }
+    ],
+    "flows": [
+     {
+      "kind": "air",
+      "path": [
+       [
+        -0.5,
+        1.6,
+        -13
+       ],
+       [
+        -0.8,
+        1.6,
+        -10.5
+       ],
+       [
+        -2.1,
+        1.6,
+        -8.5
+       ],
+       [
+        -3.7,
+        1.6,
+        -7.1
+       ]
+      ],
+      "at": 0,
+      "dur": 1.2,
+      "beads": 8,
+      "width": 0.12
+     },
+     {
+      "kind": "air",
+      "path": [
+       [
+        3,
+        1.6,
+        13
+       ],
+       [
+        2.8,
+        1.6,
+        10.5
+       ],
+       [
+        2,
+        1.6,
+        8.5
+       ],
+       [
+        0.8,
+        1.6,
+        7.1
+       ]
+      ],
+      "at": 3.7,
+      "dur": 1.4,
+      "beads": 8,
+      "width": 0.12
+     }
+    ],
+    "chapter": {
+     "text": "Coriolis effect",
+     "at": 5.2,
+     "until": 7.2
+    }
+   }
+  },
+  {
+   "style": "diorama",
+   "spec": {
+    "cams": [
+     {
+      "at": 0,
+      "orbit": {
+       "look": [
+        0,
+        1,
+        0
+       ],
+       "radius": 24,
+       "height": 13,
+       "from": 25,
+       "to": -15
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
