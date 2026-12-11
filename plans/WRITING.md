@@ -33,22 +33,41 @@ reads American English.
 
 ## 2a. Pick the mix
 
-Across any 8 shorts in a row (a day), aim for roughly:
-- **3 explainers** (`"kind": "explainer"`, series "How It Works"): how a simple everyday thing works: a dam, a ceiling
-  fan, an electric motor, a fridge. From `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism,
-  explained so a 12-year-old gets it, with a satisfying "oh, that's how" moment.
-- **2 trends** (`"kind": "trend"`, series "Explained in 60 Seconds" or "In One Minute"): what the English-speaking world is searching and talking
-  about right now, explained: the story, the number, the why. Skip deaths, crime, tragedies, elections, religion and
-  anything about a private person. Use graph or line-graph when there are real numbers.
-- **1 rotating** (`"kind": "other"`): "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
-  one minute (how something works, never personal advice), sports rules explained (NFL, NBA, soccer, F1), "what if" stick-figure
-  scenarios, and in late December, 2026 recaps.
-- **2 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
-  (format in section 4b). Spread them out, never two in a row, and never the same scene twice in a row.
+**The look of the channel is the 3D `diorama` style**: a colourful, toy-like 3D world where the thing really moves,
+glowing flows show what travels, and one-word captions pop in a black pill. That's what Thejas wants most of the
+reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0). So pick topics that become a little
+3D world, and write them in diorama.
 
-No two shorts in a row of the same kind or the same main style. Rotate hook types (a question, a surprising number, a
-bold claim, "you've been doing X wrong"). YouTube demonetizes repetitive, template-like uploads, so sameness is the
-main thing to avoid.
+Across any 8 shorts in a row (a day), aim for roughly:
+- **4 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
+  dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
+  `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
+  a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
+- **2 trends** (`"kind": "trend"`, series "Explained in 60 Seconds" or "In One Minute"): what the English-speaking
+  world is searching and talking about right now, explained: the story, the number, the why. Skip deaths, crime,
+  tragedies, elections, religion and anything about a private person. **Prefer trends you can stage as a 3D scene**
+  (a storm over an ocean slab, a rocket on its pad, a stadium, a new bridge, a heatwave over a city, a price as bars
+  rising out of the ground; recipes in `animate/diorama/SKILL.md` section 4). Use diorama for those. Only when a trend
+  is mostly numbers with nothing physical to show, use graph or line-graph instead.
+- **1 rotating** (`"kind": "other"`): "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
+  one minute (how something works, never personal advice), sports rules explained (NFL, NBA, soccer, F1), "what if"
+  scenarios, and in late December, 2026 recaps. Diorama by default (a figure in a little world, a pitch, a room);
+  stick-figure only when the idea is all about people's feelings or a joke diorama can't stage.
+- **1 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
+  (format in section 4b). Never two in a row, and never the same scene twice in a row.
+
+So at least 6 of every 8 shorts are diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
+breakdown) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
+a single shot in another style is fine only where the 3D world truly can't show that line.
+
+YouTube demonetizes repetitive, template-like uploads, so with one main style the variety has to come from inside it:
+- No two shorts in a row of the same kind, and never the same setting twice in a row. Rotate settings: countryside,
+  city street, kitchen or room (the slab as a floor), ocean, desert, snow, a factory, a stadium, a launch pad, outer
+  space (dark sky, no slab or a small rock slab).
+- Change the palette every time: `sky` colours (day, dusk, night, stormy), the slab's `grass` and `layers`, the
+  colours of the main machine. Night scenes with glowing flows and lit windows look great; use them about 1 in 4.
+- Vary the opening camera (a fast push-in, a top-down drop, an orbit, a low glide past the machine) and the hook type
+  (a question, a surprising number, a bold claim, "you've been doing X wrong").
 
 ## 3. Research
 
@@ -123,18 +142,20 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   number with real values the script says.
 - The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
   the main style for every shot. Keep each line under about 28 characters.
-- `diorama`: a soft, toy-like 3D world built from code (ground slab with a cut-away, houses, rivers, pylons, pipes, gears,
-  coils, wheels) where the machine really moves, glowing flows show water or energy travelling, and black pill labels point
-  at parts. Captions become one word at a time in a black pill near the top. This is the look Thejas wants most: use it
-  as the main style for explainers of physical things (pumps, dams, fans, motors, locks, engines). Write the `world` once
+- `diorama` (**the main style**, see 2a): a soft, toy-like 3D world built from code (ground slab with a cut-away,
+  houses, rivers, pylons, pipes, gears, coils, wheels, figures, cars, plus boxes, spheres, cylinders and tori for
+  anything else) where the machine really moves, glowing flows show water, air, heat or energy travelling, and black
+  pill labels point at parts. Captions become one word at a time in a black pill near the top. Write the `world` once
   in the first shot; later shots reuse it and only give `cams`, `labels`, `flows`, `anim` and an optional `chapter`.
-  Change the camera every 1.5 to 3 seconds, go close on the part each line talks about, and keep labels out of the top
-  fifth. Full format: `animate/diorama/SKILL.md`; worked example: `animate/diorama/examples/hand-pump.json`. Render a
-  still of each shot to check it before queueing.
+  Make every shot diorama when you can. Change the camera every 1.5 to 3 seconds, go close on the part each line
+  talks about, and keep labels out of the top fifth. Full format: `animate/diorama/SKILL.md`; worked examples:
+  `animate/diorama/examples/hand-pump.json` (an explainer) and `animate/diorama/examples/twin-storms.json` (a trend
+  staged as a 3D scene, built only from primitives). Render a still of each shot to check it before queueing.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
-Pick one main style per short (`style`) and use it for the first shot and at least half of the shots (breakdown: 1 or
-2 key shots). Other shots may use stick-figure, minimal-graphics or graph where the main style can't show the line.
+Pick one main style per short (`style`), normally `diorama`, and use it for the first shot and at least half of the
+shots (for diorama, ideally all of them; breakdown: 1 or 2 key shots). Other shots may use stick-figure,
+minimal-graphics or graph where the main style can't show the line.
 
 Rules for every spec:
 - Show what that shot's line says. On-screen text is short: a title up to about 36 characters, labels up to 4 words.

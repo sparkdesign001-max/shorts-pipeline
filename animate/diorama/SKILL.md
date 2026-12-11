@@ -83,3 +83,37 @@ Animations (`anim` on a part runs on the reel's clock so it carries on across cu
 Look at stills of every shot before you queue it (`src/animate/clip.ts` `renderClip(..., { still: t })` with
 `REMOTION_BROWSER=/opt/pw-browsers/chromium`): the part the line talks about is big and in frame, labels point at the
 right thing and don't sit in the top fifth, and nothing shows the underside of the ground.
+
+## 4. Recipes: staging any topic as a little 3D world
+
+Diorama is the main style for almost every short, not only machines. Build what the line talks about from the kit and
+primitives, keep it chunky and colourful, and make something move in every shot. Worked example of a non-machine
+topic: `examples/twin-storms.json` (an ocean slab split by a glowing equator, two storms spinning opposite ways, a
+spinning globe on a stand).
+
+- **Weather**: an ocean slab (`grass` and `layers` in blues), a storm = a `group` of 3 or 4 flat white `torus` rings
+  (`arc` 270, `rot [90, 0, ry]` with a different `ry` each, stacked a little higher and smaller) spinning on `y`, with
+  yellow `arrow`s inside the group to show the direction. Rain = `flows` of kind water going down; heat = `heat` flows
+  rising off a city; a heatwave = an orange-red `sky`.
+- **Earth and space**: a globe = a blue `sphere` with a few green spheres pushed into its surface for land, a white
+  cap, and a glowing `torus` for the equator, inside a group that spins on `y`. Space = a near-black `sky`, a small
+  rock slab or none, planets as spheres, a rocket from `cylinder` + `cone` + fins (`box`), its exhaust as a `heat`
+  flow, lift-off with `move`.
+- **Numbers and prices**: bars rising out of the slab = `box` with `"anchor": "bottom"` and a `scale` anim on `y`
+  (from 0.05), one colour per bar, a `panel` sign in front of each, and a counting label (`count`) for the number the
+  script says. Money = stacks of thin green boxes or gold `cylinder` coins.
+- **Cities and news places**: `skyline` far back, `house`es, `road`s with `car`s that `move`, a bridge from `box`
+  deck and `cylinder` towers, a stadium from a green slab with white lines (thin boxes) and stands (stepped boxes).
+- **People and everyday life**: `figure`s (vary `shirt`, `pants`, `skin`, `hair`) on a slab used as a floor, walls as
+  thin boxes (leave the front open, like a doll's house), furniture from boxes, a `bulb` that lights with `lightsOn`.
+- **Sports rules**: a pitch slab in the sport's colours, goals or hoops from cylinders and tori, players as figures,
+  the ball as a `sphere` that `move`s along the play, the rule's key spot glowing.
+- **Inside the body or tiny things**: a big cut-away slab in pinks and reds, tubes (`pipe` with `material: glass`)
+  with `flows` running through, cells as spheres that `pop` in.
+
+Palette and setting change every short (see `plans/WRITING.md` 2a): day, dusk (`["#f7a35c", "#fde3c8"]`), night
+(`["#0d1b2a", "#27405f"]` with lit windows and glowing flows), stormy (`["#5d6d7e", "#aab7c4"]`), desert slabs in
+sand colours, snow slabs in white and pale blue.
+
+Keep render time in mind: every frame is drawn on GitHub's CPU runners (the 36-second hand pump took about 19 minutes
+on a 2-core runner). Keep worlds lean: no huge `forest` counts, and only a few flows on screen at once.
