@@ -1,0 +1,44 @@
+name: Save performance
+# Once a day: how every posted short is doing on YouTube (views, % viewed, subscribers) and Instagram, saved to
+# plans/performance.json and plans/performance.md on the daily-plans branch. The Claude writing task reads them
+# (plans/WRITING.md, step 1) to lean toward the kinds, styles and hooks that work.
+on:
+  schedule:
+    - cron: '40 19 * * *' # 1:10 AM India time, before the 1:40 AM writing run
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency: daily-plans
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Fetch views and retention
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          npx tsx src/tools/stats.ts "$RUNNER_TEMP/stats"
+          cat "$RUNNER_TEMP/stats/performance.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save to the daily-plans branch
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin daily-plans >/dev/null; then
+            git fetch -q origin daily-plans && git checkout -q -B daily-plans origin/daily-plans
+          else
+            git checkout -q --orphan daily-plans && git rm -rqf . && printf '# Daily plans\n\nWritten by the workflows, read by the Claude writing task. See plans/WRITING.md on main.\n' > README.md
+          fi
+          mkdir -p plans && cp "$RUNNER_TEMP"/stats/performance.* plans/
+          git add -A && { git commit -qm "Performance $(TZ=Asia/Kolkata date '+%F %H:%M')" || exit 0; } && git push -q origin daily-plans

@@ -12,7 +12,10 @@
     "plan": "tsx src/plan.ts",
     "daily": "tsx src/plan.ts --make",
     "check-plan": "tsx src/plans.ts",
-    "hookscore": "tsx src/hookscore.ts"
+    "hookscore": "tsx src/hookscore.ts",
+    "titlecheck": "tsx src/titlelint.ts",
+    "stats": "tsx src/tools/stats.ts",
+    "weekly-review": "tsx src/tools/weekly-review.ts"
   },
   "keywords": [],
   "author": "",
