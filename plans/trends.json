@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T09:08:51.433Z",
+  "fetchedAt": "2026-12-12T14:53:02.746Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,292 @@
   ],
   "trends": [
     {
-      "title": "manchester city financial breaches penalty",
-      "traffic": 5000,
+      "title": "liverpool vs leeds",
+      "traffic": 2000,
       "news": [
         {
-          "title": "207? 77? 42? Calculating how many points Man City could be deducted",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo",
+          "title": "Liverpool vs Leeds United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/ckjwj85e8z6xt",
           "source": "BBC"
         },
         {
-          "title": "Welcome to Manchester, the city rebuilt by Abu Dhabi – and now under a cloud",
-          "url": "https://www.nytimes.com/athletic/7845083/2026/12/10/manchester-city-abu-dhabi-investment/",
-          "source": "The New York Times"
+          "title": "Team news: Confirmed Liverpool line-up v Leeds United",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-leeds-united",
+          "source": "Liverpool FC"
         },
         {
-          "title": "David Squires on … protests and problems for Manchester’s mega-clubs",
-          "url": "https://www.theguardian.com/football/picture/2026/dec/08/david-squires-on-protests-problems-manchester-united-city-mega-clubs",
+          "title": "Iraola says there's no extra pressure on Liverpool after consecutive defeats",
+          "url": "https://www.dazn.com/en-CA/news/soccer/liverpool-premier-league-andoni-iraola-leeds-no-pressure/14czrpb8xjk4b1wgxodma39se2",
+          "source": "DAZN"
+        }
+      ],
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "fulham vs brentford",
+      "traffic": 1200,
+      "news": [
+        {
+          "title": "Fulham vs Brentford: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cry861z31lp3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Confirmed Fulham v Brentford team news: Yarmoliuk starts, Milambo in squad",
+          "url": "https://www.brentfordfc.com/en/news/first-team-confirmed-team-news-fulham-v-brentford-antoni-milambo-12-12-2026",
+          "source": "Brentford FC"
+        },
+        {
+          "title": "Pre-Brentford Press Conference",
+          "url": "https://www.fulhamfc.com/news/2026/december/11/pre-brentford-press-conference/",
+          "source": "Fulham FC"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "title": "ipswich town vs newcastle",
+      "traffic": 1200,
+      "news": [
+        {
+          "title": "Ipswich Town vs Newcastle United: Premier League preview, team news, stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/ckdd1qv8qne9t",
+          "source": "BBC"
+        },
+        {
+          "title": "Ipswich vs Newcastle LIVE! Premier League score updates, news, prediction, line-ups",
+          "url": "https://www.skysports.com/football/live-blog/13610599/ipswich-vs-newcastle-live-premier-league-score-updates-news-prediction-line-ups",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "O'Neil: I Expect a Lot of Chaos",
+          "url": "https://www.twtd.co.uk/ipswich-town-news/53381/oneil-i-expect-a-lot-of-chaos",
+          "source": "TWTD"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "title": "levante vs alavés",
+      "traffic": 400,
+      "news": [
+        {
+          "title": "Levante - Alavés en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/levante-alaves/2026/12/12/01_0101_20261212_855_173-directo.html",
+          "source": "MARCA"
+        },
+        {
+          "title": "El Alavés saltará al césped con una camiseta conmemorativa por sus 700 partidos en Primera... en el estadio donde ascendió gracias a un cruel penalti",
+          "url": "https://www.superdeporte.es/levante-ud/2026/12/12/alaves-saltara-cesped-camiseta-conmemorativa-levante-ud-penalti-137417925.html",
+          "source": "Superdeporte"
+        },
+        {
+          "title": "Levante UD vs Deportivo Alavés: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
+          "url": "https://rtvc.es/levante-ud-vs-deportivo-alaves-j16-laliga-ea-sports-26-27/",
+          "source": "Radio Televisión Canaria"
+        }
+      ],
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "chelsea vs london",
+      "traffic": 300,
+      "news": [
+        {
+          "title": "Watch WSL build-up: Leaders Chelsea host high-flying London City Lionesses",
+          "url": "https://www.bbc.com/sport/football/live/cq8j4kdzkvg3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Chelsea vs London City Lionesses LIVE! Women's Super League score updates, news, prediction, line-ups and highlights",
+          "url": "https://www.skysports.com/football/live-blog/13622730/chelsea-vs-london-city-lionesses-live-womens-super-league-score-updates-news-prediction-line-ups-and-highlights",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "'Today might be the last day' - the bond between Bronze & Putellas",
+          "url": "https://ca.sports.yahoo.com/news/today-might-last-day-bond-065728910.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "melbourne renegades vs perth scorchers standings",
+      "traffic": 20000,
+      "news": [
+        {
+          "title": "Scorchers, Renegades prepare for high-scoring BBL opener",
+          "url": "https://www.cricket.com.au/news/4622575/perth-scorchers-melbourne-renegades-bbl-16-chennai-ashton-turner-will-sutherland",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "Turner special hands Scorchers comfortable win in BBL opener in Chennai",
+          "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/melbourne-renegades-vs-perth-scorchers-1st-match-1545498/match-report",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "SQUAD: Melbourne Renegades name 14 player squad headed to Chennai",
+          "url": "https://www.melbournerenegades.com.au/news/4620018/melbourne-renegades-name-14-player-squad-headed-to-chennai",
+          "source": "Melbourne Renegades"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "australian summer heatwave warnings",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt",
           "source": "The Guardian"
+        },
+        {
+          "title": "‘Dangerous for everyone’: Days of heat coming",
+          "url": "https://www.news.com.au/technology/environment/multiday-heatwave-set-to-scorch-australia-with-temperatures-soaring-up-to-12c-above-average/news-story/154a1b854c780fe59bc6a2f0b85bd8e6",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Queensland braces for heatwaves, 'whack of humidity' for school holidays",
+          "url": "https://www.abc.net.au/news/2026-12-12/heatwave-warnings-issued-across-queensland-for-start-holidays/107490454",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "villarreal - rayo vallecano",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Villarreal - Rayo en directo | Última hora de LALIGA EA Sports en vivo hoy",
+          "url": "https://www.marca.com/futbol/laliga-ea-sports/villarreal-rayo/2026/12/12/01_0101_20261212_449_184-directo.html",
+          "source": "MARCA"
+        },
+        {
+          "title": "Iñigo Pérez: “Esperamos un partido abierto y con mucho ritmo”",
+          "url": "https://villarrealcf.es/rp-inigo-perez-previa-rayo-j16-2627/",
+          "source": "Villarreal CF"
+        },
+        {
+          "title": "Villarreal – Rayo: El reencuentro más esperado",
+          "url": "https://pasionporelrayo.com/villarreal-rayo-el-reencuentro-mas-esperado/",
+          "source": "Pasión por el Rayo"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "west ham vs bristol city",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "West Ham United v Bristol City: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c6ewv79ezwret",
+          "source": "BBC"
+        },
+        {
+          "title": "Parker: Alvarez out with hamstring injury, Pablo trains for first time",
+          "url": "https://m.dongqiudi.com/en/news/388230",
+          "source": "懂球帝"
+        },
+        {
+          "title": "West Ham United v Bristol City Prediction: 10/11 Mukasa a bright spark in troubled times",
+          "url": "https://news.bet365.com/en-gb/article/football-west-ham-united-bristol-city-prediction-and-tips/2026121113054806948",
+          "source": "news.bet365.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "gma deals and steals",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "'GMA' Deals & Steals on last chance gifts",
+          "url": "https://www.goodmorningamerica.com/shop/story/gma-deals-steals-chance-gifts-138852347",
+          "source": "Good Morning America"
+        },
+        {
+          "title": "'GMA' Deals & Steals Gifting Extravaganza",
+          "url": "https://abcnews.com/GMA/Shop/gma-deals-steals-gifting-extravaganza/story?id=138667643",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "‘GMA’ Deals & Steals on must-have Christmas gifts",
+          "url": "https://www.yahoo.com/news/videos/gma-deals-steals-must-christmas-084453057.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "houston weather",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Storms Moving into Houston This Weekend... Some Strong to Severe",
+          "url": "https://www.click2houston.com/weather/2026/12/12/storms-moving-into-houston-this-weekend-some-strong-to-severe/",
+          "source": "Click2Houston"
+        },
+        {
+          "title": "Houston weather: Heavy rain, strong storms possible this weekend",
+          "url": "https://www.fox26houston.com/weather/houston-weather-heavy-rain-strong-storms-possible-weekend",
+          "source": "FOX 26 Houston"
+        },
+        {
+          "title": "Houston weather: Scattered storms this weekend before much colder temperatures arrive Monday",
+          "url": "https://www.khou.com/article/weather/forecast/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "source": "KHOU"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "falkirk vs aberdeen",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Falkirk vs Aberdeen: Scottish Premiership updates & match report",
+          "url": "https://www.bbc.co.uk/sport/football/live/cmjeq485444dt",
+          "source": "BBC"
+        },
+        {
+          "title": "Falkirk (A) | Supporter Information",
+          "url": "https://www.afc.co.uk/en/news/falkirk-a-or-supporter-information",
+          "source": "Aberdeen FC"
+        },
+        {
+          "title": "REDS MUST GET NIZZY | Scottish Daily Express - newspaper",
+          "url": "https://www.magzter.com/stories/newspaper/Scottish-Daily-Express/REDS-MUST-GET-NIZZY",
+          "source": "Magzter"
         }
       ],
       "geos": [
@@ -32,23 +301,359 @@
       ]
     },
     {
-      "title": "central coast mariners vs brisbane roar standings",
-      "traffic": 2000,
+      "title": "kilmarnock vs dundee",
+      "traffic": 500,
       "news": [
         {
-          "title": "Roar extend unbeaten start amid more Mariners misery",
-          "url": "https://www.canberratimes.com.au/story/9407933/roar-extend-unbeaten-start-amid-more-mariners-misery/",
-          "source": "The Canberra Times"
+          "title": "Kilmarnock vs Dundee: Scottish Premiership updates & match report",
+          "url": "https://www.bbc.co.uk/sport/football/live/cky861z31111t",
+          "source": "BBC"
         },
         {
-          "title": "Roar star warns of Mariners ambush",
-          "url": "https://www.news.com.au/sport/football/nam-taehee-urges-unbeaten-brisbane-roar-to-avoid-ambush-against-struggling-mariners/news-story/736fd515355dbc4953470534e598b696",
-          "source": "News.com.au"
+          "title": "Dundee (H) match preview",
+          "url": "https://kilmarnockfc.co.uk/news/dundee-h-match-preview-3/",
+          "source": "Kilmarnock Football Club"
         },
         {
-          "title": "Tom Aldred | Post-Match Interview | Central Coast Mariners v Brisbane Roar | A-League Men | 13 Dec 2026",
-          "url": "https://aleagues.com.au/videos/id/tom-aldred-post-match-interview-central-coast-mariners-v-brisbane-roar/6409606549112/",
-          "source": "A-Leagues"
+          "title": "Preview: Kilmarnock v Dundee",
+          "url": "https://dundeefc.co.uk/news/preview-kilmarnock-v-dundee/",
+          "source": "Dundee Football Club - Official Website"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "dundee united vs st. mirren",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Dundee United vs St Mirren: Scottish Premiership updates & match report",
+          "url": "https://www.bbc.co.uk/sport/football/live/cxzd97z677y5t",
+          "source": "BBC"
+        },
+        {
+          "title": "Dundee United to Celebrate Foundation Day Against St Mirren",
+          "url": "https://www.dundeeunitedfc.co.uk/news/9586/Dundee-United-to-Celebrate-Foundation-Day-Against-St-Mirren.html",
+          "source": "Dundee United Football Club"
+        },
+        {
+          "title": "Team News: Dundee United v St Mirren (12th Dec)",
+          "url": "https://www.stmirren.com/news/team-news-dundee-united-v-st-mirren-12th-dec",
+          "source": "St.Mirren Football Club"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "notts county vs plymouth",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Notts County vs Plymouth Argyle: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cmde15085g23t",
+          "source": "BBC"
+        },
+        {
+          "title": "Team News | Notts County (A)",
+          "url": "https://www.pafc.co.uk/news/team-news-notts-county",
+          "source": "Plymouth Argyle - PAFC"
+        },
+        {
+          "title": "Bim Pepple: Plymouth Argyle striker focused on staying calm at physical defending",
+          "url": "https://www.bbc.com/sport/football/articles/c933gyxmmyl1o?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "luton town vs wigan athletic",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Luton Town vs Wigan Athletic: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cw99e5dz5g94t",
+          "source": "BBC"
+        },
+        {
+          "title": "Gary Caldwell | Luton Town (A) Preview",
+          "url": "https://wiganathletic.com/news/2026/december/10/Gary-Caldwell---luton-town-a-preview/",
+          "source": "Wigan Athletic FC"
+        },
+        {
+          "title": "Latics: 12th Man - ‘unquestionably be a step above any of the teams ’",
+          "url": "https://www.wigantoday.net/sport/football/wigan-athletic/wigan-athetic-the-12th-man-unquestionably-be-a-step-above-any-of-the-teams-9497669",
+          "source": "Wigan Today"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "bradford city vs afc wimbledon",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Bradford City vs AFC Wimbledon: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cmpqrx0gxpdvt",
+          "source": "BBC"
+        },
+        {
+          "title": "Johnnie Jackson highlights squad unity and momentum ahead of Bradford",
+          "url": "https://www.afcwimbledon.co.uk/news/2026/december/11/johnnie-jackson-previews-bradford-city-efl-league-one/",
+          "source": "AFC Wimbledon"
+        },
+        {
+          "title": "Captain boost for Bantams as Wimbledon league clash is only focus",
+          "url": "https://www.thetelegraphandargus.co.uk/sport/sportlatest/26810818.michael-duff-gives-bradford-city-update-wimbledon-game/",
+          "source": "Telegraph and Argus"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "saturday night live episode 8",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Slayyyter & Robert De Niro Gang Up on Ashley Padilla in New ‘SNL’ Promos: ‘Girl, Stop Glazing’",
+          "url": "https://www.billboard.com/culture/tv-film/slayyyter-robert-de-niro-snl-promos-ashley-padilla-1236402510/",
+          "source": "Billboard"
+        },
+        {
+          "title": "What To Watch Saturday: Robert De Niro Hosts SNL, New Hallmark Movie, And More",
+          "url": "https://www.tvline.com/2343251/what-to-watch-december-12-2026-tv-shows-movies-streaming/",
+          "source": "TVLine"
+        },
+        {
+          "title": "Is ‘SNL’ New Tonight, Dec. 12? What to Know About the Eighth Episode of Season 52",
+          "url": "https://people.com/is-snl-new-tonight-dec-12-what-to-know-eighth-episode-season-52-robert-de-niro-slayyyter-12364387",
+          "source": "People.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jd",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "JD Vance Crashed an ‘Emily in Paris’ Event at the French Ambassador’s Manse",
+          "url": "https://www.vanityfair.com/story/jd-vance-crashed-an-emily-in-paris-event-at-the-french-ambassadors-manse",
+          "source": "Vanity Fair"
+        },
+        {
+          "title": "Cringe-Worthy JD Vance Crashes Event for His Favorite TV Show",
+          "url": "https://www.thedailybeast.com/cringe-worthy-jd-vance-crashes-event-for-his-favorite-tv-show",
+          "source": "The Daily Beast"
+        },
+        {
+          "title": "JD Vance Is Such a Freak He Crashed an Emily in Paris Event",
+          "url": "https://newrepublic.com/post/218909/jd-vance-crashed-emily-paris-event",
+          "source": "The New Republic"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "wolves vs millwall",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Wolverhampton Wanderers v Millwall: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cx5y1jlnryprt",
+          "source": "BBC"
+        },
+        {
+          "title": "Wolves-Millwall, Saturday: Wolves have won 3 of the last 5 meetings",
+          "url": "https://www.tufutbolero.com/en/news/wolves-millwall-saturday-wolves-have-won-3-of-the-last-5-ec6d93",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Championship Predictions & Betting Tips: Saturday 12 December",
+          "url": "https://news.williamhill.com/football/championship-betting-tips/wolves-looks-to-extend-their-lead-at-the-top/",
+          "source": "William Hill News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "federal reserve retirement savings data",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How Many US Families Have $1 Million or More in Retirement Savings?",
+          "url": "https://finance.yahoo.com/markets/articles/many-us-families-1-million-100500043.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "How Median Bank Balances Differ by Age, Family Status, and Education in the US",
+          "url": "https://www.investopedia.com/how-much-do-americans-have-in-the-bank-median-balances-by-age-family-type-and-ed-12327749",
+          "source": "Investopedia"
+        },
+        {
+          "title": "Retirement Savings by Age: Are You on Track?",
+          "url": "https://www.aol.com/articles/retirement-savings-age-track-213850000.html",
+          "source": "AOL.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "mk dons vs cambridge united",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "MK Dons vs Cambridge United: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c699e5dz5k1zt",
+          "source": "BBC"
+        },
+        {
+          "title": "Expert EFL predictions and free football tips from Dan Childs: Dons could be denied by consistent Cambridge",
+          "url": "https://www.racingpost.com/sport/football-tips/efl/expert-efl-predictions-and-free-football-tips-from-dan-childs-aAZWf8u8AZAY/",
+          "source": "Racing Post"
+        },
+        {
+          "title": "MK Dons vs Cambridge: Lineups, Prediction, Odds & Bet Builder Tip",
+          "url": "https://www.whoscored.com/articles/2fBF9nMOGkuLL1VR_PIeew/show/cng111-20261212-mk-dons-vs-cambridge-prediction-1797060372",
+          "source": "WhoScored.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "oxford utd vs blackpool",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Oxford United vs Blackpool: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c8r4g1vy13ngt",
+          "source": "BBC"
+        },
+        {
+          "title": "Oxford United vs Blackpool | Match Preview",
+          "url": "https://www.oufc.co.uk/news/oxford-united-vs-blackpool-match-preview",
+          "source": "Oxford United Football Club"
+        },
+        {
+          "title": "Oxford United look to extend unbeaten streak to 15 matches vs Blackpool",
+          "url": "https://www.oxfordmail.co.uk/sport/26811371.oxford-united-look-extend-unbeaten-streak-vs-blackpool/",
+          "source": "Oxford Mail"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "doncaster vs bromley",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Doncaster Rovers vs Bromley: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c6rrg14y1k7rt",
+          "source": "BBC"
+        },
+        {
+          "title": "Match Preview: Doncaster Rovers vs Bromley",
+          "url": "https://www.bromleyfc.co.uk/news/2026/december/10/match-preview--doncaster-rovers-vs-bromley/",
+          "source": "Bromley FC"
+        },
+        {
+          "title": "Grant McCann discusses Bromley threat and gives Will Keane injury update",
+          "url": "https://www.doncasterfreepress.co.uk/sport/football/doncaster-rovers/doncaster-rovers-boss-grant-mccann-discusses-bromley-threat-and-provides-will-keane-injury-update-9501426",
+          "source": "Doncaster Free Press"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "huddersfield vs leyton orient",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Huddersfield Town vs Leyton Orient: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cqx2w9zv9jwjt",
+          "source": "BBC"
+        },
+        {
+          "title": "MATCH DAY: TOWN vs LEYTON ORIENT",
+          "url": "https://www.htafc.com/news/2026/december/12/match-day--town-vs-leyton-orient-/",
+          "source": "Huddersfield Town FC"
+        },
+        {
+          "title": "Kitch insists O’s are ready for tough Terriers test",
+          "url": "https://www.yellowad.co.uk/kitch-insists-os-are-ready-for-tough-terriers-test/",
+          "source": "Yellow Advertiser"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "dortmund vs augsburg",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Fußball heute live im TV und LIVE-STREAM: BVB vs. FC Augsburg",
+          "url": "https://www.dazn.com/de-AT/news/fussball/fussball-heute-tv-live-stream-bvb-fc-augsburg-bundesliga/1odeidplpjb291io41cgr9cj2g",
+          "source": "DAZN"
+        },
+        {
+          "title": "Bundesliga heute: Borussia Dortmund – FC Augsburg im Live-Ticker",
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/bundesliga-heute-borussia-dortmund-fc-augsburg-im-live-ticker-6b1d3aa78324fcf23b741989",
+          "source": "Sport Bild"
+        },
+        {
+          "title": "BVB-Aufstellung gegen Augsburg: Karetsas ist zurück!",
+          "url": "https://www.fussballdaten.de/news/bvb-aufstellung-gegen-augsburg-karetsas-zurueck/",
+          "source": "fussballdaten.de"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "qpr vs watford",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Queens Park Rangers – Watford – live · stream · lineups | EFL Championship | All Football",
+          "url": "https://m.dongqiudi.com/en/live/4563748",
+          "source": "懂球帝"
+        },
+        {
+          "title": "QPR-Watford on Saturday: Watford have not won in their last five",
+          "url": "https://www.tufutbolero.com/en/news/qpr-watford-on-saturday-watford-have-not-won-in-their-last-6bc2c4",
+          "source": "Tu Futbolero"
+        },
+        {
+          "title": "Former QPR striker drops score prediction vs Watford amid ‘struggle’ claim",
+          "url": "https://uk.sports.yahoo.com/news/former-qpr-striker-drops-score-104934708.html",
+          "source": "Yahoo"
         }
       ],
       "geos": [
@@ -56,23 +661,23 @@
       ]
     },
     {
-      "title": "melbourne victory vs newcastle jets",
-      "traffic": 2000,
+      "title": "preston vs middlesbrough",
+      "traffic": 200,
       "news": [
         {
-          "title": "Jets searching for first win of the season",
-          "url": "https://www.nbnnews.com.au/2026/12/11/jets-searching-for-first-win-of-the-season/",
-          "source": "NBN News"
+          "title": "Licensable picture: Championship - Preston North End v Middlesbrough",
+          "url": "https://www.reutersconnect.com/item/championship-preston-north-end-v-middlesbrough/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0MxMDFDNEQ",
+          "source": "Reuters Connect"
         },
         {
-          "title": "Two clubs, zero wins: a disturbing trend at one of Australian football’s giants but surprise Jets increase",
-          "url": "https://football360.com.au/melbourne-victory-newcastle-jets-a-league-struggles-analysis/",
-          "source": "football360.com.au"
+          "title": "Preston vs Middlesbrough Confirmed Lineups",
+          "url": "https://www.whoscored.com/news/HaucAYXMiECNYalE-dUVrA/show/cng112-20261212-preston-vs-middlesbrough-confirmed-lineup-1797076325",
+          "source": "WhoScored.com"
         },
         {
-          "title": "Victory to joust Jets in Melbourne",
-          "url": "https://melbournevictory.com.au/news/victory-to-joust-jets-in-melbourne/",
-          "source": "Melbourne Victory Football Club"
+          "title": "Brighton vs Everton betting offers for Sunday (2pm KO): Up to £50 in free bets afternoon",
+          "url": "https://www.squawka.com/en/betting-offers/brighton-vs-everton-betting-offers-free-bets-sunday-13-12-2026/",
+          "source": "Squawka"
         }
       ],
       "geos": [
@@ -80,35 +685,11 @@
       ]
     },
     {
-      "title": "steve smith",
-      "traffic": 1000,
+      "title": "boycott xbox game awards",
+      "traffic": 200,
       "news": [
         {
-          "title": "Australia vs NZ cricket day 4 Test LIVE updates: Perth day four scores, results, wickets, teams, how to watch",
-          "url": "https://www.watoday.com.au/sport/cricket/australian-cricket-first-test-live-day-four-coverage-from-perth-s-optus-stadium-20261212-p61lwx.html?post=p5blp3",
-          "source": "WAtoday"
-        },
-        {
-          "title": "Smith’s Test future laid bare by Kiwi bumper barrage",
-          "url": "https://www.codesports.com.au/cricket/steve-smith-faces-shortball-barrage-as-alarming-test-batting-stat-exposes-decline/news-story/b08da58d6343a2f262bae28ee1e0ba5b",
-          "source": "CODE Sports"
-        },
-        {
-          "title": "Steve Smith dismissed for 28 against New Zealand",
-          "url": "https://7news.com.au/video/news/steve-smith-dismissed-for-28-against-new-zealand-bc-6409458291112",
-          "source": "7NEWS"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "game awards big walk",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+          "title": "Xbox Responds to Big Walk Creator's Boycott Call During Game Awards",
           "url": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
           "source": "Variety"
         },
@@ -118,9 +699,9 @@
           "source": "News.com.au"
         },
         {
-          "title": "House House Co-Founder Says To Cancel Game Pass Subscription, Boycott Xbox During Big Walk Acceptance Speech",
-          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription",
-          "source": "Game Informer"
+          "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+          "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+          "source": "The Verge"
         }
       ],
       "geos": [
@@ -128,95 +709,71 @@
       ]
     },
     {
-      "title": "technology news",
-      "traffic": 500,
+      "title": "pluto tv",
+      "traffic": 100,
       "news": [
         {
-          "title": "The market is starting to separate the AI winners from the losers",
-          "url": "https://www.cnn.com/2026/12/11/tech/the-market-is-starting-to-separate-the-ai-winners-from-the-losers",
-          "source": "CNN"
+          "title": "'Masterpiece' sci-fi fans say 'once isn't nearly enough' now on Amazon Prime Video",
+          "url": "https://www.walesonline.co.uk/lifestyle/tv/masterpiece-sci-fi-fans-say-35011808",
+          "source": "Wales Online"
         },
         {
-          "title": "Nscale Pauses Work on Anthropic Data Center After Cash Crunch",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
-          "source": "Bloomberg"
+          "title": "'Masterpiece' sci-fi film which 'defined a generation' streaming on Amazon Prime",
+          "url": "https://www.ok.co.uk/tv/masterpiece-sci-fi-film-defined-37961199",
+          "source": "OK! Magazine"
         },
         {
-          "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+          "title": "27 Years Later, Science-Fiction's Groundbreaking 4-Part Saga Is Free to Watch on Streaming",
+          "url": "https://www.polygon.com/the-matrix-movies-streaming-free-pluto-tv-december-2026/",
+          "source": "Polygon.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "porter strike",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Ahead of possible Porter pilot strike, union is ‘cautiously optimistic’",
+          "url": "https://globalnews.ca/news/12189336/porter-pilot-strike-potential-talks-continue/",
+          "source": "Global News"
+        },
+        {
+          "title": "Porter pilots union head hopeful strike can be averted as holiday travel season dawns",
+          "url": "https://toronto.citynews.ca/2026/12/11/porter-pilots-union-head-hopeful-strike-can-be-averted-as-holiday-travel-season-dawns/",
+          "source": "CityNews Toronto"
+        },
+        {
+          "title": "Pilots for a major Canadian airline could strike on Monday. Here's what to know",
+          "url": "https://www.vancouverisawesome.com/local-news/porter-airlines-strike-update-vancouver-flights-2026-13118731",
+          "source": "Vancouver Is Awesome"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "trade",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+          "url": "https://www.cnbc.com/2026/12/12/us-calls-mexicos-manufacturing-practices-unreasonable.html",
           "source": "CNBC"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "suella braverman",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Teacher who depicted Sunak and Braverman as coconuts cleared of misconduct",
-          "url": "https://www.theguardian.com/education/2026/dec/12/teacher-depicted-rishi-sunak-suella-braverman-coconuts-cleared-misconduct",
-          "source": "The Guardian"
         },
         {
-          "title": "Teacher cleared of misconduct over 'coconuts' placard at Gaza protest",
-          "url": "https://www.middleeasteye.net/news/uk-teaching-regulator-dismisses-misconduct-case-against-teacher-over-coconut-placard-gaza",
-          "source": "Middle East Eye"
+          "title": "US calls Mexico's manufacturing practices unreasonable and actionable under trade practices act",
+          "url": "https://ca.finance.yahoo.com/news/us-calls-mexicos-manufacturing-practices-053321283.html",
+          "source": "Yahoo! Finance Canada"
         },
         {
-          "title": "Some SEND parents are ‘gaming’ the system, claims Reform’s Suella Braverman",
-          "url": "https://inews.co.uk/news/politics/some-send-parents-gaming-system-reforms-suella-braverman-4942734",
-          "source": "The i Paper"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "today wordle hints",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Today’s Wordle Hints for December 12, 2026",
-          "url": "https://www.nytimes.com/2026/12/11/crosswords/wordle-review-2002.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Today’s Wordle #2002 Hints, Clues And Answer For Saturday, December 12",
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/11/wordle-hints-clues-answer-saturday-december-12/",
-          "source": "Forbes"
-        },
-        {
-          "title": "NYT Wordle Today #2002: Hint and Answer for Saturday, December 12",
-          "url": "https://parade.com/living/wordle-today-hint-answer-2002-saturday-december-12-2026",
-          "source": "Parade Magazine"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "macklin celebrini",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "‘Really dirty play’: Celebrini calls out Kings’ Anderson for hit on Smith",
-          "url": "https://www.sportsnet.ca/nhl/video/really-dirty-play-celebrini-calls-out-kings-anderson-for-hit-on-smith/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Sharks’ Macklin Celebrini angry about ‘really dirty’ L.A. Kings hit on teammate",
-          "url": "https://www.nytimes.com/athletic/7852052/2026/12/10/sharks-kings-hit-smith-celebrini/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Benches empty, over a dozen players get involved in Sharks/Kings brawl",
-          "url": "https://sports.yahoo.com/nhl/articles/benches-empty-over-dozen-players-154321521.html",
-          "source": "Yahoo Sports"
+          "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
+          "url": "https://wwd.com/sourcing-journal/trade/mexico-section-301-tariffs-excess-capacity-ustr-trade-1239482406/",
+          "source": "WWD"
         }
       ],
       "geos": [
@@ -224,511 +781,18 @@
       ]
     },
     {
-      "title": "channing tatum",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ian McKellen and Channing Tatum Were Both Confused While Filming Key Scenes in Avengers: Doomsday: ‘I Have No Idea What’s Going On’",
-          "url": "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672",
-          "source": "People.com"
-        },
-        {
-          "title": "Ian McKellen and Channing Tatum Didn’t Understand a Key ‘Avengers: Doomsday’ Moment While Filming: ‘Do You Know What’s Going on in This Scene?’",
-          "url": "https://variety.com/2026/film/news/ian-mckellen-channing-tatum-avengers-doomsday-1236972435/",
-          "source": "Variety"
-        },
-        {
-          "title": "'Had No Idea What Was Going On' - Simu Liu Reveals Ian McKellen's Wizard-Sized Confusion on 'Doomsday' Set",
-          "url": "https://www.yardbarker.com/entertainment/articles/had_no_idea_what_was_going_on_simu_liu_reveals_ian_mckellens_wizard_sized_confusion_on_doomsday_set/s1_17785_44697645",
-          "source": "Yardbarker"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "united vs jackjumpers",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Rucker: United's biggest test is an angry Tasmania",
-          "url": "https://www.nbl.com.au/news/melbourne-v-tasmania-roundtable-preview",
-          "source": "NBL Australia"
-        },
-        {
-          "title": "United vs JackJumpers Prediction & Tips: NBL27 Round 12",
-          "url": "https://www.beforeyoubet.com.au/united-vs-jackjumpers-prediction-tips-nbl27-round-12",
-          "source": "Before You Bet"
-        },
-        {
-          "title": "Melbourne United vs Tasmania JackJumpers Prediction, Betting Tips & Odds | 12 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/melbourne-united-vs-tasmania-jackjumpers-prediction-odds-2026-12-12/",
-          "source": "Sportsgambler"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "prince",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "British royals gather for Princess Kate's annual carol service",
-          "url": "https://www.reuters.com/world/uk/british-royals-gather-princess-kates-annual-carol-service-2026-12-11/",
-          "source": "Reuters"
-        },
-        {
-          "title": "Meghan Markle and Prince Harry Absent from Kate Middleton’s Christmas Service as Royal Family Gathers",
-          "url": "https://people.com/meghan-markle-prince-harry-absent-from-kate-middleton-christmas-carol-service-12367237",
-          "source": "People.com"
-        },
-        {
-          "title": "Catherine hosts annual royal carol service at Westminster Abbey",
-          "url": "https://www.bbc.com/news/articles/cmvg279qjj4eo",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "flu vaccine efficacy older adults",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Flu vaccine just 25% effective against hospitalisation in over-65s, UKHSA finds",
-          "url": "https://www.pulsetoday.co.uk/news/clinical-areas/infectious-diseases-immunology-allergy/flu-vaccine-just-25-effective-against-hospitalisation-in-over-65s-ukhsa-finds/",
-          "source": "Pulse Today"
-        },
-        {
-          "title": "Flu vaccine effectiveness this winter: what the early figures show",
-          "url": "https://ukhsa.blog.gov.uk/2026/12/10/flu-vaccine-effectiveness-this-winter-what-the-early-figures-show/",
-          "source": "GOV.UK blogs"
-        },
-        {
-          "title": "NHS record flu season driven by poor vaccine effectiveness",
-          "url": "https://www.telegraph.co.uk/news/2026/12/10/flu-cases-jump-by-50pc-in-one-week/",
-          "source": "The Telegraph"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "погода завтра",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "will smith",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Smith's sensational goal",
-          "url": "https://www.nhl.com/video/lak-sjs-smith-scores-goal-against-darcy-kuemper-6409603464112",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Sharks’ Smith and Kings’ Panarin exchange goals 11 seconds apart",
-          "url": "https://www.sportsnet.ca/nhl/video/sharks-smith-and-kings-panarin-exchange-goals-11-seconds-apart/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Will Smith posts assist Wednesday against Kings",
-          "url": "https://www.fantasypros.com/nhl/news/625949/will-smith-posts-assist-wednesday-against-kings.php",
-          "source": "FantasyPros"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "icc cwc qualifiers playoff",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Match Predictions: ICC Cricket World Cup Qualifier Playoff 2026 - 15th Match - Uganda vs Kuwait and 16th Match - UAE vs Italy - 13th December 2026",
-          "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-15th-match-uganda-vs-kuwait-and-16th-match-uae-vs-italy-13th-december-2026/114745.htm",
-          "source": "Cricket World"
-        },
-        {
-          "title": "ITA 112 vs NAM 271/4 (Jonty Webb 6(21) ) | Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/178260/ita-vs-nam-6th-match-icc-cricket-world-cup-qualifier-play-off-2026",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "ICC Cricket World Cup Qualifier Play-off 2026: Day 3 wrap",
-          "url": "https://www.icc-cricket.com/news/icc-cricket-world-cup-qualifier-play-off-2026-day-3-wrap",
-          "source": "ICC"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "south africa vs india",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Harmanpreet and a Test century that was worth the wait",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-harmanpreet-kaur-and-a-test-century-that-was-worth-the-wait-1566621",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Balance, nuance, mystery and a lot to play for",
-          "url": "https://www.cricbuzz.com/cricket-news/141237/balance-nuance-mystery-and-a-lot-to-play-for-cricbuzzcom",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "South Africa fight after India take massive lead",
-          "url": "https://www.icc-cricket.com/news/south-africa-fight-after-india-take-massive-lead",
-          "source": "ICC"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "schd",
+      "title": "nick kyrgios frankston tennis",
       "traffic": 100,
       "news": [
         {
-          "title": "Think Owning Both SCHD and VYM Doubles Your Dividend Safety? Look Under the Hood Before Buying Both in 2027.",
-          "url": "https://www.fool.com/investing/2026/12/09/think-owning-both-schd-and-vym-doubles-your-dividend-safety-look-under-the-hood-before-buying-both-in-2027/",
-          "source": "The Motley Fool"
+          "title": "Kyrgios’ Frankston near miss: Thunderbolt serve just misses elderly woman",
+          "url": "https://www.smh.com.au/sport/tennis/kyrgios-frankston-near-miss-thunderbolt-serve-just-misses-elderly-woman-20261212-p61lx4.html",
+          "source": "SMH.com.au"
         },
         {
-          "title": "SCHD vs. DGRO: Which of America’s Favorite Dividend ETFs Is the Better Buy for 2027?",
-          "url": "https://247wallst.com/investing/etf/2026/12/11/schd-vs-dgro-which-of-americas-favorite-dividend-etfs-is-the-better-buy-for-2027/",
-          "source": "24/7 Wall St."
-        },
-        {
-          "title": "Which Companies Drive iShares Core Dividend Growth ETF (NYSEARCA:DGRO) Payouts?",
-          "url": "https://kalkine.com.au/news/mutual-funds-etfs/which-companies-drive-ishares-core-dividend-growth-etf-nysearcadgro-payouts",
-          "source": "Kalkine"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "the young and the restless",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The Young and the Restless Spoiler Photos for Week of December 14",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/young-restless-spoiler-photos-week-045847122.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Billy and Sally Clash as Kyle and Victoria Plan Secret Alliance",
-          "url": "https://cwibc.co.id/en/billy-sally-kyle-victoria-alliance",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "First Look Photos: Y&R Spoiler Pics for the Week of December 14",
-          "url": "https://www.soapoperadigest.com/photos/first-look-photos-the-young-and-the-restless-spoiler-pics-for-the-week-of-december-14/",
-          "source": "Soap Opera Digest"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "trabzonspor",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Fenerbahçe'den Trabzonspor'a Kadıköy'de büyük üstünlük! Son 30 maçta sadece 2 kez...",
-          "url": "https://www.haberturk.com/spor/fenerbahce-den-trabzonspor-a-kadikoy-de-buyuk-ustunluk-son-30-macta-sadece-2-kez-3934381",
-          "source": "Habertürk"
-        },
-        {
-          "title": "Alanzinho'dan SPORX'e özel: Alex de Souza, Şenol Güneş ve unutulmaz Kadıköy gecesi!",
-          "url": "https://www.sporx.com/alanzinho-dan-sporx-e-ozel-alex-de-souza-senol-gunes-ve-unutulmaz-kadikoy-gecesi-SXHBQ1186227SXQ",
-          "source": "Sporx.com"
-        },
-        {
-          "title": "Fenerbahçe-Trabzonspor rekabetinde 140. randevu",
-          "url": "https://www.aa.com.tr/tr/info/infografik/55336",
-          "source": "Anadolu Ajansı"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "cj mccollum",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Hawks' Dort leaves NBA Cup win with shoulder injury",
-          "url": "https://www.nba.com/news/hawks-lu-dort-leaves-nba-cup-quarterfinal-shoulder-injury",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Key Hawk sidelined for at least a week with AC joint sprain",
-          "url": "https://www.peachtreehoops.com/latest-news/74072/key-atlanta-hawks-sidelined-for-at-least-a-week-lu-dort-ac-sprain",
-          "source": "Peachtree Hoops"
-        },
-        {
-          "title": "Hawks say Lu Dort sidelined at least one week",
-          "url": "https://www.ajc.com/sports/2026/12/hawks-lu-dort-injured/",
-          "source": "The Atlanta Journal-Constitution"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "baba miller",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Dylan Harper (ankle) will not return vs. Memphis",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-08/dylan-harper-ankle-will-not-return-vs-memphis",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Why the Clippers keep Baba Miller and their kids waiting until February",
-          "url": "https://sports.yahoo.com/nba/articles/why-clippers-keep-baba-miller-192620488.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Baba Miller Tallies 4 Points, 6 Rebounds vs Timberwolves on Wednesday",
-          "url": "https://knup.com/sports/nba/player-news/performance/baba-miller-performance-12-2-2026-720927/",
-          "source": "knup.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "belfast weather",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Belfast weather today: 50% chance of light rain and brisk winds",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/belfast-weather-today-50-chance-of-light-rain-and-brisk-winds/articleshow/136672944.cms",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Belfast weather report: Pleasant sunny intervals with mild temperatures reaching 8°C today",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/belfast-weather-report-pleasant-sunny-intervals-with-mild-temperatures-reaching-8c-today/articleshow/136643666.cms",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Belfast Weather Forecast: Rainy day expected with cool temperatures on December 10, 2026",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/belfast-weather-forecast-rainy-day-expected-with-cool-temperatures-on-december-10-2026/articleshow/136611426.cms",
-          "source": "The Times of India"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "mark labbett defends paul sinha",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The Chase icon defends co-star from fans’ complaints amid ‘medical condition’",
-          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/the-chase-game-itv-parkinsons-disease-b3100931.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "The Chase's Mark Labbett hits back at viewers for criticising Paul Sinha's 'slow' answers amid his Parkinson's battle",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16359113/The-Chases-Mark-Labbett-hits-viewers-criticising-Paul-Sinhas-slow-answers-amid-Parkinsons-battle.html",
-          "source": "Daily Mail"
-        },
-        {
-          "title": "The Chase star explains why colleague ‘runs out of steam’ on the show",
-          "url": "https://www.independent.co.uk/bulletin/culture/the-chase-paul-sinha-parkinsons-b3101016.html",
-          "source": "The Independent"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "best picture oscar winners",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Oscars 2027 Best Actor Predictions: Nominees, Contenders, & Winner",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/oscars-2027-best-actor-predictions-175521243.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Oscars 2026: Oscar Best Actor Nominees Odds on Kalshi, With Malkovich, Scott and Damon Near Locks",
-          "url": "https://www.actionnetwork.com/news/oscars-2026-oscar-best-actor-nominees-odds-on-kalshi-with-malkovich-scott-and-damon-near-locks",
-          "source": "Action Network"
-        },
-        {
-          "title": "Malkovich Leads 2027 Best Actor Oscar Predictions",
-          "url": "https://cwibc.co.id/en/malkovich-best-actor-oscar-predictions",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "peter phillips new wife harriet",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Peter Phillips and his new wife Harriet are joined by their daughters for Catherine's Together at Christmas carol service",
-          "url": "https://www.tatler.com/article/peter-phillips-harriet-sperling-catherine-together-at-christmas-carol-service",
-          "source": "Tatler"
-        },
-        {
-          "title": "Harriet Sperling Makes Her Debut at Kate Middleton’s Christmas Carol Service",
-          "url": "https://www.townandcountrymag.com/society/tradition/a74643874/harriet-sperling-kate-middleton-christmas-carol-service-2026/",
-          "source": "Town & Country Magazine"
-        },
-        {
-          "title": "Peter Phillips Attends Royal Carol Concert With Blended Family",
-          "url": "https://cwibc.co.id/en/peter-phillips-royal-carol-concert",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "jake lang",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Jake Lang’s Wheaton visit turns violent as Islamic center meeting is canceled",
-          "url": "https://www.fox32chicago.com/news/jake-lang-wheaton-protest-islamic",
-          "source": "FOX 32 Chicago"
-        },
-        {
-          "title": "1 More Question: Has a routine zoning question been hijacked?",
-          "url": "https://wgntv.com/news/wgn-investigates/1-more-question/1-more-question-has-a-routine-zoning-question-been-hijacked/",
-          "source": "WGN-TV"
-        },
-        {
-          "title": "‘Hate has no home here’: Leaders condemn anti-Muslim rhetoric",
-          "url": "https://www.telegraphherald.com/news/iowa-illinois-wisconsin/article_b109140e-cdd8-4320-8cba-f48071f095d6.html",
-          "source": "TelegraphHerald.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "timothee chalamet",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Universal In Talks For Hot Package ‘Five Decembers’ Reuniting Timothée Chalamet And Luca Guadagnino",
-          "url": "https://deadline.com/2026/12/universal-five-decembers-timothee-chalamet-luca-guadagnino-1237248376/",
-          "source": "Deadline"
-        },
-        {
-          "title": "Netflix Sports says Anthony Joshua beats Tyson Fury by majority decision",
-          "url": "https://digg.com/entertainment/nh1idjma",
-          "source": "Digg"
-        },
-        {
-          "title": "Timothée Chalamet and Luca Guadagnino to Reunite for Pearl Harbor Drama ‘Five Decembers’ with Universal in Talks",
-          "url": "https://www.indiewire.com/news/breaking-news/timothee-chalamet-luca-guadagnino-reunite-five-decembers-1235235836/",
-          "source": "IndieWire"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "내일 날씨",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "주말 아침 기온 ‘뚝’, 서울 0.1도…부산·광주는 5.8도",
-          "url": "https://www.hani.co.kr/arti/society/environment/1291702.html",
-          "source": "한겨레"
-        },
-        {
-          "title": "[날씨] 주말 찬 바람에 종일 쌀쌀…내일 남부·제주 비",
-          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261212131211QhU",
-          "source": "연합뉴스TV"
-        },
-        {
-          "title": "12월 14일부터 폭풍우가 예상되는 지역",
-          "url": "https://ko.laodong.vn/moi-truong/du-bao-khu-vuc-sap-mua-dong-tu-ngay-1412-1815667.ldo",
-          "source": "Laodong.vn"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "emily blunt",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "John Krasinski Tells Wife Emily Blunt ‘You Are Magic’ as She Calls Him ‘My Angel’ While Accepting Award",
-          "url": "https://people.com/john-krasinski-praises-wife-emily-blunt-as-magic-while-presenting-her-with-award-12367783",
-          "source": "People.com"
-        },
-        {
-          "title": "Emily Blunt gets the Kirk Douglas Award. John Krasinski brings the love letter.",
-          "url": "https://digg.com/entertainment/kz06w592",
-          "source": "Digg"
-        },
-        {
-          "title": "Emily Blunt Gave It a Little Mustard at the Santa Barbara Film Fest",
-          "url": "https://www.gofugyourself.com/emily-blunt-gave-it-a-little-mustard-at-the-santa-barbara-film-fest/",
-          "source": "Go Fug Yourself"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "gabriel iglesias",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Gabriel 'Fluffy' Iglesias to return to SA for advanced screening of Netflix special",
-          "url": "https://www.kens5.com/article/entertainment/events/gabriel-fluffy-iglesias-to-return-to-sa-for-advanced-screening-of-netflix-special/273-b72bc37b-6f99-4ac3-9d77-8c2429909386",
-          "source": "kens5.com"
-        },
-        {
-          "title": "Gabriel ‘Fluffy' Iglesias Set for Christmas Eve Netflix Special After Onstage Health Scare",
-          "url": "https://www.newsbreak.com/complex-312611388/5061341862349-gabriel-fluffy-iglesias-set-for-christmas-eve-netflix-special-after-onstage-health-scare",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Gabriel ‘Fluffy’ Iglesias Set for Christmas Eve Netflix Special After Onstage Health Scare",
-          "url": "https://www.complex.com/pop-culture/a/bernadette-giacomazzo/gabriel-iglesias-lone-star-fluffy",
-          "source": "Complex"
+          "title": "Kyrgios’ Frankston near miss: Thunderbolt serve just misses elderly woman",
+          "url": "https://www.theage.com.au/sport/tennis/kyrgios-frankston-near-miss-thunderbolt-serve-just-misses-elderly-woman-20261212-p61lx4.html",
+          "source": "The Age"
         }
       ],
       "geos": [
