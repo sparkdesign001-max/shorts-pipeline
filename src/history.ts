@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const FILE = path.join(process.env.STATE_DIR || 'state', 'history.json');
 export type HistoryEntry = { id: string; topic: string; createdAt: string; publishedAt?: string; style?: string; kind?: string; youtube?: string; instagram?: string;
-  title?: string; series?: string; hook?: string; hookScore?: number; titleScore?: number; seconds?: number };
+  title?: string; series?: string; hook?: string; hookScore?: number; titleScore?: number; seconds?: number; experiment?: string };
 
 export async function readHistory(): Promise<HistoryEntry[]> {
   try { return JSON.parse(await readFile(FILE, 'utf8')); } catch { return []; }

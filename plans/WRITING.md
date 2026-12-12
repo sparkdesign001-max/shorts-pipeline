@@ -30,6 +30,15 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    new topics in the spirit of the top 5 (never the same topic). Shorts under 2 days old haven't settled yet, so don't
    judge them. Keep at least one of each kind and the rules in 2a; the takeaways tilt the mix, they don't replace it.
    If the file is missing or lists missing data, carry on without it.
+6. **The weekly lessons.** Every Sunday the weekly review scores the past weeks' reels and Claude writes
+   **Lessons for the writer** as a comment on the newest open issue labelled `weekly-review`:
+   `N=$(gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=weekly-review&state=open&per_page=1" --jq '.[0].number')`, then
+   `gh api "repos/sparkdesign001-max/shorts-pipeline/issues/$N/comments?per_page=100" --jq '[.[] | select(.body | startswith("## Lessons for the writer"))] | last | .body'`.
+   Follow it: every **Change** applies to each short you write this week. For each **Try this week** experiment, write
+   about the share of shorts it asks for that way, and put the experiment's name in the plan as `"experiment": "<name>"`
+   so next week's review can compare them with the rest. Where the lessons and this file disagree, the lessons win for
+   that week, except the rules on facts, safety, the audience and at least 6 of 8 shorts in diorama. If there is no
+   such comment, carry on without it.
 
 ## 2. Audience
 

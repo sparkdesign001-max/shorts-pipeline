@@ -29,6 +29,8 @@ export const PlanSchema = z.object({
   searchQueries: z.array(z.string().min(3)).max(3).optional(),
   // The title's score from npm run titlecheck (yt-package's title linter).
   titleScore: z.number().min(0).max(100).optional(),
+  // The name of this week's experiment from the weekly review's "Lessons for the writer", if this short is one.
+  experiment: z.string().max(60).optional(),
   sources: z.array(z.object({ title: z.string().default(''), url: z.string().url() })).min(1),
   style: z.enum(STYLES),
   why: z.string().default(''),
@@ -85,6 +87,8 @@ export const SatisfyingSchema = z.object({
   searchQueries: z.array(z.string().min(3)).max(3).optional(),
   // The title's score from npm run titlecheck (yt-package's title linter).
   titleScore: z.number().min(0).max(100).optional(),
+  // The name of this week's experiment from the weekly review's "Lessons for the writer", if this short is one.
+  experiment: z.string().max(60).optional(),
 });
 export type SatisfyingPlan = z.infer<typeof SatisfyingSchema>;
 export const AnyPlanSchema = z.union([SatisfyingSchema, PlanSchema]);

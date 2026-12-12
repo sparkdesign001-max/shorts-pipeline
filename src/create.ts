@@ -33,7 +33,7 @@ async function createSatisfying(plan: SatisfyingPlan): Promise<string> {
   console.log(`Rendered ${r.seconds.toFixed(1)}s with ${r.events} sound cues`);
   const caption = `${plan.description}\n\n${plan.hashtags.join(' ')}`;
   const style = `satisfying-${plan.scene}`;
-  const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: [], credits: [], seconds: r.seconds, style, kind: 'satisfying', series: plan.series, titleScore: plan.titleScore, tags: plan.tags };
+  const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: [], credits: [], seconds: r.seconds, style, kind: 'satisfying', series: plan.series, titleScore: plan.titleScore, tags: plan.tags, experiment: plan.experiment };
   await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
   await writeFile(path.join(dir, 'review.md'), [
     `## ${plan.title}`, '', `**Topic:** ${plan.topic} · **Length:** ${r.seconds.toFixed(0)}s · **Kind:** satisfying · **Scene:** ${plan.scene}`, '',
@@ -57,7 +57,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
   let board: Storyboard | undefined;
   let kind = 'trend';
   // Kept with the short so the analytics review (src/tools/stats.ts) can compare what was chosen with how it did.
-  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[] } = {};
+  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[]; experiment?: string } = {};
   if (planFile) {
     // Written ahead by the daily Claude task (plans/WRITING.md): script, sources and animation specs.
     const plan = await loadPlan(planFile);
@@ -65,7 +65,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     script = { ...plan, beats: plan.beats.map((b) => ({ text: b.text, visual: '' })) };
     board = boardFromPlan(plan);
     kind = plan.kind;
-    chosen = { series: plan.series || undefined, hookScore: plan.hookScore, titleScore: plan.titleScore, tags: plan.tags };
+    chosen = { series: plan.series || undefined, hookScore: plan.hookScore, titleScore: plan.titleScore, tags: plan.tags, experiment: plan.experiment };
   } else {
     let trends: Trend[];
     if (focus) trends = [focus];

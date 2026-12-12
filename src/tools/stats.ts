@@ -13,11 +13,12 @@ import { config } from '../config.js';
 import { readHistory, type HistoryEntry } from '../history.js';
 
 export type Row = {
-  id: string; topic: string; title?: string; kind?: string; style?: string; series?: string; hookScore?: number; titleScore?: number;
+  id: string; topic: string; title?: string; experiment?: string; kind?: string; style?: string; series?: string; hookScore?: number; titleScore?: number;
   publishedAt?: string; ageDays?: number; youtube?: string; instagram?: string;
   views?: number; likes?: number; comments?: number; shares?: number; subscribersGained?: number;
-  avgViewSeconds?: number; avgViewPercent?: number;
-  ig?: { views?: number; reach?: number; likes?: number; comments?: number; shares?: number; saved?: number };
+  avgViewSeconds?: number; avgViewPercent?: number; seconds?: number;
+  // skipRate: % of Instagram views that left in the first 3 seconds. avgWatchSeconds: Instagram's average watch time.
+  ig?: { views?: number; reach?: number; likes?: number; comments?: number; shares?: number; saved?: number; skipRate?: number; avgWatchSeconds?: number };
 };
 
 const ytId = (url?: string) => url?.match(/(?:shorts\/|v=|youtu\.be\/)([\w-]{11})/)?.[1];
@@ -26,9 +27,14 @@ const errText = (e: unknown) => {
   const g = e as { response?: { data?: { error?: { message?: string } } }; message?: string };
   return g.response?.data?.error?.message ?? g.message ?? String(e);
 };
+// "PT1M2S" -> 62
+export const isoSeconds = (d?: string | null) => {
+  const m = d?.match(/^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/);
+  return m ? Number(m[1] ?? 0) * 3600 + Number(m[2] ?? 0) * 60 + Number(m[3] ?? 0) : undefined;
+};
 const chunks = <T,>(a: T[], n: number) => Array.from({ length: Math.ceil(a.length / n) }, (_, i) => a.slice(i * n, i * n + n));
 
-async function youtubeStats(rows: Row[], problems: string[]) {
+export async function youtubeStats(rows: Row[], problems: string[]) {
   const ids = rows.map((r) => ytId(r.youtube)).filter((x): x is string => !!x);
   if (!ids.length) return;
   let yt: ReturnType<typeof config.youtube>;
@@ -40,7 +46,7 @@ async function youtubeStats(rows: Row[], problems: string[]) {
   try {
     const youtube = google.youtube({ version: 'v3', auth });
     for (const part of chunks(ids, 50)) {
-      const res = await youtube.videos.list({ part: ['statistics', 'snippet'], id: part, maxResults: 50 });
+      const res = await youtube.videos.list({ part: ['statistics', 'snippet', 'contentDetails'], id: part, maxResults: 50 });
       for (const v of res.data.items ?? []) {
         const r = byId.get(v.id!);
         if (!r) continue;
@@ -48,6 +54,7 @@ async function youtubeStats(rows: Row[], problems: string[]) {
         r.likes = Number(v.statistics?.likeCount ?? 0);
         r.comments = Number(v.statistics?.commentCount ?? 0);
         r.publishedAt = v.snippet?.publishedAt ?? r.publishedAt;
+        r.seconds ??= isoSeconds(v.contentDetails?.duration);
       }
     }
   } catch (e) {
@@ -80,7 +87,7 @@ async function youtubeStats(rows: Row[], problems: string[]) {
   }
 }
 
-async function instagramStats(rows: Row[], problems: string[]) {
+export async function instagramStats(rows: Row[], problems: string[]) {
   const userId = process.env.IG_USER_ID, token = process.env.IG_ACCESS_TOKEN;
   if (!userId || !token || !rows.some((r) => r.instagram)) return;
   const host = token.startsWith('IG') ? 'graph.instagram.com' : 'graph.facebook.com';
@@ -101,8 +108,15 @@ async function instagramStats(rows: Row[], problems: string[]) {
       r.ig = { likes: m.like_count, comments: m.comments_count };
       if (insightsError) continue;
       try {
-        const ins = await get(`${m.id}/insights`, { metric: 'views,reach,shares,saved' });
-        for (const x of ins.data ?? []) (r.ig as Record<string, number>)[x.name] = x.values?.[0]?.value ?? x.total_value?.value;
+        // The Reels-only metrics (skip rate, watch time) are newer; fall back to the basic four if they are refused.
+        const ins = await get(`${m.id}/insights`, { metric: 'views,reach,shares,saved,ig_reels_avg_watch_time,reels_skip_rate' })
+          .catch(() => get(`${m.id}/insights`, { metric: 'views,reach,shares,saved' }));
+        const val = (x: any) => x.values?.[0]?.value ?? x.total_value?.value;
+        for (const x of ins.data ?? []) {
+          if (x.name === 'ig_reels_avg_watch_time') r.ig.avgWatchSeconds = Math.round(val(x) / 100) / 10;
+          else if (x.name === 'reels_skip_rate') r.ig.skipRate = val(x);
+          else (r.ig as Record<string, number>)[x.name] = val(x);
+        }
       } catch (e) { insightsError = (e as Error).message; }
     }
     if (insightsError) problems.push(`Instagram views and shares: ${insightsError} (the token needs the insights permission; likes and comments still work).`);
@@ -183,7 +197,7 @@ export function markdown(r: ReturnType<typeof report>): string {
 export function rowsFromHistory(history: HistoryEntry[], now = Date.now()): Row[] {
   return history.filter((h) => h.youtube || h.instagram).map((h) => ({
     id: h.id, topic: h.topic, title: h.title, kind: h.kind, style: h.style, series: h.series, hookScore: h.hookScore, titleScore: h.titleScore,
-    publishedAt: h.publishedAt, youtube: h.youtube, instagram: h.instagram,
+    publishedAt: h.publishedAt, youtube: h.youtube, instagram: h.instagram, seconds: h.seconds, experiment: h.experiment,
     ageDays: h.publishedAt ? Math.round(((now - Date.parse(h.publishedAt)) / 864e5) * 10) / 10 : undefined,
   }));
 }
