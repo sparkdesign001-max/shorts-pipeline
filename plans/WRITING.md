@@ -22,6 +22,14 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    Also check with web search: Google News (US and world), Wikipedia's most-read pages yesterday, what's trending on
    YouTube in the US, upcoming global events, launches, sports finals and releases.
 4. Read `plans/explainers.md` for explainer ideas.
+5. How the posted shorts are doing (views, % of each short viewed, subscribers gained, by kind, style, series and hook
+   score), refreshed daily by the **Save performance** workflow:
+   `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/performance.md?ref=daily-plans" --jq .content | base64 -d`
+   (the full numbers per short are in `performance.json` next to it). Follow its **Takeaways for the writer**: give a
+   kind, style or series that clearly wins one more slot in today's mix and one that clearly loses one fewer, and write
+   new topics in the spirit of the top 5 (never the same topic). Shorts under 2 days old haven't settled yet, so don't
+   judge them. Keep at least one of each kind and the rules in 2a; the takeaways tilt the mix, they don't replace it.
+   If the file is missing or lists missing data, carry on without it.
 
 ## 2. Audience
 
@@ -86,6 +94,9 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
   "title": "How does a dam make electricity? #shorts",
   "hook": "This wall of concrete is secretly a power station.",
   "hookScore": 41,
+  "titleScore": 98,
+  "searchQueries": ["how does a dam make electricity", "hydroelectric dam explained"],
+  "tags": ["hydroelectric dam", "hydropower", "how a dam works", "turbine", "renewable energy"],
   "beats": [{ "text": "..." }, { "text": "..." }, { "text": "..." }, { "text": "..." }],
   "cta": "Send this to someone who still thinks dams just store water.",
   "description": "Two or three plain sentences for the post.",
@@ -118,6 +129,24 @@ The script:
 - The cta is a "send this to..." line (DM shares are the strongest reach signal on Instagram), or a line that loops
   back into the hook. Never "smash that like button".
 - Numbers as digits ("25%", "1,450 MW"); the voice reads them fine.
+
+The title, description and tags (from the yt-package and yt-seo skills in `.claude/skills/`):
+- **Title**: write 5, then run `npm run titlecheck -- --thumb "<the first shot's big text>" "title 1" ... "title 5"`.
+  It lints each one (60-character desktop cut, 40-character mobile cut, vague words, no number or name, filler up
+  front, more than 2 all-caps words) and checks that the first-frame text, which is what the Shorts feed shows in place
+  of a thumbnail, says something the title doesn't. Take the highest-scoring title that still reads like a person
+  wrote it, and put its score in `"titleScore"`. Aim for under 40 characters before the hashtags, subject in the
+  first 3 words, a number or a name when the script has one. Explainer titles without a number are fine ("How does a
+  dam make electricity?"): never invent a number to please the linter. Different words from the hook, same promise.
+- **Search queries**: write the 2 or 3 searches a real person would type that this short should win
+  (`"searchQueries"`). For explainers that's the evergreen question ("how does a fridge work"); for trends, the name
+  plus the thing ("fed rate cut december"). `npm run check-plan` checks their words appear in the title or the first
+  line of the description; fix the title or that line if they don't.
+- **Description**: the first line is all anyone reads and is the search snippet: say what the short answers, in the
+  words of those searches. One or two more plain sentences after it. The pipeline adds the sources and hashtags below.
+- **Tags** (`"tags"`, YouTube only): 5 to 12 lowercase phrases without "#": the subject, its other spellings and
+  names, the plain-English search. No unrelated or trending-but-off-topic tags (against YouTube's rules).
+- **Hashtags** stay 3 to 5 and include `#shorts`. They're the caption on Instagram, so keep them broad there.
 
 The animation (`shots`): exactly one shot per spoken part, in order: hook, each beat, cta. A shot lasts as long as its
 line takes to say (about 2.6 words a second, plus a quarter second). The first shot should be moving at once, with
@@ -178,7 +207,8 @@ No script and no research: pick a scene, a palette and a short on-screen line. F
   "seconds": 15,
   "spec": { "palette": "night", "balls": 1, "seed": 42 },
   "description": "One ball, one circle, and every bounce makes it bigger. Sound on.",
-  "hashtags": ["#satisfying", "#asmr", "#oddlysatisfying", "#shorts"]
+  "hashtags": ["#satisfying", "#asmr", "#oddlysatisfying", "#shorts"],
+  "tags": ["satisfying", "asmr", "oddly satisfying", "bouncing ball"]
 }
 ```
 
