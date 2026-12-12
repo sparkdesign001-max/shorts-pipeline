@@ -164,6 +164,39 @@ Rules for every spec:
 - Keep props and where figures end up between x 0.12 and 0.88.
 - Leave out `size`, `fps` and `duration`: the pipeline sets them.
 
+## 4a. Instagram: caption, timing, humanizer
+
+Every short also goes to Instagram Reels. Use the Instagram skills in `.claude/skills/ig-*` (MIT, the sibling of the
+yt-* ones; the Python tools need only `python3`):
+
+- **Time the script** (ig-reel): put the hook, each beat and the cta one per line in a file and run
+  `python3 .claude/skills/ig-reel/beats.py /tmp/script.txt`. Act on two of its flags: a hook that takes over 3 seconds
+  to say (cut it), and "No loop" (have the cta echo one word from the hook so the replay lands clean, when that reads
+  naturally). Ignore "beat over 4s" when the animation changes inside the line (diorama cameras, stick-figure beats)
+  and ignore its target length: section 4 sets the length.
+- **Write `"igCaption"`** (ig-caption, "Job A": the reel already carries the hook, so the caption doesn't repeat it):
+  - Line 1, under 125 characters (that's all the feed shows before "... more"): what the reel answers, in plain words
+    with the subject named. Not the hook again, not a greeting, not a hashtag or emoji first.
+  - 1 or 2 short paragraphs after a blank line, with the 2 or 3 phrases people would type into Instagram search
+    ("how a hand pump works") written into normal sentences. Instagram search reads caption text.
+  - **One** ask, and make it a share: "Send this to someone who..." (DM shares are Instagram's strongest reach
+    signal). Not "save this and follow and comment".
+  - Last line: 3 to 5 specific hashtags naming the topic (`#handpump #groundwater #howitworks`). Instagram allows 5
+    at most. No `#shorts`, `#reels`, `#viral`, `#fyp` or `#explore`. No links (captions aren't clickable). No
+    em dashes, at most one emoji.
+  - Run `python3 .claude/skills/ig-human/humanize.py /tmp/cap.txt -o /tmp/cap.txt --report` (strips AI tells like
+    em dashes and stock words), then `python3 .claude/skills/ig-caption/caption.py /tmp/cap.txt --keywords "a,b"`
+    with the search phrases. Fix every FAIL; `npm run igcaption -- /tmp/cap.txt` runs the same hard rules the
+    pipeline enforces. Put the result in the plan as `"igCaption"` (a JSON string with `\n` for line breaks).
+  - Left out, Instagram gets the description plus the hashtags (minus `#shorts`, capped at 5), so always write it.
+- **Instagram numbers**: the **Save Instagram performance** workflow writes, once a day,
+  `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/ig-performance.md?ref=daily-plans" --jq .content | base64 -d`.
+  Read it when you get your bearings. Its takeaways rank kinds and styles by how far each reel beat the account's
+  median views, show which hooks lost the fewest viewers in the first 3 seconds (`Skip 3s`, lower is better) and which
+  reels people shared most. Let it tilt the mix and the hook types the way section 2a allows; if it says data is
+  missing or there are too few reels, carry on without it.
+- Satisfying shorts take an `"igCaption"` too: one line ("Sound on. Watch the last bounce."), one ask, 3 to 5 tags.
+
 ## 4b. Satisfying shorts
 
 No script and no research: pick a scene, a palette and a short on-screen line. Format:

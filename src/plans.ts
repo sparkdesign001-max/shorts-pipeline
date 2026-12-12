@@ -7,6 +7,7 @@ import { z } from 'zod';
 import { STYLES } from './animate/clip.js';
 import { SCENES } from './satisfying.js';
 import { scoreHook, formatScore } from './hookscore.js';
+import { lintCaption, HASHTAG_LIMIT, LIMIT as IG_LIMIT } from './igcaption.js';
 
 const Spec = z.record(z.string(), z.unknown());
 export const PlanSchema = z.object({
@@ -25,6 +26,9 @@ export const PlanSchema = z.object({
   sources: z.array(z.object({ title: z.string().default(''), url: z.string().url() })).min(1),
   style: z.enum(STYLES),
   why: z.string().default(''),
+  // The Instagram caption (ig-caption skill): context + one ask + the words people search, up to 5 specific hashtags,
+  // no links. Left out, the description and hashtags are used. Checked with npm run igcaption.
+  igCaption: z.string().min(10).max(IG_LIMIT).refine((c) => (c.match(/(?:^|\s)#[A-Za-z0-9_]+/g) ?? []).length <= HASHTAG_LIMIT, `igCaption: at most ${HASHTAG_LIMIT} hashtags`).optional(),
   // One shot per spoken part, in order: the hook, each beat, then the cta.
   shots: z.array(z.object({ style: z.enum(STYLES), spec: Spec })),
 }).superRefine((p, ctx) => {
@@ -67,6 +71,9 @@ export const SatisfyingSchema = z.object({
   topic: z.string().min(2),
   title: z.string().min(5).max(100),
   overlay: z.string().max(40).default(''),
+  // The Instagram caption (ig-caption skill): context + one ask + the words people search, up to 5 specific hashtags,
+  // no links. Left out, the description and hashtags are used. Checked with npm run igcaption.
+  igCaption: z.string().min(10).max(IG_LIMIT).refine((c) => (c.match(/(?:^|\s)#[A-Za-z0-9_]+/g) ?? []).length <= HASHTAG_LIMIT, `igCaption: at most ${HASHTAG_LIMIT} hashtags`).optional(),
   scene: z.enum(SCENES),
   seconds: z.number().min(8).max(25),
   spec: z.object({ palette: z.enum(['pastel', 'night', 'sunset', 'ocean']).default('pastel'), balls: z.number().int().min(1).max(3).optional(), seed: z.number().int().optional() }).default({ palette: 'pastel' }),
@@ -86,6 +93,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     try {
       const p = await loadAnyPlan(f);
       console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`);
+      if (p.igCaption) { const c = lintCaption(p.igCaption); for (const x of c.checks.filter((x) => x.status !== 'PASS')) console.log(`    igCaption ${x.status} ${x.check}: ${x.detail}`); }
       if (p.kind !== 'satisfying') { const s = scoreHook(p.hook); console.log(`    hook ${formatScore(s)}${s.verdict < 55 ? `\n    note: below 55; consider: ${s.fix} (only if it still sounds natural)` : ''}`); }
     }
     catch (e) { bad++; console.log(`BAD ${f}\n${e instanceof z.ZodError ? e.issues.map((i) => `  ${i.path.join('.')}: ${i.message}`).join('\n') : (e as Error).message}`); }
