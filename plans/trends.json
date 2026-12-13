@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:55:09.001Z",
+  "fetchedAt": "2026-12-13T20:41:34.180Z",
   "geos": [
     "US",
     "GB",
@@ -8,72 +8,73 @@
   ],
   "trends": [
     {
-      "title": "sunderland vs nottm forest",
-      "traffic": 700,
+      "title": "usa vs jamaica",
+      "traffic": 2200,
       "news": [
         {
-          "title": "Sunderland vs Nottingham Forest: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/crgj3p18ydgvt",
+          "title": "United States vs Jamaica: Friendlies stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cwvg2z9n0zq8t",
           "source": "BBC"
         },
         {
-          "title": "Sunderland vs Nottingham Forest LIVE! Premier League score updates, news, prediction, line-ups and how to stream and watch",
-          "url": "https://www.skysports.com/football/live-blog/13610611/sunderland-vs-nottingham-forest-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-stream-and-watch",
-          "source": "Sky Sports"
+          "title": "USMNT vs. Jamaica Score, Highlights, Stats, Reaction from the start of the post-Pochettino era",
+          "url": "https://bleacherreport.com/liveblogs/25544860-usmnt-vs-jamaica-score-highlights-stats-reaction-start-post-pochettino-era",
+          "source": "Bleacher Report"
         },
         {
-          "title": "Werder Bremen vs Bayer Leverkusen: 1st Half Correct Score",
-          "url": "https://www.coinbase.com/predictions/event/KXBUNDESLIGA1HSCORE-26DEC13SVWLEV",
-          "source": "Coinbase"
+          "title": "Red Bulls duo Julian Hall, Adri Mehmeti emerging as key pieces of USMNT’s future",
+          "url": "https://www.aol.com/articles/red-bulls-duo-julian-hall-024834000.html",
+          "source": "AOL.com"
         }
       ],
       "geos": [
+        "GB",
         "CA",
         "AU"
       ]
     },
     {
-      "title": "brighton vs everton",
-      "traffic": 700,
+      "title": "thunder vs raptors",
+      "traffic": 400,
       "news": [
         {
-          "title": "Brighton & Hove Albion vs Everton: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cr1ew2d6j3lwt",
-          "source": "BBC"
+          "title": "Thunder host Raptors in European prime time as Celtics return after NBA Cup win",
+          "url": "https://m.dongqiudi.com/en/news/417721",
+          "source": "懂球帝"
         },
         {
-          "title": "Brighton Vs Everton: A View From The Opposition",
-          "url": "https://ca.sports.yahoo.com/news/brighton-vs-everton-view-opposition-200030560.html",
-          "source": "Yahoo Sports"
+          "title": "TOR: Quickley, Walter, Barrett, Barnes, Poeltl",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/tor-quickley-walter-barrett-barnes-poeltl",
+          "source": "NBC Sports"
         },
         {
-          "title": "Licensable picture: Premier League - Brighton & Hove Albion v Everton",
-          "url": "https://www.reutersconnect.com/item/premier-league-brighton-hove-albion-v-everton/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxMjVZOUc",
-          "source": "Reuters Connect"
+          "title": "Oklahoma City faces Toronto, looks to break home skid",
+          "url": "https://www.foxsports.com/articles/nba/oklahoma-city-faces-toronto-looks-to-break-home-skid",
+          "source": "FOX Sports"
         }
       ],
       "geos": [
-        "CA",
+        "GB",
         "AU"
       ]
     },
     {
-      "title": "nathan lyon test squad omission",
-      "traffic": 5000,
+      "title": "australian test cricket",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Rocchiccioli ruled out of series with broken finger; Kuhnemann, Swepson called up",
-          "url": "https://www.cricinfo.com/story/aus-v-nz-1st-test-corey-rocchiccioli-ruled-out-matthew-kuhnemann-and-mitchell-swepson-called-up-1566777",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Spinner Rocchiccioli's Test summer ends in injury heartbreak",
-          "url": "https://www.abc.net.au/news/2026-12-13/cricket-rocchiccioli-injury-out-of-test-series/107494548",
+          "title": "Australia and New Zealand emerge from Perth bruised but unbeaten",
+          "url": "https://www.abc.net.au/news/2026-12-13/australia-new-zealand-first-test-day-five-analysis/107494302",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "Nightmare Aussie blow as extent of debutant's injury revealed",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/rocchiccioli-off-to-hospital-as-fears-grow-over-finger-injury/vcuobx89tnwy1vqj5y2dugzgx",
+          "title": "Carey, Cummins hold firm as Perth Test ends in stalemate",
+          "url": "https://www.cricket.com.au/news/4622960/match-report-australia-v-new-zealand-day-five-stats-highlights-latest-news-corey-rocchiccioli-injury-alex-carey",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "Cummins' career-first saves Aussies as 'quite deflating' draw for Kiwis kicks off series - Day 5 Wrap",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-australia-vs-new-zealand-first-test-day-five-live-blog-updates-from-perth-stadium-scores-start-time/loj7bt5ioqrt1no3tcc7d6z0r",
           "source": "Fox Sports"
         }
       ],
@@ -82,95 +83,23 @@
       ]
     },
     {
-      "title": "nationwide statement",
-      "traffic": 2000,
+      "title": "dolphins",
+      "traffic": 5000,
       "news": [
         {
-          "title": "People urged to stock up on cash amid outages as Nationwide releases statement",
-          "url": "https://www.edp24.co.uk/news/26809209.nationwide-statement-brits-urged-stock-cash/",
-          "source": "EDP24"
+          "title": "Taunting penalty on fourth-and-25 keeps Dolphins’ offense on the field, leads to touchdown",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/taunting-penalty-on-fourth-and-25-keeps-dolphins-offense-on-the-field-leads-to-touchdown",
+          "source": "NBC Sports"
         },
         {
-          "title": "The return of bartering – why are preppers stocking up on cigarettes and alcohol?",
-          "url": "https://www.theguardian.com/society/2026/dec/07/bartering-why-preppers-stocking-up-cigarettes-alcohol",
-          "source": "The Guardian"
-        },
-        {
-          "title": "BBC expert settles debate on where to keep 'emergency stockpile' cash in home",
-          "url": "https://www.walesonline.co.uk/news/cost-of-living/bbc-expert-settles-debate-keep-35018831",
-          "source": "Wales Online"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "arsenal vs bournemouth",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Arsenal v Bournemouth: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2026/dec/13/arsenal-v-bournemouth-premier-league-live",
-          "source": "The Guardian"
-        },
-        {
-          "title": "LIVE: Arsenal vs Bournemouth – Premier League",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Arteta seeks answers to Arsenal struggles, Man Utd basement battle",
-          "url": "https://www.news.com.au/breaking-news/arteta-seeks-answers-to-arsenal-struggles-man-utd-basement-battle/news-story/493b07c741102b88dc93390f47c2a286",
-          "source": "News.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "deportivo - athletic",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Con los pies en el suelo",
-          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html",
-          "source": "Mundo Deportivo"
-        },
-        {
-          "title": "🚨 Depor-Athletic. Aubameyang y los Williams lideran los onces en Riazor",
-          "url": "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "RC Deportivo vs Athletic Club Bilbao: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
-          "url": "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/",
-          "source": "Radio Televisión Canaria"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "new york jets",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Here’s where to watch Broncos vs. Jets for free: Time, livestream",
-          "url": "https://sports.yahoo.com/nfl/articles/where-watch-broncos-vs-jets-140000438.html",
+          "title": "‘That’s Not Even Taunting,’ ‘Softest League in History’ — NFL Fans Split on Bears Rookie Malik Muhammad’s Controversial Taunting Penalty vs. Dolphins",
+          "url": "https://sports.yahoo.com/nfl/articles/not-even-taunting-softest-league-194440693.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Jets vs. Broncos: Game Time, TV, Announcers, Online Streaming, and More",
-          "url": "https://sports.yahoo.com/nfl/articles/jets-vs-broncos-game-time-132348929.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Broncos vs. Jets odds, Week 14 NFL picks, prediction, spread: Betting preview, best bets for Sunday",
-          "url": "https://www.cbssports.com/betting/news/broncos-vs-jets-odds-week-14-nfl-picks-prediction-spread-betting-preview-best-bets-for-sunday/",
-          "source": "CBS Sports"
+          "title": "This Is One Of The Worst Taunting Penalties We’ve Ever Seen [VIDEO]",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5067815357918-this-is-one-of-the-worst-taunting-penalties-we-ve-ever-seen-video",
+          "source": "NewsBreak: Local News & Alerts"
         }
       ],
       "geos": [
@@ -178,23 +107,13 @@
       ]
     },
     {
-      "title": "jessica lange",
-      "traffic": 1000,
+      "title": "cyrus allen",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
-          "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/",
-          "source": "Variety"
-        },
-        {
-          "title": "Jessica Lange Says She Felt ‘Dismissed as a No-Talent Dumb Blonde’ After She Made Movie Debut in ‘70s King Kong",
-          "url": "https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718",
-          "source": "People.com"
-        },
-        {
-          "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
-          "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html",
-          "source": "Yahoo Lifestyle Canada"
+          "title": "Dynasty Rookie Film Review: Zachariah Branch, Cyrus Allen and Max Klare",
+          "url": "https://dynastyleaguefootball.com/2026/12/13/dynasty-rookie-film-review-zachariah-branch-cyrus-allen-and-max-klare/",
+          "source": "Dynasty League Football"
         }
       ],
       "geos": [
@@ -202,143 +121,47 @@
       ]
     },
     {
-      "title": "james hill",
+      "title": "bengals score today",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "NFL Week 14 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+          "url": "https://www.espn.com/nfl/story/_/id/50742447/week-14-predictions-upsets-fantasy-sleepers-stats-2026",
+          "source": "ESPN"
+        },
+        {
+          "title": "Best NFL Props Today: 4 Player Prop Bets for Week 14",
+          "url": "https://www.fanduel.com/research/nfl-props-today-player-prop-bets-week-14",
+          "source": "FanDuel"
+        },
+        {
+          "title": "Bleacher Report's Expert Week 14 2026 NFL Picks",
+          "url": "https://bleacherreport.com/articles/25543245-bleacher-reports-expert-week-14-2026-nfl-picks",
+          "source": "Bleacher Report"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "ja'marr chase",
       "traffic": 1000,
       "news": [
         {
-          "title": "Bournemouth make feelings clear on sale of Aston Villa, Newcastle target with big decision reached - Exclusive",
-          "url": "https://www.teamtalk.com/news/bournemouth-lucrative-new-deal-james-hill-aston-villa-newcastle-interest-exclusive",
-          "source": "TEAMtalk"
-        },
-        {
-          "title": "Everton would give Jarrad Branthwaite what he's been waiting for with James Hill transfer",
-          "url": "https://www.goodisonnews.com/transfers/everton-would-give-jarrad-branthwaite-what-hes-been-waiting-for-with-james-hill-transfer",
-          "source": "Goodison News"
-        },
-        {
-          "title": "Better Than Pau: Aston Villa Want to Sign 'One of the Best Defenders in England'",
-          "url": "https://www.givemesport.com/aston-villa-eyeing-james-hill-2027-transfer-bournemouth/",
-          "source": "GiveMeSport"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "hearts vs motherwell",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Heart of Midlothian vs Motherwell LIVE: Scottish Premiership updates, stats, team news, match report & reaction",
-          "url": "https://www.bbc.co.uk/sport/football/live/c64gn47elp98t",
-          "source": "BBC"
-        },
-        {
-          "title": "Alex Lowry ahead of Hearts",
-          "url": "https://www.motherwellfc.co.uk/2026/12/12/alex-lowry-ahead-of-hearts/",
-          "source": "Motherwell Football Club"
-        },
-        {
-          "title": "Accumulator Tips: Hearts to Steel the Show in Sunday’s Goals Acca",
-          "url": "https://footballgroundguide.com/mrfixitstips/football/accumulator-tips/accumulator-tips-hearts-to-steel-the-show-in-sundays-goals-acca.html",
-          "source": "Football Ground Guide"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "tzolis",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Fans claim Arsenal 'have referees on the ropes' after more controversy",
-          "url": "https://www.thesun.co.uk/sport/41377463/fans-arsenal-referees-christos-tzolis-penalty-dive-bournemouth/",
-          "source": "The Sun"
-        },
-        {
-          "title": "Barcelona await windfall as English giants target Ezzalzouli",
-          "url": "https://www.goal.com/en/news/barcelona-await-windfall-as-english-giants-target-ezzalzouli/blt95702ea70d14d365",
-          "source": "Goal.com"
-        },
-        {
-          "title": "'Talks' revealed as January Arsenal target is 'learning English' ahead of Premier League transfer",
-          "url": "https://www.football365.com/news/arsenal-january-talks-abde-real-betis-learning-english",
-          "source": "Football365"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "snow storm",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Winter Storm Warning: Up to 20 Inches of Snow Through Monday",
-          "url": "https://www.autoblog.com/news/winter-storm-warning-up-to-20-inches-of-snow-through-monday",
-          "source": "Autoblog"
-        },
-        {
-          "title": "Will Rain Make Turnagain Pass Easier to Cross on Saturday?",
-          "url": "https://deeparrival.com/news/turnagain-pass-alaska-seward-highway-refreeze-december-12-2026/",
-          "source": "deeparrival.com"
-        },
-        {
-          "title": "New Winter Weather Advisories: 12 Inches of Snow and 55 Mph Winds Coming Through Sunday",
-          "url": "https://www.yahoo.com/news/weather-news/articles/winter-weather-advisories-12-inches-002500566.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "atlético vs valencia",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Atletico - Valencia LIVE. LALIGA EA Sports latest updates",
-          "url": "https://www.marca.com/en/soccer/laliga-ea-sports/atletico-valencia/2026/12/13/01_0101_20261213_175_191-live.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "How to watch Valencia vs. Atletico Madrid in the U.S.: TV channel and streaming options for December 13",
-          "url": "https://www.nytimes.com/athletic/7858248/2026/12/13/valencia-vs-atletico-madrid-stream-how-to-watch-la-liga-dec-13/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Licensable picture: Atletico de Madrid v Valencia CF - LaLiga EA Sports 2026/27",
-          "url": "https://www.reutersconnect.com/item/atletico-de-madrid-v-valencia-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEZDUlNWUQ",
+          "title": "Licensable picture: Kansas City Chiefs safety Alohi Gilman (17) goes in for a tackle on Kansas City Chiefs cornerback Christian Roland-Wallace (30)",
+          "url": "https://www.reutersconnect.com/item/kansas-city-chiefs-safety-alohi-gilman-17-goes-in-for-a-tackle-on-kansas-city-chiefs-cornerback-christian-roland-wallace-30/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1ODI0Mjk",
           "source": "Reuters Connect"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "mainz vs freiburg",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Liveticker | 1. FSV Mainz 05 - SC Freiburg : | 13. Spieltag | Bundesliga 2026/27",
-          "url": "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker",
-          "source": "Kicker"
         },
         {
-          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
-          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html",
-          "source": "RegioTrends.de"
+          "title": "Kansas City Chiefs rookie CB Mansoor Delane gets a taste of playing against Bengals WR Ja'Marr Chase in the worst way possible after egregious call",
+          "url": "https://atozsports.com/nfl/kansas-city-chiefs-news/rookie-cb-mansoor-delane-dpi-call-on-bengals-wr-jamarr-chase/",
+          "source": "A to Z Sports"
         },
         {
-          "title": "Mainz – Freiburg im Live-Ticker: Matanović köpft platziert in die rechte Ecke – 1:1!",
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9",
-          "source": "Sport Bild"
+          "title": "Recent history suggests the Chiefs know how to handle Ja'Marr Chase",
+          "url": "https://arrowheadaddict.com/recent-history-suggests-the-chiefs-know-how-to-handle-ja-marr-chase-01m9g7js5x87",
+          "source": "Arrowhead Addict"
         }
       ],
       "geos": [
@@ -346,23 +169,23 @@
       ]
     },
     {
-      "title": "rahm emanuel",
-      "traffic": 200,
+      "title": "ravens score",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
-          "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/",
-          "source": "The Washington Post"
+          "title": "50 Words or Less: Ravens Look to Finish the Right Way",
+          "url": "https://www.baltimoreravens.com/news/ravens-want-strong-finish-mike-green-ethan-burke-blossom-mike-green-sack-title-possibility-50-words-buccaneers",
+          "source": "Baltimore Ravens"
         },
         {
-          "title": "Emanuel announces book amid 2028 White House speculation",
-          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/",
-          "source": "The Hill"
+          "title": "We asked, you answered: Ravens’ approval rating drops to 12%",
+          "url": "https://www.baltimorebeatdown.com/baltimore-ravens-analysis/88644/we-asked-you-answered-ravens-approval-rating-drops-to-12",
+          "source": "Baltimore Beatdown"
         },
         {
-          "title": "Rahm Emanuel hints at potential 2028 presidential run",
-          "url": "https://www.foxnews.com/video/6409528024112",
-          "source": "Fox News"
+          "title": "The most interesting Ravens in a fading season? Carson Vinson, Elijah Sarratt and plenty more.",
+          "url": "https://www.thebanner.com/sports/ravens-nfl/most-interesting-ravens-HUXTCGQWL5GTFIAIHHJMJNXLF4/",
+          "source": "The Baltimore Banner"
         }
       ],
       "geos": [
@@ -370,23 +193,47 @@
       ]
     },
     {
-      "title": "maggie gyllenhaal",
-      "traffic": 200,
+      "title": "shea lacey",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/",
-          "source": "The Hollywood Reporter"
+          "title": "Cunha's best bits v Coventry",
+          "url": "https://www.manutd.com/en/mutv/videos/detail/matheus-cunha-highlights-v-coventry-5-dec-2026",
+          "source": "Manchester United Website"
         },
         {
-          "title": "“Flesh Impact”: Genesis, Maggie Gyllenhaal and Marilyn at 100",
-          "url": "https://coolhunting.com/culture/flesh-impact-genesis-maggie-gyllenhaal-and-marilyn-at-100/",
-          "source": "Cool Hunting"
+          "title": "Cunha, Mbeumo and Shaw Show Their Worth",
+          "url": "https://thebusbybabe.sbnation.com/general/36675/cunha-mbeumo-and-shaw-show-their-worth",
+          "source": "The Busby Babe"
         },
         {
-          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
-          "url": "https://www.imdb.com/news/ni66151272/?ref_=tt_nwr_1",
-          "source": "IMDb"
+          "title": "'I am Brazilian, this is common where I come from' - Matheus Cunha on Manchester United fan protests",
+          "url": "https://vodacomsoccer.com/video/play/i-am-brazilian-this-is-common-where-i-come-from-matheus-cunha-on-manchester-united-fan-protests",
+          "source": "Vodacom Soccer"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "volleyball bracket",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "NCAA Women’s Volleyball Final Four Predictions: Who Wins It All?",
+          "url": "https://sports.yahoo.com/general/videos/ncaa-women-volleyball-final-four-172013966.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "2026 DI women’s volleyball championship: Bracket, schedule, scores",
+          "url": "https://www.ncaa.com/news/volleyball-women/article/2026-12-05/2026-di-womens-volleyball-championship-bracket-schedule-scores",
+          "source": "NCAA.com"
+        },
+        {
+          "title": "2026 NCAA Division I Volleyball Tournament: Bracket, Schedule, and Updates",
+          "url": "https://www.si.com/onsi/volleyball/college/2026-ncaa-division-i-volleyball-tournament-bracket-schedule-and-updates",
+          "source": "Sports Illustrated"
         }
       ],
       "geos": [
@@ -394,23 +241,47 @@
       ]
     },
     {
-      "title": "usmnt",
-      "traffic": 200,
+      "title": "coppin state vs west virginia",
+      "traffic": 500,
       "news": [
         {
-          "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
-          "url": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
+          "title": "WVU-Coppin State: TV, radio, stream, Vegas odds and more",
+          "url": "https://247sports.com/college/west-virginia/article/wvu-coppin-state-tv-radio-stream-vegas-odds-and-more-294336692/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Mountaineers riding high, but feel there's another level to unlock ahead of four-game stretch in nine days",
+          "url": "https://wvmetronews.com/2026/12/12/mountaineers-riding-high-but-feel-theres-another-level-to-unlock-ahead-of-four-game-stretch-in-nine-days/",
+          "source": "WV MetroNews"
+        },
+        {
+          "title": "Score Predictions for West Virginia vs. Coppin State",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/score-predictions-west-virginia-vs-160101474.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "commanders score",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Commanders WR Brandon Aiyuk not activated ahead of Texans game",
+          "url": "https://www.espn.com/nfl/story/_/id/50760711/brandon-aiyuk-activated-vs-texans-sources-say",
           "source": "ESPN"
         },
         {
-          "title": "USMNT projected lineup vs. Jamaica: Will Cavan Sullivan, Julian Hall start?",
-          "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/",
-          "source": "USA Today"
+          "title": "Brandon Aiyuk's Week 14 status: Commanders won't elevate former All-Pro wide receiver vs. Texans, per report",
+          "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-week-14-status-commanders-texans/",
+          "source": "CBS Sports"
         },
         {
-          "title": "USMNT’s Objectives Clear In Final Camp of 2026 Campaign",
-          "url": "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview",
-          "source": "US Soccer"
+          "title": "Commanders will not elevate Brandon Aiyuk for Sunday’s game",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
+          "source": "NBC Sports"
         }
       ],
       "geos": [
@@ -418,23 +289,23 @@
       ]
     },
     {
-      "title": "saddam hussein",
-      "traffic": 200,
+      "title": "jonathon brooks",
+      "traffic": 500,
       "news": [
         {
-          "title": "On This Day, Dec. 13: U.S. troops capture Saddam Hussein",
-          "url": "https://www.yahoo.com/news/us/articles/day-dec-13-u-troops-080007635.html",
-          "source": "Yahoo"
+          "title": "Three takeaways from Panthers' coordinators, including working in more Jonathon Brooks action",
+          "url": "https://www.panthers.com/news/three-takeaways-from-panthers-coordinators-including-working-in-more-jonathon-brooks-action",
+          "source": "Carolina Panthers"
         },
         {
-          "title": "\"We Got Him\": Operation Red Dawn, 23 Years Later",
-          "url": "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/",
-          "source": "SOFREP"
+          "title": "Jonathan Brooks (groin) expected to play Sunday",
+          "url": "https://www.fantasypros.com/nfl/news/624683/jonathan-brooks-groin-expected-to-play-sunday.php",
+          "source": "FantasyPros"
         },
         {
-          "title": "Today in History: December 13, 2026",
-          "url": "https://www.baltimoresun.com/2026/12/13/today-in-history-december-13-2026/",
-          "source": "Baltimore Sun"
+          "title": "Jonathon Brooks Week 14 Outlook for Fantasy Football (2026)",
+          "url": "https://www.rotoballer.com/player-news/jonathon-brooks-is-only-a-deep-league-handcuff-for-week-14-vs-saints/2019155",
+          "source": "RotoBaller"
         }
       ],
       "geos": [
@@ -442,80 +313,32 @@
       ]
     },
     {
-      "title": "deportivo vs athletic",
-      "traffic": 200,
+      "title": "mark andrews",
+      "traffic": 500,
       "news": [
         {
-          "title": "Deportivo de A Coruña vs Athletic Club: Spanish La Liga stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c9rkgpj2zl34t",
-          "source": "BBC"
+          "title": "Ravens' Mark Andrews must outmuscle Bucs' Alex Anzalone in Week 14",
+          "url": "https://sports.yahoo.com/nfl/articles/ravens-mark-andrews-must-outmuscle-180101498.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Dep. A Coruna - Athletic Bilbao",
-          "url": "https://us.soccerway.com/game/ath-bilbao-IP5zl0cJ/dep-a-coruna-Q51ZzMS6/?mid=SOQJJNe2",
-          "source": "Soccerway"
+          "title": "Buccaneers give Mark Andrews and Ravens a matchup they desperately need",
+          "url": "https://ebonybird.com/tampa-bay-buccaneers-give-mark-andrews-and-baltimore-ravens-a-matchup-they-desperately-need",
+          "source": "Ebony Bird"
         },
         {
-          "title": "Deportivo-Athletic, Sunday: Athletic arrive with four absences",
-          "url": "https://www.tufutbolero.com/en/news/deportivo-athletic-sunday-athletic-arrive-with-four-absences-c00857",
-          "source": "Tu Futbolero"
+          "title": "Can the Ravens Afford to Move On From Mark Andrews?",
+          "url": "https://www.audacy.com/1057thefan/video/can-the-ravens-afford-to-move-on-from-mark-andrews-xc3xwhy",
+          "source": "Audacy"
         }
       ],
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "title": "antonio nusa",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Arsenal transfer news: Antonio Nusa interest intensifying ahead of January transfer window",
-          "url": "https://www.skysports.com/football/news/13622626/arsenal-transfer-news-antonio-nusa-interest-intensifying-ahead-of-january-transfer-window",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Football gossip: Nusa, Richarlison, Camara, Aghehowa, De Bruyne, Rudiger",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjx20e09wo",
-          "source": "BBC"
-        },
-        {
-          "title": "RB Leipzig demand nine-figure offer to discuss Antonio Nusa exit - sources",
-          "url": "https://www.espn.co.uk/football/story/_/id/50740699/antonio-nusa-rb-leipzig-arsenal",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "2027",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Why Honda's 2027 F1 engine is already in trouble",
-          "url": "https://www.the-race.com/formula-1/why-hondas-2027-f1-engine-is-already-in-trouble/",
-          "source": "The Race"
-        },
-        {
-          "title": "Aston Martin urged to split with Honda as Adrian Newey project backed",
-          "url": "https://www.gpfans.com/en/f1-news/1094098/aston-martin-urged-split-honda-adrian-newey-project-backed-ralf-schumacher/",
-          "source": "GPFans"
-        },
-        {
-          "title": "If Aston Martin conjure a great Formula 1 car in 2027, are Fernando Alonso and Lance Stroll up for the job?",
-          "url": "https://www.grandprix247.com/f1-opinion/if-aston-martin-conjure-a-great-formula-1-car-in-2027-are-fernando-alonso-and-lance-stroll-up-for-the-job",
-          "source": "grandprix247"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "nffc",
-      "traffic": 200,
+      "title": "manchester united fixtures",
+      "traffic": 500,
       "news": [
         {
           "title": "Emirates FA Cup Third Round draw",
@@ -538,167 +361,90 @@
       ]
     },
     {
-      "title": "inter vs torino",
-      "traffic": 200,
+      "title": "danny dyer",
+      "traffic": 500,
       "news": [
         {
-          "title": "Football Live Scores: Inter Milan vs Torino, Serie A, 2026/27 | Nine Wide World of Sports",
-          "url": "https://www.nine.com.au/sport/football/live-scores/inter-milan-v-torino/seriea/191043",
-          "source": "Nine.com.au"
+          "title": "EastEnders legend in bombshell return to soap four years after quitting - & has already secretly filmed emotional scenes",
+          "url": "https://www.thesun.co.uk/tv/41374463/danny-dyer-secretly-returns-eastenders/",
+          "source": "The Sun"
         },
         {
-          "title": "Internazionale vs Torino - Prediction, where to watch, kick-off time and line-ups 13-12-2026",
-          "url": "https://onefootball.com/en/betting/predictions/internazionale-vs-torino-13-12-2026",
-          "source": "OneFootball"
+          "title": "EastEnders legend Danny Dyer to reprise Mick Carter role this Christmas for Linda's exit",
+          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-danny-dyer-reprise-mick-carter-christmas-linda-carters-exit-newsupdate/",
+          "source": "Radio Times"
         },
         {
-          "title": "Serie A - Inter Milan v Torino",
-          "url": "https://www.reutersconnect.com/item/serie-a-inter-milan-v-torino/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxM0o1QzA",
-          "source": "Reuters Connect"
+          "title": "Danny Dyer IS back as Mick Carter in EastEnders as Linda gets a shock",
+          "url": "https://metro.co.uk/2026/12/13/danny-dyer-back-mick-carter-eastenders-linda-gets-a-shock-29847602/",
+          "source": "Metro.co.uk"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "ishan kishan",
-      "traffic": 200,
+      "title": "andy murray",
+      "traffic": 500,
       "news": [
         {
-          "title": "Door not shut on Prasidh, Shreyas or Axar as Gill keeps World Cup race open",
-          "url": "https://www.cricbuzz.com/cricket-news/141243/door-not-shut-on-prasidh-krishna-shreyas-iyer-or-axar-patel-as-shubman-gill-keeps-world-cup-race-open-cricbuzzcom",
-          "source": "Cricbuzz"
+          "title": "Andy Murray serves up five-star hospitality, but Stephen Mulhern is dealt a whole box of issues",
+          "url": "https://www.belfasttelegraph.co.uk/comment/andy-murray-serves-up-five-star-hospitality-but-stephen-mulhern-is-dealt-a-whole-box-of-issues/a/165910909.html",
+          "source": "Belfast Telegraph"
         },
         {
-          "title": "India leave out Samson in T20Is against Sri Lanka, retain Siraj for ODIs",
-          "url": "https://www.cricinfo.com/story/india-leave-out-sanju-samson-in-t20is-against-sri-lanka-retain-mohammed-siraj-for-odis-1565639",
-          "source": "Cricinfo"
+          "title": "A tennis legend may own it, but the hotel has its own story",
+          "url": "https://www.hospitalitynet.org/opinion/4135959/a-tennis-legend-may-own-it-but-the-hotel-has-its-own-story",
+          "source": "Hospitality Net"
         },
         {
-          "title": "IND vs. SL ODIs: Is the pressure on Shreyas’ ODI spot justified?",
-          "url": "https://www.thehindu.com/sport/cricket/ind-vs-sl-odis-is-the-pressure-on-shreyas-odi-spot-justified/article71804956.ece",
-          "source": "The Hindu"
+          "title": "Andy and Kim Murray opens doors to their luxury Scottish hotel in new TV series tonight",
+          "url": "https://www.scottishnews.com/articles/andy-and-kim-murray-opens-doors-to-their-luxury-scottish-hotel-in-new-tv-series-tonight",
+          "source": "ScottishNews.com"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "atletico madrid",
-      "traffic": 100,
+      "title": "jarrod bowen",
+      "traffic": 500,
       "news": [
         {
-          "title": "🚨 Atlético-Valencia: Simeone goes full strength, Aguirre shakes things up",
-          "url": "https://ca.sports.yahoo.com/news/atl-tico-valencia-simeone-goes-115200222.html",
-          "source": "Yahoo Sports"
+          "title": "'A big blow' - how do West Ham replace Bowen?",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e5pzyxjdo",
+          "source": "BBC"
         },
         {
-          "title": "Licensable picture: Atletico de Madrid v Valencia CF - LaLiga EA Sports 2026/27",
-          "url": "https://www.reutersconnect.com/item/atletico-de-madrid-v-valencia-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEZDU1g3Sg",
-          "source": "Reuters Connect"
+          "title": "West Ham captain Jarrod Bowen expected to be out for up to three months with lower leg injury - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7822745/2026/11/30/jarrod-bowen-injury-west-ham-news/",
+          "source": "The New York Times"
         },
         {
-          "title": "Atletico Madrid vs Valencia: Projected lineups for the 2026-27 LaLiga match",
-          "url": "https://worldsoccertalk.com/news/atletico-madrid-vs-valencia-lineups-for-the-2026-27-laliga-match/",
-          "source": "World Soccer Talk"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "u17 world cup",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Spain vs Italy football, FIFA U-17 World Cup 2026 final: Know where to watch ESP vs ITA live streaming and telecast in India",
-          "url": "https://www.olympics.com/en/news/fifa-u17-world-cup-2026-final-spain-vs-italy-watch-live-streaming-tv-india",
-          "source": "Olympics"
-        },
-        {
-          "title": "Why Italy are favourites to clinch maiden FIFA U-17 World Cup title",
-          "url": "https://www.dazn.com/en-CA/news/soccer/italy-favourites-fifa-u-17-world-cup-title/kpo230i96qsz1qw8votfpmwoq",
-          "source": "DAZN"
-        },
-        {
-          "title": "'I'm sure you'll bring it home!' - Roberto Mancini backs Italy youngsters to beat Spain and clinch maiden U-17 World Cup title",
-          "url": "https://ca.sports.yahoo.com/news/im-sure-youll-bring-home-073204496.html",
+          "title": "Scott Parker gets welcome boost as injured West Ham player set for December return",
+          "url": "https://uk.sports.yahoo.com/news/scott-parker-gets-welcome-boost-170000390.html",
           "source": "Yahoo"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "deportation",
-      "traffic": 100,
+      "title": "tesla powerwall",
+      "traffic": 500,
       "news": [
         {
-          "title": "Student at Montreal college to be deported before finishing her degree",
-          "url": "https://www.thestar.com/news/canada/quebec/student-at-montreal-college-to-be-deported-before-finishing-her-degree/article_36c22826-244e-5ba9-91b0-4a8f84ab9a0b.html",
-          "source": "Toronto Star"
+          "title": "EG4 home battery offers more storage than 4 Tesla Powerwalls",
+          "url": "https://tech.yahoo.com/home/articles/eg4-home-battery-offers-more-065100383.html",
+          "source": "Yahoo Tech"
         },
         {
-          "title": "Montreal college student to be deported",
-          "url": "https://www.thecanadianpressnews.ca/montreal-college-student-to-be-deported/video_f8202dab-7db3-53ec-8d22-db377dc6cde1.html",
-          "source": "thecanadianpressnews.ca"
-        },
-        {
-          "title": "Montreal college student to be deported",
-          "url": "https://ca.news.yahoo.com/montreal-college-student-deported-110006266.html",
-          "source": "Yahoo News Canada"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "espionnage",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Comprendre L’art d’être espion : bien loin des clichés à la James Bond",
-          "url": "https://ici.radio-canada.ca/article/info/2307011/art-espion-james-bond-agent-renseignement-carney",
-          "source": "Radio-Canada"
-        },
-        {
-          "title": "Des espions canadiens au service d’une « puissance moyenne »",
-          "url": "https://www.lapresse.ca/actualites/analyses/2026-12-12/des-espions-canadiens-au-service-d-une-puissance-moyenne.php",
-          "source": "La Presse"
-        },
-        {
-          "title": "Oubliez James Bond! Voici à quoi servira le nouveau service canadien du renseignement.",
-          "url": "https://www.lesaffaires.com/secteurs/politique/oubliez-james-bond-voici-a-quoi-servira-le-nouveau-service-canadien-du-renseignement/",
-          "source": "Les Affaires"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "openai",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
-          "source": "The GitHub Blog"
-        },
-        {
-          "title": "GPT-6.3 Astra System Card",
-          "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
-          "source": "OpenAI"
-        },
-        {
-          "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-          "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-          "source": "CNBC"
+          "title": "EG4 home battery offers more storage than 4 Tesla Powerwalls",
+          "url": "https://www.thecooldown.com/green-tech/eg4-xr-60-home-battery-storage/",
+          "source": "The Cool Down"
         }
       ],
       "geos": [
@@ -706,23 +452,397 @@
       ]
     },
     {
-      "title": "thunderbolts",
+      "title": "nets vs celtics",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Celtics just got more bad injury report news vs. Nets",
+          "url": "https://www.celticsblog.com/boston-celtics-news/152248/celtics-injury-report-nets-payton-pritchard",
+          "source": "CelticsBlog"
+        },
+        {
+          "title": "Leonard Miller (illness) downgraded to out Sunday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/leonard-miller-illness-downgraded-to-out-sunday",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Paul George (rest) ruled out Sunday",
+          "url": "https://www.fantasypros.com/nba/news/626257/paul-george-rest-ruled-out-sunday.php",
+          "source": "FantasyPros"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "napoli vs milan",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Napoli vs. AC Milan: TV channel, kick-off time (Sun Nov 22)",
+          "url": "https://www.espn.com.au/football/story/_/id/50750816/napoli-vs-ac-milan-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+          "source": "ESPN"
+        },
+        {
+          "title": "Football Live Scores: Napoli vs AC Milan, Serie A, 2026/27 | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/football/live-scores/napoli-v-ac-milan/seriea/191048",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Watch Napoli vs Milan live today: Who is showing the match on TV and streaming?",
+          "url": "https://www.goal.com/en-au/news/watch-napoli-vs-milan-live-today-who-is-showing-the-match-on-tv-and-streaming/bltce265b7249114b0c",
+          "source": "Goal.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "lukas wenig",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Erstmals mit Sportpsychologe: Wenig über seinen WM-Plan",
+          "url": "https://www.sport1.de/tv-video/video/erstmals-mit-sportpsychologe-wenig-ueber-seinen-wm-plan__0369a14e-a11a-4620-ad2b-9a650ca7ae25",
+          "source": "SPORT1"
+        },
+        {
+          "title": "Darts-WM: Wenig-Pruim im Liveticker",
+          "url": "https://www.focus.de/sport/darts-wm-wenig-pruim-im-liveticker_d1ab7572-50cd-46a8-a6f8-649436c43f90.html",
+          "source": "FOCUS online"
+        },
+        {
+          "title": "Darts-WM 2027: Spielplan und Ergebnisse der 1. Runde im Überblick",
+          "url": "https://www.swp.de/sport/sport-mix/darts-wm-2027-spielplan-und-ergebnisse-der-1-runde-im-ueberblick-79850984.html",
+          "source": "swp.de"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "guardians of the galaxy",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Esquire Exclusive: Michael Waldron Will Launch Marvel Back into Space as the Director of Nova",
+          "url": "https://www.esquire.com/entertainment/movies/a74633258/marvel-nova-michael-waldron/",
+          "source": "Esquire"
+        },
+        {
+          "title": "Marvel's New MCU Space Opera Is Stealing One Strategy From Guardians of the Galaxy",
+          "url": "https://www.cbr.com/mcu-nova-movie-michael-waldron-directing-guardians-of-the-galaxy-strategy/",
+          "source": "Comic Book Resources"
+        },
+        {
+          "title": "GTA 6 Has a Massive Conspiracy That Is Sending Fans All Over the Map Trying to Connect the Dots",
+          "url": "https://me.ign.com/en/grand-theft-auto-vi/250326/gta-6-has-a-massive-conspiracy-that-is-sending-fans-all-over-the-map-trying-to-connect-the-dots",
+          "source": "IGN"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "heaven man utd",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Mount will keep getting stuck in",
+          "url": "https://www.manutd.com/en/news/mason-mount-pleased-to-show-his-worth",
+          "source": "Manchester United Website"
+        },
+        {
+          "title": "Ayden Heaven rues late miss but United show renewed spirit in RB Leipzig draw",
+          "url": "https://www.theguardian.com/football/2026/dec/08/manchester-united-rb-leipzig-champions-league-match-report",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Man Utd 1-1 RB Leipzig: Mason Mount scores in battling Champions League draw as Mauricio Pochettino's side show fight in wake of protests",
+          "url": "https://www.skysports.com/football/news/13621472/man-utd-1-1-rb-leipzig-mason-mount-scores-in-battling-champions-league-draw-as-mauricio-pochettinos-side-show-fight-in-wake-of-protests",
+          "source": "Sky Sports"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "chargers vs raiders",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How to watch, listen to and livestream Raiders vs. Chargers",
+          "url": "https://www.raiders.com/news/how-to-watch-listen-to-and-livestream-raiders-vs-chargers",
+          "source": "Raiders.com"
+        },
+        {
+          "title": "Players to Watch For Raiders AFC West Dual Against Chargers",
+          "url": "https://ca.sports.yahoo.com/news/players-watch-raiders-afc-west-110003918.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Raiders cling to playoff hopes as 1-11 Chargers head to Las Vegas",
+          "url": "https://www.winnipegfreepress.com/sports/football/nfl/2026/12/10/raiders-cling-to-playoff-hopes-as-1-11-chargers-head-to-las-vegas",
+          "source": "Winnipeg Free Press"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "porto vs estrela amadora",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "FC Porto x Estrela da Amadora: data, hora, antevisão e favorito no jogo da Liga Portuguesa",
+          "url": "https://www.dazn.com/pt-PT/news/futebol/fc-porto-x-estrela-da-amadora-data-hora-onzes-provaveis-antevisao-e-favorito-no-jogo-da-liga-portuguesa/p5vzsjytakhm1e1hyp93gzwsh",
+          "source": "DAZN"
+        },
+        {
+          "title": "Farioli mexe só no ataque? O onze provável do FC Porto para o Estrela da Amadora",
+          "url": "https://www.abola.pt/noticias/farioli-mexe-so-no-ataque-o-onze-provavel-do-fc-porto-para-o-estrela-da-amadora-2026121216222774494",
+          "source": "A Bola"
+        },
+        {
+          "title": "Cláudio Ramos: \"Já estive do outro lado...sei o quão motivados estão\"",
+          "url": "https://www.sporttv.pt/noticias/910376/claudio-ramos-ja-estive-do-outro-ladosei-o-quao-motivados-estao",
+          "source": "Sport TV"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "john tuggle",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Mr. Irrelevant: Mr. Irrelevant: New Trailer",
+          "url": "https://www.rottentomatoes.com/m/mr_irrelevant_2026/videos/G62507BBvfUE",
+          "source": "Rotten Tomatoes"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jackson blake",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Jackson Blake tallies assist Friday against Islanders",
+          "url": "https://www.fantasypros.com/nhl/news/626248/jackson-blake-tallies-assist-friday-against-islanders.php",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "MCKEEN'S DYNASTY BATTLE: Logan Stankoven vs. Jackson Blake - Short Kings, Big Upside",
+          "url": "https://www.mckeenshockey.com/nhl-blog/mckeens-dynasty-battle-logan-stankoven-vs-jackson-blake-short-kings-big-upside/",
+          "source": "McKeen's Hockey"
+        },
+        {
+          "title": "Tyler Myers with a Goal vs. St. Louis Blues",
+          "url": "https://www.nhl.com/video/topic/highlights/tyler-myers-with-a-goal-vs-st-louis-blues-6409635623112",
+          "source": "NHL.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "attaquant",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Hedman opposé à Crosby comme attaquant... et Sid a le dernier mot",
+          "url": "https://www.rds.ca/hockey/lnh/article/hedman-utilise-comme-attaquant-contre-les-penguins/",
+          "source": "RDS"
+        },
+        {
+          "title": "Le Lightning utilise Victor Hedman comme attaquant aujourd’hui",
+          "url": "https://www.danslescoulisses.com/le-lightning-utilise-victor-hedman-comme-attaquant-aujourdhui/",
+          "source": "DansLesCoulisses.com"
+        },
+        {
+          "title": "Victor Hedman se retrouve attaquant face à Sidney Crosby",
+          "url": "https://www.habsolumentfan.com/ailleurs-dans-la-lnh/victor-hedman-se-retrouve-attaquant-face-a-sidney-crosby",
+          "source": "HabsolumentFan"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "devonta smith",
       "traffic": 100,
       "news": [
         {
-          "title": "An X-Men sentinel has arrived at the office... Should we be worried?",
-          "url": "https://abc7ny.com/videoClip/20148704/",
-          "source": "ABC7 New York"
+          "title": "DeVonta Smith off injury report, to play vs. Colts",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-11/devonta-smith-off-injury-report-to-play-vs-colts",
+          "source": "NBC Sports"
         },
         {
-          "title": "Who Is Sentry? The Secret Weapon Of 'Avengers: Doomsday,' Explained",
-          "url": "https://www.inverse.com/entertainment/who-is-sentry-marvel-avengers-doomsday-thunderbolts",
-          "source": "Inverse"
+          "title": "DeVonta Smith (glute/elbow) off injury report for Sunday",
+          "url": "https://www.fantasypros.com/nfl/news/625900/devonta-smith-gluteelbow-off-injury-report-sunday.php",
+          "source": "FantasyPros"
         },
         {
-          "title": "Marvel Positions Sentry as a Key Force in Avengers Doomsday",
-          "url": "https://demokratis.co.id/en/sentry-avengers-doomsday-role",
-          "source": "Demokratis.co.id"
+          "title": "Eagles | DeVonta Smith plays through tailbone injury, leads Eagles in receiving",
+          "url": "https://www.fantasyguru.com/eagles-devonta-smith-plays-through-tailbone-injury-leads-eagles-in-receiving",
+          "source": "Fantasy Guru"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "kurt russell",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Kurt Russell Says He Told Himself These 7 Words After Falling in Love With Goldie Hawn, His Partner of 43 Years",
+          "url": "https://www.instyle.com/kurt-russell-7-words-goldie-hawn-12374614",
+          "source": "InStyle"
+        },
+        {
+          "title": "Kurt Russell Reflects on His Decades-Long Relationship with ‘Indescribable’ Goldie Hawn: ‘She’s Like Sunshine’",
+          "url": "https://people.com/kurt-russell-reflects-on-decades-long-relationship-with-indescribable-goldie-hawn-12352056",
+          "source": "People.com"
+        },
+        {
+          "title": "Goldie Hawn and Kurt Russell: Paley Honors Award",
+          "url": "https://karlobag.eu/en/entertainment/goldie-hawn-receives-paley-honors-award-as-kurt-russell-celebrates-their-nearly-dzdk1/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "nebraska volleyball",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "After Defeating Texas, Nebraska Faces Another Rival with a Spot in the Final Four Awaiting",
+          "url": "https://www.si.com/college/nebraska/volleyball/after-defeating-texas-nebraska-faces-another-rival-with-a-spot-in-the-final-four-awaiting-2026",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Husker Volleyball Faces Rival Penn State in Regional Final: Impact Players and Watch Thread",
+          "url": "https://www.cornnation.com/volleyball/107092/husker-volleyball-faces-rival-penn-state-in-regional-final-impact-players-and-watch-thread",
+          "source": "Corn Nation"
+        },
+        {
+          "title": "Nebraska's Dani Busboom Kelly, Bergen Reilly and Olivia Mauch ahead of NCAA regional final",
+          "url": "https://journalstar.com/sports/huskers/volleyball/video_e5d94b4c-fa49-52f4-94b5-8adaeff225c3.html",
+          "source": "JournalStar.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "sione vaki",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Week 14 Fantasy football sleepers: Sione Vaki and Dylan Sampson could turn injury woes into playoff berths",
+          "url": "https://www.cbssports.com/fantasy/football/news/week-14-2026-fantasy-football-sleepers/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Jahmyr Gibbs Injury: Week 14 Fantasy Football Waiver Wire Replacements",
+          "url": "https://www.fantasypros.com/2026/12/jahmyr-gibbs-injury-week-14-fantasy-football-waiver-wire-replacements-2026/",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "How Detroit Lions RB Sione Vaki went from 'lost' to a top backup",
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/12/detroit-lions-sione-vaki-tennessee-titans/93206025007/",
+          "source": "Detroit Free Press"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "browns vs falcons",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Shedeur Sanders completes first 16 passes vs. Falcons, setting Browns franchise record",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/shedeur-sanders-completes-first-16-passes-vs-falcons-setting-browns-franchise-record-191812134.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Deion Sanders Reportedly Set to Attend Shedeur's Start for Browns vs. Falcons amid NFL Playoff Race",
+          "url": "https://bleacherreport.com/articles/25544468-deion-sanders-reportedly-set-attend-shedeurs-start-browns-vs-falcons-amid-nfl-playoff-race",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "Week 14 picks, best bets: Why Shedeur Sanders will impress again for Browns, Broncos stay hot",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-picks-odds-best-bets-shedeur-sanders-browns-broncos/",
+          "source": "CBS Sports"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "raheim sanders",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Shedeur Sanders has an outstanding first half; Browns in control – Terry Pluto’s Halftime Scribbles",
+          "url": "https://www.cleveland.com/browns/2026/12/sanders-has-outsanding-first-half-browns-in-control-terry-plutos-halftime-scribbles.html",
+          "source": "Cleveland.com"
+        },
+        {
+          "title": "Cleveland Browns running back Raheim Sanders’ creates space to get Browns into scoring position",
+          "url": "https://www.nfl.com/videos/raheim-sanders-creates-space-to-get-browns-into-scoring-position",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Photo: The Atlanta Falcon at The Cleveland Browns - CLE20261213108",
+          "url": "https://www.upi.com/News_Photos/view/upi/f0e09b4dad65def1272dec22d9f4de45/The-Atlanta-Falcon-at-The-Cleveland-Browns/",
+          "source": "UPI.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "panthers vs saints",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Spencer Rattler is on the brink of being the fourth QB since 1950 to start 1-15",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Panthers going with throwback look for Week 14 matchup vs. Saints",
+          "url": "https://pantherswire.usatoday.com/story/sports/nfl/panthers/2026/12/13/panthers-saints-week-14-throwback-field/93217323007/",
+          "source": "Panthers Wire"
+        },
+        {
+          "title": "Qatar U17 World Cup Soccer Final",
+          "url": "https://www.couriernews.com/sports/qatar-u17-world-cup-soccer-final/image_021b27b2-cd65-51af-afba-09d132427976.html",
+          "source": "couriernews.com"
         }
       ],
       "geos": [
