@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T03:23:08.090Z",
+  "fetchedAt": "2026-12-14T10:11:00.279Z",
   "geos": [
     "US",
     "GB",
@@ -8,144 +8,74 @@
   ],
   "trends": [
     {
-      "title": "tobias harris",
-      "traffic": 300,
+      "title": "fred vasseur",
+      "traffic": 6500,
       "news": [
         {
-          "title": "Tobias Harris to make Spurs debut vs. Clippers",
-          "url": "https://www.sportsnet.ca/nba/article/tobias-harris-to-make-spurs-debut-vs-clippers/",
-          "source": "Sportsnet.ca"
+          "title": "Vasseur resigns as Ferrari team boss",
+          "url": "https://www.bbc.com/sport/formula1/articles/c6lywezvrrn8o",
+          "source": "BBC"
         },
         {
-          "title": "Sources: Veteran F Harris set to make season debut for depleted Spurs",
-          "url": "https://www.tsn.ca/nba/article/sources-veteran-f-harris-set-to-make-season-debut-for-depleted-spurs-n1-50765129/",
-          "source": "TSN"
+          "title": "Ferrari announce shock resignation of Vasseur as team boss",
+          "url": "https://www.formula1.com/en/latest/article/ferrari-announce-shock-resignation-of-vasseur-as-team-principal.6sDbGd3CnEIpptINL4jMUw",
+          "source": "Formula 1"
         },
         {
-          "title": "Spurs finally set debut date for free agent acquisition Tobias Harris",
-          "url": "https://www.sportingnews.com/en/nba/san-antonio-spurs/news/spurs-set-debut-date-free-agent-acquisition-tobias-harris/98c21efc8c63c53c641d0180",
-          "source": "www.sportingnews.com"
+          "title": "Fred Vasseur quits as Ferrari F1 boss after season of struggles for Hamilton, Leclerc",
+          "url": "https://www.espn.com/soccer/story/_/id/50778323/fred-vasseur-ferrari-quits-charles-leclerc-lewis-hamilton",
+          "source": "ESPN"
         }
       ],
       "geos": [
-        "CA",
+        "US",
+        "GB",
         "AU"
       ]
     },
     {
-      "title": "gilded age season 4 episode 8",
-      "traffic": 5000,
+      "title": "icc cwc qualifiers playoff",
+      "traffic": 700,
       "news": [
         {
-          "title": "‘The Gilded Age’ Season 4, Episode 7 Photos & Plot Revealed By HBO Ahead of Sunday’s Airing",
-          "url": "https://www.imdb.com/news/ni66148995/?ref_=nwc_art_perm",
-          "source": "IMDb"
+          "title": "CWC Qualifier Play-off: Fascinating run home in Nepal",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/cwc-qualifier-play-off-fascinating-run-home-for-four-qualifier-spots",
+          "source": "ICC"
         },
         {
-          "title": "‘The Gilded Age’ Episode 7 Recap: ‘Vive la Révolution!’",
-          "url": "https://www.vulture.com/article/the-gilded-age-recap-season-4-episode-7-hbo.html",
-          "source": "Vulture"
+          "title": "Eagles bowl Jersey out for 163 in Kathmandu Sports Reporter THE FNB Eagles bowled Jersey out for 163 runs in 41.5 overs in their fifth match of the ICC Men's Cricket World Cup Qualifier Play-Off in Kathmandu today, leaving Namibia needing 164 runs to se",
+          "url": "https://www.instagram.com/p/Dg63cJ7Id6z/",
+          "source": "Instagram"
         },
         {
-          "title": "The Gilded Age: Will Peggy Help Marian Keep Her Baby?",
-          "url": "https://miscelana.com/2026/12/12/the-gilded-age-will-peggy-help-marian-keep-her-baby/",
-          "source": "MiscelAna"
+          "title": "ITA 112 vs NAM 271/4 (Jonty Webb 6(21) ) | Italy vs Namibia, 6th Match, ICC Cricket World Cup Qualifier Play-off 2026 Live Cricket Stream, live scores, ball-by-ball commentary, highlights, videos, news, and more in USA & Canada",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/178260/ita-vs-nam-6th-match-icc-cricket-world-cup-qualifier-play-off-2026",
+          "source": "Cricbuzz"
         }
       ],
       "geos": [
-        "US"
+        "GB",
+        "AU"
       ]
     },
     {
-      "title": "pelicans",
-      "traffic": 2000,
+      "title": "instagram outages",
+      "traffic": 50000,
       "news": [
         {
-          "title": "Lakers star Luka Doncic (calf) to miss game vs. Pelicans",
-          "url": "https://www.espn.com/nba/story/_/id/50776271/lakers-star-luka-doncic-calf-miss-game-vs-pelicans",
-          "source": "ESPN"
-        },
-        {
-          "title": "Lakers hit with tough Luka Doncic injury status for Pelicans game",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-hit-tough-luka-doncic-021723251.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Injury Notes: Doncic, Reaves, Harper, Ball, Murray, Konan Niederhauser",
-          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-doncic-reaves-harper-ball-murray-konan-niederhauser.html",
-          "source": "Hoops Rumors"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "packers vs bills",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Green Bay Packers wide receiver Savion Williams secures 19-yard third-down conversion",
-          "url": "https://www.nfl.com/videos/savion-williams-secures-19-yard-third-down-conversion",
-          "source": "NFL.com"
-        },
-        {
-          "title": "'They've been explosive in every game' | Buffalo prepares for a dynamic Green Bay Packers squad in Week 14",
-          "url": "https://www.buffalobills.com/news/they-ve-been-explosive-in-every-game-buffalo-prepares-for-a-dynamic-green-bay-packers-squad-in-week-14",
-          "source": "Buffalo Bills"
-        },
-        {
-          "title": "Packers host Bills in primetime",
-          "url": "https://www.packers.com/news/packers-host-bills-in-primetime-week-14-2026",
-          "source": "Green Bay Packers – packers.com"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "microsoft azure outage",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-          "source": "The Register"
-        },
-        {
-          "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
-          "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
-          "source": "WSJ"
-        },
-        {
-          "title": "Microsoft Azure Global Outage: Over 250 IndiGo Flights Cancelled, Businesses Hit. All You Need To Know",
-          "url": "https://www.ndtv.com/business-news/microsoft-azure-global-outage-over-250-indigo-flights-cancelled-businesses-hit-all-you-need-to-know-12459698",
-          "source": "NDTV"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "israel protests",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
-          "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest",
+          "title": "Meta users ‘having trouble’ accessing Instagram, Facebook and WhatsApp across the world",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia",
           "source": "The Guardian"
         },
         {
-          "title": "Israeli prime minister Eisenkot expected to meet with Trump at Mar-a-Lago next week",
-          "url": "https://www.cnn.com/2026/12/13/politics/eisenkot-trump-mar-a-lago",
+          "title": "Instagram, WhatsApp and other Meta products report outages, says internet watchdog",
+          "url": "https://www.cnn.com/2026/12/14/tech/whatsapp-instagram-facebook-report-outages-intl-hnk",
           "source": "CNN"
         },
         {
-          "title": "Israel’s new government seals the exclusion of Palestinian citizens",
-          "url": "https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens",
-          "source": "Al Jazeera"
+          "title": "Meta, Microsoft Suffer Outages Across Services",
+          "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+          "source": "WSJ"
         }
       ],
       "geos": [
@@ -153,95 +83,23 @@
       ]
     },
     {
-      "title": "joe brady",
-      "traffic": 1000,
+      "title": "toronto flood warning",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Joe Brady Talks The Opportunity The Team Has Going Into Lambeau Field",
-          "url": "https://www.buffalobills.com/video/joe-brady-talks-the-opportunity-the-team-has-going-into-lambeau-field",
-          "source": "Buffalo Bills"
+          "title": "Flood warning issued for Toronto with up to 50 mm of rain on Monday",
+          "url": "https://toronto.citynews.ca/2026/12/13/flood-warning-issued-for-toronto-with-up-to-50-mm-of-rain-on-monday/",
+          "source": "CityNews Toronto"
         },
         {
-          "title": "Joe Brady faces defining challenge in first season as Bills head coach",
-          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147523/joe-brady-faces-first-defining-challenge-as-buffalo-bills-head-coach",
-          "source": "Buffalo Rumblings"
+          "title": "30-50 mm: Odd December rainstorm in southern Ontario amid warmth",
+          "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/30-50-mm-odd-december-rainstorm-in-southern-ontario-amid-warmth",
+          "source": "The Weather Network"
         },
         {
-          "title": "Joe Brady is part of the Bills' problem on offense. He must find solutions | Lance Lysowski",
-          "url": "https://buffalonews.com/sports/professional/nfl/bills/article_e082d1ab-4cf6-4dd3-b156-fca71e9af153.html",
-          "source": "Buffalo News"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "jj watt",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Alex Highsmith and the Steelers are still miffed about those roughing the passer calls in the Texans game",
-          "url": "https://www.post-gazette.com/sports/steelers/alex-highsmith-roughing-the-passer-2MNH2MMQJFFD3BEOIG5PEPIUTA/",
-          "source": "Pittsburgh Post-Gazette"
-        },
-        {
-          "title": "Asked and Answered: Dec. 8",
-          "url": "https://www.steelers.com/news/asked-and-answered-dec-8-x0093",
-          "source": "Steelers.com"
-        },
-        {
-          "title": "J.J. Watt, Terry McAulay beef over roughing the passer rules",
-          "url": "https://awfulannouncing.com/nfl/jj-watt-terry-mcaulay-beef-roughing-the-passer-rules.html",
-          "source": "Awful Announcing"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "spurs game tonight",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
-          "url": "https://www.espn.com/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
-          "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Spurs’ Tobias Harris Expected To Make Season Debut Sunday",
-          "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
-          "source": "Hoops Rumors"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "gavin mckenna",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Maple Leafs fans come alive as McKenna gets first overtime shift in NHL",
-          "url": "https://www.sportsnet.ca/nhl/video/maple-leafs-fans-come-alive-as-mckenna-gets-first-overtime-shift-in-nhl/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "McKenna back for Maple Leafs against Golden Knights",
-          "url": "https://www.nhl.com/news/maple-leafs-gavin-mckenna-could-return-against-golden-knights",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Maple Leafs Get Major Injury Boost Ahead of Saturday’s Game",
-          "url": "https://sports.yahoo.com/nhl/articles/maple-leafs-major-injury-boost-234347885.html",
-          "source": "Yahoo Sports"
+          "title": "Toronto gets flood notice as forecast calls for up to 50 mm of rain",
+          "url": "https://www.ctvnews.ca/toronto/local/article/toronto-gets-flood-notice-as-forecast-calls-for-up-to-50-mm-of-rain/",
+          "source": "CTV News"
         }
       ],
       "geos": [
@@ -249,431 +107,47 @@
       ]
     },
     {
-      "title": "microsoft outage",
-      "traffic": 1000,
+      "title": "buffalo bills standings",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Microsoft has broken its own cloud again – this time Azure storage, and a dozen downstream services",
-          "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
-          "source": "The Register"
+          "title": "2026 NFL season, Week 14: What We Learned from Sunday's games",
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+          "source": "NFL.com"
         },
         {
-          "title": "Microsoft Azure Global Outage: Over 250 IndiGo Flights Cancelled, Businesses Hit. All You Need To Know",
-          "url": "https://www.ndtv.com/business-news/microsoft-azure-global-outage-over-250-indigo-flights-cancelled-businesses-hit-all-you-need-to-know-12459698",
-          "source": "NDTV"
+          "title": "NFL Week 14 highlights: Watch 60 minutes of Sunday’s top action",
+          "url": "https://www.dazn.com/en-GB/news/american-football/nfl-week-14-watch-highlights-browns-49ers-chiefs-packers-bills-seahawks-rams/fv8k5cjj31kk19lj901cw79w8",
+          "source": "DAZN"
         },
         {
-          "title": "Microsoft Azure disruption LIVE: IndiGo flights rescheduled, cancelled",
-          "url": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
-          "source": "The Hindu"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "kings vs pelicans",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Kings vs. Pelicans Preview: Going for back to back beams",
-          "url": "https://kingsherald.com/articles/kings-vs-pelicans-preview-going-for-back-to-back-beams/",
-          "source": "The Kings Herald"
-        },
-        {
-          "title": "Kings Look to Build Momentum Against Pelicans",
-          "url": "https://sports.yahoo.com/nba/articles/kings-look-build-momentum-against-215048174.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "New Orleans Pelicans vs Sacramento Kings | December 14, 2026 | NBA Matchup",
-          "url": "https://www.thescore.com/nba/event/2462994?source=ticker_home",
-          "source": "theScore"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "roberto alvarado",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "¿Quién es Dayana Gómez, esposa del Piojo Alvarado? Así es la familia del jugador de Chivas",
-          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/dayana-gomez-esposa-piojo-alvarado-asi-familia-jugador-chivas.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "Antes de ser en figura de Chivas, Piojo Alvarado y su familia vendían frituras para pagar sus gastos; su mamá lo llevaba diario de Salamanca a Celaya a entrenar",
-          "url": "https://www.marca.com/mx/futbol/liga-mx/2026/12/14/figura-chivas-piojo-alvarado-familia-vendian-frituras-pagar-gastos-mama-llevaba-diario-salamanca-celaya-entrenar.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "Las Chivas buscan remontar al Cruz Azul para obtener su estrella número 13",
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/internacional/video/las-chivas-buscan-remontar-al-cruz-azul-para-obtener-su-estrella-numero-13-tmvo13254039",
-          "source": "Telemundo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "diego campillo",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Cruz Azul: afición da emotiva despedida de La Noria",
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas",
-          "source": "ESPN Deportes"
-        },
-        {
-          "title": "Ditta deja emotiva carta a su padre: \"Desde el cielo me enviarás tu fuerza\"",
-          "url": "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza",
-          "source": "TUDN"
-        },
-        {
-          "title": "Banderazo en la Noria rumbo al bicampeonato de Cruz Azul",
-          "url": "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181",
-          "source": "Telemundo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "spurs score",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "San Antonio Spurs vs Boston Celtics Dec 11, 2026 Game Summary",
-          "url": "https://www.nba.com/game/sas-vs-bos-0062600001",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Celtics take Spurs to school, hang on to win NBA Cup championship",
-          "url": "https://www.bostonglobe.com/2026/12/11/sports/nba-cup-celtics-spurs-game-score/",
-          "source": "The Boston Globe"
-        },
-        {
-          "title": "NBA Cup winners, losers, all-tourney team: Tatum, Wemby lead standouts",
-          "url": "https://www.espn.com/nba/story/_/id/50755606/cup-final-wembanyama-tatum-winners-losers",
+          "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026",
           "source": "ESPN"
         }
       ],
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ssc napoli vs ac milan",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Riecco Pulisic, McTominay salva il Napoli. Milan secondo con l'Inter, ma la Lazio scappa",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/13-12-2026/napoli-milan-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "source": "La Gazzetta dello Sport"
-        },
-        {
-          "title": "Serie A, Napoli-Milan Napoli-Milan 1-1: un pari che favorisce la capolista Lazio",
-          "url": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-15-udinese-frosinone-cagliari-venezia-lecce-sassuolo-como-bologna-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-8106f25b-30e3-48eb-a784-15261838f224.html",
-          "source": "RaiNews"
-        },
-        {
-          "title": "Amorim: \"Buon punto in gara equilibrata, non siamo da scudetto\"",
-          "url": "https://www.mattinopadova.it/italia/amorim-buon-punto-in-gara-equilibrata-non-siamo-da-scudetto-libxleoz",
-          "source": "Il Mattino di Padova"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "marvel avengers doomsday",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Kai Cenat Tells 'Avengers: Doomsday' Cast to 'Shut the F*ck Up' During Livestream",
-          "url": "https://www.complex.com/pop-culture/a/treyalston/kai-cenat-avengers-doomsday-cast-stfu",
-          "source": "Complex"
-        },
-        {
-          "title": "What Disney’s Marvel movie deal with Kai Cenat could mean for creator streaming",
-          "url": "https://digiday.com/media/what-disneys-marvel-movie-deal-with-kai-cenat-could-mean-for-creator-streaming/",
-          "source": "Digiday"
-        },
-        {
-          "title": "#TSRCliquedUp: Wayment! #KaiCenat was having a time on his stream with the cast of ‘Avengers: Doomsday’.🔥 📸:@gettyimages ✍🏾:#TSRStaffJR",
-          "url": "https://www.instagram.com/reel/Dg3rX2whnqv/",
-          "source": "Instagram"
-        }
-      ],
-      "geos": [
         "CA"
       ]
     },
     {
-      "title": "nab rba rate cut forecast",
-      "traffic": 500,
+      "title": "when will australian heatwave break",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Huge rates call for Aussie homeowners",
-          "url": "https://www.news.com.au/finance/economy/interest-rates/nab-brings-forward-rba-interest-rate-cut-call-forecasts-bigger-move/news-story/0388541b3b5a97d1fcb2b97527fc5780",
-          "source": "News.com.au"
+          "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+          "source": "The Guardian"
         },
         {
-          "title": "‘Slowing pace’: NAB tips four interest rate cuts in 2027",
-          "url": "https://www.theaustralian.com.au/business/economics/nab-brings-forward-rba-interest-rate-cut-forecast-to-may-amid-rapid-economic-slowdown/news-story/098e551fe098c4d73c85e5f0c6402570",
-          "source": "The Australian"
-        },
-        {
-          "title": "NAB forecasts four interest rate cuts in 2027 going against other major banks",
-          "url": "https://au.finance.yahoo.com/news/nab-forecasts-four-interest-rate-cuts-in-2027-going-against-other-major-banks-000115549.html",
-          "source": "Yahoo Finance Australia"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "trevor gleeson",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Trevor Gleeson out in shock Adelaide 36ers coaching move",
-          "url": "https://www.adelaidenow.com.au/sport/basketball/trevor-gleeson-out-in-shock-adelaide-36ers-coaching-move/news-story/558e5dd9ddf135cec3c2ab21325ad27a",
-          "source": "Adelaide Now"
-        },
-        {
-          "title": "Fairytale reunion on brink of collapse as 36ers weigh up axing five-time NBL championship coach",
-          "url": "https://www.foxsports.com.au/en-AU/news/basketball/fairytale-reunion-on-brink-of-collapse-as-36ers-weigh-up-axing-five-time-nbl-championship-coach/aizrx7akdirm1v6sa0ix045dv",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "Sources: Adelaide 36ers look to move on from NBL head coach Trevor Gleeson",
-          "url": "https://www.espn.com.au/nbl/story/_/id/50775790/nbl-adelaide-36ers-head-coach-trevor-gleeson",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "chicago bulls vs houston rockets",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Bulls 115-107 Rockets (14 Dec, 2026) Game Recap",
-          "url": "https://www.espn.com.au/nba/recap/_/gameId/401910101",
-          "source": "ESPN"
-        },
-        {
-          "title": "Ausar Thompson records five blocks in loss",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/ausar-thompson-records-five-blocks-in-loss",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "The Chicago Bulls pull away with Okoro's late three-pointer",
-          "url": "https://www.nba.com/inside-the-game/blueprint/0022600352",
-          "source": "NBA.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "nicolas ibañez",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "¿De héroe a villano? Ibañez la falla sin portero en la final de vuelta Chivas vs Cruz Azul",
-          "url": "https://www.debate.com.mx/deportes/de-heroe-a-villano-ibanez-la-falla-sin-portero-en-la-final-de-vuelta-chivas-vs-cruz-azul-20261213-0140.html",
-          "source": "Debate"
-        },
-        {
-          "title": "Siete finales en diez torneos: Nicolás Ibáñez, el talismán del fútbol mexicano",
-          "url": "https://mexico.as.com/futbol/futbol-mexicano/siete-finales-en-diez-torneos-nicolas-ibanez-el-talisman-del-futbol-mexicano-f202612-n/",
-          "source": "AS México"
-        },
-        {
-          "title": "Nicolás Ibáñez, a un paso de igualar con Cruz Azul una hazaña que muy pocos consiguieron en la Liga MX",
-          "url": "https://vamoscruzazul.bolavip.com/noticias/nicolas-ibanez-podria-ingresar-ante-chivas-a-exclusiva-lista-de-campeones-de-liga-mx-hay-un-ex-cruz-azul-aFwwF7Z79Y0z",
-          "source": "Vamos Azul"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "manchester weather",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "BBC London News; Weather on BBC One London HD: full details and when it's on",
-          "url": "https://www.tvguide.co.uk/schedule/c58cfc4a-b78c-5e76-8538-61361445d8b9/bbc-london-news-weather",
-          "source": "TVGuide.co.uk"
-        },
-        {
-          "title": "Manchester weather today: 10°C high, brisk winds and a mostly dry outlook",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/manchester-weather-today-10c-high-brisk-winds-and-a-mostly-dry-outlook/articleshow/136694360.cms",
-          "source": "The Times of India"
-        },
-        {
-          "title": "London and Manchester Face Cloudy and Windy Weather",
-          "url": "https://cwibc.co.id/en/london-manchester-cloudy-windy-weather",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "julia roberts",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Change Your Name To Julia Roberts, ‘Cuz These 16 Dresses Will Make You Feel Like The Lead In A Rom-Com",
-          "url": "https://www.buzzfeed.com/emmagkershaw/change-your-name-to-julia-roberts-dresses-feel-romcom-an",
-          "source": "BuzzFeed"
-        },
-        {
-          "title": "Taylor Swift Gets Personal With Julia Roberts: “I Can Love the Moment I’m in Without Anxiety”",
-          "url": "https://www.hollywoodreporter.com/music/music-features/taylor-swift-interview-julia-roberts-1236766228/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "5 things we learned about Taylor Swift from the Hollywood Reporter cover story",
-          "url": "https://www.deseret.com/entertainment/2026/12/03/5-things-we-learned-about-taylor-swift-from-the-hollywood-reporter-cover-story/",
-          "source": "Deseret News"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "lilibet charlotte fast runners",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Princess Lilibet and Princess Charlotte Share Special Skill",
-          "url": "https://www.marieclaire.com/celebrity/royals/meghan-markle-reveals-princess-lilibet-very-talented-special-skill-charlotte/",
-          "source": "Marie Claire"
-        },
-        {
-          "title": "Prince Archie Earns Rugby Honor at His New School as Meghan Markle Reveals Princess Lilibet’s Talent",
-          "url": "https://people.com/prince-harry-inherited-prince-harry-love-rugby-princess-lilibet-fast-runner-12366903",
-          "source": "People.com"
-        },
-        {
-          "title": "Prince Archie loves to play rugby, says Meghan",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/12/11/prince-harry-and-meghan-greet-invictus-2027-team/",
-          "source": "The Telegraph"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "jumanji open world",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "The Only Recap You Need Before Jumanji: Open World",
-          "url": "https://www.yahoo.com/entertainment/videos/only-recap-jumanji-open-world-184500863.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Dwayne Johnson pays touching tribute to late Robin Williams before final Jumanji movie",
-          "url": "https://www.independent.co.uk/arts-entertainment/films/news/dwayne-johnson-robin-williams-jumanji-b3100727.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Dwayne Johnson's Blockbuster Adventure Franchise Gets Definitive Update From Kevin Hart",
-          "url": "https://movieweb.com/kevin-hart-jumanji-open-world-dunesday-response/",
-          "source": "MovieWeb"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "john tavares",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "John Tavares shares his stories from the life of an NHL billet dad",
-          "url": "https://www.sportsnet.ca/nhl/video/john-tavares-shares-his-stories-from-the-life-of-an-nhl-billet-dad/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "John Tavares Welcomes The Next Generation | On The Couch With Colby",
-          "url": "https://bvmsports.com/2026/12/13/john-tavares-welcomes-the-next-generation-on-the-couch-with-colby/",
-          "source": "BVM Sports"
-        },
-        {
-          "title": "John Tavares | Practice | December 8, 2026 | Toronto Maple Leafs",
-          "url": "https://www.nhl.com/mapleleafs/video/john-tavares-practice-december-8-2026-6409435342112",
-          "source": "NHL.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "tarkov servers",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Escape from Tarkov Down ‘Indefinitely’ As Battlestate Prepares Compensation",
-          "url": "https://insider-gaming.com/tarkov-down-indefinitely-as-maintenance-battlestate/",
-          "source": "Insider Gaming"
-        },
-        {
-          "title": "Will the Tarkov outage delay Season 2? UNTAR Control still has no start date",
-          "url": "https://www.nacionale.com/en/articles/will-tarkov-outage-delay-season-2-untar-control-start-date",
-          "source": "Nacionale"
-        },
-        {
-          "title": "Battlestate Games Extends Escape from Tarkov Server Shutdown",
-          "url": "https://cwibc.co.id/en/tarkov-server-shutdown-extension",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "nepal vs canada",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Nepal vs Canada and Jersey vs Namibia: ICC World Cup Qualifier Playoff 2026 Predictions",
-          "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-17th-18th-match-nepal-vs-canada-jersey-vs-namibia-14th-december-2026/114781.htm",
-          "source": "Cricket World"
-        },
-        {
-          "title": "VIDEO: News in 90 Seconds",
-          "url": "https://www.abc.net.au/news/newschannel/news-in-90-seconds/2026-12-14/news-in-90-seconds/107496788",
+          "title": "Another 40C day for residents in western NSW and inland Hunter",
+          "url": "https://www.abc.net.au/news/2026-12-14/nsw-heatwave-conditions-continue-suburbs-to-hit-40-degrees/107494238",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "Is Australia already in recession?",
-          "url": "https://www.macrobusiness.com.au/2026/12/is-australia-already-in-recession/",
-          "source": "MacroBusiness"
+          "title": "Australia swelters through second heatwave in two weeks",
+          "url": "https://australian.museum/aap/australia-swelters-through-second-heatwave-in-two-weeks/",
+          "source": "Australian Museum"
         }
       ],
       "geos": [
@@ -681,66 +155,71 @@
       ]
     },
     {
-      "title": "victor wembanyama",
-      "traffic": 200,
+      "title": "india canada trade deal immigration",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Alperen Sengun fights off defender for and-1",
-          "url": "https://www.espn.com.au/video/clip/_/id/50749267/alperen-sengun-fights-defender-1",
+          "title": "Canada, India sign agreement to streamline visas. What does it mean for Canada’s immigration cap?",
+          "url": "https://www.ctvnews.ca/canada/article/canada-india-sign-agreement-to-streamline-visas-what-does-it-mean-for-canadas-immigration-cap/",
+          "source": "CTV News"
+        },
+        {
+          "title": "Factsheet on deliverables announced during the visit of Prime Minister Modi to Canada",
+          "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi",
+          "source": "www.pm.gc.ca"
+        },
+        {
+          "title": "Canada, India conclude talks on free trade deal",
+          "url": "https://www.theglobeandmail.com/politics/article-canada-india-security-defence-ties-modi-visit-ottawa/",
+          "source": "The Globe and Mail"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "covid symptoms",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Perijove, A New COVID Variant, Is Spreading. What Are the Symptoms?",
+          "url": "https://www.nyp.org/healthmatters/covid-symptoms-2026-what-to-know-about-the-new-covid-variant-perijove-pj21",
+          "source": "NewYork-Presbyterian"
+        },
+        {
+          "title": "“Mystery” cold, a new Covid-19 variant PJ.2.1, and flu coming early.",
+          "url": "https://yourlocalepidemiologist.substack.com/p/mystery-cold-a-new-covid-19-variant",
+          "source": "Your Local Epidemiologist"
+        },
+        {
+          "title": "Covid ‘super-evolvers’ are the main source of major variants – but we could stop them",
+          "url": "https://www.newscientist.com/article/2603239-covid-variants-like-perijove-emerge-in-people-with-persistent-infections/",
+          "source": "New Scientist"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "man utd pochettino january transfers",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Can the January transfer window save desperate Manchester United?",
+          "url": "https://www.nytimes.com/athletic/7861553/2026/12/14/manchester-united-pochettino-january-window-relegation/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Man United, Omar Berrada, Mauricio Pochettino must get January transfers right",
+          "url": "https://www.espn.co.uk/football/story/_/id/50715981/man-united-january-transfers-mauricio-pochettino",
           "source": "ESPN"
         },
         {
-          "title": "Karlo Matković (Achilles) upgraded to probable",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/karlo-matkovic-achilles-upgraded-to-probable",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Alperen Sengun somehow gets the and-1 to fall",
-          "url": "https://www.espn.com.au/video/clip/_/id/50749160/alperen-sengun-somehow-gets-1-fall",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "ja'kobi gillespie",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Ja’Kobi Gillespie hits five triples off the bench",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-13/jakobi-gillespie-hits-five-triples-off-the-bench",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Ja'kobi Gillespie drains triple vs. LA Clippers",
-          "url": "https://www.espn.ph/video/clip/_/id/50776460/jakobi-gillespie-drains-triple-vs-la-clippers",
-          "source": "ESPN Philippines"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "h",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "JD Vance Has a Warning for America’s CEOs: Share the Wealth or Risk Socialism",
-          "url": "https://time.com/article/2026/12/13/jd-vance-has-a-warning-for-america-s-ceos-share-the-wealth-or-risk-socialism/",
-          "source": "Time Magazine"
-        },
-        {
-          "title": "Vance tells Fortune 100 CEOs that Trump ‘won the argument’ on immigration",
-          "url": "https://apnews.com/article/jd-vance-speech-trump-immigration-ceos-33e62d28f3abcb438ffad6bd223927f9",
-          "source": "AP News"
-        },
-        {
-          "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-          "source": "The Guardian"
+          "title": "Mauricio Pochettino Rushed Into ‘Private’ Talks With Sir Jim Ratcliffe Before Crystal Palace Clash",
+          "url": "https://www.si.com/soccer/mauricio-pochettino-rushed-private-talks-sir-jim-ratcliffe-crystal-palace-clash",
+          "source": "Sports Illustrated"
         }
       ],
       "geos": [
@@ -748,103 +227,167 @@
       ]
     },
     {
-      "title": "clavicular",
-      "traffic": 100,
-      "news": [],
+      "title": "meteor shower melbourne",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Geminid meteor shower tonight: Best time, best Perth spots",
+          "url": "https://www.perthnow.com.au/wa/geminid-meteor-shower-2026-perth-best-time-and-where-to-see-up-to-150-shooting-stars-an-hour-tonight-c-23295369",
+          "source": "PerthNow"
+        },
+        {
+          "title": "Australians are about to get a dazzling display in the night sky. Here's when to watch",
+          "url": "https://www.sbs.com.au/news/article/geminid-meteor-shower-australia-2026-best-time-to-watch/7cmtw6w67",
+          "source": "SBS"
+        },
+        {
+          "title": "Tonight, Earth Will Collide With The Same Space Debris As Every Year",
+          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/13/tonight-earth-will-collide-with-the-same-space-debris-as-every-year/",
+          "source": "Forbes"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "crwv",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "'Just getting out of the way': Investors sell AI trade as Nvidia touches 2026 lows",
+          "url": "https://finance.yahoo.com/markets/article/just-getting-out-of-the-way-investors-sell-ai-trade-as-nvidia-touches-2026-lows-140000701.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+          "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Nscale slows construction at Mason County data center while it seeks financing",
+          "url": "https://www.wsaz.com/2026/12/12/nscale-slows-construction-mason-county-data-center-while-it-seeks-financing/",
+          "source": "WSAZ"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "cohr stock",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/basically-completely-booked-coherent-32-160636752.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It’s Not Micron or Sandisk)",
+          "url": "https://www.fool.com/investing/2026/12/11/this-ai-infrastructure-bottleneck-will-get-bigger-in-2027-1-stock-to-buy-hand-over-fist-before-it-skyrockets-hint-it-s-not-micron-or-sandisk/",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "COHR: Strong bookings and optical-platform ramps support major capacity expansion and higher margins",
+          "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5206048:0-cohr-strong-bookings-and-optical-platform-ramps-support-major-capacity-expansion-and-higher-margins/",
+          "source": "TradingView"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "nissan skyline",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "The GT spirit lives on: Nissan unveils the new Skyline",
+          "url": "https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline",
+          "source": "日産自動車ニュースルーム"
+        },
+        {
+          "title": "New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox",
+          "url": "https://www.motor1.com/news/818677/2027-nissan-skyline-details-photos/",
+          "source": "Motor1.com"
+        },
+        {
+          "title": "New V6 sports saloon alert! Nissan revives the Skyline - with a manual",
+          "url": "https://www.autocar.co.uk/car-news/new-cars/nissan-skyline-returns-v6-rwd-manual-and-godzilla-looks",
+          "source": "Autocar"
+        }
+      ],
       "geos": [
         "GB"
       ]
     },
     {
-      "title": "steve buscemi",
-      "traffic": 100,
+      "title": "diane parish",
+      "traffic": 200,
       "news": [
         {
-          "title": "World of Tanks Holiday Ops Bonus Code Key Giveaway",
-          "url": "https://alienwarearena.com/ucf/show/2176886/boards/contest-and-giveaways-global/Giveaway/world-of-tanks-holiday-ops-bonus-code-key-giveaway/",
-          "source": "Alienware Arena"
+          "title": "7 huge EastEnders spoilers for next week (14 to 17 December)",
+          "url": "https://www.digitalspy.com/soaps/eastenders/a74642474/eastenders-spoilers-denise-lauren-linda/",
+          "source": "Digital Spy"
         },
         {
-          "title": "Director Nez Takes Us Inside Steve Buscemi’s ‘World of Tanks’ Xmas Extravaganza",
-          "url": "https://musebyclios.com/gaming/director-nez-takes-us-inside-steve-buscemis-world-of-tanks-xmas-extravaganza/",
-          "source": "Muse by Clio"
+          "title": "Kim devastates Denise with announcement in EastEnders",
+          "url": "https://metro.co.uk/2026/12/11/kim-devastates-denise-announcement-eastenders-29843073/",
+          "source": "Metro.co.uk"
         },
         {
-          "title": "Steve Buscemi Joins World of Tanks Holiday Event for 2027",
-          "url": "https://peradaban.id/en/steve-buscemi-world-tanks-holiday-event",
-          "source": "Peradaban.id"
+          "title": "Diane Parish: Response to EastEnders blood cancer storyline ‘testament’ to drama",
+          "url": "https://www.standard.co.uk/showbiz/british-soap-awards-bbc-press-association-b1308892.html",
+          "source": "London Evening Standard"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "micah parsons",
-      "traffic": 100,
+      "title": "daisy ridley",
+      "traffic": 200,
       "news": [
         {
-          "title": "Micah Parsons recovers DJ Moore's fumble for a Packers takeaway on first play from scrimmage",
-          "url": "https://www.nfl.com/videos/micah-parsons-recovers-dj-moore-s-fumble-for-a-packers-takeaway-on-first-play-from-scrimmage",
-          "source": "NFL.com"
+          "title": "Jon Watts reportedly set to direct the next 'Star Wars' film",
+          "url": "https://mashable.com/climate-change/jon-watts-to-direct-star-wars-film",
+          "source": "Mashable"
         },
         {
-          "title": "After DJ Moore fumble on first play, Packers take 3-0 lead",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-dj-moore-fumble-on-first-play-packers-take-3-0-lead",
-          "source": "NBC Sports"
+          "title": "Star Wars Episode X: Casting and Daisy Ridley's return",
+          "url": "https://karlobag.eu/en/entertainment/star-wars-lucasfilm-searches-for-new-trilogy-leads-as-daisy-ridley-could-return-k1l4x/",
+          "source": "KarloBag.eu"
         },
         {
-          "title": "Refs get it right in handing over Buffalo Bills ball to Green Bay",
-          "url": "https://www.buffalorumblings.com/buffalo-bills-analysis/147591/keon-coleman-dj-moore-fumble-recovery-whistle",
-          "source": "Buffalo Rumblings"
+          "title": "Star Wars Announces Its First 2028 Sequel As Daisy Ridley's Rey Skywalker Movie & Episode X Development Hits Major Milestone",
+          "url": "https://thedirect.com/article/star-wars-daisy-ridley-rey-skywalker-episode-x-movie-2028-sequel",
+          "source": "The Direct"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "matthew golden",
-      "traffic": 100,
+      "title": "toronto parking",
+      "traffic": 200,
       "news": [
         {
-          "title": "Jordan Love's QB sneak TD caps' off Packers 89-yard drive",
-          "url": "https://www.nfl.com/videos/jordan-love-s-qb-sneak-td-caps-off-packers-89-yard-drive",
-          "source": "NFL.com"
+          "title": "Homicide Investigation, Queen Street West and Augusta Avenue, Victim: Allen Bethea, 24, Image Released",
+          "url": "https://www.tps.ca/media-centre/news-releases/67580/",
+          "source": "Toronto Police Service"
         },
         {
-          "title": "WATCH: Jordan Love scores TD to extend Packers’ lead vs Bills on SNF",
-          "url": "https://sports.yahoo.com/nfl/articles/watch-jordan-love-scores-td-024054179.html",
-          "source": "Yahoo Sports"
+          "title": "American man, 24, dead after shooting in downtown Toronto: police",
+          "url": "https://www.cbc.ca/news/canada/toronto/man-dead-shooting-downtown-toronto-9.7458982",
+          "source": "CBC"
         },
         {
-          "title": "Buffalo Bills @ Green Bay Packers: Touchdown Green Bay Packers! Jordan Love 1 yd 7-17 Q2 7:12",
-          "url": "https://www.hitc.com/talkingpoints/buffalo-bills-vs-green-bay-packers-nfl-261214/401873122-td-4018731221555/",
-          "source": "www.hitc.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "cris collinsworth",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Mike Tirico’s busiest year yet meets a booth record with Cris Collinsworth",
-          "url": "https://www.thestar.com/sports/nfl/mike-tirico-s-busiest-year-yet-meets-a-booth-record-with-cris-collinsworth/article_f15cac0f-838e-5a31-940e-175bc44b3f15.html",
+          "title": "‘He is just a gentle spirit’: U.S. student Allen Bethea was fatally shot in Toronto on his birthday",
+          "url": "https://www.thestar.com/news/gta/he-is-just-a-gentle-spirit-u-s-student-allen-bethea-was-fatally-shot-in-toronto-on-his-birthday/article_72e0b0c2-427a-481e-9a76-89543bb6cec4.html",
           "source": "Toronto Star"
-        },
-        {
-          "title": "Mike Tirico and Cris Collinsworth Set NBC Record With 118th NFL Broadcast",
-          "url": "https://gadget.qoo10.co.id/en/news/mike-tirico-cris-collinsworth-nbc-record-118-nfl-broadcast/",
-          "source": "gadget.qoo10.co.id"
-        },
-        {
-          "title": "Cris Collinsworth Will Make Mike Tirico Broadcasting Partner History On 'Sunday Night Football'",
-          "url": "https://www.yardbarker.com/nfl/articles/cris_collinsworth_will_make_mike_tirico_broadcasting_partner_history_on_sunday_night_football/s1_17616_44708082",
-          "source": "Yardbarker"
         }
       ],
       "geos": [
@@ -852,23 +395,335 @@
       ]
     },
     {
-      "title": "playstation plus",
+      "title": "vancouver weather",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Up to 20 centimetres of snowfall expected for B.C.'s north coast",
+          "url": "https://www.ctvnews.ca/vancouver/article/up-to-20-centimetres-of-snowfall-expected-for-bcs-north-coast/",
+          "source": "CTV News"
+        },
+        {
+          "title": "Metro Vancouver weather: Storms ahead, possible flurries, chance of white Christmas",
+          "url": "https://www.vancouverisawesome.com/local-news/vancouver-weather-flurries-white-christmas-dec-2026-13121649",
+          "source": "Vancouver Is Awesome"
+        },
+        {
+          "title": "Next Storm Cycle Sunday-Tuesday | British Columbia Daily Snow Forecast",
+          "url": "https://opensnow.com/dailysnow/britishcolumbia/post/45528",
+          "source": "OpenSnow"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "toronto airport",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How to apply to perform at Toronto Pearson’s YYZ Live",
+          "url": "https://nowtoronto.com/news/toronto-pearson-yyz-live-musician-applications/",
+          "source": "NOW Toronto"
+        },
+        {
+          "title": "Pearson officials took three weeks to send CCTV footage requested by a detained bag-tag switching victim",
+          "url": "https://torontolife.com/city/pearson-officials-took-three-weeks-to-send-cctv-footage-requested-by-a-detained-bag-tag-switching-victim/",
+          "source": "Toronto Life"
+        },
+        {
+          "title": "‘Here’s something that can be done right away’: MPs interested in tamper-evident bag tag",
+          "url": "https://www.ctvnews.ca/w5/article/heres-something-that-can-be-done-right-away-mps-interested-in-tamper-evident-bag-tag/",
+          "source": "CTV News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "toronto festivals",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "WATERBOMB Toronto Sets August 2027 Dates at Downsview Park; Register Now for December 15 Ticket Presale",
+          "url": "https://www.todocanada.ca/waterbomb-toronto-sets-august-2027-dates-at-downsview-park-register-now-for-december-15-ticket-presale/",
+          "source": "To Do Canada"
+        },
+        {
+          "title": "A free maple taffy festival is coming to Toronto’s waterfront",
+          "url": "https://www.toronto.com/things-to-do/sugar-shack-to-2027/article_0f15f3fa-32e1-53d5-aecb-721aaf8cf03a.html",
+          "source": "Toronto.com"
+        },
+        {
+          "title": "Sticking Around! Sugar Shack TO Returns for its 8th Year",
+          "url": "https://finance.yahoo.com/small-business/articles/sticking-around-sugar-shack-returns-152500529.html",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "gta vi",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Who is Jim Sterling, the Jimquisition critic who gave GTA 6 a 7/10? A longtime independent reviewer",
+          "url": "https://www.nacionale.com/en/articles/who-is-jim-sterling-jimquisition-gta-6-review-7-10-metacritic",
+          "source": "Nacionale"
+        },
+        {
+          "title": "GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Spot",
+          "url": "https://www.imdb.com/news/ni66151921/?ref_=ttnw_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "A Nintendo YouTuber Says GTA 6 in 2026 Did What Ocarina of Time Did in 1998",
+          "url": "https://www.gtaboom.com/a-nintendo-youtuber-says-gta-6-in-2026-did-what-ocarina-of-time-did-in-1998",
+          "source": "GTA BOOM"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "electric vehicle",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Charging bottlenecks predicted on major highway as EV numbers surge",
+          "url": "https://www.abc.net.au/news/science/2026-12-14/the-forecast-this-summer-is-ev-charging-queues/107462600",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "EV boom leaves $2.85b budget hole as Pocock warns on charger queuing",
+          "url": "https://www.afr.com/politics/federal/ev-boom-leaves-2-85b-budget-hole-as-pocock-warns-on-charger-queuing-20261214-p61m6q",
+          "source": "AFR"
+        },
+        {
+          "title": "Tensions grow between electric and traditional vehicle drivers as EV sales soar",
+          "url": "https://www.theage.com.au/environment/climate-change/tensions-grow-between-electric-and-traditional-vehicle-drivers-as-ev-sales-soar-20261209-p61kfj.html",
+          "source": "The Age"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "big bash 2026",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Scorchers shine in India to kick off title defence in style",
+          "url": "https://www.cricket.com.au/news/4622751/match-report-melbourne-renegades-v-perth-scorchers-big-bash-league-bbl16-season-opener-chennai-india-bracewell-turner-marsh-bairstow-sutherland-malajczuk",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "BBL sales pitch finds enthusiastic takers at Chepauk",
+          "url": "https://www.cricinfo.com/story/mr-vs-ps-bbl-sales-pitch-finds-enthusiastic-takers-at-chepauk-as-24-731-fans-fill-the-stands-1566778",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Why BBL showpiece could expand next summer",
+          "url": "https://www.news.com.au/sport/cricket/big-bash-league-to-weigh-up-india-return-next-summer-after-successful-chennai-season-opener/news-story/6aa840686d06fca1b61b11c95bdf991c",
+          "source": "News.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "josh mcguire",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Former Broncos player Joshua McGuire pleads guilty to assaulting child",
+          "url": "https://www.abc.net.au/news/2026-12-14/qld-josh-mcguire-pleads-guilty-to-assaulting-child/107496190",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Ex-NRL star pleads guilty for assaulting a child",
+          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/nrl-2026-josh-mcguire-pleads-guilty-to-assaulting-a-child-no-conviction-what-happened-news/e7hkd9vo5jfu1n66ousx1x6zv",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Former State of Origin Maroons and NRL star Josh McGuire sentenced for assaulting child",
+          "url": "https://www.theage.com.au/national/queensland/former-nrl-star-sentenced-for-assaulting-child-20261211-p61lvm.html",
+          "source": "The Age"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "mackenzie scott",
       "traffic": 100,
       "news": [
         {
-          "title": "PlayStation Plus Game Catalog for December: Astro Bot, Mass Effect Legendary Edition, Dynasty Warriors: Origins and more",
-          "url": "https://blog.playstation.com/2026/12/09/playstation-plus-game-catalog-for-december-astro-bot-mass-effect-legendary-edition-dynasty-warriors-origins-and-more/",
-          "source": "PlayStation.Blog"
+          "title": "MacKenzie Scott Gave a Phoenix Museum $20M, No Strings Attached. Her Giving Now Tops $26 Billion",
+          "url": "https://finance.yahoo.com/media-advertising/articles/mackenzie-scott-gave-phoenix-museum-170006448.html",
+          "source": "Yahoo Finance"
         },
         {
-          "title": "PS Plus getting one of the greatest games of the PS5 era for free – and that's only one of nine top-notch PlayStation 5, PS5 Pro and PS4 games to expect",
-          "url": "https://www.t3.com/tech/gaming/ps-plus-getting-one-of-the-greatest-games-of-the-ps5-era-for-free",
-          "source": "T3"
+          "title": "First Americans Museum receives two donations totaling $12 million",
+          "url": "https://kfor.com/news/first-americans-museum-receives-two-donations-totaling-12-million/",
+          "source": "KFOR"
         },
         {
-          "title": "9 PS Plus Extra, Premium Games for December 2026 Announced",
-          "url": "https://www.pushsquare.com/news/2026/12/9-ps-plus-extra-premium-games-for-december-2026-announced",
-          "source": "Push Square"
+          "title": "Billionaire Philanthropist MacKenzie Scott Gifts $1.5 M. to Another Indigenous Arts Museum",
+          "url": "https://www.artnews.com/art-news/news/mackenzie-scott-tomaquag-museum-gift-1234809541/",
+          "source": "ARTnews.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "los angeles parking",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "url": "https://www.yahoo.com/news/politics/articles/la-group-wants-kill-free-150000607.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "LA group wants to kill free street parking and jack up meter fees",
+          "url": "https://nypost.com/2026/12/11/us-news/los-angeles-proposes-ban-on-disposable-dine-in-tableware-2/",
+          "source": "New York Post"
+        },
+        {
+          "title": "Campbell Hall seeks dismissal of late teen's parents negligence suit",
+          "url": "https://www.nbclosangeles.com/news/local/campbell-hall-seeks-dismissal-of-late-teens-parents-negligence-suit/3982429/",
+          "source": "NBC Los Angeles"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "lotería",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Lotería de Navidad y matemáticas: la estadística juega en contra del décimo",
+          "url": "https://www.rtve.es/rtve/20261211/loteria-navidad-matematicas-estadistica-probabilidad-decimo/17320240.shtml",
+          "source": "RTVE.es"
+        },
+        {
+          "title": "No existen trucos para aumentar la probabilidad de ganar El Gordo de la Lotería de Navidad",
+          "url": "https://info-veritas.com/no-existen-trucos-para-aumentar-la-probabilidad-de-ganar-el-gordo-de-la-loteria-de-navidad/",
+          "source": "Infoveritas"
+        },
+        {
+          "title": "Y si les toca a todos menos a mí: por qué compramos la Lotería de Navidad del trabajo",
+          "url": "https://www.diariocordoba.com/cordoba-ciudad/2026/12/14/cordoba-loteria-navidad-compramos-decimo-trabajo-137345277.html",
+          "source": "Diario Córdoba"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "jason sudeikis",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The Star of Apple TV’s Biggest Series Officially Teases Season 5 Return",
+          "url": "https://collider.com/hannah-waddingham-ted-lasso-season-5-roy-keeley-return-tease/",
+          "source": "Collider"
+        },
+        {
+          "title": "'Ted Lasso' Season 4 Star Hannah Waddingham Reacts To Golden Globe Nom",
+          "url": "https://deadline.com/2026/12/hannah-waddingham-golden-globe-nomination-ted-lasso-lead-1237243653/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Jason Sudeikis: Hannah Waddingham gets first lead actress Golden Globes nod",
+          "url": "https://twaslnews1.twaslnews.com/9446503/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "drought",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Region still in drought despite arrival of winter",
+          "url": "https://www.bbc.co.uk/news/articles/c67924ype3pno",
+          "source": "BBC"
+        },
+        {
+          "title": "Severn Trent Reservoirs Remain at 65.8 Percent After Drought",
+          "url": "https://demokratis.co.id/en/severn-trent-reservoirs-drought-recovery",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Prospects for drought recovery in England: Is the reservoir half full or half empty?",
+          "url": "https://lordslibrary.parliament.uk/prospects-for-drought-recovery-in-england-is-the-reservoir-half-full-or-half-empty/",
+          "source": "House of Lords Library"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "doomsday release date",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Watch the ‘Avengers: Doomsday’ World Premiere Live on Disney+",
+          "url": "https://www.marvel.com/articles/movies/avengers-doomsday-world-premiere-live",
+          "source": "Marvel.com"
+        },
+        {
+          "title": "Can ‘Avengers: Doomsday’ Salvage Marvel’s Multiverse Saga?",
+          "url": "https://www.theringer.com/2026/12/10/marvel/can-avengers-doomsday-salvage-marvel-multiverse-saga-mcu",
+          "source": "The Ringer"
+        },
+        {
+          "title": "'Avengers: Doomsday' is almost here: Everything to know about the film",
+          "url": "https://abcnews.com/GMA/Culture/avengers-doomsday-film-what-to-know/story?id=138856236",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "luke bateman",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "BookTok star Luke Bateman axes book tour after $250 ticket backlash",
+          "url": "https://www.smh.com.au/culture/books/booktok-star-luke-bateman-axes-book-tour-after-250-ticket-backlash-20261214-p61mdz.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "‘I have failed’: Luke Bateman axes tour after ticket fury",
+          "url": "https://www.dailytelegraph.com.au/entertainment/sydney-confidential/luke-bateman-drops-promoter-following-son-of-ember-book-tour-backlash/news-story/e394637cb8b1a3bcd2338372bb5cf42d",
+          "source": "The Daily Telegraph"
+        },
+        {
+          "title": "BookTok star Luke Bateman axes book tour after $250 ticket backlash",
+          "url": "https://www.watoday.com.au/culture/books/booktok-star-luke-bateman-axes-book-tour-after-250-ticket-backlash-20261214-p61mdz.html",
+          "source": "WAtoday"
         }
       ],
       "geos": [
