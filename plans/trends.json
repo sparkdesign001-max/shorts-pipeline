@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T02:28:55.436Z",
+  "fetchedAt": "2026-12-16T08:40:38.234Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,99 @@
   ],
   "trends": [
     {
-      "title": "denzel washington",
-      "traffic": 200,
+      "title": "uday saharan",
+      "traffic": 900,
       "news": [
         {
-          "title": "The Take: Robert Pattinson Left His Director ‘So Impressed’ On Twisty Netflix Heist Movie",
-          "url": "https://www.empireonline.com/movies/news/the-take-robert-pattinson-netflix-heist-movie-exclusive/",
-          "source": "Empire"
+          "title": "IPL 2027 Auction LIVE: Rs 13.90 Crore Salary Cut For CSK Star, Uday Saharan 'Costliest' Indian, Matheesha Pathirana Most Expensive Buy",
+          "url": "https://sports.ndtv.com/ipl-2027/ipl-auction-2027-live-updates-today-sold-unsold-players-list-most-expensive-player-csk-rcb-mi-kkr-team-wise-purse-price-live-12470224",
+          "source": "NDTV Sports"
         },
         {
-          "title": "Denzel Washington's Unpredictable New Netflix Thriller Jumps Across 3 Genres in Its First 20 Minutes",
-          "url": "https://movieweb.com/the-take-denzel-washington-netflix-genres/",
-          "source": "MovieWeb"
+          "title": "22-year-old Uday Saharan sold for 2,033% above his base price | To follow the auction live | Inshorts",
+          "url": "https://inshorts.com/en/news/22-year-old-uday-saharan-sold-for-2-033--above-his-base-price-1797408487634",
+          "source": "Inshorts"
         },
         {
-          "title": "'The Take' by Film Alum Simon Kinberg '03 to Premiere on January 15",
-          "url": "https://arts.columbia.edu/news/take-film-alum-simon-kinberg-03-premiere-january-15",
-          "source": "Columbia School of the Arts"
+          "title": "Uday Saharan, Punjab’s young captain on whom LSG splurged Rs 6.40 crore at 2027 IPL Auction",
+          "url": "https://indianexpress.com/article/sports/cricket/uday-saharan-lsg-lucknow-super-giants-ipl-2027-rs-6-40-crore-auction-11007415/",
+          "source": "The Indian Express"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "ind vs sl",
+      "traffic": 15000,
+      "news": [
+        {
+          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "India's World Cup check arrives in the unlikeliest of circumstances",
+          "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+          "source": "Rediff.com"
+        }
+      ],
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "nvidia ceo jensen huang",
+      "traffic": 7000,
+      "news": [
+        {
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Nvidia chief Huang admits to further foreign affairs, US media report",
+          "url": "https://www.yahoo.com/news/politics/articles/nvidia-chief-huang-admits-further-074822214.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7",
+          "source": "WSJ"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "title": "india vs south africa",
+      "traffic": 3000,
+      "news": [
+        {
+          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
+          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "This Indian team is known to respond to challenges: Amol Muzumdar",
+          "url": "https://www.bcci.tv/videos/s-this-indian-team-is-known-to-respond-to-challenges-amol-muzumdar-xl88qr",
+          "source": "BCCI"
+        },
+        {
+          "title": "Mandla Mashimbyi backs Proteas Women to 'make a statement' in India ODI series",
+          "url": "https://thenational.co.za/sport/2026-12-16-mandla-mashimbyi-backs-proteas-women-to-make-a-statement-in-india-odi-series/",
+          "source": "thenational.co.za"
         }
       ],
       "geos": [
@@ -33,359 +109,48 @@
       ]
     },
     {
-      "title": "météo pour demain",
-      "traffic": 10000,
+      "title": "sa-w vs indw",
+      "traffic": 300,
       "news": [
         {
-          "title": "Prévisions météorologiques pour les 10 prochains jours du soir du 15 décembre au 25 décembre dans tout le pays",
-          "url": "https://fr.laodong.vn/moi-truong/du-bao-thoi-tiet-10-ngay-toi-tu-dem-1512-den-2512-tren-ca-nuoc-1817417.ldo",
-          "source": "Laodong.vn"
+          "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
+          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762",
+          "source": "Cricinfo"
         },
         {
-          "title": "Prévisions météo pour demain, 16 décembre : Froid et pluvieux dans le Nord, chaud et ensoleillé dans le Sud.",
-          "url": "https://www.vietnam.vn/fr/thoi-tiet-ngay-mai-16-12-bac-bo-mua-ret-nam-bo-nang-nong",
-          "source": "Vietnam.vn"
+          "title": "India Hold On for Thrilling Draw Against South Africa in One-Off Women’s Test",
+          "url": "https://theindianeye.com/2026/12/14/india-hold-on-for-thrilling-draw-against-south-africa-in-one-off-womens-test/",
+          "source": "The Indian EYE"
         },
         {
-          "title": "Prévisions météorologiques pour le 15 décembre 2026 : Une masse d’air froid prévaudra, avec des températures dans certaines régions du Nord chutant en dessous de 12 degrés Celsius.",
-          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-15-12-2026-khong-khi-lanh-bao-trum-mien-bac-co-noi-ret-duoi-12-do",
-          "source": "Vietnam.vn"
+          "title": "Cartwheels in the sun after epic draw",
+          "url": "https://www.cricbuzz.com/cricket-news/141252/cartwheels-in-the-sun-after-epic-draw-cricbuzzcom",
+          "source": "Cricbuzz"
         }
       ],
       "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "title": "world juniors generic jerseys",
+      "title": "india vs sri lanka",
       "traffic": 2000,
       "news": [
         {
-          "title": "Canada, U.S. world junior teams may wear generic jerseys over dispute",
-          "url": "https://www.sportsnet.ca/world-juniors/article/canada-u-s-world-junior-teams-may-wear-generic-jerseys-over-dispute/",
-          "source": "Sportsnet.ca"
+          "title": "IND vs SL 2026, 1st ODI: Match Highlights",
+          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-1st-odi-match-highlights-icxitg",
+          "source": "BCCI"
         },
         {
-          "title": "Canada World Junior team could wear generic jerseys as IIHF seeks new apparel sponsor",
-          "url": "https://www.nytimes.com/athletic/7866306/2026/12/15/hockey-canada-world-juniors-generic-jerseys/",
-          "source": "The New York Times"
+          "title": "Sri Lanka beat India in ODI of four centuries",
+          "url": "https://www.canberratimes.com.au/story/9408304/sri-lanka-beat-india-in-odi-of-four-centuries/",
+          "source": "The Canberra Times"
         },
         {
-          "title": "Canada, USA set for generic jerseys at WJC barring 11th-hour deal",
-          "url": "https://www.tsn.ca/hockey-canada/article/canada-usa-set-for-generic-jerseys-at-wjc-barring-11th-hour-deal/",
-          "source": "TSN"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "protect college sports act",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
-          "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
-          "source": "ESPN"
-        },
-        {
-          "title": "House Passes College Sports Bill Capping Coach Buyouts",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/house-passes-college-sports-bill-capping-coach-buyouts",
-          "source": "Bloomberg"
-        },
-        {
-          "title": "BONEYARD: Player compensation changing soon one way or another",
-          "url": "https://247sports.com/college/mississippi-state/article/mississippi-state-nil-pcsa-sec-self-governance-294396814/",
-          "source": "247Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "thunderball results euromillions",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "EuroMillions results: Winning lottery and Thunderball numbers for Tuesday 15 December",
-          "url": "https://www.independent.co.uk/bulletin/news/national-lottery-euromillions-results-uk-thunderball-15-december-b3103368.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Christmas comes early for one Irish punter who matches 5 numbers in the EuroMillions draw",
-          "url": "https://www.irishmirror.ie/news/irish-news/christmas-comes-early-one-irish-37981942",
-          "source": "Irish Mirror"
-        },
-        {
-          "title": "EuroMillions results LIVE: Winning National Lottery results for £14m jackpot on Tuesday, December 15",
-          "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/live-winning-euromillions-numbers-tonight-35058340",
-          "source": "Liverpool Echo"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "esquire",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "THE ESQ&A: ALAN FAENA",
-          "url": "https://www.esquireme.com/culture/the-esqa-alan-faena",
-          "source": "Esquire Middle East"
-        },
-        {
-          "title": "Inside Saudi Arabia’s New Private-Island Resort, Where Every Room Gets a Pool",
-          "url": "https://houseofsaud.com/faena-red-sea-private-island-resort-150-pools/",
-          "source": "https://houseofsaud.com/"
-        },
-        {
-          "title": "Faena The Red Sea has just opened its doors on Shura Island",
-          "url": "https://whatsonsaudiarabia.com/2026/12/faena-the-red-sea-has-just-opened-its-doors/",
-          "source": "What's On Saudi Arabia"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "dune 3",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Timothée Chalamet Shares an Adorable Video of His and Zendaya’s First Read Together for Dune in Their Early 20s",
-          "url": "https://people.com/timothee-chalamet-shares-video-zendaya-first-read-together-dune-12383363",
-          "source": "People.com"
-        },
-        {
-          "title": "Before Zendaya landed ‘Dune,’ she made a move anyone trying to switch careers can borrow",
-          "url": "https://www.businessinsider.com/zendaya-dune-career-pivot-work-sample-euphoria-2026-12",
-          "source": "Business Insider"
-        },
-        {
-          "title": "Zendaya, Timothée Chalamet say goodbye to ‘Dune’",
-          "url": "https://www.everettpost.com/music/rock/zendaya-timothee-chalamet-say-goodbye-to-dune/",
-          "source": "Everett Post"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "buffalo bulls football",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Final Score",
-          "url": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
-          "source": "ESPN"
-        },
-        {
-          "title": "Magic 118-105 Cavaliers (Dec 6, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
-          "source": "ESPN"
-        },
-        {
-          "title": "Nuggets 115-102 Kings (Dec 6, 2026) Final Score",
-          "url": "https://www.espn.com/nba/game/_/gameId/401937102/kings-nuggets",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "carter bryant",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Spurs' Carter Bryant: Starting Tuesday",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
-          "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
-          "source": "RotoWire"
-        },
-        {
-          "title": "Carter Bryant News: Starting Tuesday",
-          "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851",
-          "source": "RotoWire"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "russo brothers",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ian McKellen: Russo Brothers Say He's Joking About 'Avengers: Doomsday'",
-          "url": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/",
-          "source": "Variety"
-        },
-        {
-          "title": "Ian McKellen and Channing Tatum Were Both Confused While Filming Key Scenes in Avengers: Doomsday: ‘I Have No Idea What’s Going On’",
-          "url": "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672",
-          "source": "People.com"
-        },
-        {
-          "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ian-mckellen-joins-brotherhood-mutants-143057752.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "morgan state basketball",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Maryland men’s basketball vs. Morgan State game thread: updates, highlights & more",
-          "url": "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more",
-          "source": "Testudo Times"
-        },
-        {
-          "title": "Maryland hosts Morgan State and former Terps assistant for what should be a glorified exhibition",
-          "url": "https://247sports.com/college/maryland/article/maryland-hosts-morgan-state-and-former-terps-assistant-for-what-should-be-a-glorified-exhibition-294420481/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Morgan State vs Maryland Prediction (Dec 15): Maryland 100% — Odds, TV Channel & Live Score",
-          "url": "https://www.accuscore.com/game/cmxnqslt7a21xp701zkcryanl",
-          "source": "AccuScore"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "lindsay lohan",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
-          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Kathy Hilton Responds to Nicky’s Lobster Salad Backlash: ‘We Bought the Salad’",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kathy-hilton-responds-nicky-lobster-224556785.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Exclusive | Upper East Side babysitters score big on holiday tips after Nicky Hilton lobster salad drama",
-          "url": "https://pagesix.com/2026/12/15/society/upper-east-side-babysitters-score-big-on-holiday-tips-amid-nicky-hilton-lobster-salad-drama/",
-          "source": "Page Six"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "perijove covid symptoms",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "What is Covid-19 variant perijove? World Health Organisation monitoring latest strain",
-          "url": "https://www.lbc.co.uk/article/what-covid-19-variant-perijove-world-health-organisation-5HjdpWZ_2/",
-          "source": "LBC"
-        },
-        {
-          "title": "New COVID variant spreads ahead of Christmas: Are symptoms different this time?",
-          "url": "https://www.cleveland.com/news/2026/12/new-covid-variant-spreads-ahead-of-christmas-are-symptoms-different-this-time.html",
-          "source": "Cleveland.com"
-        },
-        {
-          "title": "Perijove: A Highly Mutated COVID Variant Is Spreading Ahead of Christmas",
-          "url": "https://www.zmescience.com/medicine/perijove-a-highly-mutated-covid-variant-is-spreading-ahead-of-christmas/",
-          "source": "ZME Science"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "cavaliers vs spurs",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Game Preview: San Antonio Spurs at Cleveland Cavaliers",
-          "url": "https://www.poundingtherock.com/spurs-game-previews/112044/game-preview-san-antonio-spurs-at-cleveland-cavaliers",
-          "source": "Pounding The Rock"
-        },
-        {
-          "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on San Antonio Spurs at Cleveland Cavaliers",
-          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261215-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-san-antonio-spurs-at-cleveland-cavaliers",
-          "source": "Oddschecker"
-        },
-        {
-          "title": "Betr Promo Code ACTION1: Get Up to $200 Back + a Free Pick for the NBA Doubleheader",
-          "url": "https://www.actionnetwork.com/news/betr-promo-code-action1-get-up-to-200-back-a-free-pick-for-the-nba-doubleheader",
-          "source": "Action Network"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "joel hofer",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Jordan Binnington's Time in St. Louis Appears to Be Up - But Where Could He Land?",
-          "url": "https://sports.yahoo.com/nhl/articles/jordan-binningtons-time-st-louis-175211792.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "3 Potential Trade Destinations for Jordan Binnington",
-          "url": "https://www.nhltraderumors.me/2026/12/3-potential-trade-destinations-for.html",
-          "source": "NHL Trade Rumors"
-        },
-        {
-          "title": "Have Jordan Binnington’s slump, Joel Hofer’s workload finally caught up to the Blues?",
-          "url": "https://www.nytimes.com/athletic/7862043/2026/12/14/blues-goalies-binnington-hofer-defense-lightning/",
-          "source": "The New York Times"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "s-400 missile system",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "Trump tells Erdogan US F-35 and F-16 jets are ‘all set to go’",
-          "url": "https://www.theaustralian.com.au/news/trump-tells-erdogan-us-f35-and-f16-jets-are-all-set-to-go/video/aa98d055898bcebea141d50268cc0897",
-          "source": "The Australian"
-        },
-        {
-          "title": "Turkey Offloads Russian Missiles, Winning F-35 Pledge From Trump",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-turkey-agreed-to-offload-s-400s-to-get-us-f-35s",
-          "source": "Bloomberg"
+          "title": "SL focused on playing good cricket rather than chasing history: Van Niekerk",
+          "url": "https://dailypioneer.com/sports/sl-focused-on-playing-good-cricket-rather-than-chasing-history-van-niekerk",
+          "source": "The Pioneer"
         }
       ],
       "geos": [
@@ -393,71 +158,95 @@
       ]
     },
     {
-      "title": "economists tip rba rate cuts",
+      "title": "thu vs str",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Sydney Thunder v Adelaide Strikers: match preview",
+          "url": "https://www.cricket.com.au/news/4623870/sydney-thunder-adelaide-strikers-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "Strikers unearth exciting debutant as Stokes returns to BBL against Thunder - LIVE",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-sydney-thunder-vs-adelaide-strikers-scores-highlights-videos/1wzvrp1lvrdah19rjfxu2a58oy",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Adelaide Strikers name squad for BBL|16 opener against Sydney Thunder",
+          "url": "https://www.adelaidestrikers.com.au/news/4623911/adelaide-strikers-name-squad-for-bbl16-opener-against-sydney-thunder",
+          "source": "Adelaide Strikers"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "nba trade rumors",
       "traffic": 500,
       "news": [
         {
-          "title": "RBA interest rate cuts tipped as 12 economists predict early relief for borrowers",
-          "url": "https://www.realestate.com.au/news/rba-interest-rate-cuts-tipped-as-12-economists-predict-early-relief-for-borrowers/",
+          "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+          "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+          "source": "ESPN"
+        },
+        {
+          "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
+          "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
+          "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "cbs",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+          "url": "https://www.nytimes.com/2026/12/15/business/media/cbs-60-minutes-bari-weiss-ratings.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "'60 Minutes' Ratings Dips Tied to Negative Views on CBS News Changes",
+          "url": "https://variety.com/2026/tv/news/60-minutes-ratings-declines-skydance-research-cbs-news-1236975716/",
+          "source": "Variety"
+        },
+        {
+          "title": "MAGA-Curious CBS Boss Hit by Bombshell Leak of Viewers’ Disgust",
+          "url": "https://www.thedailybeast.com/obsessed/maga-curious-cbs-boss-bari-weiss-hit-by-bombshell-leak-of-viewers-disgust",
+          "source": "The Daily Beast"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "hugh jackman",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
+          "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de",
+          "source": "Mansion Global"
+        },
+        {
+          "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
+          "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/",
           "source": "Real Estate"
         },
         {
-          "title": "AMP forecasts mild Australian recession in 2027, with house prices falling 18% from peak",
-          "url": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/",
-          "source": "investingLive"
-        },
-        {
-          "title": "Aussies told to wait until 2028 for rate cuts despite NAB forecast: 'Longer than anticipated'",
-          "url": "https://au.finance.yahoo.com/news/aussies-told-to-wait-until-2028-for-rate-cuts-despite-nab-forecast-longer-than-anticipated-000256277.html",
-          "source": "Yahoo Finance Australia"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "cameron smith unpaid earnings claim",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Dustin Johnson, Bryson DeChambeau among ex-LIV Golf players claiming $230m in unpaid earnings - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7865483/2026/12/15/dechambeau-johnson-liv-golf-claims/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Dustin Johnson, Bryson DeChambeau among LIV Golfers seeking $230 million in lost wages",
-          "url": "https://www.golfdigest.com/story/dustin-johnson-bryson-dechambeau-230-million-liv-golf",
-          "source": "Golf Digest"
-        },
-        {
-          "title": "LIV golfers seek over $200M in unpaid money. Will they recover the full amounts?",
-          "url": "https://www.golfchannel.com/news/news/liv-golf-bankruptcy-sees-dustin-johnson-talor-gooch-file-claims-for-unpaid-wages",
-          "source": "Golf Channel"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jarrett allen",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Donovan Mitchell — Should the Cavs blow it up?",
-          "url": "https://theringer.com/nba-ranked/offer-sheet/donovan-mitchell",
-          "source": "The Ringer"
-        },
-        {
-          "title": "Why Cavaliers must look inward to right the ship",
-          "url": "https://sports.yahoo.com/general/videos/why-cavaliers-must-look-inward-005111795.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Two additional Cavaliers are now eligible to be traded",
-          "url": "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson",
-          "source": "Fear The Sword"
+          "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
+          "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/",
+          "source": "Secret NYC"
         }
       ],
       "geos": [
@@ -465,95 +254,47 @@
       ]
     },
     {
-      "title": "mercer vs new mexico",
+      "title": "manchester united transfer news",
       "traffic": 200,
       "news": [
         {
-          "title": "Lobos urged to stay sharp for Route 66 night",
-          "url": "https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954",
-          "source": "Albuquerque Journal"
+          "title": "Man Utd exploring January move for Middlesbrough striker Lankshear – exclusive",
+          "url": "https://hayters.com/man-utd-exploring-january-move-for-middlesbrough-striker-lankshear-exclusive/",
+          "source": "Hayters"
         },
         {
-          "title": "Mercer vs New Mexico Prediction, Odds & Best Bets Today – NCAAB, Dec. 15",
-          "url": "https://sports.betmgm.com/en/blog/ncaab/mercer-new-mexico-prediction-odds-picks-dec-15-college-basketball-jaa/",
-          "source": "sports.betmgm.com"
+          "title": "Meet Will Lankshear: Hyped as 'the next Kane,' and with more goals than Haaland",
+          "url": "https://www.espn.co.uk/football/story/_/id/50788188/transfers-spurs-middlesbrough-lankshear-kane-haaland",
+          "source": "ESPN"
         },
         {
-          "title": "Mercer Bears vs New Mexico Lobos Prediction, 12/15/2026 College Basketball Picks, Best Bets & Odds",
-          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/mercer-bears-vs-new-mexico-lobos-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html",
-          "source": "Doc's Sports"
+          "title": "Man Utd weigh up shock Lankshear move, Ronaldo Jnr to sign pro deal - Paper Round",
+          "url": "https://www.tntsports.co.uk/football/transfers/2026-2027/manchester-united-will-lankshear-middlesbrough-cristiano-ronaldo-jnr-pro-deal-al-nassr_sto23364954/story.shtml",
+          "source": "TNT Sports"
         }
       ],
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "title": "tayven jackson",
+      "title": "kathryn newton",
       "traffic": 200,
       "news": [
         {
-          "title": "Tayven Jackson cherishes time at UNT as uncertain finale in bowl game looms",
-          "url": "https://dentonrc.com/sports/colleges/mean_green/tayven-jackson-cherishes-time-at-unt-as-uncertain-finale-in-bowl-game-looms/article_d4596a0f-e607-49e2-87dc-ef896d460b7e.html",
-          "source": "Denton Record-Chronicle"
-        },
-        {
-          "title": "Buffalo vs. North Texas odds, picks, time: 2026 Frisco Football Classic prediction from proven model",
-          "url": "https://www.sportsline.com/insiders/buffalo-vs-north-texas-odds-picks-time-2026-frisco-football-classic-prediction-from-proven-model/",
-          "source": "SportsLine"
-        },
-        {
-          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Buffalo-North Texas, college football bowl game picks",
-          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-buffalo-north-texas-college-football-bowl-game-picks/",
-          "source": "CBS Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "dune cast",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive",
-          "url": "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09",
-          "source": "Vogue"
-        },
-        {
-          "title": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
-          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
-          "source": "ELLE"
-        },
-        {
-          "title": "Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere",
-          "url": "https://www.theguardian.com/film/2026/dec/11/method-dressing-zendaya-shows-she-is-fashions-mvp-in-coveted-mcqueen-look-at-dune-premiere",
-          "source": "The Guardian"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "infinity vision",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Avengers: Doomsday Post-Credits Scene Insider Update Will Massively Disappoint MCU Fans",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-171012330.html",
+          "title": "Avengers: Doomsday’s Kathryn Newton Fuels Wild Young Avengers & Scarlet Witch MCU Theory",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/avengers-doomsday-kathryn-newton-fuels-231937093.html",
           "source": "Yahoo"
         },
         {
-          "title": "Avengers: Doomsday’s post-credits scene has an Infinity Vision catch, IGN says",
-          "url": "https://digg.com/entertainment/n5izirtx",
-          "source": "Digg"
+          "title": "VisionQuest Goes Full 'Children's Crusade,' Setting Up Avengers: Doomsday and Secret Wars Movies' Potential Young Avengers Mission",
+          "url": "https://thedirect.com/article/visionquest-childrens-crusade-young-avengers-doomsday-secret-wars",
+          "source": "The Direct"
         },
         {
-          "title": "Avengers: Doomsday in Dolby, ScreenX or 4DX? How to choose a screen without IMAX",
-          "url": "https://www.nacionale.com/en/articles/avengers-doomsday-dolby-cinema-vs-infinity-vision-screenx-4dx-which-screen-aspect-ratio",
-          "source": "Nacionale"
+          "title": "Every Young Avengers Member Confirmed For Doomsday, Ranked By Power",
+          "url": "https://screenrant.com/avengers-doomsday-young-avengers-ranked/",
+          "source": "ScreenRant"
         }
       ],
       "geos": [
@@ -561,23 +302,23 @@
       ]
     },
     {
-      "title": "narnia",
+      "title": "union jack beanie",
       "traffic": 200,
       "news": [
         {
-          "title": "Narnia: The Magician’s Nephew Trailer Sings a World into Existence",
-          "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer",
-          "source": "Netflix"
+          "title": "The union jack beanie: why is this £10 hat flying off the shelves?",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/14/union-jack-beanie-trend-explained",
+          "source": "The Guardian"
         },
         {
-          "title": "A majestic Aslan is front and center in new Magician’s Nephew trailer",
-          "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
-          "source": "Ars Technica"
+          "title": "Why you keep seeing that one Union Jack beanie everywhere",
+          "url": "https://www.gq-magazine.co.uk/article/why-you-keep-seeing-that-one-union-jack-beanie-everywhere",
+          "source": "British GQ"
         },
         {
-          "title": "Bowie, Rabanne, and Teddy Boys: Inside the Costumes—and the Beauty—of Greta Gerwig’s Narnia",
-          "url": "https://www.vogue.com/article/greta-gerwig-narnia-magicians-nephew-costumes-makeup",
-          "source": "Vogue"
+          "title": "London’s hottest accessory is also its cheesiest souvenir",
+          "url": "https://www.yahoo.com/lifestyle/food-drink/articles/london-hottest-accessory-cheesiest-souvenir-090021730.html",
+          "source": "Yahoo"
         }
       ],
       "geos": [
@@ -585,71 +326,23 @@
       ]
     },
     {
-      "title": "ai anthropic",
+      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
       "traffic": 200,
       "news": [
         {
-          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
-          "source": "BBC"
+          "title": "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-preview",
+          "source": "Cricinfo"
         },
         {
-          "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year'",
-          "url": "https://news.sky.com/video/anthropic-co-founder-ai-in-2027-will-feel-like-10-times-this-year-13623953",
-          "source": "Sky News"
+          "title": "India's World Cup check arrives in the unlikeliest of circumstances",
+          "url": "https://www.cricbuzz.com/cricket-news/141269/indias-world-cup-check-arrives-in-the-unlikeliest-of-circumstances-cricbuzzcom",
+          "source": "Cricbuzz"
         },
         {
-          "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
-          "url": "https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning",
-          "source": "Axios"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "avengers secret wars",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]",
-          "url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive/",
-          "source": "ComicBook.com"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
-          "source": "Variety"
-        },
-        {
-          "title": "Marvel Has Already Filmed Scenes from Avengers: Secret Wars, Taking Pressure Off of Its Shorter Production Schedule",
-          "url": "https://www.ign.com/articles/marvel-has-already-shot-scenes-from-avengers-secret-wars-despite-production-not-starting-until-early-next-year",
-          "source": "IGN"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "robert downey jr",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "‘Avengers’ alums support Robert Downey Jr. at Hollywood Walk of Fame ceremony",
-          "url": "https://pagesix.com/2026/12/15/celebrity-news/avengers-alums-support-robert-downey-jr-at-hollywood-walk-of-fame-ceremony/",
-          "source": "Page Six"
-        },
-        {
-          "title": "Robert Downey Jr. has love for his 'Avengers' in Walk of Fame speech",
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/robert-downey-jr-hollywood-star-walk-of-fame-speech/93252661007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Robert Downey Jr. Says Wife Susan Helped Him ‘Reclaim My Ambition’",
-          "url": "https://people.com/robert-downey-jr-says-wife-susan-helped-him-reclaim-my-ambition-walk-of-fame-12383190",
-          "source": "People.com"
+          "title": "India seek quick fix for fragile middle order in second ODI against Sri Lanka",
+          "url": "https://www.rediff.com/cricket/report/india-vs-sri-lanka-2nd-odi-preview-can-india-fix-middle-order-woes-in-bengaluru/20261215.htm",
+          "source": "Rediff.com"
         }
       ],
       "geos": [
@@ -657,23 +350,31 @@
       ]
     },
     {
-      "title": "capitals vs stars",
+      "title": "cricbuzz",
+      "traffic": 200,
+      "news": [],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "nathan smith",
       "traffic": 200,
       "news": [
         {
-          "title": "Capitals at Stars projected lineups",
-          "url": "https://www.nhl.com/news/washington-capitals-dallas-stars-game-preview-december-15-2026",
-          "source": "NHL.com"
+          "title": "Cricbuzz Live: IPL 2027 Auction Special",
+          "url": "https://www.cricbuzz.com/cricket-videos/224120/cricbuzz-live-ipl-2027-auction-special",
+          "source": "Cricbuzz"
         },
         {
-          "title": "Capitals, Stars put winning streaks on the line in Dallas",
-          "url": "https://www.cbssports.com/nhl/news/capitals-stars-put-winning-streaks-on-the-line-in-dallas/",
-          "source": "CBS Sports"
+          "title": "Stokes snapped up by IPL's Kolkata Knight Riders for $1.52mn",
+          "url": "https://www.france24.com/en/live-news/20261216-stokes-snapped-up-by-ipl-s-kolkata-knight-riders-for-1-52mn",
+          "source": "France 24"
         },
         {
-          "title": "Capitals practice update in Dallas: Jenner misses skate, Carbery discusses improved defense, and Chychrun and Kyrou near returns",
-          "url": "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/",
-          "source": "RMNB"
+          "title": "KKR are stoked! Ben Stokes joins them for a whopping INR 14 Crore",
+          "url": "https://www.iplt20.com/videos/s-kkr-are-stoked-ben-stokes-joins-them-for-a-whopping-inr-14-crore-2t30q",
+          "source": "IPL"
         }
       ],
       "geos": [
@@ -681,23 +382,71 @@
       ]
     },
     {
-      "title": "victor wembanyama",
+      "title": "salary",
       "traffic": 200,
       "news": [
         {
-          "title": "Kendrick Perkins calls out Victor Wembanyama for fourth quarter struggles",
-          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
+          "title": "Ranked: Salaries of the Top and Bottom 10% by Country",
+          "url": "https://www.visualcapitalist.com/cp/ranked-salaries-of-the-top-and-bottom-10-by-country/",
+          "source": "Visual Capitalist"
+        },
+        {
+          "title": "Clutch’s Daryl Watts highest-paid PWHL player in 2026-27",
+          "url": "https://www.dailyfaceoff.com/news/detroit-clutch-daryl-watts-highest-paid-pwhl-player-2026-27-taylor-fox-hilary-knight-kristin-oneill",
+          "source": "Daily Faceoff"
+        },
+        {
+          "title": "See what each Montreal Victoire player’s salary is in 2026-27",
+          "url": "https://montrealgazette.com/sports/pwhl-montreal/montreal-victoire-players-salaries/",
+          "source": "Montreal Gazette"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "demar derozan",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Nuggets' 'defensive first mentality' nets win",
+          "url": "https://sports.yahoo.com/general/videos/nuggets-defensive-first-mentality-nets-073609464.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Tracy McGrady’s Spurs star Victor Wembanyama vs. De’Aaron Fox closer take is absolutely nuts",
-          "url": "https://sports.yahoo.com/nba/articles/tracy-mcgrady-spurs-star-victor-174546732.html",
-          "source": "Yahoo Sports"
+          "title": "Jaylen Clark (hamstring) questionable Wednesday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-15/jaylen-clark-hamstring-questionable-wednesday",
+          "source": "NBC Sports"
         },
         {
-          "title": "Tracy McGrady questions Victor Wembanyama's clutch ability following incredible performance",
-          "url": "https://www.thebiglead.com/tracy-mcgrady-questions-victor-wembanyamas-clutch-ability-following-incredible-performance/",
-          "source": "The Big Lead"
+          "title": "Watch: DeMar DeRozan scores 17 off the bench in one half for Denver",
+          "url": "https://www.yardbarker.com/nba/articles/watch_demar_derozan_scores_17_off_the_bench_in_one_half_for_denver/s1_17668_44718837",
+          "source": "Yardbarker"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "trent boult",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Another intense bidding battle: PBKS get Boult for INR 5.2 Crore",
+          "url": "https://www.iplt20.com/videos/s-another-intense-bidding-battle-pbks-get-boult-for-inr-52-crore-p2jtp",
+          "source": "IPL"
+        },
+        {
+          "title": "Trent Boult nabs $1 million payday at IPL auction, Black Cap gets surprise gig",
+          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/indian-premier-league-auction-trent-boult-nets-1-million-payday-as-black-cap-nathan-smith-lands-surprise-deal/76MKKWHYQBDWJPOTDMZNTZ3WFI/",
+          "source": "NZ Herald"
+        },
+        {
+          "title": "Akash Deep sold to Punjab Kings for Rs. 3.20 crore in IPL 2027 auction",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/akash-deep-sold-to-punjab-kings-320-crore-ipl-2027-auction/article71819883.ece",
+          "source": "Sportstar"
         }
       ],
       "geos": [
@@ -705,71 +454,215 @@
       ]
     },
     {
-      "title": "kevin o'leary",
+      "title": "lindsey vonn",
       "traffic": 200,
       "news": [
         {
-          "title": "Kevin O’Leary Says the American Dream Is Shrinking: Could Rental ETFs Benefit?",
-          "url": "https://www.tradingview.com/news/benzinga:a77e8498f094b:0-kevin-o-leary-says-the-american-dream-is-shrinking-could-rental-etfs-benefit/",
-          "source": "TradingView"
+          "title": "‘This is insane’: Olympic hero diagnosed with cancer",
+          "url": "https://www.perthnow.com.au/lifestyle/health-fitness/lindsey-vonn-reveals-shes-undergone-cancer-surgery-months-after-suffering-near-fatal-crash-in-winter-olympics-c-23305056",
+          "source": "PerthNow"
         },
         {
-          "title": "Who is Kevin O'Leary? The Shark Tank investor telling Americans earning $140,000 to expect a smaller home",
-          "url": "https://www.nacionale.com/en/articles/who-is-kevin-oleary-shark-tank-mr-wonderful-career-ftx-data-center",
-          "source": "Nacionale"
+          "title": "Olympian Lindsey Vonn has cancer cells removed from eyelid",
+          "url": "https://www.espn.com.au/olympics/skiing/story/_/id/50773925/olympian-lindsey-vonn-cancer-cells-removed-eyelid",
+          "source": "ESPN"
         },
         {
-          "title": "Kevin O'Leary's Housing Advice: Smaller Homes, 7% Mortgages and What the Data Shows",
-          "url": "https://aroundprague.cz/en/news/economy/kevin-o-leary-s-housing-advice-smaller-homes-7-mortgages-and-what-the-data-shows",
+          "title": "‘This is insane’: Vonn’s horror year ends with fresh medical scare",
+          "url": "https://www.nine.com.au/sport/skiing-news-lindsey-vonn-eyelid-surgery-cancerous-cells-injury-update-20261214-p61m5n.html",
+          "source": "Nine.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "fire",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Firefighter injured, home lost in Snowy Mountains blaze",
+          "url": "https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Firie burnt as bushfires sweep state",
+          "url": "https://www.news.com.au/technology/environment/thousands-left-without-power-as-destructive-thunderstorms-tear-roofs-off-homes/news-story/18353ad0e63677d414c281aba29b95ac",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Councillor's home lost in Riverina bushfire as relief centre opens for residents",
+          "url": "https://www.dailyadvertiser.com.au/story/9410539/little-river-road-fire-destroys-several-structures-near-tumut/",
+          "source": "The Daily Advertiser"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "jeep",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Stellantis to Pause Production at Nine North American Plants",
+          "url": "https://www.edmunds.com/car-news/stellantis-to-pause-production-across-nine-plants-2027.html",
+          "source": "Edmunds"
+        },
+        {
+          "title": "Stellantis cutting Q1 production across North America to reduce inventory",
+          "url": "https://www.autonews.com/stellantis/an-stellantis-production-downtime-1214/",
+          "source": "Automotive News"
+        },
+        {
+          "title": "Stellantis factory cuts put US turnaround efforts in focus",
+          "url": "https://www.reuters.com/business/autos-transportation/stellantis-factory-cuts-put-us-turnaround-efforts-focus-2026-12-15/",
+          "source": "Reuters"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "anya taylor joy",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/",
+          "source": "WWD"
+        },
+        {
+          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
+          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/",
+          "source": "Variety"
+        },
+        {
+          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
+          "url": "https://digg.com/entertainment/n4x6y0sn",
+          "source": "Digg"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "wandavision",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
+          "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
+          "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
+          "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments",
           "source": "Around Prague"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "donovan mitchell",
+      "title": "heart fm",
       "traffic": 100,
       "news": [
         {
-          "title": "Donovan Mitchell to Brooklyn Nets Floated By NBA Insider: 5 That Could Pursue Trade, Including Memphis Grizzlies",
-          "url": "https://sports.yahoo.com/nba/articles/donovan-mitchell-brooklyn-nets-floated-201707139.html",
-          "source": "Yahoo Sports"
+          "title": "Amanda Holden ditches underwear in daring dress at bash with Ashley Roberts",
+          "url": "https://www.thesun.co.uk/tvandshowbiz/41393070/amanda-holden-ditches-underwear-daring-cutout-red-dress/",
+          "source": "The Sun"
         },
         {
-          "title": "Cavs haven’t changed their thinking on Donovan Mitchell, nor should they",
-          "url": "https://hoopswire.com/cavs-havent-changed-their-thinking-on-donovan-mitchell-nor-should-they/",
-          "source": "Hoops Wire"
+          "title": "Amanda Holden, 55, wows in sexy golden mini-dress at boozy Christmas bash",
+          "url": "https://www.thesun.co.uk/tvandshowbiz/41370148/amanda-holden-christmas-golden-girl-mini-dress-party/",
+          "source": "The Sun"
         },
         {
-          "title": "Cavs insider reveals where Cleveland stands on trading Donovan Mitchell",
-          "url": "https://cavaliersnation.com/2026/12/15/cavs-insider-reveals-where-cleveland-stands-on-trading-donovan-mitchell/",
-          "source": "Cavaliers Nation"
+          "title": "Inside Amanda Holden's Miami Vice-themed Christmas party packed with glam celebs and booze",
+          "url": "https://www.mirror.co.uk/3am/celebrity-news/inside-amanda-holdens-miami-vice-37972672",
+          "source": "The Mirror"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "logan stankoven",
+      "title": "world magazine",
       "traffic": 100,
       "news": [
         {
-          "title": "Blake extends point streak to 10, Hurricanes defeat Bruins",
-          "url": "https://www.nhl.com/news/boston-bruins-carolina-hurricanes-game-recap-december-13-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Nikolaj Ehlers Impresses In Return To Lineup",
-          "url": "https://ca.sports.yahoo.com/news/nikolaj-ehlers-impresses-return-lineup-184244618.html",
+          "title": "The Digital Camera World Annual is out now – a book full of great ideas and information for every photographer",
+          "url": "https://shopping.yahoo.com/gift-ideas/articles/digital-camera-world-annual-now-212000027.html",
           "source": "Yahoo"
         },
         {
-          "title": "Stankoven ends goals drought as Hurricanes beat Bruins",
-          "url": "https://www.sportsnet.ca/nhl/article/stankoven-ends-goals-drought-as-hurricanes-beat-bruins/",
-          "source": "Sportsnet.ca"
+          "title": "The Digital Camera World Annual is out now – a book full of great ideas and information for every photographer",
+          "url": "https://www.digitalcameraworld.com/photography/magazines/the-digital-camera-world-annual-is-out-now-a-book-full-of-great-ideas-and-information-for-every-photographer",
+          "source": "Digital Camera World"
+        },
+        {
+          "title": "Harley-Davidson Details Dunlop Support For World Bagger Cup",
+          "url": "https://www.roadracingworld.com/news/harley-davidson-details-dunlop-support-for-world-bagger-cup/",
+          "source": "Roadracing World"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "gbp usd",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Sterling dips as Bank of England comes into focus",
+          "url": "https://www.reuters.com/world/uk/sterling-dips-bank-england-comes-into-focus-2026-12-14/",
+          "source": "Reuters"
+        },
+        {
+          "title": "GBP/USD Price Forecast: Bears await break below 1.2800 ahead of UK CPI",
+          "url": "https://www.fxstreet.com/news/gbp-usd-price-forecast-bears-await-break-below-12800-ahead-of-uk-cpi-202612160444",
+          "source": "FXStreet"
+        },
+        {
+          "title": "Forex Today: British Pound drops to 20-month low on soft inflation reading, focus shifts to PMI data",
+          "url": "https://www.tmgm.com/en/analysis/market-news/article/forex-today-british-pound-drops-to-20-month-low-on-soft-inflation-reading-focus-shifts-to-pmi-data-202612160735",
+          "source": "www.tmgm.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "明天的天氣",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "週末強冷空氣南下最新天氣預報與各地氣溫變化：臺北20日低溫降至13度",
+          "url": "https://pinnews.com.tw/archives/166220",
+          "source": "品傳媒"
+        },
+        {
+          "title": "氣溫斷崖式下跌！ 氣象粉專示警「這地區」：恐下探13度",
+          "url": "https://fnc.ebc.net.tw/fncnews/life/224847",
+          "source": "東森電視"
+        },
+        {
+          "title": "首波大陸冷氣團要來了！吳德榮：下周日晚周一周二晨苗栗以北8度以下",
+          "url": "https://money.udn.com/money/story/122328/9942615?from=edn_newestlist_rank",
+          "source": "經濟日報"
         }
       ],
       "geos": [
@@ -777,143 +670,23 @@
       ]
     },
     {
-      "title": "cash",
+      "title": "sarah abo",
       "traffic": 100,
       "news": [
         {
-          "title": "More than 7 million people rush to withdraw cash after government stockpile warning",
-          "url": "https://www.independent.co.uk/news/uk/home-news/withdraw-cash-emergencies-be-ready-b3102947.html",
-          "source": "The Independent"
+          "title": "Riewoldt’s shock Ch 7 role, new face for AO coverage, more cuts at Ten?",
+          "url": "https://www.heraldsun.com.au/sport/afl/media-street-nick-riewoldt-takes-channel-7-weekend-sports-presenter-role/news-story/aaf82614d5d4f4e95e84626a2a82181a",
+          "source": "Herald Sun"
         },
         {
-          "title": "The return of bartering – why are preppers stocking up on cigarettes and alcohol?",
-          "url": "https://www.theguardian.com/society/2026/dec/07/bartering-why-preppers-stocking-up-cigarettes-alcohol",
-          "source": "The Guardian"
+          "title": "Sarah Abo and Nick Riewoldt reportedly to join Seven News Melbourne",
+          "url": "https://www.mediaweek.com.au/sarah-abo-and-nick-riewoldt-reportedly-to-join-seven-news-melbourne",
+          "source": "Mediaweek"
         },
         {
-          "title": "Could You Cope If The Banks Went Down? How Much Emergency Cash You Need To Stockpile",
-          "url": "https://www.huffingtonpost.co.uk/entry/how-much-emergency-cash-keep_uk_6b211478e4b06df78a81c328",
-          "source": "HuffPost UK"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "mackenzie scott",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
-          "url": "https://apnews.com/article/feeding-america-mackenzie-scott-food-banks-e3355407c080440a74eac95c9bee8f4d",
-          "source": "AP News"
-        },
-        {
-          "title": "MacKenzie Scott Gifts Historic $1 Billion Donation to Feeding America",
-          "url": "https://people.com/mackenzie-scott-gifts-historic-usd1-billion-donation-to-feeding-america-12383775",
-          "source": "People.com"
-        },
-        {
-          "title": "Philanthropist Mackenzie Scott gives $1 billion to Chicago-based Feeding America",
-          "url": "https://www.cbsnews.com/chicago/video/philanthropist-mackenzie-scott-gives-1-billion-to-chicago-based-feeding-america/",
-          "source": "CBS News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "chris henchy",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Brooke Shields’ Husband Chris Henchy Arrested on Suspicion of DWI in the Hamptons",
-          "url": "https://people.com/brooke-shields-husband-chris-henchy-arrested-on-suspicion-of-dwi-in-the-hamptons-12383290",
-          "source": "People.com"
-        },
-        {
-          "title": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI",
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/brooke-shields-chris-henchy-arrested-dwi-hamptons/93248320007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Here’s why Brooke Shields’ husband was arrested",
-          "url": "https://www.al.com/life/2026/12/heres-why-brooke-shields-husband-was-arrested.html",
-          "source": "AL.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "tobias harris",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
-          "url": "https://www.espn.com.au/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
-          "source": "ESPN"
-        },
-        {
-          "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
-          "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Spurs’ Tobias Harris Expected To Make Season Debut Sunday",
-          "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
-          "source": "Hoops Rumors"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "dog food ad complaints 2026",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Australia’s most complained about commercials revealed",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Lyka and Dettol ads top complaints list for 2026",
-          "url": "https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "The most complained about ads of 2026",
-          "url": "https://www.adnews.com.au/news/the-most-complained-about-ads-of-2026",
-          "source": "AdNews"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "james harden",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "'No one enjoys playing with him': Brutal trade update on $97m star amid reported tensions",
-          "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-2026-james-harden-struggles-for-cleveland-cavaliers-trade-news-rumours-whispers/harj3gyvrn5h1skdquym0fra2",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "Draymond Green Calls 'Bulls--t' on James Harden Rumors Regarding Friction with Cavs",
-          "url": "https://bleacherreport.com/articles/25545744-draymond-green-calls-bulls-t-james-harden-rumors-regarding-friction-cavs",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Cavaliers are learning costly James Harden lesson 76ers know too well",
-          "url": "https://thesixersense.com/cavaliers-are-learning-costly-james-harden-lesson-76ers-know-too-well",
-          "source": "The Sixer Sense"
+          "title": "Karl Stefanovic slams Nine for ‘appalling’ treatment of pregnant star Sarah Abo",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/it-was-appalling-karl-stefanovic-slams-nine-for-horrendous-treatment-of-pregnant-star-sarah-abo-as-former-today-cohost-jumps-ship-to-rival-seven/news-story/f8a965e94894d36cfc211ca4d80c6edf",
+          "source": "News24"
         }
       ],
       "geos": [
