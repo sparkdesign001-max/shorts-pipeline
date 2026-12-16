@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T20:55:13.458Z",
+  "fetchedAt": "2026-12-16T02:28:55.436Z",
   "geos": [
     "US",
     "GB",
@@ -8,314 +8,48 @@
   ],
   "trends": [
     {
-      "title": "fa cup",
-      "traffic": 800,
+      "title": "denzel washington",
+      "traffic": 200,
       "news": [
         {
-          "title": "Lions Locked In Stalemate After Lancaster Leveller",
-          "url": "https://guiseleyafc.co.uk/lions-locked-in-stalemate-after-lancaster-leveller/",
-          "source": "Guiseley AFC"
+          "title": "The Take: Robert Pattinson Left His Director ‘So Impressed’ On Twisty Netflix Heist Movie",
+          "url": "https://www.empireonline.com/movies/news/the-take-robert-pattinson-netflix-heist-movie-exclusive/",
+          "source": "Empire"
         },
         {
-          "title": "Hawley strikes on Lancaster City debut to earn point against Guiseley",
-          "url": "https://www.beyond.radio/news/local-sport/hawley-strikes-on-lancaster-city-debut-to-earn-point-against-guiseley/",
-          "source": "Beyond Radio"
+          "title": "Denzel Washington's Unpredictable New Netflix Thriller Jumps Across 3 Genres in Its First 20 Minutes",
+          "url": "https://movieweb.com/the-take-denzel-washington-netflix-genres/",
+          "source": "MovieWeb"
         },
         {
-          "title": "Guiseley Draw 1-1 With Lancaster City After Late Equalizer",
-          "url": "https://demokratis.co.id/en/guiseley-lancaster-city-draw",
-          "source": "Demokratis.co.id"
+          "title": "'The Take' by Film Alum Simon Kinberg '03 to Premiere on January 15",
+          "url": "https://arts.columbia.edu/news/take-film-alum-simon-kinberg-03-premiere-january-15",
+          "source": "Columbia School of the Arts"
         }
       ],
       "geos": [
-        "US",
-        "CA",
+        "GB",
         "AU"
       ]
     },
     {
-      "title": "zamora cf vs real betis",
-      "traffic": 700,
+      "title": "météo pour demain",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Zamora vs Real Betis: Copa del Rey stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/cre3d7g2x1v7t",
-          "source": "BBC"
+          "title": "Prévisions météorologiques pour les 10 prochains jours du soir du 15 décembre au 25 décembre dans tout le pays",
+          "url": "https://fr.laodong.vn/moi-truong/du-bao-thoi-tiet-10-ngay-toi-tu-dem-1512-den-2512-tren-ca-nuoc-1817417.ldo",
+          "source": "Laodong.vn"
         },
         {
-          "title": "Álvaro Fidalgo scores goal for Real Betis",
-          "url": "https://www.espn.com/video/clip/_/id/50790849/alvaro-fidalgo-scores-goal-real-betis",
-          "source": "ESPN"
+          "title": "Prévisions météo pour demain, 16 décembre : Froid et pluvieux dans le Nord, chaud et ensoleillé dans le Sud.",
+          "url": "https://www.vietnam.vn/fr/thoi-tiet-ngay-mai-16-12-bac-bo-mua-ret-nam-bo-nang-nong",
+          "source": "Vietnam.vn"
         },
         {
-          "title": "Zamora CF vs. Real Betis - Game Highlights",
-          "url": "https://www.espn.com/video/clip/_/id/50791457/zamora-cf-vs-real-betis-game-highlights",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "title": "weather tomorrow",
-      "traffic": 50000,
-      "news": [
-        {
-          "title": "Fog Prompts Traffic Caution on Roads",
-          "url": "https://www.deccanchronicle.com/southern-states/telangana/fog-prompts-traffic-caution-on-roads-2014297",
-          "source": "Deccan Chronicle"
-        },
-        {
-          "title": "Telangana to remain dry, light rain likely in parts of AP",
-          "url": "https://inshorts.com/en/news/telangana-to-remain-dry--light-rain-likely-in-parts-of-ap-1797308817617",
-          "source": "Inshorts"
-        },
-        {
-          "title": "Arli (T) village records 13.1°C as chilly conditions grip parts of Telangana",
-          "url": "https://telanganatoday.com/arli-t-records-telangana-s-lowest-minimum",
-          "source": "Telangana Today"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "charleston shooting",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "1 dead in shooting at Charleston shopping mall",
-          "url": "https://abc7ny.com/story/1-dead-shooting-charleston-shopping-mall/20166162/",
-          "source": "ABC7 New York"
-        },
-        {
-          "title": "1 dead, 3 injured after gunfire erupts at West Ashley shopping center on Magwood Drive",
-          "url": "https://abcnews4.com/news/local/possible-shooting-reported-at-west-ashley-food-lion-on-magwood-drive",
-          "source": "WCIV"
-        },
-        {
-          "title": "Multiple people shot at a West Ashley shopping center",
-          "url": "https://www.postandcourier.com/news/crime/west-ashley-shooting-charleston-police/article_b135b562-919e-4aca-9495-f09927e8cfb8.html",
-          "source": "Post and Courier"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "knicks hornets karl-anthony towns trade",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Knicks and Hornets Agreed to a Trade Ahead of Karl-Anthony Towns Move",
-          "url": "https://athlonsports.com/nba/new-york-knicks/karl-anthony-towns-knicks-trade-hornets-sign-and-trades-2024-nba-title-extension",
-          "source": "Athlon Sports"
-        },
-        {
-          "title": "Knicks trade tiers and intel: Jalen Brunson is untouchable. Why Towns is a tougher call - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7856554/2026/12/14/knicks-trade-rumors-towns-brunson-mcbride/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Who Knicks 'Are Reluctant' to Trade Revealed in New NBA Rumors amid Struggles After Winning Title",
-          "url": "https://bleacherreport.com/articles/25545601-who-knicks-are-reluctant-trade-revealed-new-nba-rumors-amid-struggles-after-winning-title",
-          "source": "Bleacher Report"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "damian lillard",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Sources: NBA fitness panel reviewing Damian Lillard over possible new blood clot",
-          "url": "https://www.espn.com/nba/story/_/id/50791460/sources-nba-reviewing-damian-lillard-possible-new-blood-clot",
-          "source": "ESPN"
-        },
-        {
-          "title": "Damian Lillard Still Doubtful for Nuggets Game",
-          "url": "https://www.blazersedge.com/trail-blazers-news/119775/portland-trail-blazers-denver-nuggets-injury-report-damian-lillard-jrue-holiday",
-          "source": "Blazer's Edge"
-        },
-        {
-          "title": "Report: Blazers' guard Damian Lillard under review due to new blood clot in calf",
-          "url": "https://katu.com/news/local/report-trail-blazers-guard-damian-lillard-under-review-due-to-new-blood-clot-in-calf-espn-source-shams-charania-injury-out-doubtful-nba-portland-oregon",
-          "source": "KATU"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "fc cartagena vs sevilla",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Antequera CF vs. Villarreal (Dec 15, 2026) Team Stats",
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401938087/league/esp.copa_del_rey",
-          "source": "ESPN"
-        },
-        {
-          "title": "Portland vs. Kansas City (Feb 13, 2027) Live Score",
-          "url": "https://www.espn.com/soccer/match/_/gameId/401943796/kansas-city-current-portland-thorns-fc",
-          "source": "ESPN"
-        },
-        {
-          "title": "Zamora CF vs. Betis (Dec 15, 2026) Team Stats",
-          "url": "https://www.espn.com/soccer/team-stats/_/gameId/401938071",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "david reynolds racing",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "DJR confirms Reynolds in silly season shock",
-          "url": "https://www.supercars.com/news/supercars-news-2026-djr-david-reynolds-rylan-gray-silly-season-shock-shell-vpower-contract-confirms-dick-johnson",
-          "source": "Supercars"
-        },
-        {
-          "title": "Reynolds gets shock career lifeline after rookie’s brutal axing",
-          "url": "https://www.foxsports.com.au/en-AU/news/motorsport/reynolds-gets-shock-career-lifeline-after-rookies-brutal-axing/1kmbs27ko5exc1qyrw0qbque6u",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "DJR explains brutal call to dump Rylan Gray",
-          "url": "https://speedcafe.com/supercars-news-2027-dick-johnson-racing-rylan-gray-decision-comments-ryan-story-explained-david-reynolds/",
-          "source": "Speedcafe.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "real zaragoza vs barcelona",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "PREVIEW | Real Zaragoza v FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4623446/preview-real-zaragoza-v-fc-barcelona",
-          "source": "FC Barcelona"
-        },
-        {
-          "title": "Real Zaragoza vs. Barcelona Predictions: David and Goliath Battle in Copa del Rey",
-          "url": "https://www.si.com/soccer/real-zaragoza-vs-barcelona-predictions-copa-del-rey-12-15-26",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie",
-          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie",
-          "source": "Barca Blaugranes"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "mackenzie scott",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "MacKenzie Scott gifts $1 billion to Feeding America’s hunger relief network",
-          "url": "https://apnews.com/article/feeding-america-mackenzie-scott-food-banks-e3355407c080440a74eac95c9bee8f4d",
-          "source": "AP News"
-        },
-        {
-          "title": "Akron-Canton Regional Foodbank gets huge $3.75 million donation thanks to MacKenzie Scott",
-          "url": "https://fox8.com/news/akron-canton-regional-foodbank-gets-huge-3-75-million-donation-thanks-to-mackenzie-scott/",
-          "source": "FOX 8 News"
-        },
-        {
-          "title": "MacKenzie Scott's $1B anti-hunger gift includes $6.25M for Greater Boston Food Bank",
-          "url": "https://www.wcvb.com/article/boston-food-bank-mackenzie-scott-gift-dec-15-2026/74711754",
-          "source": "WCVB"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "barcelona schedule",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Barcelona (BCN) to Tegucigalpa/Palmerola (XPL) November 2027 Flight Schedule",
-          "url": "https://flyteam.jp/en/airline_route/bcn_xpl/flight_schedule/2027/11",
-          "source": "FlyTeam"
-        },
-        {
-          "title": "Football fixtures today Tuesday December 15 2026: TV and times",
-          "url": "https://foot-africa.com/en/news/football-fixtures-today-tuesday-december-15-2026-tv-and-times-1449623/",
-          "source": "Foot-Africa.com"
-        },
-        {
-          "title": "Tonight’s European Cup TV & Streaming Guide: Schedule and Where to Watch (Tuesday, Dec. 15)",
-          "url": "https://www.365scores.com/news/tonights-european-cup-tv-streaming-guide-schedule-and-where-to-watch-tuesday-dec-15",
-          "source": "365Scores"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "only murders in the building season 6",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Only Murders in London review – back to its best. What a relief! | Television & radio",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus",
-          "source": "The Guardian"
-        },
-        {
-          "title": "How Selena Gomez fell in love with London while filming Only Murders",
-          "url": "https://www.bbc.co.uk/news/articles/cm174v8q74dqo",
-          "source": "BBC"
-        },
-        {
-          "title": "‘Only Murders in the Building’ Season 6 release schedule, rollout revealed",
-          "url": "https://decider.com/2026/12/14/only-murders-in-the-building-season-6-release-schedule-rollout-revealed/",
-          "source": "Decider"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "barca",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "PREVIEW | Real Zaragoza v FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4623446/preview-real-zaragoza-v-fc-barcelona",
-          "source": "FC Barcelona"
-        },
-        {
-          "title": "Real Zaragoza vs. Barcelona Predictions: David and Goliath Battle in Copa del Rey",
-          "url": "https://www.si.com/soccer/real-zaragoza-vs-barcelona-predictions-copa-del-rey-12-15-26",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie",
-          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie",
-          "source": "Barca Blaugranes"
+          "title": "Prévisions météorologiques pour le 15 décembre 2026 : Une masse d’air froid prévaudra, avec des températures dans certaines régions du Nord chutant en dessous de 12 degrés Celsius.",
+          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-15-12-2026-khong-khi-lanh-bao-trum-mien-bac-co-noi-ret-duoi-12-do",
+          "source": "Vietnam.vn"
         }
       ],
       "geos": [
@@ -323,23 +57,23 @@
       ]
     },
     {
-      "title": "world junior ice hockey championships",
-      "traffic": 500,
+      "title": "world juniors generic jerseys",
+      "traffic": 2000,
       "news": [
+        {
+          "title": "Canada, U.S. world junior teams may wear generic jerseys over dispute",
+          "url": "https://www.sportsnet.ca/world-juniors/article/canada-u-s-world-junior-teams-may-wear-generic-jerseys-over-dispute/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Canada World Junior team could wear generic jerseys as IIHF seeks new apparel sponsor",
+          "url": "https://www.nytimes.com/athletic/7866306/2026/12/15/hockey-canada-world-juniors-generic-jerseys/",
+          "source": "The New York Times"
+        },
         {
           "title": "Canada, USA set for generic jerseys at WJC barring 11th-hour deal",
           "url": "https://www.tsn.ca/hockey-canada/article/canada-usa-set-for-generic-jerseys-at-wjc-barring-11th-hour-deal/",
           "source": "TSN"
-        },
-        {
-          "title": "Canadian team opens training camp ahead of world junior men's hockey championship",
-          "url": "https://www.cbc.ca/news/canada/calgary/canadian-team-opens-training-camp-ahead-of-world-junior-men-s-hockey-championship-9.7460422",
-          "source": "CBC"
-        },
-        {
-          "title": "Schultz, 16, talks playing for Canada at World Junior Championship",
-          "url": "https://www.nhl.com/news/maddox-schultz-talks-playing-for-canada-at-world-junior-championship",
-          "source": "NHL.com"
         }
       ],
       "geos": [
@@ -347,23 +81,311 @@
       ]
     },
     {
-      "title": "man city",
-      "traffic": 500,
+      "title": "protect college sports act",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Refs' chief: Officials who denied City penalty at Arsenal 'know they were wrong'",
-          "url": "https://www.espn.com.au/football/story/_/id/50790432/arsenal-man-city-penalty-howard-webb-error-premier-league",
+          "title": "House passes amended Protect College Sports Act in bid to 'restore stability'",
+          "url": "https://www.espn.com/college-sports/story/_/id/50794272/house-passes-protect-college-sports-act-bid-restore-stability",
           "source": "ESPN"
         },
         {
-          "title": "VAR audio for Viktor Gyokeres handball released - 'Natural position' repeatedly said by VAR Darren England in Arsenal vs Man City incident",
-          "url": "https://www.skysports.com/football/news/13624085/var-audio-for-viktor-gyokeres-handball-released-natural-position-repeatedly-said-by-var-darren-england-in-arsenal-vs-man-city-incident",
-          "source": "Sky Sports"
+          "title": "House Passes College Sports Bill Capping Coach Buyouts",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/house-passes-college-sports-bill-capping-coach-buyouts",
+          "source": "Bloomberg"
         },
         {
-          "title": "'They know they were wrong' - Howard Webb admits referees made a huge mistake by denying Man City stoppage-time penalty against Arsenal for Viktor Gyokeres handball",
-          "url": "https://www.goal.com/en-au/news/howard-webb-admits-var-error-in-man-city-vs-arsenal-penalty-decision/bltb09475b2c98da31c",
-          "source": "Goal.com"
+          "title": "BONEYARD: Player compensation changing soon one way or another",
+          "url": "https://247sports.com/college/mississippi-state/article/mississippi-state-nil-pcsa-sec-self-governance-294396814/",
+          "source": "247Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "thunderball results euromillions",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "EuroMillions results: Winning lottery and Thunderball numbers for Tuesday 15 December",
+          "url": "https://www.independent.co.uk/bulletin/news/national-lottery-euromillions-results-uk-thunderball-15-december-b3103368.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Christmas comes early for one Irish punter who matches 5 numbers in the EuroMillions draw",
+          "url": "https://www.irishmirror.ie/news/irish-news/christmas-comes-early-one-irish-37981942",
+          "source": "Irish Mirror"
+        },
+        {
+          "title": "EuroMillions results LIVE: Winning National Lottery results for £14m jackpot on Tuesday, December 15",
+          "url": "https://www.liverpoolecho.co.uk/news/uk-world-news/live-winning-euromillions-numbers-tonight-35058340",
+          "source": "Liverpool Echo"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "esquire",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "THE ESQ&A: ALAN FAENA",
+          "url": "https://www.esquireme.com/culture/the-esqa-alan-faena",
+          "source": "Esquire Middle East"
+        },
+        {
+          "title": "Inside Saudi Arabia’s New Private-Island Resort, Where Every Room Gets a Pool",
+          "url": "https://houseofsaud.com/faena-red-sea-private-island-resort-150-pools/",
+          "source": "https://houseofsaud.com/"
+        },
+        {
+          "title": "Faena The Red Sea has just opened its doors on Shura Island",
+          "url": "https://whatsonsaudiarabia.com/2026/12/faena-the-red-sea-has-just-opened-its-doors/",
+          "source": "What's On Saudi Arabia"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "dune 3",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Timothée Chalamet Shares an Adorable Video of His and Zendaya’s First Read Together for Dune in Their Early 20s",
+          "url": "https://people.com/timothee-chalamet-shares-video-zendaya-first-read-together-dune-12383363",
+          "source": "People.com"
+        },
+        {
+          "title": "Before Zendaya landed ‘Dune,’ she made a move anyone trying to switch careers can borrow",
+          "url": "https://www.businessinsider.com/zendaya-dune-career-pivot-work-sample-euphoria-2026-12",
+          "source": "Business Insider"
+        },
+        {
+          "title": "Zendaya, Timothée Chalamet say goodbye to ‘Dune’",
+          "url": "https://www.everettpost.com/music/rock/zendaya-timothee-chalamet-say-goodbye-to-dune/",
+          "source": "Everett Post"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "buffalo bulls football",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Chargers 41-18 Raiders (Dec 13, 2026) Final Score",
+          "url": "https://www.espn.com/nfl/game/_/gameId/401873118/chargers-raiders",
+          "source": "ESPN"
+        },
+        {
+          "title": "Magic 118-105 Cavaliers (Dec 6, 2026) Final Score",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937098/magic-cavaliers",
+          "source": "ESPN"
+        },
+        {
+          "title": "Nuggets 115-102 Kings (Dec 6, 2026) Final Score",
+          "url": "https://www.espn.com/nba/game/_/gameId/401937102/kings-nuggets",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "carter bryant",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Spurs' Carter Bryant: Starting Tuesday",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-starting-tuesday/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Harrison Barnes News: Reverting to bench role vs. Cavs",
+          "url": "https://www.rotowire.com/basketball/headlines/harrison-barnes-news-reverting-to-bench-role-vs-cavs-543852",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Carter Bryant News: Starting Tuesday",
+          "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-starting-tuesday-543851",
+          "source": "RotoWire"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "russo brothers",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Ian McKellen: Russo Brothers Say He's Joking About 'Avengers: Doomsday'",
+          "url": "https://variety.com/2026/film/news/ian-mckellen-russo-brothers-avengers-doomsday-1236975178/",
+          "source": "Variety"
+        },
+        {
+          "title": "Ian McKellen and Channing Tatum Were Both Confused While Filming Key Scenes in Avengers: Doomsday: ‘I Have No Idea What’s Going On’",
+          "url": "https://people.com/ian-mckellen-channing-tatum-were-both-confused-while-filming-key-scenes-avengers-doomsday-12368672",
+          "source": "People.com"
+        },
+        {
+          "title": "Ian McKellen joins Brotherhood Of Mutants who had \"no idea what's going on\" while filming Avengers: Doomsday",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/ian-mckellen-joins-brotherhood-mutants-143057752.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "morgan state basketball",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Maryland men’s basketball vs. Morgan State game thread: updates, highlights & more",
+          "url": "https://www.testudotimes.com/maryland-terps-basketball/96978/maryland-mens-basketball-vs-morgan-state-game-thread-updates-highlights-more",
+          "source": "Testudo Times"
+        },
+        {
+          "title": "Maryland hosts Morgan State and former Terps assistant for what should be a glorified exhibition",
+          "url": "https://247sports.com/college/maryland/article/maryland-hosts-morgan-state-and-former-terps-assistant-for-what-should-be-a-glorified-exhibition-294420481/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Morgan State vs Maryland Prediction (Dec 15): Maryland 100% — Odds, TV Channel & Live Score",
+          "url": "https://www.accuscore.com/game/cmxnqslt7a21xp701zkcryanl",
+          "source": "AccuScore"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "lindsay lohan",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "The Nicky Hilton and Lobster Salad Controversy, Explained",
+          "url": "https://www.nytimes.com/2026/12/09/style/nicky-hilton-lobster-salad-the-ivy.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Kathy Hilton Responds to Nicky’s Lobster Salad Backlash: ‘We Bought the Salad’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kathy-hilton-responds-nicky-lobster-224556785.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Exclusive | Upper East Side babysitters score big on holiday tips after Nicky Hilton lobster salad drama",
+          "url": "https://pagesix.com/2026/12/15/society/upper-east-side-babysitters-score-big-on-holiday-tips-amid-nicky-hilton-lobster-salad-drama/",
+          "source": "Page Six"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "perijove covid symptoms",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "What is Covid-19 variant perijove? World Health Organisation monitoring latest strain",
+          "url": "https://www.lbc.co.uk/article/what-covid-19-variant-perijove-world-health-organisation-5HjdpWZ_2/",
+          "source": "LBC"
+        },
+        {
+          "title": "New COVID variant spreads ahead of Christmas: Are symptoms different this time?",
+          "url": "https://www.cleveland.com/news/2026/12/new-covid-variant-spreads-ahead-of-christmas-are-symptoms-different-this-time.html",
+          "source": "Cleveland.com"
+        },
+        {
+          "title": "Perijove: A Highly Mutated COVID Variant Is Spreading Ahead of Christmas",
+          "url": "https://www.zmescience.com/medicine/perijove-a-highly-mutated-covid-variant-is-spreading-ahead-of-christmas/",
+          "source": "ZME Science"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "cavaliers vs spurs",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Game Preview: San Antonio Spurs at Cleveland Cavaliers",
+          "url": "https://www.poundingtherock.com/spurs-game-previews/112044/game-preview-san-antonio-spurs-at-cleveland-cavaliers",
+          "source": "Pounding The Rock"
+        },
+        {
+          "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on San Antonio Spurs at Cleveland Cavaliers",
+          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261215-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-san-antonio-spurs-at-cleveland-cavaliers",
+          "source": "Oddschecker"
+        },
+        {
+          "title": "Betr Promo Code ACTION1: Get Up to $200 Back + a Free Pick for the NBA Doubleheader",
+          "url": "https://www.actionnetwork.com/news/betr-promo-code-action1-get-up-to-200-back-a-free-pick-for-the-nba-doubleheader",
+          "source": "Action Network"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "joel hofer",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Jordan Binnington's Time in St. Louis Appears to Be Up - But Where Could He Land?",
+          "url": "https://sports.yahoo.com/nhl/articles/jordan-binningtons-time-st-louis-175211792.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "3 Potential Trade Destinations for Jordan Binnington",
+          "url": "https://www.nhltraderumors.me/2026/12/3-potential-trade-destinations-for.html",
+          "source": "NHL Trade Rumors"
+        },
+        {
+          "title": "Have Jordan Binnington’s slump, Joel Hofer’s workload finally caught up to the Blues?",
+          "url": "https://www.nytimes.com/athletic/7862043/2026/12/14/blues-goalies-binnington-hofer-defense-lightning/",
+          "source": "The New York Times"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "s-400 missile system",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Trump tells Erdogan US F-35 and F-16 jets are ‘all set to go’",
+          "url": "https://www.theaustralian.com.au/news/trump-tells-erdogan-us-f35-and-f16-jets-are-all-set-to-go/video/aa98d055898bcebea141d50268cc0897",
+          "source": "The Australian"
+        },
+        {
+          "title": "Turkey Offloads Russian Missiles, Winning F-35 Pledge From Trump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/trump-says-turkey-agreed-to-offload-s-400s-to-get-us-f-35s",
+          "source": "Bloomberg"
         }
       ],
       "geos": [
@@ -371,47 +393,71 @@
       ]
     },
     {
-      "title": "rhonj season 15 trailer",
-      "traffic": 200,
+      "title": "economists tip rba rate cuts",
+      "traffic": 500,
       "news": [
         {
-          "title": "'The Real Housewives Of New Jersey' Season 15 Trailer Set At Bravo (VIDEO)",
-          "url": "https://deadline.com/gallery/rhonj-season-15-trailer-video-bravo/",
-          "source": "Deadline"
+          "title": "RBA interest rate cuts tipped as 12 economists predict early relief for borrowers",
+          "url": "https://www.realestate.com.au/news/rba-interest-rate-cuts-tipped-as-12-economists-predict-early-relief-for-borrowers/",
+          "source": "Real Estate"
         },
         {
-          "title": "Teresa Giudice & Melissa Gorga Are Friends Again in ‘RHONJ' Trailer!",
-          "url": "https://extratv.com/2026/12/15/teresa-giudice-and-melissa-gorga-are-friends-again-in-rhonj-trailer/",
-          "source": "Extra"
+          "title": "AMP forecasts mild Australian recession in 2027, with house prices falling 18% from peak",
+          "url": "https://investinglive.com/news/amp-forecasts-mild-australian-recession-in-2027-with-house-prices-falling-18-from-peak/",
+          "source": "investingLive"
         },
         {
-          "title": "Video: Bravo Unveils Official Trailer for \"The Real Housewives of New Jersey\" Season 15",
-          "url": "http://www.thefutoncritic.com/video/2026/12/15/video-bravo-unveils-official-trailer-for-the-real-housewives-of-new-jersey-season-15-640214/20261215bravo01/",
-          "source": "The Futon Critic"
+          "title": "Aussies told to wait until 2028 for rate cuts despite NAB forecast: 'Longer than anticipated'",
+          "url": "https://au.finance.yahoo.com/news/aussies-told-to-wait-until-2028-for-rate-cuts-despite-nab-forecast-longer-than-anticipated-000256277.html",
+          "source": "Yahoo Finance Australia"
         }
       ],
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "title": "karim adeyemi",
+      "title": "cameron smith unpaid earnings claim",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Dustin Johnson, Bryson DeChambeau among ex-LIV Golf players claiming $230m in unpaid earnings - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7865483/2026/12/15/dechambeau-johnson-liv-golf-claims/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Dustin Johnson, Bryson DeChambeau among LIV Golfers seeking $230 million in lost wages",
+          "url": "https://www.golfdigest.com/story/dustin-johnson-bryson-dechambeau-230-million-liv-golf",
+          "source": "Golf Digest"
+        },
+        {
+          "title": "LIV golfers seek over $200M in unpaid money. Will they recover the full amounts?",
+          "url": "https://www.golfchannel.com/news/news/liv-golf-bankruptcy-sees-dustin-johnson-talor-gooch-file-claims-for-unpaid-wages",
+          "source": "Golf Channel"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "jarrett allen",
       "traffic": 200,
       "news": [
         {
-          "title": "European Roundup: Groß & Havertz end winless Premier League runs, Adeyemi back among the goals in LaLiga",
-          "url": "https://sports.yahoo.com/soccer/articles/european-roundup-gro-havertz-end-235900993.html",
+          "title": "Donovan Mitchell — Should the Cavs blow it up?",
+          "url": "https://theringer.com/nba-ranked/offer-sheet/donovan-mitchell",
+          "source": "The Ringer"
+        },
+        {
+          "title": "Why Cavaliers must look inward to right the ship",
+          "url": "https://sports.yahoo.com/general/videos/why-cavaliers-must-look-inward-005111795.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Cancelo the provider: Barcelona bare their teeth against Zaragoza with two goals in 12 minutes",
-          "url": "https://www.goal.com/en-in/news/cancelo-the-provider-barcelona-bare-their-teeth-against-zaragoza-with-two-goals-in-12-minutes/blt8112b4da018a5157",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Gabriel Jesus and Karim Adeyemi fire Barcelona into early two-goal lead against Real Zaragoza",
-          "url": "https://www.101greatgoals.com/football/watch-gabriel-jesus-karim-adeyemi-fire-barcelona-two-goal-lead-real-zaragoza/",
-          "source": "101 Great Goals"
+          "title": "Two additional Cavaliers are now eligible to be traded",
+          "url": "https://www.fearthesword.com/cavs-news/55462/cavs-trade-cleveland-cavaliers-james-harden-donovan-mitchell-peyton-watson",
+          "source": "Fear The Sword"
         }
       ],
       "geos": [
@@ -419,23 +465,143 @@
       ]
     },
     {
-      "title": "steve borthwick",
+      "title": "mercer vs new mexico",
       "traffic": 200,
       "news": [
         {
-          "title": "Max Malins: Saracens back set to leave for French club Lyon",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cr868zg94184o",
+          "title": "Lobos urged to stay sharp for Route 66 night",
+          "url": "https://www.abqjournal.com/sports/route-66-game-in-the-pit-isnt-time-for-lobos-to-hit-cruise-control-olen-says/3180954",
+          "source": "Albuquerque Journal"
+        },
+        {
+          "title": "Mercer vs New Mexico Prediction, Odds & Best Bets Today – NCAAB, Dec. 15",
+          "url": "https://sports.betmgm.com/en/blog/ncaab/mercer-new-mexico-prediction-odds-picks-dec-15-college-basketball-jaa/",
+          "source": "sports.betmgm.com"
+        },
+        {
+          "title": "Mercer Bears vs New Mexico Lobos Prediction, 12/15/2026 College Basketball Picks, Best Bets & Odds",
+          "url": "https://www.docsports.com/free-picks/ncaa-college-basketball/2026/mercer-bears-vs-new-mexico-lobos-prediction-12-15-2026-college-basketball-picks-best-bets-odds.html",
+          "source": "Doc's Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "tayven jackson",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Tayven Jackson cherishes time at UNT as uncertain finale in bowl game looms",
+          "url": "https://dentonrc.com/sports/colleges/mean_green/tayven-jackson-cherishes-time-at-unt-as-uncertain-finale-in-bowl-game-looms/article_d4596a0f-e607-49e2-87dc-ef896d460b7e.html",
+          "source": "Denton Record-Chronicle"
+        },
+        {
+          "title": "Buffalo vs. North Texas odds, picks, time: 2026 Frisco Football Classic prediction from proven model",
+          "url": "https://www.sportsline.com/insiders/buffalo-vs-north-texas-odds-picks-time-2026-frisco-football-classic-prediction-from-proven-model/",
+          "source": "SportsLine"
+        },
+        {
+          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Buffalo-North Texas, college football bowl game picks",
+          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-buffalo-north-texas-college-football-bowl-game-picks/",
+          "source": "CBS Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "dune cast",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Zendaya Brings McQueen’s Legendary Armadillo Boots Out of the Archive",
+          "url": "https://www.vogue.com/article/zendaya-alexander-mcqueen-armadillo-boots-dune-part-3-2026-12-09",
+          "source": "Vogue"
+        },
+        {
+          "title": "Zendaya and Timothée Chalamet Coordinate in Edgy Leather Looks for the Dune: Part Three Press Tour",
+          "url": "https://www.elle.com/culture/celebrities/a74684175/zendaya-timothee-chalamet-leather-outfits-london-dune-photos/",
+          "source": "ELLE"
+        },
+        {
+          "title": "Method dressing: Zendaya shows she is fashion’s MVP in coveted McQueen look at Dune premiere",
+          "url": "https://www.theguardian.com/film/2026/dec/11/method-dressing-zendaya-shows-she-is-fashions-mvp-in-coveted-mcqueen-look-at-dune-premiere",
+          "source": "The Guardian"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "infinity vision",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Avengers: Doomsday Post-Credits Scene Insider Update Will Massively Disappoint MCU Fans",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-post-credits-scene-171012330.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Avengers: Doomsday’s post-credits scene has an Infinity Vision catch, IGN says",
+          "url": "https://digg.com/entertainment/n5izirtx",
+          "source": "Digg"
+        },
+        {
+          "title": "Avengers: Doomsday in Dolby, ScreenX or 4DX? How to choose a screen without IMAX",
+          "url": "https://www.nacionale.com/en/articles/avengers-doomsday-dolby-cinema-vs-infinity-vision-screenx-4dx-which-screen-aspect-ratio",
+          "source": "Nacionale"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "narnia",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Narnia: The Magician’s Nephew Trailer Sings a World into Existence",
+          "url": "https://www.netflix.com/tudum/articles/narnia-the-magicians-nephew-trailer",
+          "source": "Netflix"
+        },
+        {
+          "title": "A majestic Aslan is front and center in new Magician’s Nephew trailer",
+          "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "Bowie, Rabanne, and Teddy Boys: Inside the Costumes—and the Beauty—of Greta Gerwig’s Narnia",
+          "url": "https://www.vogue.com/article/greta-gerwig-narnia-magicians-nephew-costumes-makeup",
+          "source": "Vogue"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "ai anthropic",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo",
           "source": "BBC"
         },
         {
-          "title": "Steve Borthwick dealt blow as another player leaves for France",
-          "url": "https://www.ruck.co.uk/england-rugby-news/steve-borthwick-dealt-blow-as-another-player-leaves-for-france",
-          "source": "Ruck.co.uk"
+          "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year'",
+          "url": "https://news.sky.com/video/anthropic-co-founder-ai-in-2027-will-feel-like-10-times-this-year-13623953",
+          "source": "Sky News"
         },
         {
-          "title": "Max Malins to depart Saracens at the end of the season",
-          "url": "https://saracens.com/max-malins-to-depart-saracens-at-the-end-of-the-season/",
-          "source": "Saracens"
+          "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
+          "url": "https://www.axios.com/2026/12/15/dario-amodei-anthropic-2027-ai-warning",
+          "source": "Axios"
         }
       ],
       "geos": [
@@ -443,23 +609,23 @@
       ]
     },
     {
-      "title": "gabriel jesus",
+      "title": "avengers secret wars",
       "traffic": 200,
       "news": [
         {
-          "title": "Cancelo the provider: Barcelona bare their teeth against Zaragoza with two goals in 12 minutes",
-          "url": "https://www.goal.com/en/news/cancelo-the-provider-barcelona-bare-their-teeth-against-zaragoza-with-two-goals-in-12-minutes/blt8112b4da018a5157",
-          "source": "Goal.com"
+          "title": "Secret Wars Directors Reveal If Doomsday Response Will Change the Next MCU Movie [EXCLUSIVE]",
+          "url": "https://comicbook.com/movies/news/secret-wars-directors-reveal-if-doomsday-response-will-change-the-next-mcu-movie-exclusive/",
+          "source": "ComicBook.com"
         },
         {
-          "title": "Gabriel Jesus and Karim Adeyemi fire Barcelona into early two-goal lead against Real Zaragoza",
-          "url": "https://www.101greatgoals.com/football/watch-gabriel-jesus-karim-adeyemi-fire-barcelona-two-goal-lead-real-zaragoza/",
-          "source": "101 Great Goals"
+          "title": "‘Avengers: Doomsday’ Criticisms Won’t Change ‘Secret Wars’ Story, Say Directors: ‘We Know Where the Controversy Will Lie. Those Are Premeditated’",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-criticisms-wont-change-secret-wars-plot-1236973801/",
+          "source": "Variety"
         },
         {
-          "title": "BARÇA LIVE | Zaragoza v Barça",
-          "url": "https://www.fcbarcelona.com/en/news/4624395/barca-live-zaragoza-v-barca",
-          "source": "FC Barcelona"
+          "title": "Marvel Has Already Filmed Scenes from Avengers: Secret Wars, Taking Pressure Off of Its Shorter Production Schedule",
+          "url": "https://www.ign.com/articles/marvel-has-already-shot-scenes-from-avengers-secret-wars-despite-production-not-starting-until-early-next-year",
+          "source": "IGN"
         }
       ],
       "geos": [
@@ -467,381 +633,71 @@
       ]
     },
     {
-      "title": "emmerdale spoilers",
+      "title": "robert downey jr",
       "traffic": 200,
       "news": [
         {
-          "title": "Emmerdale reveals Liam's painful backstory as soap teases potential new character",
-          "url": "https://www.digitalspy.com/soaps/a74709791/emmerdale-spoiler-liams-backstory-new-character/",
-          "source": "Digital Spy"
+          "title": "‘Avengers’ alums support Robert Downey Jr. at Hollywood Walk of Fame ceremony",
+          "url": "https://pagesix.com/2026/12/15/celebrity-news/avengers-alums-support-robert-downey-jr-at-hollywood-walk-of-fame-ceremony/",
+          "source": "Page Six"
         },
         {
-          "title": "Emmerdale fans 'work out' Liam's sinister secret as his odd behaviour takes a shocking new turn: 'It's so obvious!'",
-          "url": "https://www.tvguide.co.uk/articles/emmerdale-fans-work-out-liam-sinister-secret-odd-behaviour-shock-turn/",
-          "source": "TVGuide.co.uk"
+          "title": "Robert Downey Jr. has love for his 'Avengers' in Walk of Fame speech",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/robert-downey-jr-hollywood-star-walk-of-fame-speech/93252661007/",
+          "source": "USA Today"
         },
         {
-          "title": "Emmerdale fuels Liam secret theories as he makes another suspicious move",
-          "url": "https://uk.news.yahoo.com/emmerdale-fuels-liam-secret-theories-133000437.html",
-          "source": "Yahoo News UK"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "gerónimo rulli",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Buitenland: Rulli verwacht in de basis bij Manchester City, meerdere bekerduels op het programma",
-          "url": "https://www.ajaxshowtime.com/voetbalnieuws/buitenland-rulli-verwacht-in-de-basis-bij-manchester-city-meerdere-bekerduels-op-het-programma",
-          "source": "Ajax Showtime"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "clima para amanhã",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Previsão do Tempo: João Pessoa/PB tem poucas nuvens e máxima de 32°C",
-          "url": "https://brasil61.com/n/previsao-do-tempo-joao-pessoa-pb-tem-poucas-nuvens-e-maxima-de-32-c-temp261110",
-          "source": "Brasil 61"
-        },
-        {
-          "title": "Clima para amanhã em João Pessoa: pancada isolada pela manhã e tarde aberta",
-          "url": "https://novo2026.portaldoholanda.com.br/index.php/joao-pessoa/clima-para-amanha-em-joao-pessoa-pancada-isolada-pela-manha-e-tarde-aberta",
-          "source": "Portal do Holanda"
-        },
-        {
-          "title": "Tábua das marés, dicas gastronômicas e ônibus em João Pessoa neste domingo (13)",
-          "url": "https://paraibabusiness.com.br/tabua-das-mares-dicas-gastronomicas-e-onibus-em-joao-pessoa-neste-domingo-13/",
-          "source": "Paraíba Business"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "vitor reis",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Ao vivo: Manchester City x Bradford City | 4ª de final | Copa da Liga Inglesa",
-          "url": "https://ge.globo.com/futebol/futebol-internacional/futebol-ingles/copa-da-liga-inglesa/jogo/15-12-2026/manchester-city-bradford-city.ghtml",
-          "source": "ge"
-        },
-        {
-          "title": "Nos passos das lendas: Maresca aponta Ayoub Bouaddi para missão incomum no Manchester City",
-          "url": "https://twaslnews1.twaslnews.com/9538543/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Técnico do Bradford, Michael Duff exalta a profundidade do elenco de “classe mundial” do Manchester City antes de rodízio de Enzo Maresca na Copa da Liga Inglesa",
-          "url": "https://www.goal.com/br/not%C3%ADcias/tecnico-do-bradford-michael-duff-exalta-a-profundidade-do-elenco-de-classe-mundial-do-manchester-city-antes-de-rodizio-de-enzo-maresca-na-copa-da-liga-inglesa/blt7645860bdcab4e1a",
-          "source": "Goal.com"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "canada critical infrastructure cyber threats",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Prep for critical cyberattacks, outages right now, Ottawa urges in new plan",
-          "url": "https://globalnews.ca/news/12193510/canada-cyberattacks-critical-outage-preparations/",
-          "source": "Global News"
-        },
-        {
-          "title": "Ottawa urges Canadians to keep emergency cash as PM points to ‘tenfold’ increase in cyberattacks",
-          "url": "https://www.theglobeandmail.com/politics/article-ottawa-urges-canadians-to-keep-emergency-cash-as-pm-warns-of-tenfold/",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Canada's enemies are escalating cyberattacks with AI, posing a national security threat: report",
-          "url": "https://www.cbc.ca/news/politics/ai-cyberattacks-report-9.7462628",
-          "source": "CBC"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "alexandre texier",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Postgame vs. EDM: St-Louis",
-          "url": "https://www.nhl.com/canadiens/video/postgame-vs-edm-st-louis-6409718189112",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Canadiens’ St. Louis on holding players accountable while not hurting the team",
-          "url": "https://www.sportsnet.ca/nhl/video/canadiens-st-louis-on-holding-players-accountable-while-not-hurting-the-team/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Cowan: Canadiens tap into head coach Martin St. Louis’s positivity",
-          "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/cowan-montreal-canadiens-habs-martin-st-louis-positivity-nhl-hockey/",
-          "source": "Montreal Gazette"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "us housing market mortgage rates",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "‘2027 is going to be worse than 2026’: America’s housing market shows few signs of relief",
-          "url": "https://www.cnn.com/2026/12/14/economy/housing-market-2027",
-          "source": "CNN"
-        },
-        {
-          "title": "Why Buyers and Sellers Are Stuck in a Housing Rut",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-15/why-buyers-and-sellers-are-stuck-in-a-housing-rut?srnd=undefined",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "November home sales plunge nearly 15%, even as prices finally fall",
-          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-          "source": "CNBC"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "antequera vs villarreal",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Antequera vs Villarreal de dieciseisavos de Copa del Rey 2026/27: cuándo se juega, horario y canal de TV en España",
-          "url": "https://www.dazn.com/es-ES/news/futbol/antequera-vs-villarreal-dieciseisavos-copa-rey-202627-cuando-se-juega-horario-canal-tv-espana/1vv37t4hgf7i7104ina5yky2gf",
-          "source": "DAZN"
-        },
-        {
-          "title": "Alcover se mide a su pasado: “No tenemos ningún miedo”",
-          "url": "https://as.com/futbol/copa_del_rey/alcover-se-mide-a-su-pasado-no-tenemos-ningun-miedo-f202612-n/",
-          "source": "Diario AS"
-        },
-        {
-          "title": "Abraham Paz: \"Día para disfrutarlo, pero sin olvidar que vamos a competir\"",
-          "url": "https://cadenaser.com/andalucia/2026/12/14/abraham-paz-dia-para-disfrutarlo-pero-sin-olvidar-que-vamos-a-competir-ser-antequera/",
-          "source": "Cadena SER"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "nicola coughlan",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Star defends age gap with younger boyfriend",
-          "url": "https://www.news.com.au/entertainment/celebrity-life/hook-ups-break-ups/bridgerton-star-makes-rare-comment-on-agegap-romance-with-boyfriend-13-years-her-junior/news-story/60905534f908173f70afa12b85e43540",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Bridgerton star Nicola Coughlan, 39, defends age-gap romance with 26-year-old actor",
-          "url": "https://www.nine.com.au/entertainment/celebrity/nicola-coughlan-boyfriend-jake-dunn-age-gap-relationship-rare-comments-20261215-p61mgi.html",
-          "source": "Nine.com.au"
-        },
-        {
-          "title": "Nicola Coughlan Defends Her 13-Year Age Gap Relationship with Boyfriend Jake Dunn: ‘I Wouldn’t Change Anything’",
-          "url": "https://people.com/nicola-coughlan-addresses-13-year-age-gap-boyfriend-jake-dunn-12380724",
+          "title": "Robert Downey Jr. Says Wife Susan Helped Him ‘Reclaim My Ambition’",
+          "url": "https://people.com/robert-downey-jr-says-wife-susan-helped-him-reclaim-my-ambition-walk-of-fame-12383190",
           "source": "People.com"
         }
       ],
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "fc barcelona",
+      "title": "capitals vs stars",
       "traffic": 200,
       "news": [
         {
-          "title": "Zaragoza - Barcelona, en directo: dieciseisavos de la Copa del Rey, hoy en vivo",
-          "url": "https://as.com/futbol/copa_del_rey/zaragoza-barcelona-en-directo-copa-del-rey-hoy-en-vivo-f202612-d/",
-          "source": "Diario AS"
+          "title": "Capitals at Stars projected lineups",
+          "url": "https://www.nhl.com/news/washington-capitals-dallas-stars-game-preview-december-15-2026",
+          "source": "NHL.com"
         },
         {
-          "title": "16 partidos sin perder, Ibai Gómez como faro y una nueva propiedad: los motivos del Real Zaragoza para soñar ante el Barça",
-          "url": "https://www.elmundo.es/deportes/futbol/copa-del-rey/2026/12/14/6b20376be85ece9c358b45b0.html",
-          "source": "El Mundo"
+          "title": "Capitals, Stars put winning streaks on the line in Dallas",
+          "url": "https://www.cbssports.com/nhl/news/capitals-stars-put-winning-streaks-on-the-line-in-dallas/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Zaragoza - Barcelona: un clásico copero 40 años después del triunfo maño ante los culés en la final del Calderón",
-          "url": "https://www.rtve.es/deportes/20261214/zaragoza-barcelona-eliminatoria-copa-del-rey/17355487.shtml",
-          "source": "RTVE.es"
+          "title": "Capitals practice update in Dallas: Jenner misses skate, Carbery discusses improved defense, and Chychrun and Kyrou near returns",
+          "url": "https://russianmachineneverbreaks.com/2026/12/14/capitals-practice-update-dallas-boone-jenner-carbery-defense-chychrun-kyrou-injuries/",
+          "source": "RMNB"
         }
       ],
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "headphone dodgers public transport",
+      "title": "victor wembanyama",
       "traffic": 200,
       "news": [
         {
-          "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
-          "source": "The Guardian"
-        },
-        {
-          "title": "People of Australia: tell us your experiences of ‘headphone dodgers’ on public transport",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/headphones-music-on-public-transport-australian-reader-callout",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
-          "url": "https://www.inkl.com/news/should-australia-follow-the-uks-lead-and-crack-down-on-headphone-dodgers-on-public-transport",
-          "source": "inkl"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "real zaragoza vs fc barcelona lineups",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "BARÇA LIVE | Zaragoza v Barça",
-          "url": "https://www.fcbarcelona.com/en/news/4624395/barca-live-zaragoza-v-barca",
-          "source": "FC Barcelona"
-        },
-        {
-          "title": "‘We can give them a scare’ - Real Zaragoza defender sends warning to Barcelona ahead of Copa del Rey tie",
-          "url": "https://www.barcablaugranes.com/barcelona-copa-del-rey/140886/scare-real-zaragoza-defender-sends-warning-copa-del-rey-tie",
-          "source": "Barca Blaugranes"
-        },
-        {
-          "title": "Barcelona Predicted Lineup vs. Real Zaragoza: Debuts on the Cards in Cup Clash",
-          "url": "https://www.si.com/soccer/barcelona-predicted-lineup-vs-real-zaragoza-12-15-26",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "bologna vs palermo",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Il Palermo di Inzaghi sogna la Serie A e l'impresa in Coppa Italia",
-          "url": "https://www.dazn.com/it-IT/news/calcio/inzaghi-sfida-il-suo-passato-con-il-palermo-capolista-contro-il-bologna-in-palio-i-quarti-con-inter/d6lyb16cyedv11ru8smq7ux6e",
-          "source": "DAZN"
-        },
-        {
-          "title": "Ancora l’infausto Manganiello in coppa",
-          "url": "https://pianetanapoli.it/ancora-linfausto-manganiello-in-coppa/",
-          "source": "Pianeta Napoli"
-        },
-        {
-          "title": "Coppa Italia: Osti: \"I nostri tifosi non meritavano di non essere presenti\" Video",
-          "url": "https://mediasetinfinity.mediaset.it/video/coppaitalia/osti-i-nostri-tifosi-non-meritavano-di-non-essere-presenti_F313474502028C02",
-          "source": "Mediaset Infinity"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "todd mccarthy",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Ontario’s environment minister temporarily stepping away from cabinet post",
-          "url": "https://www.ctvnews.ca/toronto/politics/queens-park/article/ontarios-environment-minister-temporarily-stepping-away-from-cabinet-post/",
-          "source": "CTV News"
-        },
-        {
-          "title": "Premier Ford Issues Statement on Changes to Cabinet",
-          "url": "https://news.ontario.ca/en/statement/1008416/premier-ford-issues-statement-on-changes-to-cabinet",
-          "source": "ontario.ca"
-        },
-        {
-          "title": "Durham MPP stepping away from Ford’s cabinet",
-          "url": "https://www.durhamradionews.com/archives/221248",
-          "source": "Durham Radio News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "ريال سرقسطة ضد برشلونة",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "فيديو: أجواء عدائية للغاية.. الاعتداء على حافلة برشلونة قبل مواجهة سرقسطة",
-          "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A7%D9%94%D8%AC%D9%88%D8%A7%D8%A1-%D8%B9%D8%AF%D8%A7%D9%8A%D9%94%D9%8A%D8%A9-%D9%84%D9%84%D8%BA%D8%A7%D9%8A%D8%A9--%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%B9%D9%84%D9%89-%D8%AD%D8%A7%D9%81%D9%84%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B3%D8%B1%D9%82%D8%B3%D8%B7%D8%A9/blt8ee12b7dd7c7135c",
-          "source": "Kooora"
-        },
-        {
-          "title": "بث مباشر لمباراة برشلونة ضد ريال سرقسطة في كأس ملك إسبانيا",
-          "url": "https://www.annahar.com/sports/375631/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D8%B3%D8%B1%D9%82%D8%B3%D8%B7%D8%A9-%D9%81%D9%8A-%D9%83%D8%A3%D8%B3-%D9%85%D9%84%D9%83-%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A%D8%A7",
-          "source": "annahar.com"
-        },
-        {
-          "title": "Flick يستدعي 22 لاعبًا مع برشلونة لمواجهة سرقسطة في كأس الملك",
-          "url": "https://m.dongqiudi.com/ar/news/431772",
-          "source": "懂球帝"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "west indies vs pakistan",
-      "traffic": 100,
-      "news": [],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "bucky irving",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Bucky Irving sparks retirement rumors after cryptic posts: 'If I leave the game, would the fans still love me'",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/bucky-irving-sparks-retirement-rumors-after-cryptic-posts-if-i-leave-the-game-would-the-fans-still-love-me-144547522.html",
+          "title": "Kendrick Perkins calls out Victor Wembanyama for fourth quarter struggles",
+          "url": "https://sports.yahoo.com/nba/articles/kendrick-perkins-calls-victor-wembanyama-013109629.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Bucky Irving Posts Cryptic Messages, Photos on Instagram 2 Days After Bucs' Win vs. Ravens",
-          "url": "https://bleacherreport.com/articles/25545560-bucky-irving-posts-cryptic-messages-photos-instagram-2-days-after-bucs-win-vs-ravens",
-          "source": "Bleacher Report"
+          "title": "Tracy McGrady’s Spurs star Victor Wembanyama vs. De’Aaron Fox closer take is absolutely nuts",
+          "url": "https://sports.yahoo.com/nba/articles/tracy-mcgrady-spurs-star-victor-174546732.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Bucky Irving hints that he’s thinking about retirement",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-hints-that-hes-thinking-about-retirement",
-          "source": "NBC Sports"
+          "title": "Tracy McGrady questions Victor Wembanyama's clutch ability following incredible performance",
+          "url": "https://www.thebiglead.com/tracy-mcgrady-questions-victor-wembanyamas-clutch-ability-following-incredible-performance/",
+          "source": "The Big Lead"
         }
       ],
       "geos": [
@@ -849,23 +705,215 @@
       ]
     },
     {
-      "title": "wordle hint",
+      "title": "kevin o'leary",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Kevin O’Leary Says the American Dream Is Shrinking: Could Rental ETFs Benefit?",
+          "url": "https://www.tradingview.com/news/benzinga:a77e8498f094b:0-kevin-o-leary-says-the-american-dream-is-shrinking-could-rental-etfs-benefit/",
+          "source": "TradingView"
+        },
+        {
+          "title": "Who is Kevin O'Leary? The Shark Tank investor telling Americans earning $140,000 to expect a smaller home",
+          "url": "https://www.nacionale.com/en/articles/who-is-kevin-oleary-shark-tank-mr-wonderful-career-ftx-data-center",
+          "source": "Nacionale"
+        },
+        {
+          "title": "Kevin O'Leary's Housing Advice: Smaller Homes, 7% Mortgages and What the Data Shows",
+          "url": "https://aroundprague.cz/en/news/economy/kevin-o-leary-s-housing-advice-smaller-homes-7-mortgages-and-what-the-data-shows",
+          "source": "Around Prague"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "donovan mitchell",
       "traffic": 100,
       "news": [
         {
-          "title": "Today’s NYT Wordle Hints, Answer and Help for Tuesday, Dec. 15, #2005",
-          "url": "https://www.cnet.com/tech/gaming/todays-wordle-hints-answer-december-15-puzzle-2005/",
-          "source": "CNET"
+          "title": "Donovan Mitchell to Brooklyn Nets Floated By NBA Insider: 5 That Could Pursue Trade, Including Memphis Grizzlies",
+          "url": "https://sports.yahoo.com/nba/articles/donovan-mitchell-brooklyn-nets-floated-201707139.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Today’s Wordle #2005 Hints, Clues And Answer For Tuesday, December 15",
-          "url": "https://www.forbes.com/sites/erikkain/2026/12/14/wordle-hints-clues-answer-tuesday-december-15/",
-          "source": "Forbes"
+          "title": "Cavs haven’t changed their thinking on Donovan Mitchell, nor should they",
+          "url": "https://hoopswire.com/cavs-havent-changed-their-thinking-on-donovan-mitchell-nor-should-they/",
+          "source": "Hoops Wire"
         },
         {
-          "title": "Today’s Wordle answer, hints, and clues for December 14 (puzzle #2004)",
-          "url": "https://www.pcguide.com/news/todays-wordle-answer-hints-and-clues-for-december-14-puzzle-2004/",
-          "source": "PC Guide"
+          "title": "Cavs insider reveals where Cleveland stands on trading Donovan Mitchell",
+          "url": "https://cavaliersnation.com/2026/12/15/cavs-insider-reveals-where-cleveland-stands-on-trading-donovan-mitchell/",
+          "source": "Cavaliers Nation"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "logan stankoven",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Blake extends point streak to 10, Hurricanes defeat Bruins",
+          "url": "https://www.nhl.com/news/boston-bruins-carolina-hurricanes-game-recap-december-13-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Nikolaj Ehlers Impresses In Return To Lineup",
+          "url": "https://ca.sports.yahoo.com/news/nikolaj-ehlers-impresses-return-lineup-184244618.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Stankoven ends goals drought as Hurricanes beat Bruins",
+          "url": "https://www.sportsnet.ca/nhl/article/stankoven-ends-goals-drought-as-hurricanes-beat-bruins/",
+          "source": "Sportsnet.ca"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "cash",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "More than 7 million people rush to withdraw cash after government stockpile warning",
+          "url": "https://www.independent.co.uk/news/uk/home-news/withdraw-cash-emergencies-be-ready-b3102947.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "The return of bartering – why are preppers stocking up on cigarettes and alcohol?",
+          "url": "https://www.theguardian.com/society/2026/dec/07/bartering-why-preppers-stocking-up-cigarettes-alcohol",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Could You Cope If The Banks Went Down? How Much Emergency Cash You Need To Stockpile",
+          "url": "https://www.huffingtonpost.co.uk/entry/how-much-emergency-cash-keep_uk_6b211478e4b06df78a81c328",
+          "source": "HuffPost UK"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "mackenzie scott",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+          "url": "https://apnews.com/article/feeding-america-mackenzie-scott-food-banks-e3355407c080440a74eac95c9bee8f4d",
+          "source": "AP News"
+        },
+        {
+          "title": "MacKenzie Scott Gifts Historic $1 Billion Donation to Feeding America",
+          "url": "https://people.com/mackenzie-scott-gifts-historic-usd1-billion-donation-to-feeding-america-12383775",
+          "source": "People.com"
+        },
+        {
+          "title": "Philanthropist Mackenzie Scott gives $1 billion to Chicago-based Feeding America",
+          "url": "https://www.cbsnews.com/chicago/video/philanthropist-mackenzie-scott-gives-1-billion-to-chicago-based-feeding-america/",
+          "source": "CBS News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "chris henchy",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Brooke Shields’ Husband Chris Henchy Arrested on Suspicion of DWI in the Hamptons",
+          "url": "https://people.com/brooke-shields-husband-chris-henchy-arrested-on-suspicion-of-dwi-in-the-hamptons-12383290",
+          "source": "People.com"
+        },
+        {
+          "title": "Brooke Shields' husband, producer Chris Henchy, arrested for DWI",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/15/brooke-shields-chris-henchy-arrested-dwi-hamptons/93248320007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "Here’s why Brooke Shields’ husband was arrested",
+          "url": "https://www.al.com/life/2026/12/heres-why-brooke-shields-husband-was-arrested.html",
+          "source": "AL.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "tobias harris",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Sources: Veteran F Tobias Harris set to make season debut for depleted Spurs",
+          "url": "https://www.espn.com.au/nba/story/_/id/50765129/tobias-harris-set-make-season-debut-depleted-spurs",
+          "source": "ESPN"
+        },
+        {
+          "title": "Tobias Harris expected to make Spurs debut Sunday vs. Clippers",
+          "url": "https://sports.yahoo.com/nba/article/tobias-harris-expected-to-make-spurs-debut-sunday-vs-clippers-230508982.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Spurs’ Tobias Harris Expected To Make Season Debut Sunday",
+          "url": "https://www.hoopsrumors.com/2026/12/spurs-tobias-harris-expected-to-make-season-debut-sunday.html",
+          "source": "Hoops Rumors"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "dog food ad complaints 2026",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Australia’s most complained about commercials revealed",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/16/australias-most-complained-about-commercials-revealed",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Lyka and Dettol ads top complaints list for 2026",
+          "url": "https://www.abc.net.au/news/2026-12-16/the-most-complained-about-ads-for-2026/107492376",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "The most complained about ads of 2026",
+          "url": "https://www.adnews.com.au/news/the-most-complained-about-ads-of-2026",
+          "source": "AdNews"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "james harden",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'No one enjoys playing with him': Brutal trade update on $97m star amid reported tensions",
+          "url": "https://www.foxsports.com.au/en-AU/news/basketball/nba-2026-james-harden-struggles-for-cleveland-cavaliers-trade-news-rumours-whispers/harj3gyvrn5h1skdquym0fra2",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Draymond Green Calls 'Bulls--t' on James Harden Rumors Regarding Friction with Cavs",
+          "url": "https://bleacherreport.com/articles/25545744-draymond-green-calls-bulls-t-james-harden-rumors-regarding-friction-cavs",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "Cavaliers are learning costly James Harden lesson 76ers know too well",
+          "url": "https://thesixersense.com/cavaliers-are-learning-costly-james-harden-lesson-76ers-know-too-well",
+          "source": "The Sixer Sense"
         }
       ],
       "geos": [
