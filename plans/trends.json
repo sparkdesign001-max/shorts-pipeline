@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T14:34:09.385Z",
+  "fetchedAt": "2026-12-17T20:21:39.453Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,75 @@
   ],
   "trends": [
     {
-      "title": "stratospheric warming forecast january 2027",
-      "traffic": 600,
+      "title": "real ávila vs real madrid",
+      "traffic": 57000,
       "news": [
         {
-          "title": "Another polar vortex disruption could challenge Super El Niño’s grip on winter",
-          "url": "https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027",
-          "source": "FOX Weather"
+          "title": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-lineups-vila-vs-real-191804592.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Stratospheric Warming Watch: Polar Vortex Disruption Signal Now Growing for January 2027",
-          "url": "https://www.severe-weather.eu/long-range-2/stratospheric-warming-watch-january-2027-signal-polar-vortex-weakening-forecast-cold-united-states-canada-europe-fa/",
-          "source": "Severe Weather Europe"
+          "title": "Real Ávila - Real Madrid EN VIVO | Mbappé hoy en directo en Copa del Rey",
+          "url": "https://www.marca.com/mx/futbol/real-avila-r-madrid/2026/12/17/01_0105_20261217_7101_186-directo.html",
+          "source": "MARCA"
         },
         {
-          "title": "Could the Polar Vortex return? What to expect this winter",
-          "url": "https://www.usatoday.com/story/graphics/2026/12/14/what-is-a-polar-vortex-earths-powerful-weather-phenomenon/92877088007/",
-          "source": "USA Today"
+          "title": "Un monitor de gimnasio, el sueño de varios africanos, duchas a 600 metros y la realidad del Real Ávila: \"Nuestras butacas eran del Madrid\"",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/16/6b22cd1be9cf4a2d508b45ac.html",
+          "source": "El Mundo"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "panathinaikos vs brighton",
+      "traffic": 6000,
+      "news": [
+        {
+          "title": "Panathinaikos vs Brighton LIVE! Conference League match updates, team news, live updates and score",
+          "url": "https://www.skysports.com/football/live-blog/13624918/panathinaikos-vs-brighton-live-conference-league-match-updates-team-news-live-updates-and-score",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Brighton captain Lewis Dunk could remain out with injury for next two games",
+          "url": "https://www.nytimes.com/athletic/7867597/2026/12/16/brighton-lewis-dunk-injury-news/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Preview: Panathinaikos vs Brighton & Hove Albion - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/panathinaikos/europa-conference-league/preview/panathinaikos-vs-brighton-prediction-team-news-lineups_611230.html",
+          "source": "Sports Mole"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "kawhi leonard",
+      "traffic": 4000,
+      "news": [
+        {
+          "title": "Shams: Kawhi Leonard (knee) will miss two months",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/shams-kawhi-leonard-knee-will-miss-two-months",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Kawhi Leonard Has Knee Surgery, Latest Return Timeline for Raptors Star After Injury Update",
+          "url": "https://bleacherreport.com/articles/25546434-kawhi-leonard-has-knee-surgery-latest-return-timeline-raptors-star-after-injury-update",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "Kawhi Leonard (Knee) Undergoes Arthroscopic Surgery, Out Through All-Star Break",
+          "url": "https://www.hoopsrumors.com/2026/12/kawhi-leonard-knee-undergoes-arthroscopic-surgery-out-through-all-star-break.html",
+          "source": "Hoops Rumors"
         }
       ],
       "geos": [
@@ -33,288 +85,96 @@
       ]
     },
     {
-      "title": "moderna stock",
-      "traffic": 300,
+      "title": "fleetwood vs everton",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Moderna stock price target maintained at $45 by Bernstein SocGen on trial data",
-          "url": "https://uk.investing.com/news/stock-market-news/moderna-stock-price-target-maintained-at-45-by-bernstein-socgen-on-trial-data-93CH-5042138",
-          "source": "Investing.com UK"
-        },
-        {
-          "title": "Why is Moderna stock rallying 22% in premarket trading on Thursday?",
-          "url": "https://invezz.com/uk/news/2026/12/17/why-is-moderna-stock-rallying-22percent-in-premarket-trading-on-thursday/",
-          "source": "Invezz"
-        },
-        {
-          "title": "Moderna stock rating reiterated by Jefferies amid bladder cancer trial update",
-          "url": "https://uk.investing.com/news/stock-market-news/moderna-stock-rating-reiterated-by-jefferies-amid-bladder-cancer-trial-update-93CH-5042139",
-          "source": "Investing.com UK"
-        }
-      ],
-      "geos": [
-        "GB",
-        "CA"
-      ]
-    },
-    {
-      "title": "vice president sara duterte impeachment",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Sara Duterte: Impeachment court votes to oust Philippine vice-president",
-          "url": "https://www.bbc.com/news/articles/ck9d77qdlw15o",
-          "source": "BBC"
-        },
-        {
-          "title": "Philippines Senate convicts vice-president over unexplained wealth",
-          "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "title": "Fleetwood Town v Everton: Carabao Cup quarter-final – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/17/fleetwood-town-v-everton-carabao-cup-quarter-final-live",
           "source": "The Guardian"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "troy aikman joe buck feud",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Troy Aikman reportedly feels betrayed by Joe Buck. What happened behind the scenes?",
-          "url": "https://www.cleveland.com/news/2026/12/troy-aikman-reportedly-feels-betrayed-by-joe-buck-what-happened-behind-the-scenes.html",
-          "source": "Cleveland.com"
         },
         {
-          "title": "Troy Aikman, Joe Buck, Mike Tirico win top 2026 sports media award honors",
-          "url": "https://www.nytimes.com/athletic/7866177/2026/12/16/troy-aikman-joe-buck-tony-romo-sports-media-awards/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making",
-          "url": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/",
-          "source": "Front Office Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "jessika ponchet",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "December 18, 2026: Jie Cui vs Ognjen Milic Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/7deed54a-323f-4e37-820c-abc10a18455e/",
-          "source": "Robinhood"
-        },
-        {
-          "title": "December 15, 2026: Tsz Fu Wong vs Thiago Cigarran Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/8d5b138a-4e12-488b-9c18-6a4be2dbbf96/",
-          "source": "Robinhood"
-        },
-        {
-          "title": "December 15, 2026: Franco Ribero vs Tomas Martinez Tennis Prediction Market",
-          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/90be9aed-7b87-4dd5-99e0-70fb56bc94b3/",
-          "source": "Robinhood"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ree drummond",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ree Drummond Is in Her Proud Grandma Era, Sharing the Sweetest Reaction to Grandson Charlie’s Latest Milestone",
-          "url": "https://parade.com/celebrities/ree-drummond-proud-grandma-era-sharing-sweetest-reaction-grandson-charlie-latest-milestone",
-          "source": "Parade Magazine"
-        },
-        {
-          "title": "Ree Drummond Celebrates Milestone for Grandson Charlie: ‘The Happiest Little Fella!’",
-          "url": "https://people.com/pioneer-woman-ree-drummond-celebrates-milestone-for-grandson-charlie-12386395",
-          "source": "People.com"
-        },
-        {
-          "title": "20 Cute Stocking Stuffers Inspired by Alex Drummond",
-          "url": "https://www.thepioneerwoman.com/ree-drummond-life/a74710933/alex-drummond-favorite-stocking-stuffers/",
-          "source": "The Pioneer Woman"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "willem dafoe",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Willem Dafoe Talks Being in 5 Movies in 2026: ‘I Love to Work’",
-          "url": "https://www.today.com/video/willem-dafoe-talks-werwulf-reflects-on-50-year-acting-career-275363397606",
-          "source": "TODAY.com"
-        },
-        {
-          "title": "Willem Dafoe looks like a 'different person' with luscious long blond hairstyle — see the jaw-dropping look",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/willem-dafoe-looks-different-person-225512605.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Willem Dafoe reveals what keeps drawing him back to disturbing movies as he and Robert Eggers break down his morally corrupt Werwulf character",
-          "url": "https://www.gamesradar.com/entertainment/horror-movies/willem-dafoe-reveals-what-keeps-drawing-him-back-to-disturbing-movies-as-he-and-robert-eggers-break-down-his-morally-corrupt-werwulf-character/",
-          "source": "GamesRadar+"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "disney+",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "How to watch Star Wars: The Mandalorian and Grogu movie on Disney+",
-          "url": "https://www.usatoday.com/story/shopping/entertainment/streaming/2026/12/17/stream-star-wars-mandalorian-grogu-disney-plus/93250222007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Star Wars Rebels Crew Finally Reunites in Live-Action After 8 Years",
-          "url": "https://www.cbr.com/star-wars-ahsoka-season-2-rebels-reunion/",
-          "source": "Comic Book Resources"
-        },
-        {
-          "title": "Maybe Ahsoka Season 2 Confirms Star Wars Release Trend On Disney+",
-          "url": "https://screenrant.com/ahsoka-season-2-two-episode-premiere-release-update-star-wars/",
-          "source": "ScreenRant"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "dermot gallagher",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Liverpool learn new penalty verdict after referee booed in Leeds draw",
-          "url": "https://www.standard.co.uk/sport/football/liverpool-fc-penalty-leeds-ref-watch-elvedi-wirtz-b1308972.html",
-          "source": "London Evening Standard"
-        },
-        {
-          "title": "‘In law’ - Leeds get retrospective Liverpool pen verdict as club agreement revealed",
-          "url": "https://www.yorkshireeveningpost.co.uk/sport/football/leeds-united/leeds-united-liverpool-penalty-verdict-agreement-revealed-9509104",
-          "source": "Yorkshire Evening Post"
-        },
-        {
-          "title": "Florian Wirtz decision was strange and Alexander Isak is beginning to look desperate for Liverpool",
-          "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/florian-wirtz-decision-strange-alexander-35053632",
-          "source": "Liverpool Echo"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "harry brook",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "PSL & IPL: Stephen Fleming says big-money offers have 'rocked foundations'",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o",
+          "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+          "url": "https://www.bbc.com/sport/articles/cm93rvwpg4r4o",
           "source": "BBC"
         },
         {
-          "title": "Big-money PSL deals pose real questions for cricket with Harry Brook reportedly offered multi-million-dollar contract",
-          "url": "https://www.skysports.com/cricket/news/13624096/big-money-psl-deals-pose-real-questions-for-cricket-with-harry-brook-reportedly-offered-multi-million-dollar-contract",
+          "title": "Fleetwood vs Everton LIVE! Carabao Cup quarter-final match updates, news, score and how to stream and watch",
+          "url": "https://www.skysports.com/football/live-blog/13624894/fleetwood-vs-everton-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch",
           "source": "Sky Sports"
-        },
-        {
-          "title": "Harry Brook’s request to pursue £7.75m Pakistan T20 league deal rejected by ECB",
-          "url": "https://www.theguardian.com/sport/2026/dec/14/harry-brook-request-pakistan-t20-league-deal-rejected-ecb-cricket",
-          "source": "The Guardian"
         }
       ],
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "transat",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Crise du carburant: Transat admet une «incertitude significative» pour la suite",
-          "url": "https://www.lesoleil.com/affaires/2026/12/17/crise-du-carburant-transat-admet-une-incertitude-significative-pour-la-suite-7MOEQGP3RVBMVG2TO2EA4B6GHY/",
-          "source": "Le Soleil"
-        },
-        {
-          "title": "Redressement financier | Transat lance un avertissement sur sa survie",
-          "url": "https://www.lapresse.ca/affaires/entreprises/2026-12-17/redressement-financier/transat-lance-un-avertissement-sur-sa-survie.php",
-          "source": "La Presse"
-        },
-        {
-          "title": "Transat admet qu'il existe une «incertitude» quant à sa survie au cours des prochains mois",
-          "url": "https://www.tvanouvelles.ca/2026/12/17/transat-admet-quil-existe-une-incertitude-quant-a-sa-survie-au-cours-des-prochains-mois",
-          "source": "TVA Nouvelles"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "climbing",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Boy plunges up to 10 metres from indoor climbing centre wall",
-          "url": "https://www.theage.com.au/national/boy-plunges-up-to-10-metres-from-indoor-climbing-centre-wall-20261217-p61net.html",
-          "source": "The Age"
-        },
-        {
-          "title": "Watch A Current Affair - Season 2026 - Boy survives terrifying indoor climbing wall fall",
-          "url": "https://www.9now.com.au/a-current-affair/season-2026/clip-cmxranqah000b0gqs0jio058f",
-          "source": "9Now"
-        },
-        {
-          "title": "Moment nine-year-old plunges up to 10m from indoor climbing centre wall",
-          "url": "https://www.nine.com.au/australia-news/a-current-affair/moment-nine-year-old-plunges-up-to-10m-from-indoor-climbing-centre-wall-20261217-p61nej.html",
-          "source": "Nine.com.au"
-        }
-      ],
-      "geos": [
+        "CA",
         "AU"
       ]
     },
     {
-      "title": "hauss hejny",
-      "traffic": 200,
+      "title": "real ávila cf – real madrid",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Colorado State quarterback Hauss Hejny entering the NCAA transfer portal",
-          "url": "https://sports.yahoo.com/college-football/articles/colorado-state-quarterback-hauss-hejny-134513675.html",
+          "title": "❌ José Mourinho leaves Mbappé and six starters out of Ávila-Real Madrid",
+          "url": "https://ca.sports.yahoo.com/news/jos-mourinho-leaves-mbapp-six-105700097.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Colorado State QB Hauss Hejny to transfer after Jim Mora's firing",
-          "url": "https://www.coloradoan.com/story/sports/csu/football/2026/12/17/quarterback-hauss-hejny-to-transfer-portal-after-jim-mora-is-fired/93043227007/",
-          "source": "The Coloradoan"
+          "title": "Mourinho: “I approach the Copa with seriousness because these matches are never easy”",
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026",
+          "source": "Real Madrid CF | Web Oficial"
         },
         {
-          "title": "Hauss Hejny looking for 4th team in 4 years, enters transfer portal leaving CSU",
-          "url": "https://www.9news.com/article/sports/ncaa/colorado-state-rams/hauss-hejny-looking-for-4th-team-in-4-years-enters-transfer-portal-leaving-csu/73-2689f198-dce6-4883-838f-5201a7a2ec9f",
-          "source": "9News"
+          "title": "Mourinho: “The most difficult thing is keeping players happy, and keeping their agents happy”",
+          "url": "https://www.managingmadrid.com/coach/116802/mourinho-the-most-difficult-thing-is-keeping-players-happy-and-keeping-their-agents-happy",
+          "source": "Managing Madrid"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "school rankings hsc results",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "How your school ranked in the 2026 HSC",
+          "url": "https://www.smh.com.au/national/nsw/how-your-school-ranked-in-the-2026-hsc-20261216-p61ml9.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Father surprises his son with flowers after first in course HSC result",
+          "url": "https://www.abc.net.au/news/2026-12-16/first-in-course-student-recipients-honoured-in-nsw-hsc-2026/107501824",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Meet the students who got 99.95 in the 2026 HSC – and find out their secrets to success",
+          "url": "https://www.watoday.com.au/national/nsw/meet-every-student-who-got-99-95-in-the-2026-hsc-and-their-secrets-to-success-20261217-p61mys.html",
+          "source": "WAtoday"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "khloé kardashian",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Khloe Kardashian Reveals Kris Jenner's Ultimatum Over Family's Lavish Christmas Eve Party",
+          "url": "https://www.eonline.com/news/1438885/why-kris-jenner-stopped-paying-for-kardashians-christmas-eve-party",
+          "source": "E! News"
+        },
+        {
+          "title": "Who Pays for Kardashian Family’s Lavish Annual Christmas Eve Party? Khloe Kardashian Spills All the Details!",
+          "url": "https://www.justjared.com/2026/12/16/who-pays-for-kardashian-familys-lavish-annual-christmas-eve-party-khloe-kardashian-spills-all-the-details/",
+          "source": "Just Jared"
+        },
+        {
+          "title": "Khloé Kardashian Reveals Who Pays for the Annual Kardashian Christmas Party",
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74731033/who-pays-for-the-kardashian-christmas-party/",
+          "source": "Cosmopolitan"
         }
       ],
       "geos": [
@@ -322,32 +182,472 @@
       ]
     },
     {
-      "title": "tim scott senator",
-      "traffic": 200,
+      "title": "fraudulent security clearances scheme charges",
+      "traffic": 500,
       "news": [
         {
-          "title": "GOP Senator Scott Seeks to Codify Trump-Era Bank Rule Rollback",
-          "url": "https://news.bloomberglaw.com/banking-law/gop-senator-scott-seeks-to-codify-trump-era-bank-rule-rollback",
-          "source": "Bloomberg Law News"
+          "title": "5 charged in massive scheme to sell access to U.S. national security clearances",
+          "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
+          "source": "NBC News"
         },
         {
-          "title": "Scott Unveils Regulatory Relief Bill Targeting Banks, Credit Unions",
-          "url": "https://www.cutoday.info/Fresh-Today/Scott-Unveils-Regulatory-Relief-Bill-Targeting-Banks-Credit-Unions",
-          "source": "CU Today"
+          "title": "DOJ charges 5 in alleged corruption scheme selling access to security clearances",
+          "url": "https://www.cbsnews.com/news/justice-department-security-clearance-charges/",
+          "source": "CBS News"
         },
         {
-          "title": "Vault: Senate GOP unveils capital formation bill",
-          "url": "https://punchbowl.news/article/vault/senate-gop-capital-formation-bill/",
-          "source": "Punchbowl News"
+          "title": "5 charged in massive 'cash-for-clearance' scheme that granted hundreds access to classified info",
+          "url": "https://www.foxnews.com/us/5-charged-massive-cash-clearance-scheme-granted-hundreds-access-classified-info",
+          "source": "Fox News"
         }
       ],
       "geos": [
         "US"
+      ]
+    },
+    {
+      "title": "vox machina fifth season preview",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "You Don’t Know How ‘The Legend of Vox Machina’ Will End",
+          "url": "https://gizmodo.com/you-dont-know-how-the-legend-of-vox-machina-will-end-2000853917",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "‘The Legend of Vox Machina’ season 5 first look: ‘This is probably the darkest season yet’ (exclusive)",
+          "url": "https://ew.com/the-legend-of-vox-machina-season-5-first-look-darkest-season-yet-exclusive-12364103",
+          "source": "Entertainment Weekly"
+        },
+        {
+          "title": "The Legend of Vox Machina Final Season Set for April 14th Premiere",
+          "url": "https://bleedingcool.com/tv/the-legend-of-vox-machina-final-season-set-for-april-14th-premiere/",
+          "source": "Bleeding Cool News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "atalanta vs mjällby",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Atalanta-Mjällby, the Official Reception",
+          "url": "https://en.atalanta.it/news/atalanta-mjallby-the-official-reception",
+          "source": "Atalanta"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "npr",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "The 12 Best TV Shows of 2026",
+          "url": "https://www.theatlantic.com/culture/2026/12/best-tv-shows-2026-the-pitt-dancing-with-the-stars/689459/",
+          "source": "The Atlantic"
+        },
+        {
+          "title": "These are the best TV shows of 2026, ranked",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/best-tv-shows-2026-ranked-netflix-apple-tv-hulu-cbs-britbox/93017696007/",
+          "source": "USA Today"
+        },
+        {
+          "title": "The best crime TV series of 2026",
+          "url": "https://crimereads.com/the-best-crime-tv-series-of-2026/",
+          "source": "Crime Reads"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "chris murphy",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Sen. Chris Murphy shares stroke recovery update in new video: \"I'm lucky\"",
+          "url": "https://www.cnn.com/2026/12/16/politics/video/ebof-senator-chris-murphy-shares-stroke-update",
+          "source": "CNN"
+        },
+        {
+          "title": "Sen. Chris Murphy answers recovery questions after stroke",
+          "url": "https://www.wfsb.com/2026/12/16/sen-chris-murphy-answers-recovery-questions-after-stroke/",
+          "source": "WFSB"
+        },
+        {
+          "title": "'I am lucky': Sen. Chris Murphy answers questions about his stroke in new video",
+          "url": "https://www.wxii12.com/article/sen-chris-murphy-answers-questions-about-his-stroke/74731458",
+          "source": "WXII"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "wayne mardle",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Angry viewers slam Sky Sports Darts commentator for ‘ruining Christmas’ and demand apology",
+          "url": "https://www.mirror.co.uk/sport/other-sports/darts/sky-sports-world-championships-apology-37983340",
+          "source": "The Mirror"
+        },
+        {
+          "title": "Darts commentator Wayne Mardle in hot water with some viewers after Christmas comment",
+          "url": "https://talksport.com/darts/4770688/wayne-mardle-santa-comment-world-championship/",
+          "source": "talkSPORT"
+        },
+        {
+          "title": "Sky Sports commentator accused of 'ruining Christmas' with joke during World Darts Championship coverage",
+          "url": "https://www.thesun.co.uk/sport/41408198/sky-sports-wayne-mardle-santa-world-darts-championship/",
+          "source": "The Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "real ávila - real madrid",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "CONFIRMED lineups: Ávila vs Real Madrid, 2026 Copa del Rey",
+          "url": "https://www.managingmadrid.com/116830/avila-vs-real-madrid-2026-copa-del-rey-live-online-stream",
+          "source": "Managing Madrid"
+        },
+        {
+          "title": "Mourinho: “I approach the Copa with seriousness because these matches are never easy”",
+          "url": "https://www.realmadrid.com/en-US/news/football/first-team/press-conference/mourinho-16-12-2026",
+          "source": "Real Madrid CF | Web Oficial"
+        },
+        {
+          "title": "Mourinho rests seven key players: Mbappe and Bellingham omitted from Copa del Rey squad",
+          "url": "https://www.besoccer.com/new/mourinho-rests-seven-key-players-mbappe-and-bellingham-omitted-from-copa-del-rey-squad-1448097",
+          "source": "BeSoccer Livescore"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "wsl",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "WSL Announce 2027 Tour: Trestles gone, Brazilian Double, Abu Dhabi back",
+          "url": "https://www.swellnet.com/news/form-guide/2026/12/17/wsl-announce-2027-tour-trestles-gone-brazilian-double-abu-dhabi-back",
+          "source": "Swellnet"
+        },
+        {
+          "title": "World Surf League Announces 2027 Championship Tour Schedule",
+          "url": "https://surfingvic.com/world-surf-league-announces-2027-championship-tour-schedule/",
+          "source": "Surfing Victoria"
+        },
+        {
+          "title": "New breaks with less cuts on World Surf League tour",
+          "url": "https://www.northerndailyleader.com.au/story/9411335/new-breaks-with-less-cuts-on-world-surf-league-tour/",
+          "source": "The Northern Daily Leader"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "the traitors trailer",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "All About ‘The Traitors’ Season 5, Including the Record-Breaking Prize Pot",
+          "url": "https://people.com/all-about-the-traitors-season-5-12389141",
+          "source": "People.com"
+        },
+        {
+          "title": "‘The Traitors’ Drops Season 5 Trailer, Unveils Celebrity Contestants",
+          "url": "https://deadline.com/2026/12/the-traitors-drops-season-5-trailer-unveils-celebrity-contestants-1237253112/",
+          "source": "Deadline"
+        },
+        {
+          "title": "‘The Traitors US’ Has Worms, Wickedness, and Whitney Leavitt",
+          "url": "https://www.vulture.com/article/the-traitors-us-season-five-trailer.html",
+          "source": "Vulture"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "david luiz",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Ex-Chelsea and Arsenal cult hero makes Celtic-Hearts title confession and hails ‘great’ Tynecastle star",
+          "url": "https://www.scotsman.com/sport/football/hearts/ex-chelsea-and-arsenal-cult-hero-makes-celtic-hearts-title-confession-and-hails-great-tynecastle-star-9511782",
+          "source": "The Scotsman"
+        },
+        {
+          "title": "Brazil hero David Luiz claims Hearts DESERVED to win Premiership title as he reveals he watched many of their games",
+          "url": "https://www.thescottishsun.co.uk/sport/17206187/david-luiz-hearts-premiership-title-pafos/",
+          "source": "The Scottish Sun"
+        },
+        {
+          "title": "David Luiz ready to call ‘great friend’ Kieran Tierney ahead of Hearts clash",
+          "url": "https://www.67hailhail.com/news/david-luiz-ready-to-call-great-friend-kieran-tierney-ahead-of-hearts-clash/",
+          "source": "67 Hail Hail"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "real ávila – real madryt",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Real Ávila – Real Madryt: Znamy składy!",
+          "url": "https://www.realmadryt.pl/news/155004-real-avila-real-madryt-znamy-sklady",
+          "source": "RealMadryt.pl"
+        },
+        {
+          "title": "Gorąco w Madrycie, Mbappe skreślony z kadry. Bezkompromisowa decyzja Mourinho",
+          "url": "https://sport.interia.pl/pilka-nozna/la-liga/news-goraco-w-madrycie-mbappe-skreslony-z-kadry-bezkompromisowa-d,nId,23589214",
+          "source": "Interia Sport"
+        },
+        {
+          "title": "Avila - Real Madryt gdzie oglądać? Transmisja na żywo w TV i stream online z Pucharu Króla (17.12.2026)",
+          "url": "https://www.meczyki.pl/newsy/pilka-nozna/avila-real-madryt-gdzie-ogladac-transmisja-na-zywo-w-tv-i-stream-online-z-pucharu-krola-17-12-2026/320747",
+          "source": "Meczyki.pl"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "sky sports boxing",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Martin Bakole signs with Zuffa Boxing and will fight on Sky Sports: 'I will take over the heavyweight division!'",
+          "url": "https://www.skysports.com/boxing/news/13624715/martin-bakole-signs-with-zuffa-boxing-and-will-fight-on-sky-sports-i-will-take-over-the-heavyweight-division",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "Britain Wilder Bakole Boxing",
+          "url": "https://www.bdtonline.com/sports/national_sports/britain-wilder-bakole-boxing/image_f93f11f1-6fa4-5fcf-ac2a-28bc18e35520.html",
+          "source": "Bluefield Daily Telegraph"
+        },
+        {
+          "title": "HEAVYWEIGHT SENSATION MARTIN BAKOLE SIGNS WITH ZUFFA BOXING",
+          "url": "https://www.ufc.com/news/heavyweight-sensation-martin-bakole-signs-zuffa-boxing",
+          "source": "UFC.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "steam free games",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Steam Drops 8 Free Games You Can Keep Forever (December 11)",
+          "url": "https://screenrant.com/steam-8-free-games-keep-forever-december-11-2026/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Steam Officially Makes Hit Open-World Single-Player Game 100% Free For 48 Hours",
+          "url": "https://opencritic.com/news/41428/steam-officially-makes-hit-open-world-single-player-game-100-free-for-48-hours",
+          "source": "OpenCritic"
+        },
+        {
+          "title": "Steam makes eight new games free to play, gamers get to keep forever: Here’s how to claim them and another",
+          "url": "https://m.economictimes.com/world/us/steam-makes-eight-new-games-free-to-play-gamers-get-to-keep-forever-heres-how-to-claim-them-and-another-five-before-they-get-paid/articleshow/136655471.cms",
+          "source": "The Economic Times"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "chris packham",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Radiohead’s Philip Selway, Chris Packham & Misan Harriman confirmed for GEI",
+          "url": "https://www.eventindustrynews.com/news/radioheads-philip-selway-chris-packham-misan-harriman-confirmed-for-gei",
+          "source": "Event Industry News"
+        },
+        {
+          "title": "GEI Confirms Radiohead Drummer and Climate Leaders for 2027",
+          "url": "https://demokratis.co.id/en/gei-2027-speaker-lineup",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Radiohead’s Philip Selway, Chris Packham and Misan Harriman to speak at GEI",
+          "url": "https://accessaa.co.uk/radioheads-philip-selway-chris-packham-and-misan-harriman-to-speak-at-gei/",
+          "source": "Access All Areas"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "tammy bruce",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+          "url": "https://apnews.com/article/tammy-bruce-mike-waltz-united-nations-trump-3492e35079bfe9f59f5a67d420ab9072",
+          "source": "AP News"
+        },
+        {
+          "title": "Exclusive | The Bitter Feud Among Top Trump Appointees That Gripped Mike Waltz’s U.N. Outpost",
+          "url": "https://www.wsj.com/politics/policy/the-bitter-feud-among-top-trump-appointees-that-gripped-mike-waltzs-u-n-outpost-f8eb10ff",
+          "source": "WSJ"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "al hilal sfc vs abha club standings",
+      "traffic": 200,
+      "news": [],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "rory mcilroy",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
+          "url": "https://www.espn.com.au/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
+          "source": "ESPN"
+        },
+        {
+          "title": "Master McIlroy nearly holes-in-one ... with his putter",
+          "url": "https://www.canberratimes.com.au/story/9411565/master-mcilroy-nearly-holes-in-one-with-his-putter/",
+          "source": "The Canberra Times"
+        },
+        {
+          "title": "I thought I hated made-for-TV golf. Then I watched the Golf Channel Games",
+          "url": "https://golf.com/news/thought-hated-made-for-tv-golf-watched-golf-channel-games/",
+          "source": "GOLF.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "weather sydney",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Christmas Day weather forecast for each Australian city",
+          "url": "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Here’s what the experts are forecasting for Christmas Day weather",
+          "url": "https://www.smh.com.au/national/nsw/here-s-what-the-experts-are-forecasting-for-christmas-day-weather-20261217-p61n6q.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "The Christmas Day call every Perth family is waiting on",
+          "url": "https://www.perthnow.com.au/wa/weather/perth-christmas-day-weather-forecast-40c-scorcher-possible-but-bom-warns-against-ditching-outdoor-lunch-plans-c-23306152",
+          "source": "PerthNow"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "house of lords",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "UK Prime Minister Andy Burnham unveils plan to abolish unelected House of Lords",
+          "url": "https://www.abc.net.au/news/2026-12-18/burnham-plans-to-abolish-house-of-lords/107514810",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "What Is the House of Lords and What Does It Do?",
+          "url": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c",
+          "source": "WSJ"
+        },
+        {
+          "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
+          "source": "The Guardian"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "is coronation street on tonight",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Coronation Street and Emmerdale go on temporary break this week – here's when they return to ITV1 and ITVX",
+          "url": "https://www.digitalspy.com/soaps/coronation-street/a74711414/coronation-street-and-emmerdale-off-air-return/",
+          "source": "Digital Spy"
+        },
+        {
+          "title": "When are Coronation Street and Emmerdale on as ITV schedules change again?",
+          "url": "https://metro.co.uk/2026/12/16/bad-news-emmerdale-coronation-street-fans-no-episodes-days-29851475/",
+          "source": "Metro.co.uk"
+        },
+        {
+          "title": "Coronation Street and Emmerdale caught in schedule disruption this week with no episodes for two days",
+          "url": "https://www.radiotimes.com/tv/soaps/coronation-street/coronation-street-emmerdale-schedule-disruption-this-week-newsupdate/",
+          "source": "Radio Times"
+        }
+      ],
+      "geos": [
+        "GB"
       ]
     },
     {
       "title": "cbc kids",
-      "traffic": 200,
+      "traffic": 100,
       "news": [
         {
           "title": "My Letter To Santa",
@@ -366,507 +666,27 @@
         }
       ],
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "robert eggers",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Robert Eggers' ‘Romeo and Juliet' Shoots July 6, and Jarin Blaschke Is Out — ‘Leviathan’ and ‘Minotaur’ DP Mikhail Krichman Replaces Him",
-          "url": "https://www.worldofreel.com/blog/2026/12/16/robert-eggers-romeo-and-juliet-shoots-july-6-and-jarin-blaschke-is-out-leviathan-and-minotaur-dp-mikhail-krichman-replaces-him",
-          "source": "World of Reel"
-        },
-        {
-          "title": "Robert Eggers Cut a Bathroom Break from ‘Werwulf’",
-          "url": "https://creepycatalog.com/robert-eggers-cut-a-bathroom-break-from-werwulf/",
-          "source": "Creepy Catalog"
-        },
-        {
-          "title": "Robert Eggers Sets Romeo and Juliet Shoot After Werwulf",
-          "url": "https://cwibc.co.id/en/eggers-romeo-juliet-werwulf",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "php",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-          "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "PHP schedules a critical security release for 17 December",
-          "url": "https://www.aikido.dev/blog/php-security-release-17-december-2026",
-          "source": "Aikido Security"
-        },
-        {
-          "title": "Infrastructure Fragility Is Sadly Becoming the “New Normal”",
-          "url": "https://www.gadgetreview.com/infrastructure-fragility-is-sadly-becoming-the-new-normal",
-          "source": "Gadget Review"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "christmas flu warning",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Flu warning ahead of Christmas parties",
-          "url": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o",
-          "source": "BBC"
-        },
-        {
-          "title": "How bad is flu in YOUR area? Map reveals the NHS hospitals swamped by mutant virus",
-          "url": "https://www.thesun.co.uk/health/41422823/flu-map-nhs-hospitals-swamped-mutant-virus/",
-          "source": "The Sun"
-        },
-        {
-          "title": "Flu warning ahead of Christmas gatherings as virus continues to circulate",
-          "url": "https://www.independent.co.uk/news/uk/home-news/nhs-england-flu-england-yvette-cooper-b3104600.html",
-          "source": "The Independent"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "ecb",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Monetary policy decisions",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-          "source": "European Central Bank"
-        },
-        {
-          "title": "Why Europe’s Central Banks Are Cooling on Rate Hikes",
-          "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c",
-          "source": "WSJ"
-        },
-        {
-          "title": "ECB raises interest rates again as inflation looks stubborn",
-          "url": "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
-          "source": "Reuters"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "disney plus",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Hilary Duff, Sombr, Julia Stiles and More Bring Their Holiday Style to Z100’s 2026 Jingle Ball",
-          "url": "https://wwd.com/pop-culture/celebrity-news/gallery/jingle-ball-2026-new-york-celebrity-style-photos-1239496987/",
-          "source": "WWD"
-        },
-        {
-          "title": "iHeartRadio Jingle Ball 2026: All the Action Onstage and Backstage",
-          "url": "https://www.rollingstone.com/music/music-pictures/jingle-ball-2026-all-the-action-onstage-and-backstage-1235675037/",
-          "source": "Rolling Stone"
-        },
-        {
-          "title": "Alex Warren Enlists Freya Skye For Special iHeartRadio Jingle Ball Surprise",
-          "url": "https://www.americantop40.com/content/2026-12-11-alex-warren-enlists-freya-skye-for-special-iheartradio-jingle-ball-surprise/",
-          "source": "American Top 40"
-        }
-      ],
-      "geos": [
         "CA"
       ]
     },
     {
-      "title": "settlement",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-          "url": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Providing schools and parents controls for AI products",
-          "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
-          "source": "blog.google"
-        },
-        {
-          "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-          "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-          "source": "NPR"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "secret wars movie",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Tom Holland’s Fred Astaire Movie Delays Filming to Fall 2027",
-          "url": "https://variety.com/2026/film/news/tom-holland-fred-astaire-movie-delays-filming-sony-1236976014/",
-          "source": "Variety"
-        },
-        {
-          "title": "The Fred Astaire Film To Swap Spider-Men?",
-          "url": "https://www.darkhorizons.com/the-fred-astaire-film-to-swap-spider-men/",
-          "source": "Dark Horizons"
-        },
-        {
-          "title": "Andrew Garfield to Replace Tom Holland as Fred Astaire? Sony's Biopic in Limbo — Holland Is Stuck in Marvel Land",
-          "url": "https://www.worldofreel.com/blog/2026/12/16/andrew-garfield-to-replace-tom-holland-as-fred-astaire-sonys-biopic-in-limbo-holland-is-stuck-in-marvel-land",
-          "source": "World of Reel"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "thunderbolts",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Thunderbolts made us BELIEVE again! | Road to Avengers: Doomsday",
-          "url": "https://couchsoup.com/thebowl/thunderbolts-made-us-believe-again-road-to-avengers-doomsday",
-          "source": "CouchSoup"
-        },
-        {
-          "title": "‘Thunderbolts*’ Revisited With Grace Ntwambe | Road to Doomsday #7",
-          "url": "https://poppednews.com/2026/12/16/thunderbolts-road-to-doomsday-poppedcast/",
-          "source": "Popped News"
-        },
-        {
-          "title": "New Avengers Star Confirms What the Thunderbolts Bring to Doomsday Over the OG Marvel Heroes [EXCLUSIVE]",
-          "url": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
-          "source": "ComicBook.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "foton tunland v9 ancap",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Cheap Chinese ute and SUV among new zero-star safety ratings",
-          "url": "https://www.drive.com.au/news/zero-star-safety-ratings-slapped-on-three-new-budget-cars/",
-          "source": "Drive"
-        },
-        {
-          "title": "Chinese, Korean brands slapped with zero-star safety ratings from ANCAP",
-          "url": "https://www.carexpert.com.au/car-news/chinese-korean-brands-slapped-with-zero-star-safety-ratings-from-ancap",
-          "source": "CarExpert"
-        },
-        {
-          "title": "Three New Cars Score Zero Stars From ANCAP",
-          "url": "https://torquecafe.com/car-news-ancap-zero-star-ratings-2026/",
-          "source": "Torquecafe"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "humphries interrupts van barneveld interview",
+      "title": "mark labbett",
       "traffic": 100,
       "news": [
         {
-          "title": "Modern day darts stars don't have fun like in the old days, says legendary Raymond van Barneveld",
-          "url": "https://www.sportinglife.com/darts/news/modern-day-darts-stars-dont-have-fun-like-in-the-old-days-says-legendary-raymond-van-barneveld/236087",
-          "source": "Sporting Life"
+          "title": "Update after The Chase star collapses",
+          "url": "https://www.news.com.au/entertainment/celebrity-life/the-chases-mark-labbett-improving-after-diabetesrelated-collapse/news-story/83588b70a0a1d08e83bd4a4161b5f80f",
+          "source": "News.com.au"
         },
         {
-          "title": "Luke Humphries gatecrashes Raymond van Barneveld’s marathon press conference",
-          "url": "https://talksport.com/darts/4772962/luke-humphries-raymond-van-barneveld-pdc-world-championship/",
-          "source": "talkSPORT"
-        },
-        {
-          "title": "‘I’m a huge World Darts Championship star - but Luke Littler won’t talk to me’",
-          "url": "https://www.express.co.uk/sport/othersport/2274922/World-Darts-Championship-Luke-Littler",
+          "title": "Anne Hegerty gives major Mark Labbett intensive care update as star 'anaesthetised'",
+          "url": "https://www.express.co.uk/celebrity-news/2274621/mark-labbett-hospital-anne-hegerty-update",
           "source": "Daily Express"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "coronation street marco lying summer",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Coronation Street's Marco to lie to Summer in Ross's bullying story",
-          "url": "https://www.digitalspy.com/soaps/coronation-street/a74729294/coronation-street-spoilers-marco-lie-summer/",
-          "source": "Digital Spy"
         },
         {
-          "title": "Coronation Street couple split for good just months after getting together",
-          "url": "https://www.dailystar.co.uk/tv/coronation-street-couple-split-good-37959412",
-          "source": "Daily Star"
-        },
-        {
-          "title": "Beloved Coronation Street couple 'so sad' as they confirm split",
-          "url": "https://www.ok.co.uk/tv/beloved-coronation-street-couple-so-37960196",
-          "source": "OK! Magazine"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "alex karp",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Billionaire CEO Alex Karp says that at his $425 billion firm, Palantir, he likes to hire the ‘unusually jagged’ talent that often gets fired elsewhere",
-          "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-ceo-alex-karp-says-155418687.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Palantir CEO Alex Karp hires ‘unusually jagged’ talent that often gets fired elsewhere",
-          "url": "https://fortune.com/2026/12/16/palantir-ceo-alex-karp-hiring-unusually-jagged-candidates-high-talent-bar-multi-billion-dollar-growth/",
-          "source": "Fortune"
-        },
-        {
-          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pltr-stock-rises-overnight-alex-083745314.html",
-          "source": "Yahoo Finance"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "lily collins",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Why Lily Collins’ Final Emily in Paris Red Carpet Look Has Special Significance (Exclusive)",
-          "url": "https://people.com/lily-collins-last-emily-in-paris-red-carpet-look-significance-exclusive-12383179",
-          "source": "People.com"
-        },
-        {
-          "title": "‘Emily in Paris’ sends off the final season with fashion show and new song",
-          "url": "https://ca.news.yahoo.com/emily-paris-sends-off-final-113356271.html",
-          "source": "Yahoo News Canada"
-        },
-        {
-          "title": "Emily in Paris: One Last Red Carpet Before Saying Goodbye",
-          "url": "https://hollywoodpq.com/en/emily-in-paris-one-last-red-carpet-before-saying-goodbye/",
-          "source": "Hollywood PQ"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "jason kelce",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Kylie Kelce shocked by husband Jason Kelce’s Christmas gift for their girls: ‘You’re out of your mind’",
-          "url": "https://www.foxnews.com/outkick-sports/kylie-kelce-shocked-husband-jason-kelce-christmas-gift-girls-out-mind",
-          "source": "Fox News"
-        },
-        {
-          "title": "Kylie Kelce Slams Husband Jason for Buying Kids AR-15 Rifle Laser Guns",
-          "url": "https://people.com/kylie-kelce-slams-husband-jason-for-buying-their-daughters-laser-guns-resembling-ar-15-rifles-12385884",
-          "source": "People.com"
-        },
-        {
-          "title": "Kylie Kelce Flips Out After Jason Buys AR-15 Laser Tag Guns for Kids' Christmas Gifts",
-          "url": "https://www.tmz.com/2026/12/16/kylie-jason-kelce-toy-gun-christmas-gift-dispute/",
-          "source": "TMZ"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "warship",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Brazilian Navy Commissions Former HMS Bulwark LPD as NDM Oiapoque",
-          "url": "https://www.navalnews.com/naval-news/2026/12/brazilian-navy-commissions-former-hms-bulwark-lpd-as-ndm-oiapoque/",
-          "source": "Naval News"
-        },
-        {
-          "title": "Brazil commissions former Royal Navy amphibious assault ship",
-          "url": "https://www.navaltoday.com/2026/12/16/brazil-commissions-former-royal-navy-amphibious-assault-ship",
-          "source": "NavalToday"
-        },
-        {
-          "title": "It’s Official: The Royal Navy’s Former Flagship Now Belongs to Brazil",
-          "url": "https://nationalinterest.org/blog/buzz/its-official-royal-navys-former-flagship-now-belongs-brazil-ps-121626",
-          "source": "The National Interest"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "rory mcilroy",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Rory McIlroy wows at Golf Channel Games with near hole-in-one via putter",
-          "url": "https://www.espn.com/golf/story/_/id/50806386/rory-mcilroy-nearly-holes-shot-golf-games-putter",
-          "source": "ESPN"
-        },
-        {
-          "title": "McIlroy wows fans by driving the green with his putter from 150 yards out",
-          "url": "https://www.sportsnet.ca/pga/video/mcilroy-wows-fans-by-driving-the-green-with-his-putter-from-150-yards-out/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Rory McIlroy hits incredible 150-yard shot with a putter… and almost holes it - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7869950/2026/12/17/rory-mcilroy-putter-drive/",
-          "source": "The New York Times"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "florence pugh",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets",
-          "url": "https://www.nine.com.au/lifestyle/fashion-beauty/florence-pugh-style-red-carpet-fashion-dune-part-three-avengers-doomsday-east-of-eden-20261215-p61mon.html",
-          "source": "Nine.com.au"
-        },
-        {
-          "title": "Florence Pugh’s D&G Dress Has the Biggest Cutout for ‘Avengers: Doomsday’",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/florence-pugh-d-g-dress-095743403.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Florence Pugh Dresses Up the LBD With a Canary Yellow Cape",
-          "url": "https://www.wmagazine.com/fashion/florence-pugh-dolce-gabbana-cape-avengers-doomsday",
-          "source": "W Magazine"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "avengers doomsday post credit scene",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’",
-          "url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
-          "source": "The Verge"
-        },
-        {
-          "title": "How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer",
-          "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
-          "source": "BGR"
-        },
-        {
-          "title": "'Avengers: Doomsday' End Credits Scene Won't Be in All Theaters",
-          "url": "https://gizmodo.com/the-avengers-doomsday-end-credits-scene-wont-be-in-every-theater-2000853260",
-          "source": "Gizmodo"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "secret wars cast",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Avengers: Secret Wars Casting Rumor Reveals Who Is Playing MCU’s Adult Franklin Richards",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-casting-rumor-173859197.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Two Cast Members Reportedly Added to AVENGERS: SECRET WARS That Fans Have Been Hoping to See Return",
-          "url": "https://geektyrant.com/news/two-cast-members-reportedly-added-to-avengers-secret-wars-that-fans-have-been-hoping-to-see-return",
-          "source": "GeekTyrant"
-        },
-        {
-          "title": "The MCU's Perfect Character to Challenge Doom May Have Already Been Recast for Secret Wars",
-          "url": "https://comicbook.com/movies/feature/the-mcus-perfect-character-to-challenge-doom-may-have-already-been-recast-for-secret-wars/",
-          "source": "ComicBook.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "荣梓杉",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "知名童星被曝“聚众淫乱”，品牌天塌了！",
-          "url": "https://www.yeeyi.com/news/details/3314974/",
-          "source": "yeeyi"
-        },
-        {
-          "title": "《沙海之门》制片人深夜痛骂荣梓杉！电影陷死局，打码无法过审、换脸太贵",
-          "url": "https://www.1688.com.au/culture/entertainment/2026/12/17/1831011",
-          "source": "1688澳洲新闻网"
-        },
-        {
-          "title": "聚众淫乱传闻引爆热搜 荣梓杉涉强奸被刑拘",
-          "url": "https://newswav.com/article/%E8%81%9A%E4%BC%97%E6%B7%AB%E4%B9%B1%E4%BC%A0%E9%97%BB%E5%BC%95%E7%88%86%E7%83%AD%E6%90%9C-%E8%8D%A3%E6%A2%93%E6%9D%89%E6%B6%89%E5%BC%BA%E5%A5%B8%E8%A2%AB%E5%88%91%E6%8B%98-A2612_7v5BQR",
-          "source": "Newswav"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "harry potter tv series",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "New Harry Potter stars arrive at premiere — without JK Rowling",
-          "url": "https://www.thetimes.com/culture/tv-radio/article/harry-potter-hbo-series-premiere-leicester-square-fs0bt6wlq",
-          "source": "The Times"
-        },
-        {
-          "title": "Harry Potter world premiere attracts trans rights protest against J.K. Rowling",
-          "url": "https://www.smh.com.au/world/europe/harry-potter-world-premiere-attracts-trans-rights-protest-against-jk-rowling-20261217-p61n40.html",
-          "source": "SMH.com.au"
-        },
-        {
-          "title": "Harry Potter TV series premieres - but no fans or JK Rowling",
-          "url": "https://japantoday.com/category/entertainment/harry-potter-tv-series-premieres-but-no-fans-or-j.k.-rowling",
-          "source": "Japan Today"
+          "title": "The Chase’s Anne Hegerty shares health update after Mark Labbett rushed to intensive care",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/mark-labbett-the-chase-hospital-anne-hegerty-b3104366.html",
+          "source": "The Independent"
         }
       ],
       "geos": [
