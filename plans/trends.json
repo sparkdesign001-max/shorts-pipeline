@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T02:30:36.076Z",
+  "fetchedAt": "2026-12-17T08:36:37.927Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,23 @@
   ],
   "trends": [
     {
-      "title": "sharks vs golden knights",
-      "traffic": 1500,
+      "title": "sa vs eng",
+      "traffic": 2200,
       "news": [
         {
-          "title": "Sharks at Golden Knights projected lineups",
-          "url": "https://www.nhl.com/news/san-jose-sharks-vegas-golden-knights-game-preview-december-16-2026",
-          "source": "NHL.com"
+          "title": "South Africa v England: Joe Root and Stephen Fleming era begins in Johannesburg",
+          "url": "https://www.bbc.com/sport/cricket/articles/c9m2j6j0mnzgo",
+          "source": "BBC"
         },
         {
-          "title": "San Jose Sharks vs Vegas Golden Knights Prediction, Picks & Odds | 16 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-vegas-golden-knights-prediction-odds-2026-12-16/",
-          "source": "Sportsgambler"
+          "title": "South Africa v England: first men’s cricket Test, day one – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/17/south-africa-v-england-first-cricket-test-day-one-live-score-updates",
+          "source": "The Guardian"
         },
         {
-          "title": "How to watch Sharks vs. Golden Knights: TV channel and streaming options for December 16",
-          "url": "https://www.nytimes.com/athletic/7868632/2026/12/16/sharks-vs-golden-knights-stream-how-to-watch-dec-16/",
-          "source": "The New York Times"
+          "title": "Old-school rules as No. 1-ranked South Africa await Fleming's England",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-1st-test-1525671/match-preview",
+          "source": "Cricinfo"
         }
       ],
       "geos": [
@@ -33,48 +33,72 @@
       ]
     },
     {
-      "title": "kelly oubre jr.",
-      "traffic": 700,
+      "title": "robin williams",
+      "traffic": 400,
       "news": [
         {
-          "title": "Lakers-Pacers trade idea would bolster LA in multiple ways",
-          "url": "https://lakeshowlife.com/lakers-pacers-trade-idea-would-bolster-la-multiple-ways",
-          "source": "Lake Show Life"
+          "title": "Child Actor from ‘Hook’ Recounts Thoughtful Gesture from Robin Williams (Exclusive)",
+          "url": "https://people.com/child-actor-from-hook-recounts-thoughtful-gesture-from-robin-williams-exclusive-12292795",
+          "source": "People.com"
         },
         {
-          "title": "Massive mock trade gives Lakers backup 5 and terrific two-way wing",
-          "url": "https://sports.yahoo.com/nba/articles/massive-mock-trade-gives-lakers-190037258.html",
-          "source": "Yahoo Sports"
+          "title": "Robin Williams Told 'Hook' Child Actor to 'Get Out' of Hollywood",
+          "url": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
+          "source": "Variety"
         },
         {
-          "title": "Kelly Oubre Jr.: 13.8 points per game since Tyrese Haliburton returned",
-          "url": "https://twaslnews1.twaslnews.com/9740867/",
-          "source": "شبكة تواصل الإخبارية"
+          "title": "Former child star reveals sage advice Robin Williams gave him while making Hook",
+          "url": "https://www.independent.co.uk/arts-entertainment/films/news/robin-williams-hook-charlie-korsmo-advice-b3104117.html",
+          "source": "The Independent"
         }
       ],
       "geos": [
-        "US",
-        "CA"
+        "GB",
+        "AU"
       ]
     },
     {
-      "title": "donovan mitchell",
-      "traffic": 10000,
+      "title": "india national cricket team vs sri lanka national cricket team",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
-          "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
-          "source": "ESPN"
+          "title": "Rohit 179 makes it 1-1 after India survive Wellalage scare",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-odi-1529236/match-report",
+          "source": "Cricinfo"
         },
         {
-          "title": "What We Learned from the Spurs win over the Cavs",
-          "url": "https://www.poundingtherock.com/spurs-analysis/112105/what-we-learned-from-the-spurs-win-over-the-cavs",
-          "source": "Pounding The Rock"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/151624/player/576/batting",
+          "source": "Cricbuzz"
         },
         {
-          "title": "Player of the Night - Victor Wembanyama - December 15",
-          "url": "https://www.nba.com/watch/video/player-of-the-night-victor-wembanyama-december-15",
-          "source": "NBA.com"
+          "title": "India vs Sri Lanka, 2nd ODI",
+          "url": "https://www.cricketworld.com/cricket-world-live-india-vs-sri-lanka-2nd-odi/114825.htm",
+          "source": "Cricket World"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "prince",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Meghan, Prince Harry weren’t invited to King Charles’ pre-Christmas lunch",
+          "url": "https://thehill.com/homenews/6285849-meghan-prince-harry-king-charles-christmas-lunch/",
+          "source": "The Hill"
+        },
+        {
+          "title": "Meghan Markle & Prince Harry Shut Out of King Charles’ Christmas Lunch — Report",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-shut-072518721.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Kate Middleton and Prince William Arrive at Buckingham Palace in Style for Royal Family’s Annual Pre-Christmas Lunch",
+          "url": "https://people.com/kate-middleton-prince-william-arrive-luxury-car-buckingham-palace-royal-christmas-lunch-12378671",
+          "source": "People.com"
         }
       ],
       "geos": [
@@ -82,95 +106,167 @@
       ]
     },
     {
-      "title": "new zealand vs australia",
+      "title": "trump veto",
       "traffic": 2000,
       "news": [
         {
-          "title": "Australia v New Zealand: Pat Cummins, Josh Hazlewood, Will O'Rourke and Matt Henry to miss second Test",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo",
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o",
           "source": "BBC"
         },
         {
-          "title": "Australia v New Zealand: second men’s Test, day one – live",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/17/australia-v-new-zealand-second-test-day-one-cricket-aus-vs-nz-adelaide-oval-live-score-updates",
-          "source": "The Guardian"
+          "title": "Watch Trump Vetoes Latest Epstein Files Transparency Bill",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-17/daybreak-europe-12-17-2026-video",
+          "source": "Bloomberg"
         },
         {
-          "title": "Aussies dealt big Hazlewood injury blow",
-          "url": "https://www.cricket.com.au/news/4624674",
+          "title": "House GOP leaders weigh early exit amid Epstein veto question , spy powers bill debate",
+          "url": "https://www.politico.com/live-updates/2026/12/16/congress/house-weighs-early-exit-01217330",
+          "source": "Politico"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "hur vs hea",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "HEAT STICK WITH SQUAD | No Changes for Canes Clash",
+          "url": "https://www.brisbaneheat.com.au/news/4624642/heat-stick-with-squad-no-changes-for-canes-clash",
+          "source": "Brisbane Heat"
+        },
+        {
+          "title": "Hurricanes dealt massive blow ahead of BBL showdown against Heat",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-hobart-hurricanes-vs-brisbane-heat-scores-highlights-videos/oxfw3dsmck5w1hw30rbjl6hth",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Ellis to miss Hurricanes opener as interim skipper revealed",
+          "url": "https://www.cricket.com.au/news/4624663/nathan-ellis-injury-update-ben-mcdermott-captain-shai-hope-nikhil-chaudhary-hobart-hurricanes-predicted-xi-latest-news",
           "source": "cricket.com.au"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "doomsday box office",
+      "title": "chipotle",
       "traffic": 1000,
       "news": [
         {
-          "title": "‘Doomsday’ & ‘Dune 3’ $612M+ WW Presales Point To $1.1B Combined Opening Weekend – Box Office Preview",
-          "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
-          "source": "Deadline"
+          "title": "Chipotle Abandons Nonstick Sheets on Its Grills After Online Backlash",
+          "url": "https://www.nytimes.com/2026/12/16/business/chipotle-teflon-backlash-changes.html",
+          "source": "The New York Times"
         },
         {
-          "title": "Theaters Brace for Dunesday Box Office Chaos: “We’ve Never Seen Anything Like This”",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/dunesday-box-office-avengers-dune-theaters-1236774843/",
-          "source": "The Hollywood Reporter"
+          "title": "Dual-Sided Plancha Grill FAQ",
+          "url": "https://newsroom.chipotle.com/Dual-Sided-Plancha-FAQ",
+          "source": "Chipotle"
         },
         {
-          "title": "Avengers: Doomsday and Dune set to smash box office records",
-          "url": "https://www.thetimes.com/us/news-today/article/doomsday-low-reviews-dune-three-avengers-stars-lltndlb6t",
+          "title": "The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It",
+          "url": "https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/",
+          "source": "WIRED"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "donald trump epstein",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Trump vetoes law requiring release of more Epstein files minutes before deadline",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
+          "source": "The Guardian"
+        },
+        {
+          "title": "The World in Brief: Donald Trump vetoes Epstein files release; Israel’s “deep regret” over UN shelling",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/17/0aa90e6a-abf5-476f-a613-27e6a13c27d7",
+          "source": "The Economist"
+        },
+        {
+          "title": "Trump vetoes Epstein files bill minutes before deadline",
+          "url": "https://www.bbc.com/news/articles/c6x2wvzz2ez1o",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "electric vehicle",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Consumers see red as power networks get green light for 'EV charger tax'",
+          "url": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Power pole EV chargers approved for national rollout",
+          "url": "https://www.afr.com/policy/energy-and-climate/regulator-approves-ev-charger-tax-as-sales-soar-20261217-p61n69",
+          "source": "AFR"
+        },
+        {
+          "title": "Bowen’s ‘EV charger tax’ gets the green light and you will all pay",
+          "url": "https://www.theaustralian.com.au/business/margin-call/chris-bowens-ev-charger-tax-rubberstamped-by-australias-energy-rulemaker/news-story/a1506c8a69ba513f91d549f266331816",
+          "source": "The Australian"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "sussexes denied royal accommodation london",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Prince Harry and Meghan refused permission to stay at royal palaces",
+          "url": "https://www.telegraph.co.uk/royal-family/2026/12/16/prince-harry-meghan-denied-stay-at-royal-residences-london/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Meghan Markle and Prince Harry’s Request to Stay at Royal Residence in London Was Turned Down: Reports",
+          "url": "https://people.com/meghan-markle-prince-harry-denied-stay-royal-residence-london-reports-12386826",
+          "source": "People.com"
+        },
+        {
+          "title": "Harry and Meghan refused permission to stay at royal palaces",
+          "url": "https://www.thetimes.com/uk/royal-family/article/princess-beatrice-eugenie-kate-prince-william-christmas-lunch-buckingham-palace-wx7j893ss",
           "source": "The Times"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "pacers vs warriors",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Warriors without Steph Curry vs. Pacers due to right elbow inflammation",
-          "url": "https://www.espn.com/nba/story/_/id/50802515/warriors-rule-steph-curry-elbow-vs-pacers",
-          "source": "ESPN"
-        },
-        {
-          "title": "“A Mystery”: Steve Kerr Reveals Shocking Details Behind Stephen Curry’s Sudden Injury",
-          "url": "https://twaslnews1.twaslnews.com/9739541/",
-          "source": "شبكة تواصل الإخبارية"
-        },
-        {
-          "title": "Polymarket Promo Code: Deposit $10, Get a $25 Bonus on Golden State Warriors at Indiana Pacers",
-          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261216-polymarket-promo-code-deposit-$10-get-a-$25-bonus-on-golden-state-warriors-at-indiana-pacers",
-          "source": "Oddschecker"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "liu vs louisville",
+      "title": "spectrum outage",
       "traffic": 500,
       "news": [
         {
-          "title": "Louisville vs. Long Island preview",
-          "url": "https://www.cardchronicle.com/basketball/106918/louisville-vs-long-island-preview",
-          "source": "Card Chronicle"
+          "title": "Mysterious message claiming 'the internet will shut down' tomorrow has millions bracing for disaster",
+          "url": "https://www.dailymail.com/sciencetech/article-16369133/internet-shutdown-warning-skynet-social-media.html",
+          "source": "Daily Mail"
         },
         {
-          "title": "Where to Watch Louisville hosts Long Island: TV, game notes",
-          "url": "https://247sports.com/college/louisville/article/where-to-watch-louisville-hosts-long-island-tv-game-notes-294458290/",
-          "source": "247Sports"
+          "title": "'The Internet Will Shut Down': Viral Skynet Warning Draws 22 Million Views",
+          "url": "https://www.yahoo.com/news/science/articles/internet-shut-down-viral-skynet-140541941.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Louisville basketball takes on Long Island in game at KFC Yum Center",
-          "url": "https://www.courier-journal.com/picture-gallery/sports/college/louisville/2026/12/16/louisville-long-island-college-basketball-photos-ncaa-game/93264948007/",
-          "source": "The Courier-Journal"
+          "title": "Digital Nightmare",
+          "url": "https://www.orissapost.com/digital-nightmare/",
+          "source": "OrissaPOST"
         }
       ],
       "geos": [
@@ -178,23 +274,119 @@
       ]
     },
     {
-      "title": "agresión",
+      "title": "marco jansen",
       "traffic": 500,
       "news": [
         {
-          "title": "Repartidor venezolano baleado por un agente de ICE en Texas se declara culpable de agresión y no recibe más tiempo en prisión",
-          "url": "https://cnnespanol.cnn.com/2026/12/16/eeuu/repartidor-venezolano-disparo-ice-declara-culpable-agresion-ap",
-          "source": "CNN en Español"
+          "title": "Shukri Conrad pleased Marco Jansen chose country over club",
+          "url": "https://www.cricinfo.com/story/shukri-conrad-pleased-marco-jansen-chose-country-over-club-by-retiring-from-ipl-1567116",
+          "source": "Cricinfo"
         },
         {
-          "title": "Un juez sentencia a Wilber Garcés a tiempo cumplido en prisión. Ahora pasará a la custodia de ICE, dice su abogada",
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/el-repartidor-venezolano-que-recibio-un-balazo-de-ice-en-austin-se-dec-rcna615009",
-          "source": "Telemundo"
+          "title": "Stand by him, selfishly: SA skipper Bavuma on Jansen's IPL retirement",
+          "url": "https://timesofoman.com/article/180478-stand-by-him-selfishly-sa-skipper-bavuma-on-jansens-ipl-retirement",
+          "source": "Times of Oman"
         },
         {
-          "title": "El inmigrante venezolano herido de bala por el ICE en Austin es sentenciado por agresión a un agente",
-          "url": "https://elpais.com/us/migracion/2026-12-16/el-inmigrante-venezolano-herido-de-bala-por-el-ice-en-austin-se-declara-culpable-de-agresion-a-un-agente.html",
-          "source": "EL PAÍS"
+          "title": "Marco Jansen's PSL move hits roadblock as CSA reportedly denies NOC after IPL exit",
+          "url": "https://www.livemint.com/sports/cricket-news/marco-jansens-psl-move-hits-roadblock-as-csa-reportedly-denies-noc-after-ipl-exit-11797488959217.html",
+          "source": "Livemint"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "anya taylor-joy",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "From the Brooklyn Museum to Arrakis: The Story Behind Zendaya’s Iris van Herpen Dress",
+          "url": "https://www.vogue.com/article/zendaya-iris-van-herpen-dress-brooklyn-museum-2026-12-14",
+          "source": "Vogue"
+        },
+        {
+          "title": "Zendaya's Chocolate Brown Leather Look Is Equal Parts 'Dune' Method Dressing and Holiday Party Inspiration",
+          "url": "https://www.marieclaire.com/fashion/celebrity-style/zendaya-dune-part-three-leather-zimmermann-look/",
+          "source": "Marie Claire"
+        },
+        {
+          "title": "Zendaya Pairs Nipple-Baring, Naked-Illusion Corset Molded to Her Body With Undone Pants",
+          "url": "https://www.instyle.com/zendaya-naked-illusion-corset-molded-body-undone-pants-surprise-appearance-12382876",
+          "source": "InStyle"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "kings vs taipans",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Wear pink with pride: Kings launch 2027 Pink Hoops jersey",
+          "url": "https://www.sydneykings.com/news/kings-launch-2027-pink-hoops-jersey",
+          "source": "Sydney Kings"
+        },
+        {
+          "title": "Kings vs Taipans Prediction & Tips: NBL27 Round 13",
+          "url": "https://www.beforeyoubet.com.au/kings-vs-taipans-prediction-tips-nbl27-round-13",
+          "source": "Before You Bet"
+        },
+        {
+          "title": "Cairns Taipans vs Sydney Kings",
+          "url": "https://www.nbl.com.au/matches/bf4cfb88-410c-11f0-82f6-1b3c55488bbb378d7045-58ad-11f1-be6f-59142d8bd7d5-v-bf06cec9-410c-11f0-8100-1b3c55488bbb378d7045-58ad-11f1-be6f-59142d8bd7d5-27-01-2027",
+          "source": "NBL Australia"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "steve jones",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Sex Pistols forced to cancel show minutes before concert as punk rocker rushed to hospital",
+          "url": "https://www.nine.com.au/entertainment/celebrity/sex-pistols-forced-to-cancel-show-minutes-before-concert-as-punk-rocker-rushed-to-hospital-20261216-p61n3w.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
+          "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
+          "source": "Pitchfork"
+        },
+        {
+          "title": "Sex Pistols cancel concert as Steve Jones rushed to hospital",
+          "url": "https://www.adelaidenow.com.au/entertainment/celebrity-life/sex-pistols-cancel-concert-as-steve-jones-rushed-to-hospital/video/31bbb8f6294be8283e77d74ca982e49f",
+          "source": "Adelaide Now"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "black panther",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Black Panther 2 Would Have Set the Stage for One of T’Challa’s Best Stories",
+          "url": "https://www.denofgeek.com/movies/black-panther-2-tchalla-best-stories-king-of-the-dead/",
+          "source": "Den of Geek"
+        },
+        {
+          "title": "Letitia Wright Saved Her Most Glamorous Prada Look for the ‘Avengers: Doomsday’ World Premiere",
+          "url": "https://www.redcarpet-fashionawards.com/2026/12/15/letitia-wright-saved-her-most-glamorous-prada-look-for-the-avengers-doomsday-world-premiere/",
+          "source": "Red Carpet Fashion Awards"
+        },
+        {
+          "title": "Letitia Wright Admits The Internet Calling Her 'Too Skinny' In Black Panther: Wakanda Forever Changed How She Prepared For Her Next Marvel Movie",
+          "url": "https://thedirect.com/article/black-panther-wakanda-forever-letitia-wright-skinny-marvel-movie",
+          "source": "The Direct"
         }
       ],
       "geos": [
@@ -202,22 +394,22 @@
       ]
     },
     {
-      "title": "only murders in london",
-      "traffic": 500,
+      "title": "simu liu",
+      "traffic": 200,
       "news": [
         {
-          "title": "A Guide to All of the Guest Stars on ‘Only Murders in London’",
-          "url": "https://www.townandcountrymag.com/leisure/arts-and-culture/a74476784/only-murders-in-the-building-london-season-6-guest-stars-cast-guide/",
-          "source": "Town & Country Magazine"
+          "title": "Anthony Mackie Jokes He and Simu Liu Bonded Over Hating an Actor on ‘Doomsday’ Set",
+          "url": "https://people.com/anthony-mackie-jokes-he-and-simu-liu-bonded-over-hating-an-actor-on-doomsday-set-12364299",
+          "source": "People.com"
         },
         {
-          "title": "Only Murders in the Building Recap: Planted Evidence",
-          "url": "https://www.vulture.com/article/only-murders-in-the-building-recap-season-6-episode-3-hulu.html",
-          "source": "Vulture"
+          "title": "Who’s the Villain of the ‘Avengers: Doomsday’ Set?",
+          "url": "https://www.rollingstone.com/tv-movies/tv-movie-news/avengers-doomsday-set-villain-1235675984/",
+          "source": "Rolling Stone"
         },
         {
-          "title": "Hothouse flowers: Only Murders In The Building guest-star power rankings, week 2",
-          "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/hothouse-flowers-only-murders-building-110047587.html",
+          "title": "‘Avengers: Doomsday’ Press Run Has Fans Shipping These Two Stars Together",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-press-run-fans-022500343.html",
           "source": "Yahoo"
         }
       ],
@@ -226,85 +418,23 @@
       ]
     },
     {
-      "title": "new netflix shows high ratings",
-      "traffic": 500,
+      "title": "emilio gay",
+      "traffic": 200,
       "news": [
         {
-          "title": "Netflix's (Very) R-Rated Thriller Is Officially a 1-Month Streaming Hit Ahead of New Season",
-          "url": "https://movieweb.com/the-body-streaming-netflix-december-2026/",
-          "source": "MovieWeb"
+          "title": "Surrey 'too big a pull' for Hollioake accepts Fulton",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o",
+          "source": "BBC"
         },
         {
-          "title": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
-          "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584/",
-          "source": "WWD"
+          "title": "PSL attempt to lure Harry Brook with huge offer",
+          "url": "https://www.thecricketer.com/Topics/england-premium/psl_attempt_lure_harry_brook_huge_offer.html?t=639328751654984763",
+          "source": "The Cricketer"
         },
         {
-          "title": "Out With the Old & In With the New: Representation & The Body",
-          "url": "https://www.hercampus.com/school/mcmaster/out-with-the-old-in-with-the-new-representation-the-body/",
-          "source": "Her Campus"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "tomi lahren",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "J.P. Arencibia’s wife Tomi Lahren takes sides with 3-word reaction to Justin Timberlake vs. Britney Spears controversy",
-          "url": "https://www.sportskeeda.com/baseball/news-j-p-arencibia-s-wife-tomi-lahren-takes-sides-3-word-reaction-justin-timberlake-vs-britney-spears-controversy",
-          "source": "Sportskeeda"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "tx southern vs minnesota",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Texas Southern at Minnesota Basketball Preview and Prediction",
-          "url": "https://247sports.com/college/minnesota/longformarticle/minnesota-gopher-basketball-game-texas-southern-niko-medved-294465641/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Crocker-Johnson and Minnesota host Texas Southern",
-          "url": "https://www.foxsports.com/articles/cbk/crockerjohnson-and-minnesota-host-texas-southern",
-          "source": "FOX Sports"
-        },
-        {
-          "title": "Gophers host Texas Southern, Fighting Hawks and Bison have home games this week",
-          "url": "https://lakesarearadio.net/2026/12/15/gophers-host-texas-southern-fighting-hawks-and-bison-have-home-games-this-week/",
-          "source": "Lakes Area Radio"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "chris hemsworth",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents",
-          "url": "https://people.com/chris-hemsworth-son-tristan-12-dresses-up-for-avengers-family-outing-with-dad-and-grandparents-12385094",
-          "source": "People.com"
-        },
-        {
-          "title": "Chris Hemsworth and Elsa Pataky’s $50m Byron Bay mansion amid marriage split rumours",
-          "url": "https://www.realestate.com.au/news/chris-hemsworth-and-elsa-patakys-50m-byron-bay-mansion-amid-marriage-split-rumours/",
-          "source": "Real Estate"
-        },
-        {
-          "title": "Chris Hemsworth and Wife Elsa Pataky Walk Their First Red Carpet in Over a Year",
-          "url": "https://www.instyle.com/chris-hemsworth-elsa-pataky-walk-first-red-carpet-over-year-avengers-doomsday-12382062",
-          "source": "InStyle"
+          "title": "Adam Hollioake returns to Surrey as head coach",
+          "url": "https://www.cricinfo.com/story/adam-hollioake-returns-to-surrey-as-head-coach-1566387",
+          "source": "Cricinfo"
         }
       ],
       "geos": [
@@ -312,22 +442,118 @@
       ]
     },
     {
-      "title": "lakers vs timberwolves",
-      "traffic": 500,
+      "title": "talksport 2",
+      "traffic": 200,
       "news": [
         {
-          "title": "LA Lakers vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Wednesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/la-lakers-vs-minnesota-timberwolves-prediction-odds-6019973/",
-          "source": "Sportsgambler"
+          "title": "FA Trophy Fourth Round Proper draw has been made for the 2026-27 season",
+          "url": "https://www.thefa.com/news/2026/dec/14/fa-trophy-fourth-round-proper-draw-20261412",
+          "source": "TheFA.com"
         },
         {
-          "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
-          "url": "https://www.cbssports.com/prediction/news/lakers-vs-timberwolves-prediction-odds-nba-picks-use-the-polymarket-promo-code-cbssports-get-a-25-bonus/",
-          "source": "CBS Sports"
+          "title": "FA Trophy Fourth Round Opponents Confirmed",
+          "url": "https://www.southendunited.co.uk/news/2026/december/14/fa-trophy-fourth-round-opponents-confirmed/",
+          "source": "Southend United Football Club"
         },
         {
-          "title": "“We Want To Be On Top Of The West.” | Rudy Gobert Shootaround Sound | 12.16.26",
-          "url": "https://bvmsports.com/2026/12/16/we-want-to-be-on-top-of-the-west-rudy-gobert-shootaround-sound-12-16-26/",
+          "title": "Daggers Draw Scarborough Athletic Away in FA Trophy Fourth Round",
+          "url": "https://daggers.co.uk/daggers-draw-scarborough-athletic-away-in-fa-trophy-fourth-round/",
+          "source": "Dagenham & Redbridge FC"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "raf fairford",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Date and time confirmed for major RIAT announcement after tease",
+          "url": "https://uk.news.yahoo.com/date-time-confirmed-major-riat-173900734.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "RIAT Moves to Boscombe Down: What It Means for 2027",
+          "url": "https://theaviationhub.co.uk/riat-moves-to-boscombe-down-what-it-means-for-2027/",
+          "source": "The Aviation Hub"
+        },
+        {
+          "title": "RIAT teases announcement after shock move from RAF Fairford",
+          "url": "https://www.wiltshiretimes.co.uk/news/26816373.riat-teases-announcement-2027-event-move-raf-fairford/",
+          "source": "Wiltshire Times"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "10 year plan",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Free bus travel for some teenagers and public ownership of 'failing' water firms in PM's 10-year plan",
+          "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+          "source": "BBC"
+        },
+        {
+          "title": "What to expect in Andy Burnham’s 10-year plan",
+          "url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Prime Minister unveils ten-year plan to reset Britain and take back control for people and places",
+          "url": "https://www.gov.uk/government/news/prime-minister-unveils-ten-year-plan-to-reset-britain-and-take-back-control-for-people-and-places",
+          "source": "GOV.UK"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "mitch marner",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Podcaster Exposes Alleged Toronto Human Trafficking Bust With NBA & NHL Players Involved, Names 2 Big-Time Superstars That Have Everyone In Shock [VIDEO]",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video",
+          "source": "NewsBreak: Local News & Alerts"
+        },
+        {
+          "title": "DJ Akademiks Teases Major Scandal Involving Married Top-10 NBA Star",
+          "url": "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047",
+          "source": "Yardbarker"
+        },
+        {
+          "title": "Podcaster Names Embiid and Marner in Unverified Toronto Case Claims",
+          "url": "https://demokratis.co.id/en/podcaster-names-embiid-marner-toronto",
+          "source": "Demokratis.co.id"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "trey lyles",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Trey Lyles drops season-high 21 points vs. Lakers",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/trey-lyles-drops-season-high-21-points-vs-lakers",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Trey Lyles News: Reaches double figures in limited minutes",
+          "url": "https://www.rotowire.com/basketball/headlines/trey-lyles-news-reaches-double-figures-in-limited-minutes-543789",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Trey Lyles Was A Spark Off The Bench Vs Los Angeles Lakers | 12.16.26",
+          "url": "https://bvmsports.com/2026/12/17/trey-lyles-was-a-spark-off-the-bench-vs-los-angeles-lakers-12-16-26/",
           "source": "BVM Sports"
         }
       ],
@@ -336,143 +562,95 @@
       ]
     },
     {
-      "title": "jamal murray",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Report: Jokic is Nuggets’ only untouchable in trade talks",
-          "url": "https://www.tsn.ca/nba/article/report-jokic-is-nuggets-only-untouchable-in-trade-talks-n1-50792077/",
-          "source": "TSN"
-        },
-        {
-          "title": "Report: Raptors among teams willing to go all-in on Nuggets' Murray",
-          "url": "https://www.thescore.com/news/3685997",
-          "source": "theScore"
-        },
-        {
-          "title": "Four Jamal Murray Landing Spots If the Nuggets Decide to Blow It All Up",
-          "url": "https://www.si.com/nba/nuggets/four-jamal-murray-landing-spots-if-nuggets-decide-to-blow-it-all-up",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "mark carney trump g20",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Carney heads to Trump's G20 meeting, with low expectations for a U.S. trade deal",
-          "url": "https://www.cbc.ca/news/politics/g20-carney-u-s-trade-talks-9.7459045",
-          "source": "CBC"
-        },
-        {
-          "title": "Carney concluding G20 summit meeting with Mexican, Brazilian and Korean counterparts",
-          "url": "https://kitchener.citynews.ca/2026/12/15/carney-concluding-g20-summit-meeting-with-mexican-brazilian-and-korean-counterparts/",
-          "source": "CityNews Kitchener"
-        },
-        {
-          "title": "Mark Carney and Donald Trump at odds over AI, climate at G20 as trade tensions persist",
-          "url": "https://www.thestar.com/politics/federal/cyberattacks-up-tenfold-in-recent-months-mark-carney-says/article_a419a72d-880d-4942-9b3a-34c4d14de719.html",
-          "source": "Toronto Star"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "nicole kidman",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Nicole Kidman Looks Unrecognizable With Eerie Beauty Transformation and Darkest Hair in Years",
-          "url": "https://www.instyle.com/nicole-kidman-brunette-young-people-horror-movie-transformation-12385476",
-          "source": "InStyle"
-        },
-        {
-          "title": "Trailer: Osgood Perkins’ “The Young People”",
-          "url": "https://www.darkhorizons.com/trailer-osgood-perkins-the-young-people/",
-          "source": "Dark Horizons"
-        },
-        {
-          "title": "Prepare Yourselves To Meet The Young People In Cinemas In 2027",
-          "url": "https://thefutureoftheforce.com/2026/12/16/prepare-yourselves-to-meet-the-young-people-in-cinemas-in-2027/",
-          "source": "Future of the Force"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "airbag",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Mazda recalls more than 142,000 US vehicles over Takata air bag rupture risk, NHTSA says",
-          "url": "https://www.reuters.com/legal/litigation/mazda-recalls-more-than-142000-us-vehicles-over-takata-air-bag-rupture-risk-2026-12-15/",
-          "source": "Reuters"
-        },
-        {
-          "title": "‘Deadly’: 90k Aus cars added to mass recall",
-          "url": "https://www.ntnews.com.au/motoring/motoring-news/mazda-recalls-90000-cars-over-killer-airbags/news-story/9c2cac2397b7fbd7bbe5c7ef9e1ed1ed",
-          "source": "NT News"
-        },
-        {
-          "title": "Massive Mazda recall for more than 92,000 cars including the 6, CX-9 and CX-7",
-          "url": "https://www.whichcar.com.au/news/mazda-recall-australia-6-6cx7-cx9-rx8-airbag",
-          "source": "WhichCar"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "timberwolves vs lakers",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Lakers vs. Wolves Preview: A huge test",
-          "url": "https://sports.yahoo.com/nba/articles/lakers-vs-wolves-preview-huge-080422374.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Rudy Gobert embraces challenge as Timberwolves prepare for two straight showdown games vs. Lakers",
-          "url": "https://kstp.com/minnesota-sports/rudy-gobert-embraces-challenge-as-timberwolves-prepare-for-two-straight-showdown-games-vs-lakers/",
-          "source": "5 EYEWITNESS NEWS"
-        },
-        {
-          "title": "Lakers vs. Timberwolves prediction, odds, NBA picks: Use the Polymarket promo code CBSSPORTS, get a $25 bonus",
-          "url": "https://www.cbssports.com/prediction/news/lakers-vs-timberwolves-prediction-odds-nba-picks-use-the-polymarket-promo-code-cbssports-get-a-25-bonus/",
-          "source": "CBS Sports"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "memphis vs texas",
+      "title": "austin reaves",
       "traffic": 200,
       "news": [
         {
-          "title": "Memphis at No. 2 Texas: What to know for Tigers’ tough road game",
-          "url": "https://dailymemphian.com/article/69486/memphis-tigers-vs-texas-longhorns-college-basketball-preview",
-          "source": "Daily Memphian"
+          "title": "The Lakers are witnessing Austin Reaves' transformation into a star",
+          "url": "https://ca.sports.yahoo.com/news/lakers-witnessing-austin-reaves-transformation-011142161.html",
+          "source": "Yahoo"
         },
         {
-          "title": "No. 2 Texas puts unbeaten start on the line in home tilt against Memphis",
-          "url": "https://www.burntorangenation.com/texas-longhorns-basketball/108905/texas-longhorns-memphis-tigers-game-time-tv",
-          "source": "Burnt Orange Nation"
+          "title": "De’Anthony Melton (knee) downgraded to out Weds.",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/deanthony-melton-knee-downgraded-to-out-weds",
+          "source": "NBC Sports"
         },
         {
-          "title": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
-          "url": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/",
-          "source": "CBS Sports"
+          "title": "Jason Kidd Exposes Why NBA Still Denies Austin Reaves 'Enough Credit’ After 35-Point Lakers Thriller",
+          "url": "https://sports.ndtv.com/us/nba/jason-kidd-exposes-why-nba-still-denies-austin-reaves-enough-credit-after-35-point-lakers-thriller-12476904",
+          "source": "NDTV Sports"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "shai hope",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "TATA IPL Player Auction 2027 - Sunrisers Hyderabad",
+          "url": "https://www.iplt20.com/videos/s-tata-ipl-player-auction-2027-sunrisers-hyderabad-uxs2l",
+          "source": "IPL"
+        },
+        {
+          "title": "Hyderabad buy Shimron Hetmyer for just INR 2 crore!",
+          "url": "https://www.cricinfo.com/cricket-videos/ipl-2027-auction-shimron-hetmyer-1567192",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Hope’s blockbuster T20I year lands him IPL contract",
+          "url": "http://jamaica-gleaner.com/article/sports/20261217/hopes-blockbuster-t20i-year-lands-him-ipl-contract",
+          "source": "Jamaica Gleaner"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "asa tribe",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Banton tells England debutants to ‘keep their heads up’ after defeat",
+          "url": "https://uk.sports.yahoo.com/news/banton-tells-england-debutants-keep-111141817.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "South Africa v England: Ben McKinney ruled out of tour with broken finger",
+          "url": "https://www.bbc.com/sport/cricket/articles/cm9q8zzwpg18o",
+          "source": "BBC"
+        },
+        {
+          "title": "South Africa vs England: Asa Tribe makes Test debut after Jamie Smith ruled out",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "荣梓杉",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "荣梓杉待播电影制片人崩溃：被拖累，心里难受",
+          "url": "https://news.ifeng.com/c/8yvfVXrgoUI",
+          "source": "凤凰网"
+        },
+        {
+          "title": "荣姓男星玩多P拍不雅片遭捕 网疯猜是荣梓杉！ - 娱乐 - 国外娱乐 - 中港台",
+          "url": "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
+          "source": "Sin Chew Daily"
+        },
+        {
+          "title": "“朱朝阳”荣梓杉被传刑拘 微博停更一月 3部待播剧未表态",
+          "url": "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html",
+          "source": "文学城"
         }
       ],
       "geos": [
@@ -480,23 +658,95 @@
       ]
     },
     {
-      "title": "betmgm",
-      "traffic": 200,
+      "title": "tobey maguire doomsday",
+      "traffic": 100,
       "news": [
         {
-          "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
-          "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-nba-bet-up-to-1500-tonight-celtics-wizards-lakers-timberwolves",
-          "source": "Fox News"
+          "title": "The 1 Clue That Basically Confirms [Spoiler] Is Dead for Good in Avengers: Doomsday",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/1-clue-basically-confirms-spoiler-175628743.html",
+          "source": "Yahoo"
         },
         {
-          "title": "BetMGM Bonus Code GOALMAX: Get $1500 Bonus Bets for Steelers vs Jaguars, NFL MNF",
-          "url": "https://www.goal.com/en-us/betting/news/betmgm-bonus-code-goalmax-get-1500-bonus-bets-steelers-vs-jaguars-nfl-mnf-12-14/A%3Abltde46055fab726e31",
-          "source": "Goal.com"
+          "title": "The hero at the beginning of Avengers: Doomsday might not be the one from their iconic film series, thanks to this set detail",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/the-hero-at-the-beginning-of-avengers-doomsday-might-not-be-the-one-from-their-iconic-film-series-thanks-to-this-set-detail/",
+          "source": "GamesRadar+"
         },
         {
-          "title": "Claim $3,050 Bonus Bets With NBA Sportsbook Promos for Tuesday's Slate",
-          "url": "https://www.covers.com/daily-promos/sportsbook-promos-nba-tuesday-night-slate-12-15-2026",
-          "source": "Covers.com"
+          "title": "Tobey Maguire and the Iron Spider Suit in Avengers: Doomsday",
+          "url": "https://karlobag.eu/en/entertainment/tobey-maguire-s-spider-man-in-avengers-doomsday-could-get-a-new-iron-spider-suit-s7w8c/",
+          "source": "KarloBag.eu"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "criminal minds",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Matthew Gray Gubler Had No Idea 'Criminal Minds' Was Canceled Again—and His Reaction Is Absolutely Priceless",
+          "url": "https://www.goodhousekeeping.com/entertainment/tv-shows/a74632767/matthew-gray-gubler-2026-criminal-minds-evolution-canceled-reaction/",
+          "source": "Good Housekeeping"
+        },
+        {
+          "title": "Criminal Minds season 20: release window, cast and story",
+          "url": "https://adigitalboom.com/culture/criminal-minds-season-20/",
+          "source": "Digital Boom"
+        },
+        {
+          "title": "Criminal Minds: Gubler learned of cancellation at Kids’ Choice Awards",
+          "url": "https://twaslnews1.twaslnews.com/9753468/",
+          "source": "شبكة تواصل الإخبارية"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "gifts for dad",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The 4 Best Car Gadgets And Gifts For A Dad Who Has Everything",
+          "url": "https://www.bgr.com/2346588/best-car-gadget-gifts-dad-2026/",
+          "source": "BGR"
+        },
+        {
+          "title": "Gifts For Dad: VeoPulse B-PRO 2 and Garmin Dash Cam 57",
+          "url": "https://twaslnews1.twaslnews.com/9751771/",
+          "source": "شبكة تواصل الإخبارية"
+        },
+        {
+          "title": "‘The best razor I’ve ever had’: the 17 best gifts in the US for dads, according to dads | Life and style",
+          "url": "https://www.theguardian.com/thefilter-us/2026/dec/11/best-gifts-for-dads",
+          "source": "The Guardian"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "denis villeneuve",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+          "url": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po",
+          "source": "BBC"
+        },
+        {
+          "title": "Robert Pattinson's 'sense of humour' helped him land Bond role, says director",
+          "url": "https://www.lbc.co.uk/article/pattinson-sense-of-humour-bond-5HjdpbC_2/",
+          "source": "LBC"
+        },
+        {
+          "title": "Denis Villeneuve on Dune and directing the new Bond: ‘I never compromise’",
+          "url": "https://www.thetimes.com/culture/film/article/denis-villeneuve-interview-director-james-bond-007-dune-part-three-mbqqtlhsr",
+          "source": "The Times"
         }
       ],
       "geos": [
@@ -504,23 +754,23 @@
       ]
     },
     {
-      "title": "raptors vs spurs",
-      "traffic": 200,
+      "title": "london international horse show",
+      "traffic": 100,
       "news": [
         {
-          "title": "Spurs' lengthy injury report for Wednesday night at Toronto includes Wemby",
-          "url": "https://www.expressnews.com/sports/spurs/article/spurs-lengthy-injury-report-wednesday-includes-22584212.php",
-          "source": "San Antonio Express-News"
+          "title": "The horses and riders for CSI5*-W London International Horse Show 2026",
+          "url": "https://www.worldofshowjumping.com/World-Cup-events/The-horses-and-riders-for-CSI5-W-London-International-Horse-Show-2026.html",
+          "source": "World of Showjumping"
         },
         {
-          "title": "Jamison Battle (back) downgraded to out Wednesday",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-16/jamison-battle-back-downgraded-to-out-wednesday",
-          "source": "NBC Sports"
+          "title": "London International Horse Show: Watch live coverage of dressage freestyle, showjumping world cup, puissance",
+          "url": "https://www.bbc.co.uk/sport/equestrian/articles/cm0rklgdype8o",
+          "source": "BBC"
         },
         {
-          "title": "Toronto takes on San Antonio, aims for 4th straight home win",
-          "url": "https://www.foxsports.com/articles/nba/toronto-takes-on-san-antonio-aims-for-4th-straight-home-win",
-          "source": "FOX Sports"
+          "title": "*LIVE* London Horse Show results from all the showing classes as they happen",
+          "url": "https://www.horseandhound.co.uk/equestrian-sports/live/london-international-horse-show-live-showing-results",
+          "source": "Horse & Hound"
         }
       ],
       "geos": [
@@ -528,71 +778,23 @@
       ]
     },
     {
-      "title": "celtics vs wizards",
-      "traffic": 200,
+      "title": "fox news",
+      "traffic": 100,
       "news": [
         {
-          "title": "Washington Wizards vs Boston Celtics Prediction, Picks & Odds | NBA Wednesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/washington-wizards-vs-boston-celtics-prediction-odds-6019965/",
-          "source": "Sportsgambler"
+          "title": "Friday, Dec. 11 Daily Cable News Ratings: Fox News Cruises in First Place",
+          "url": "https://www.adweek.com/tvnewser/friday-dec-11-2026-daily-cable-news-ratings/",
+          "source": "ADWEEK"
         },
         {
-          "title": "12/16 Game Preview: Wizards at Celtics",
-          "url": "https://celtics.com/news/gamepreview-20261216-wasbos",
-          "source": "NBA.com"
+          "title": "Fox News Leads Cable Ratings in Its 30th Anniversary Year",
+          "url": "https://cwibc.co.id/en/fox-news-cable-ratings-leadership",
+          "source": "cwibc.co.id"
         },
         {
-          "title": "Tatum Returns, Celtics Chase 7th Straight Win in Wizards Rematch: 3 Keys, Injury Report, Prediction",
-          "url": "https://www.si.com/nba/celtics/onsi/tatum-returns-celtics-chase-7th-straight-win-in-wizards-rematch-3-keys-injury-report-prediction-01ma053xsjnc",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "hayley atwell",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Rogue Trooper: Exclusive Trailer Debut and Interview With Director Duncan Jones",
-          "url": "https://www.ign.com/articles/rogue-trooper-trailer-duncan-jones-interview",
-          "source": "IGN"
-        },
-        {
-          "title": "Jack Lowden and Sean Bean's \"jaw-dropping\" sci-fi confirms UK release date",
-          "url": "https://www.digitalspy.com/movies/a74713339/sean-beans-sci-fi-confirms-release-date/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "45 Years Later, a Sci-Fi Action Classic Gets \"Mind-Blowing\" New Movie Adaptation",
-          "url": "https://movieweb.com/rogue-trooper-trailer/",
-          "source": "MovieWeb"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "nate bittle",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "How the Raptors’ Nate Bittle went from being undrafted to guarding Wembanyama in his NBA debut",
-          "url": "https://www.thestar.com/sports/raptors/how-the-raptors-nate-bittle-went-from-undrafted-to-guarding-wemby-in-unforgettable-nba-debut/article_21be9ffb-35de-4348-95ed-19b84035e2a4.html",
-          "source": "Toronto Star"
-        },
-        {
-          "title": "Nate Bittle and the Raptors' coaching staff share the blame for his slow start",
-          "url": "https://raptorsrapture.com/nate-bittle-and-the-raptors-coaching-staff-share-the-blame-for-his-slow-start",
-          "source": "Raptors Rapture"
-        },
-        {
-          "title": "Nate Bittle's NBA debut and the 905 start the season strong I Open Gym presented by Bell",
-          "url": "https://www.nba.com/raptors/videos/nate-bittles-nba-debut-and-the-905-start-the-season-strong-i-open-gym-presented-by-bell",
-          "source": "NBA.com"
+          "title": "How did Fox News compete with CNN and MSNBC for viewers?",
+          "url": "https://www.britannica.com/biography/How-did-Fox-News-compete-with-CNN-and-MSNBC-for-viewers",
+          "source": "Britannica"
         }
       ],
       "geos": [
@@ -600,23 +802,23 @@
       ]
     },
     {
-      "title": "love island australia season 8 finale",
-      "traffic": 200,
+      "title": "kirill kudryavtsev",
+      "traffic": 100,
       "news": [
         {
-          "title": "Shock allegations aired in Love Island finale",
-          "url": "https://www.news.com.au/entertainment/tv/reality-tv/bombshell-allegations-and-surprise-twists-as-love-island-australia-crowns-season-8-winner/news-story/5fee61c57f3229a7531ca3fb1a38539c",
-          "source": "News.com.au"
+          "title": "Once overlooked on draft day, Canucks' Kudryavtsev showing he belongs",
+          "url": "https://www.sportsnet.ca/nhl/article/once-overlooked-on-draft-day-canucks-kudryavtsev-showing-he-belongs/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "Oli & Phoebe win Love Island 2026 in controversial finale",
-          "url": "https://tvtonight.com.au/2026/12/oli-phoebe-win-love-island-2026-in-controversial-finale.html",
-          "source": "TV Tonight | Australia's Leading TV Blog"
+          "title": "JPat’s Monday Mailbag: Should Kirill Kudryavtsev be a regular on Canucks’ blueline when everyone’s healthy?",
+          "url": "https://canucksarmy.com/news/jpats-monday-mailbag-should-kirill-kudryavtsev-regular-vancouver-canucks-blueline-everyone-healthy",
+          "source": "Canucks Army"
         },
         {
-          "title": "Love Island Australia's 2026 winners are announced",
-          "url": "https://www.newsbreak.com/daily-mail-560402/5073563080385-love-island-australia-s-2026-winners-are-announced",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Canucks Expand Kirill Kudryavtsev’s Role After Strong NHL Recall",
+          "url": "https://gadget.qoo10.co.id/en/news/canucks-expand-kirill-kudryavtsevs-role-after-nhl-recall/",
+          "source": "gadget.qoo10.co.id"
         }
       ],
       "geos": [
@@ -624,252 +826,27 @@
       ]
     },
     {
-      "title": "australian public ev charging rollout",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "AEMC makes final rule on EV charging infrastructure program",
-          "url": "https://esdnews.com.au/aemc-makes-final-rule-on-ev-charging-infrastructure-program/",
-          "source": "Energy Source & Distribution"
-        },
-        {
-          "title": "Networks allowed key role in kerbside EV charger plan, but private operators are not happy",
-          "url": "https://thedriven.io/2026/12/17/networks-allowed-key-role-in-kerbside-ev-charger-plan-but-private-operators-are-not-happy/",
-          "source": "The Driven"
-        },
-        {
-          "title": "Janus Electric Boosts North American Order Book as Truck Conversion Capacity Expands",
-          "url": "https://www.tradingview.com/news/smallcaps:4c192ac0c094b:0-janus-electric-boosts-north-american-order-book-as-truck-conversion-capacity-expands/",
-          "source": "TradingView"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "shane flanagan nrl coaching comeback",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Shane Flanagan opens door to stunning NRL coaching return",
-          "url": "https://au.news.yahoo.com/shane-flanagan-opens-door-stunning-001520489.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Shane Flanagan Eyes NRL Return as Storm Coach Hunt Starts",
-          "url": "https://lionsseries2025.rugby/shane-flanagan-nrl-coaching-return-storm-bellamy-dragons/",
-          "source": "https://lionsseries2025.rugby/"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "mitchell starc",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "How Rocchiccioli and a wonder ball proves post-Warne plight won’t repeat",
-          "url": "https://www.theage.com.au/sport/cricket/how-rocchiccioli-and-a-wonder-ball-proves-post-warne-plight-won-t-repeat-20261215-p61lu9.html",
-          "source": "The Age"
-        },
-        {
-          "title": "Test wrap: rookie spinner ignites Australia's hopes after Black Caps take lead",
-          "url": "https://www.illawarramercury.com.au/story/9406395/australia-v-new-zealand-first-test-day-2-live-from-perth/?src=rss",
-          "source": "Illawarra Mercury"
-        },
-        {
-          "title": "Cruel moment exposes baffling Cummins anomaly as pitch call gifts gritty visitors",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-2026-australia-vs-new-zealand-first-test-day-3-talking-points-pat-cummins-catch-no-ball-drop-pitch-corey-rocchiccioli/1bcl0jd3d9ydw1sbwcwjsnb646",
-          "source": "Fox Sports"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "dan ewing",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Home and Away star allegedly raped, tortured woman",
-          "url": "https://www.couriermail.com.au/truecrimeaustralia/police-courts-qld/actor-dan-ewing-remanded-in-custody-after-being-charged-with-rape-and-torture/news-story/1b127c413fc382862a92160e2f65eb41",
-          "source": "The Courier Mail"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "pelicans vs knicks",
+      "title": "survivor 52",
       "traffic": 100,
       "news": [
         {
-          "title": "New York Knicks vs New Orleans Pelicans Prediction, Picks & Odds | NBA Wednesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-york-knicks-vs-new-orleans-pelicans-prediction-odds-6019970/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Photos: Pelicans vs. Knicks | Game Action 12/16/26",
-          "url": "https://www.nba.com/pelicans/photos/pelicans-vs-knicks-photos-game-action-12-16-2026",
-          "source": "NBA.com"
-        },
-        {
-          "title": "The Knicks need ‘Wingstop’ for fuel. A ‘championship-caliber team’ depends on it",
-          "url": "https://www.nytimes.com/athletic/7865957/2026/12/16/knicks-wings-josh-hart-mikal-bridges-nba-wingstop/",
-          "source": "The New York Times"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "patrick stewart",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Patrick Stewart’s last day on Avengers: Doomsday set revealed in Marvel’s tribute video to late actor",
-          "url": "https://ew.com/patrick-stewart-last-day-doomsday-set-revealed-marvel-tribute-video-12381751",
+          "title": "‘Survivor 52’ trailer reveals contestants and clues for next season",
+          "url": "https://ew.com/survivor-52-trailer-reveals-contestants-and-clues-for-next-season-12387637",
           "source": "Entertainment Weekly"
         },
         {
-          "title": "How Avengers: Doomsday pays tribute to Sir Patrick Stewart in his final movie role",
-          "url": "https://www.digitalspy.com/movies/a74704582/avengers-doomsday-patrick-stewart-tribute-explained/",
-          "source": "Digital Spy"
+          "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
+          "url": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/",
+          "source": "Deadline"
         },
         {
-          "title": "'With love and gratitude': Avengers: Doomsday stars pay tribute to Patrick Stewart",
-          "url": "https://www.lbc.co.uk/article/avengers-doomsday-tribute-patrick-stewart-5HjdpWL_2/",
-          "source": "LBC"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "bill gates warning",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-          "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Bill Gates says his nightmare AI scenario is one that's already happening — and he expects it to get worse in 2027",
-          "url": "https://www.businessinsider.com/bill-gates-warns-ai-nightmare-scenario-rising-cyberattacks-2026-12",
-          "source": "Business Insider"
-        },
-        {
-          "title": "Bill Gates warns of cyberattacks 'every week' in 2027. How to prepare",
-          "url": "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-warns-increased-cyberattacks-2027-preparation-tips/93188966007/",
-          "source": "USA Today"
+          "title": "CBS Entertainment | Survivor | Survivor 52 Premieres February 24th!",
+          "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/survivor/video/?watch=174yunh52u",
+          "source": "Paramount Press Express"
         }
       ],
       "geos": [
         "CA"
-      ]
-    },
-    {
-      "title": "steve jones",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
-          "url": "https://www.foxnews.com/entertainment/sex-pistols-cancel-concerts-last-minute-guitarist-steve-jones-hospitalized",
-          "source": "Fox News"
-        },
-        {
-          "title": "Sex Pistols Guitarist Steve Jones Hospitalized",
-          "url": "https://pitchfork.com/story/sex-pistols-guitarist-steve-jones-hospitalized/",
-          "source": "Pitchfork"
-        },
-        {
-          "title": "Sex Pistols Cancel Shows After Guitarist Steve Jones Taken to Hospital",
-          "url": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
-          "source": "Rolling Stone"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "avengers secret wars",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Gambling Site Suspends ‘Avengers: Doomsday’ Prop Bets After Potential Plot Leaks",
-          "url": "https://variety.com/2026/film/news/avengers-doomsday-betting-suspended-plot-leaks-1236975682/",
-          "source": "Variety"
-        },
-        {
-          "title": "It’s a Bad Time to Be an MCU Fanboy Who Bet on the Franchise on Polymarket",
-          "url": "https://futurism.com/future-society/bad-time-mcu-fanboy-polymarket",
-          "source": "Futurism"
-        },
-        {
-          "title": "How is [SPOILER] back in Avengers: Doomsday, and what does it mean for Secret Wars?",
-          "url": "https://www.gamesradar.com/entertainment/marvel-movies/tony-stark-return-avengers-doomsday-explained-secret-wars/",
-          "source": "GamesRadar+"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "melbourne storm sign coates brothers",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "NRL: Roster relief for Storm as Coates brothers sign on",
-          "url": "https://www.espn.com.au/nrl/story/_/id/50803956/melbourne-storm-xavier-phillip-coates-sign",
-          "source": "ESPN"
-        },
-        {
-          "title": "Storm strike double blow as Coates entices brother to quit Broncos",
-          "url": "https://www.nine.com.au/sport/nrl/news-melbourne-storm-recruit-phillip-xavier-coates-brothers-brisbane-broncos-announcement-20261217-p61n7g.html",
-          "source": "Nine.com.au"
-        },
-        {
-          "title": "Coates coup: Storm beat out Broncos to secure star siblings",
-          "url": "https://www.dailytelegraph.com.au/sport/nrl/coates-coup-storm-poach-rising-star-phillip-resign-xavier-to-twoyear-extension/news-story/8db737a9cde29d05a372ee168d90b930",
-          "source": "The Daily Telegraph"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "weight loss",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Mindy Kaling Reveals Her Biggest Reason For Starting a GLP-1 (Exclusive)",
-          "url": "https://people.com/mindy-kaling-reveals-her-biggest-reason-for-starting-a-glp-1-exclusive-12385650",
-          "source": "People.com"
-        },
-        {
-          "title": "Mindy Kaling Is Finally Ready to Talk About It: She Lost Weight Using a GLP-1",
-          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/mindy-kaling-weight-loss-journey-glp1-ro-campaign-1236770054/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "Mindy Kaling Reveals She’s Taking a GLP-1 Medication for Weight Loss",
-          "url": "https://www.today.com/health/news/mindy-kaling-glp-1-medication-weight-loss-exclusive-rcna612804",
-          "source": "TODAY.com"
-        }
-      ],
-      "geos": [
-        "AU"
       ]
     }
   ]
