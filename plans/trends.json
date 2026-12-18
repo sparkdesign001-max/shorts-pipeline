@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T02:30:28.464Z",
+  "fetchedAt": "2026-12-18T08:34:25.834Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,23 @@
   ],
   "trends": [
     {
-      "title": "is whitney from my big fat fabulous life pregnant",
+      "title": "florence pugh",
       "traffic": 600,
       "news": [
         {
-          "title": "Meet Whitney Way Thore’s Fiancé, Jake Beaudoin",
-          "url": "https://people.com/who-is-jake-beaudoin-whitney-thore-12386505",
-          "source": "People.com"
+          "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+          "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+          "source": "Collider"
         },
         {
-          "title": "‘MBFFL’ Fans Question & React To Whitney Way Thore’s Pregnancy",
-          "url": "https://www.newsbreak.com/tvshowsace-510093/5076030898058-mbffl-fans-question-react-to-whitney-way-thore-s-pregnancy",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
+          "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
+          "source": "cwibc.co.id"
         },
         {
-          "title": "Whitney Way Thore Reveals Pregnancy After IUI Treatment",
-          "url": "https://demokratis.co.id/en/whitney-way-thore-pregnancy-reveal",
-          "source": "Demokratis.co.id"
+          "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
+          "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
+          "source": "bsinews.id"
         }
       ],
       "geos": [
@@ -33,48 +33,120 @@
       ]
     },
     {
-      "title": "cooper flagg",
-      "traffic": 200,
+      "title": "anya taylor-joy",
+      "traffic": 600,
       "news": [
         {
-          "title": "LeBron James, Cooper Flagg linked by teenage success",
-          "url": "https://www.nba.com/news/lebron-james-cooper-flagg-teenage-success",
-          "source": "NBA.com"
+          "title": "Anya Taylor-Joy Makes the Case for Winter Underboob in a Black Mugler Two-Piece",
+          "url": "https://www.elle.com/culture/celebrities/a74734057/anya-taylor-joy-mugler-underboob-outfit-december-2026-photos/",
+          "source": "ELLE"
         },
         {
-          "title": "Mavericks' Cooper Flagg Joins Luka Dončić in Rare Company",
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5074405376664-mavericks-cooper-flagg-joins-luka-don-i-in-rare-company",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Anya Taylor-Joy’s Naked Top Is Made of Nothing but Strings of Jewels",
+          "url": "https://www.instyle.com/anya-taylor-joy-naked-top-made-nothing-strings-jewels-dune-12374911",
+          "source": "InStyle"
         },
         {
-          "title": "Three things to watch as Mavs' Flagg chases LeBron record vs. Sixers",
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/cooper-flagg-sixers-vs-mavericks-lebron-james/775120/",
-          "source": "NBC Sports Philadelphia"
+          "title": "Anya Taylor-Joy braves the winter chill in underboob-baring cutout dress",
+          "url": "https://pagesix.com/2026/12/17/style/anya-taylor-joy-braves-the-winter-chill-in-underboob-baring-cutout-dress/",
+          "source": "Page Six"
         }
       ],
       "geos": [
-        "GB",
+        "CA",
         "AU"
       ]
     },
     {
-      "title": "football carabao cup draw",
-      "traffic": 10000,
+      "title": "theranos elizabeth holmes",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
+          "title": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+          "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+          "source": "NBC News"
+        },
+        {
+          "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+          "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+          "source": "The New York Times"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "sta vs str",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Melbourne Stars v Adelaide Strikers: match preview",
+          "url": "https://www.cricket.com.au/news/4625037/melbourne-stars-adelaide-strikers-big-bash-league-bbl16-match-preview-venue-team-news-predicted-xi-how-to-watch-broadcast-get-tickets",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "STA vs STR Match 5 Prediction, Match Preview And Playing XIs",
+          "url": "https://www.cricketnmore.com/cricket-news/sta-vs-str-match-5-prediction-match-preview-and-playing-xis-210482",
+          "source": "Cricketnmore"
+        },
+        {
+          "title": "Stars & Strikers squads, no Blackford, Jordan available & Canes carnage",
+          "url": "https://honeyball.com.au/2026/12/18/stars-strikers-squads-no-blackford-jordan-available-canes-carnage/",
+          "source": "Honeyball"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "bbc iplayer",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "EastEnders confirms Peter Beale's game-changing discovery in early iPlayer release",
+          "url": "https://www.digitalspy.com/soaps/eastenders/a74730093/eastenders-peter-discovers-lauren-mark-affair/",
+          "source": "Digital Spy"
+        },
+        {
+          "title": "Peter exposes Lauren's affair and a twist follows as EastEnders spoilers reveal what happens next",
+          "url": "https://metro.co.uk/2026/12/17/peter-exposes-laurens-affair-a-twist-follows-eastenders-spoilers-reveal-happens-next-29854764/",
+          "source": "Metro.co.uk"
+        },
+        {
+          "title": "'Anyone else notice it?' Eagle-eyed EastEnders fans spot hidden error as Peter makes a shocking discovery",
+          "url": "https://www.tvguide.co.uk/articles/eagle-eyed-eastenders-fans-spot-hidden-error-peter-makes-shock-discovery/",
+          "source": "TVGuide.co.uk"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "charlie stayt",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
           "source": "BBC"
         },
         {
-          "title": "Carabao Cup Semi-Final draw details",
-          "url": "https://efl.com/news/2026/december/15/carabao-cup-semi-final-draw-details/",
-          "source": "EFL"
+          "title": "BBC set to axe more TV shows… despite new tax for every home to pay",
+          "url": "https://inews.co.uk/news/bbc-axe-tv-shows-despite-tax-4989425",
+          "source": "The i Paper"
         },
         {
-          "title": "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-          "url": "https://www.skysports.com/football/news/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
-          "source": "Sky Sports"
+          "title": "BBC’s £500m cost-cutting drive will need to go further, say insiders",
+          "url": "https://www.theguardian.com/media/2026/dec/17/bbc-500m-cost-cutting-drive-licence-fee-freeze",
+          "source": "The Guardian"
         }
       ],
       "geos": [
@@ -82,46 +154,22 @@
       ]
     },
     {
-      "title": "chargers vs 49ers",
-      "traffic": 2000,
+      "title": "naga munchetty",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Thursday Night NFL tips and Bet Builder - San Francisco 49ers @ Los Angeles Chargers",
-          "url": "https://www.sportinglife.com/nfl/news/thursday-night-nfl-tips-and-bet-builder-san-francisco-49ers-los-angeles-chargers/236091",
-          "source": "Sporting Life"
-        },
-        {
-          "title": "3 things to watch for on 49ers-Chargers: Last week doesn’t change anything for LA",
-          "url": "https://www.ninersnation.com/san-francisco-49ers-analysis/167382/3-things-to-watch-for-on-49ers-chargers-last-week-doesnt-change-anything-for-la",
-          "source": "Niners Nation"
-        },
-        {
-          "title": "Polymarket promo code CBSSPORTS: Land $25 bonus for 49ers-Chargers, Thursday Night Football predictions",
-          "url": "https://www.cbssports.com/nfl/news/polymarket-promo-code-cbssports-land-25-bonus-for-49ers-chargers-thursday-night-football-predictions/",
-          "source": "CBS Sports"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "1p veg",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Aldi, Lidl and Morrisons drop Christmas veg to just 1p in new low",
-          "url": "https://www.thegrocer.co.uk/news/aldi-lidl-and-morrisons-drop-christmas-veg-to-just-1p-in-new-low/727042.article",
-          "source": "The Grocer"
-        },
-        {
-          "title": "Aldi and Morrisons slash vegetable prices in major Christmas offer",
-          "url": "https://www.independent.co.uk/bulletin/news/aldi-morrisons-christmas-veg-offer-1p-b3104883.html",
+          "title": "BBC star salaries list: More than 50 presenters earn £200,000+ a year",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/bbc-star-salaries-full-list-b3104300.html",
           "source": "The Independent"
         },
         {
-          "title": "Lidl introduces new 5p rule in all UK stores from Friday",
-          "url": "https://www.express.co.uk/news/uk/2275118/lidl-introduces-new-5p-rule",
+          "title": "BBC bosses told to ‘get a grip’ on stars’ inflated salaries under new plans",
+          "url": "https://www.thesun.co.uk/news/41416973/bbc-bosses-inflated-salaries-top-stars-pay-cap/",
+          "source": "The Sun"
+        },
+        {
+          "title": "BBC star salaries revealed as Brits forced to pay £150 fee - paid over £440K",
+          "url": "https://www.express.co.uk/news/uk/2274915/bbc-star-salaries-forcing-brits-pay",
           "source": "Daily Express"
         }
       ],
@@ -130,47 +178,23 @@
       ]
     },
     {
-      "title": "trent williams",
+      "title": "dune 3",
       "traffic": 1000,
       "news": [
         {
-          "title": "A week in the life of Trent Williams: Legendary lifts, boxing and tuna fish sandwiches",
-          "url": "https://www.nytimes.com/athletic/7863637/2026/12/15/49ers-trent-williams-left-tackle-exclusive/",
-          "source": "The New York Times"
+          "title": "‘Dune: Part Three’ Spicing Up $19M+ U.S. Previews — Box Office Update",
+          "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
+          "source": "Deadline"
         },
         {
-          "title": "49ers overreactions: Is prime-time matchup vs. struggling Chargers a trap game?",
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/overreactions-los-angeles-chargers-rams/1988666/",
-          "source": "NBC Sports Bay Area & California"
+          "title": "The Major Differences Between Dune: Part Three and Its Book, Dune Messiah",
+          "url": "https://www.vanityfair.com/story/dune-part-three-book-vs-movie",
+          "source": "Vanity Fair"
         },
         {
-          "title": "Trent Williams: We’re not unstoppable, we have to be on point every week",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trent-williams-were-not-unstoppable-we-have-to-be-on-point-every-week",
-          "source": "NBC Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "best steam winter sale games",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Deal | Best Steam Deck games under $10 in Steam's Winter Sale",
-          "url": "https://www.notebookcheck.net/Best-Steam-Deck-games-under-10-in-Steam-s-Winter-Sale.1481920.0.html",
-          "source": "Notebookcheck"
-        },
-        {
-          "title": "Steam's Winter Sale Is Live With the Last Good PC Gaming Sale of 2026",
-          "url": "https://www.polygon.com/steam-winter-sale-best-discounts-price-cut-goty-game-picks/",
-          "source": "Polygon.com"
-        },
-        {
-          "title": "Mythwright Unveils Mega Discounts With Up To 80% Off At The Steam Winter Sale",
-          "url": "https://www.gamespress.com/Mythwright-Unveils-Mega-Discounts-With-Up-To-80-Off-At-The-Steam-Winte",
-          "source": "Games Press"
+          "title": "In Denis Villeneuve and Tanya Lapointe's vast 'Dune' universe is a story close to home in Quebec",
+          "url": "https://www.thestar.com/entertainment/movies/in-denis-villeneuve-and-tanya-lapointe-s-vast-dune-universe-is-a-story-close-to-home-in-quebec/article_db253ac3-0229-5a9c-a26e-bfb58446b817.html",
+          "source": "Toronto Star"
         }
       ],
       "geos": [
@@ -178,23 +202,23 @@
       ]
     },
     {
-      "title": "justin langer",
+      "title": "sydney fc vs perth glory",
       "traffic": 1000,
       "news": [
         {
-          "title": "Cricket Australia boss disappointed by Perth pitch after call for less lively decks",
-          "url": "https://www.abc.net.au/news/2026-12-17/todd-greenberg-australia-new-zealand-test-pitches/107512388",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "ALM Match Preview: Griff stresses the positives ahead of Sydney FC trip",
+          "url": "https://perthglory.com.au/news/alm-match-preview-griff-stresses-the-positives-ahead-of-sydney-fc-trip/",
+          "source": "Perth Glory"
         },
         {
-          "title": "What Cricket Australia boss thinks of flatter pitches",
-          "url": "https://www.canberratimes.com.au/story/9411853/what-cricket-australia-boss-thinks-of-flatter-pitches/",
-          "source": "The Canberra Times"
+          "title": "Sydney FC vs Perth Glory Prediction, Betting Tips, Lineups & Odds | 18 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-perth-glory-prediction-lineups-odds-2026-12-18/",
+          "source": "Sportsgambler"
         },
         {
-          "title": "Simon Katich responds over $20 million cricket farce as Aussies cop 28-year first in Adelaide Test",
-          "url": "https://au.news.yahoo.com/simon-katich-responds-over-20-million-cricket-farce-as-aussies-cop-28-year-first-in-adelaide-test-051201231.html",
-          "source": "Yahoo News Australia"
+          "title": "Sydney FC v Perth Glory Prediction: 3.00 Sky Blues to send Perth packing",
+          "url": "https://news.bet365.com/en-gb/article/football-sydney-fc-perth-glory-prediction-and-tips/2026121614244410930",
+          "source": "news.bet365.com"
         }
       ],
       "geos": [
@@ -202,23 +226,66 @@
       ]
     },
     {
-      "title": "george kittle wife",
+      "title": "blood test",
       "traffic": 500,
       "news": [
         {
-          "title": "George Kittle’s Wife Claire Reveals She Friend-Zoned the NFL Star for Six Months Before They Started Dating",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-kittle-wife-claire-reveals-213019042.html",
-          "source": "Yahoo"
+          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+          "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+          "source": "The New York Times"
         },
         {
-          "title": "George Kittle’s Wife Claire Admits She ‘Friend-Zoned’ the 49ers Star for ‘6 Months’ Before Their Marriage (Exclusive)",
-          "url": "https://people.com/george-kittle-wife-claire-admits-she-friend-zoned-him-for-months-before-marriage-exclusive-12357396",
-          "source": "People.com"
+          "title": "FDA grants first approval to multicancer test for people 50 and older",
+          "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
+          "source": "CNN"
         },
         {
-          "title": "All About George Kittle’s Wife, Claire Kittle, and Her Relationship with the San Francisco 49ers Player",
-          "url": "https://people.com/all-about-george-kittle-wife-claire-kittle-12377923",
-          "source": "People.com"
+          "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.",
+          "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+          "source": "CBS News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "peter siddle",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Toyota recreates Peter Siddle’s Ashes birthday hat-trick in new ‘Legendary Moments’ campaign via Gemba",
+          "url": "https://campaignbrief.com/toyota-recreates-peter-siddles-ashes-birthday-hat-trick-in-new-legendary-moments-campaign/",
+          "source": "Campaign Brief"
+        },
+        {
+          "title": "Peter Siddle's birthday hat-trick immortalised in ad",
+          "url": "https://7news.com.au/video/news/peter-siddles-birthday-hat-trick-immortalised-in-ad-bc-6409829248112",
+          "source": "7NEWS"
+        },
+        {
+          "title": "Toyota Recreates Peter Siddle’s Birthday Hat-Trick In Fun Spot",
+          "url": "https://www.bandt.com.au/peter-siddles-hat-trick-on-his-birthday-is-recreated-for-a-fun-toyota-spot/",
+          "source": "B&T"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "olivia munn",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Olivia Munn, Carson Daly and More Stars Reveal the Deeply Personal Reasons They Give Back",
+          "url": "https://www.usmagazine.com/celebrity-news/news/olivia-munn-carson-daly-and-more-stars-who-give-back/",
+          "source": "Us Weekly"
+        },
+        {
+          "title": "Olivia Munn Is 'Much More Easy' on Herself After Cancer Diagnosis: 'My Focus Has Changed'",
+          "url": "https://okmagazine.com/p/olivia-munn-much-more-easy-herself-cancer-diagnosis/",
+          "source": "OK! Magazine USA"
         }
       ],
       "geos": [
@@ -226,23 +293,23 @@
       ]
     },
     {
-      "title": "beast games",
-      "traffic": 500,
+      "title": "owen wilson",
+      "traffic": 200,
       "news": [
         {
-          "title": "Israeli and Palestinian Contestants Face off on Mr. Beast's 'Beast Games' – Onscreen and Off",
-          "url": "https://www.haaretz.com/us-news/2026-12-17/ty-article/.premium/israeli-and-palestinian-contestants-face-off-on-mr-beasts-beast-games/000001a2-84d3-de8a-abe2-9cd3b9bf0000",
-          "source": "Haaretz"
+          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
+          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/",
+          "source": "Deadline"
         },
         {
-          "title": "Palestinian contestant accuses MrBeast's reality show of misrepresenting her",
-          "url": "https://www.thenationalnews.com/arts-culture/film-tv/2026/12/17/palestinian-contestant-accuses-mrbeasts-reality-show-of-misrepresenting-her/",
-          "source": "The National"
+          "title": "Apple TV’s beloved sports comedy “Stick” scores another round on the green with a season three renewal",
+          "url": "https://www.apple.com/tv-pr/news/2026/12/apple-tvs-beloved-sports-comedy-stick-scores-another-round-on-the-green-with-a-season-three-renewal/",
+          "source": "Apple"
         },
         {
-          "title": "Palestinian MrBeast's Games contestant disputes 'peace' edit with ‘Israeli’ contestant",
-          "url": "https://en.royanews.tv/news/77322/Palestinian-MrBeast's-Games-contestant-disputes-'peace'-edit-with-%E2%80%98Israeli%E2%80%99-contestant",
-          "source": "Roya News English"
+          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
+          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/",
+          "source": "Collider"
         }
       ],
       "geos": [
@@ -250,23 +317,47 @@
       ]
     },
     {
-      "title": "76ers vs mavericks",
-      "traffic": 500,
+      "title": "guardians of the galaxy",
+      "traffic": 200,
       "news": [
         {
-          "title": "Live updates: Sixers find momentum early vs. Mavs in hopes to snap 4-game skid",
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/sixers-vs-mavericks-live-updates-lebron-james-jaylen-brown/774869/",
-          "source": "NBC Sports Philadelphia"
+          "title": "Chris Pratt has an idea for Guardians Of The Galaxy Vol. 4 , in case you were wondering",
+          "url": "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
+          "source": "A.V. Club"
         },
         {
-          "title": "DraftKings NBA Pick6 Fantasy Basketball Picks Today: Top Picks for 12/17/26",
-          "url": "https://dknetwork.draftkings.com/2026/12/17/draftkings-nba-pick6-fantasy-basketball-picks-today-top-picks-for-12-17-26/",
-          "source": "DraftKings Network"
+          "title": "Chris Pratt Talks About What He Thinks Peter Quill/Star-Lord Is Up to Now and Pitches an Idea for the Character's Solo Movie",
+          "url": "https://geektyrant.com/news/chris-pratt-talks-about-what-he-thinks-peter-quillstar-lord-is-up-to-now-and-pitches-an-idea-for-the-characters-solo-movie",
+          "source": "GeekTyrant"
         },
         {
-          "title": "LeBron says ‘So it’ll be fine’ as slumping 76ers welcome Mavericks",
-          "url": "https://www.thesportsleader.com/2026/12/17/lebron-says-so-itll-be-fine-as-slumping-76ers-welcome-mavericks/",
-          "source": "KNBR"
+          "title": "Chris Pratt’s Star-Lord Solo Movie Idea Is Exactly What the Marvel Superhero Needs Next",
+          "url": "https://comicbook.com/movies/news/star-lord-mcu-return-chris-pratt-fish-out-of-water-guardians-of-the-galaxy-vol-3/",
+          "source": "ComicBook.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "talksport 2",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Latest. Jamaal Lascelles announces retirement",
+          "url": "https://www.newcastleunited.com/en/news/jamaal-lascelles-announces-retirement",
+          "source": "Newcastle United"
+        },
+        {
+          "title": "Jamaal Lascelles retires from professional football and walks into new job",
+          "url": "https://talksport.com/football/4770040/jamaal-lascelles-retires-new-job/",
+          "source": "talkSPORT"
+        },
+        {
+          "title": "Ex-Newcastle captain Jamaal Lascelles retires at 33 and instantly lands new job",
+          "url": "https://www.thesun.co.uk/sport/41395717/newcastle-captain-jamaal-lascelles-retires-33-new-job/",
+          "source": "The Sun"
         }
       ],
       "geos": [
@@ -274,127 +365,71 @@
       ]
     },
     {
-      "title": "nuggets vs hawks",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Nuggets host Hawks on Thursday",
-          "url": "https://nuggets.com/news/nuggets-host-hawks-on-tuesday",
-          "source": "NBA.com"
-        },
-        {
-          "title": "NBA Best Bets: 2 Player Prop Picks for Nuggets vs Hawks Tonight",
-          "url": "https://www.actionnetwork.com/nba/nba-best-bets-for-sixers-vs-mavericks-pacers-vs-blazers-more-thursday-december-17",
-          "source": "Action Network"
-        },
-        {
-          "title": "Atlanta Hawks vs Denver Nuggets Prediction, Picks & Odds | NBA Thursday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/atlanta-hawks-vs-denver-nuggets-prediction-odds-6019976/",
-          "source": "Sportsgambler"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "mila kunis",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "santi aldama",
+      "title": "disneyplus",
       "traffic": 200,
       "news": [
         {
-          "title": "Mavericks are overlooking how important Santi Aldama really is",
-          "url": "https://thesmokingcuban.com/mavericks-overlooking-how-important-santi-aldama-really-is",
-          "source": "The Smoking Cuban"
-        },
-        {
-          "title": "Santi Aldama Scores 10 in Mavericks' Win at Nets on Wednesday",
-          "url": "https://knup.com/sports/nba/player-news/performance/santi-aldama-performance-12-16-2026-729083/",
-          "source": "knup.com"
-        },
-        {
-          "title": "Makin’ moves in his first Mavs start 💪 #santialdama #dallasmavs #nbahighlights",
-          "url": "https://bvmsports.com/2026/12/14/makin-moves-in-his-first-mavs-start-%F0%9F%92%AA-santialdama-dallasmavs-nbahighlights/",
-          "source": "BVM Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "oronde gadsden",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Oronde Gadsden II finds end zone in win Sunday",
-          "url": "https://www.fantasypros.com/nfl/news/626530/oronde-gadsden-ii-finds-end-zone-win-sunday.php",
-          "source": "FantasyPros"
-        },
-        {
-          "title": "Oronde Gadsden Breaks catchless streak in Week 14 win",
-          "url": "https://www.thefantasyfootballers.com/news/653130/oronde-gadsden-ii-breaks-catchless-streak-in-week-14-win/",
-          "source": "Fantasy Footballers Podcast"
-        },
-        {
-          "title": "Oronde Gadsden II Week 15 Preview vs. the 49ers",
-          "url": "https://sportssd.iheart.com/content/2026-12-17-oronde-gadsden-ii-week-15-preview-vs-the-49ers/",
-          "source": "San Diego Sports 760"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "kate winslet",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "‘Lord of the Rings: Hunt for Gollum’ Trailer: Jamie Dornan Is Aragorn, Ian McKellen Back as Gandalf in First Look at Prequel",
-          "url": "https://variety.com/2026/film/news/lord-of-the-rings-hunt-for-gollum-trailer-jamie-dornan-aragorn-1236735912/",
+          "title": "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
+          "url": "https://variety.com/2026/tv/news/chad-powers-renewed-third-final-season-hulu-1236977566/",
           "source": "Variety"
         },
         {
-          "title": "Lord of the Rings fans say Jamie Dornan's casting as Aragorn is \"top tier.\" with some mistaking him for Viggo",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/lord-rings-fans-jamie-dornans-105758145.html",
-          "source": "Yahoo"
+          "title": "Glen Powell to maintain Chad Powers ruse for one more season",
+          "url": "https://www.avclub.com/chad-powers-season-three-renewal-glen-powell-hulu",
+          "source": "A.V. Club"
         },
         {
-          "title": "‘The Lord Of The Rings: Hunt For Gollum’ Trailer: Kate Winslet, Anya Taylor-Joy & More Are On A Quest",
-          "url": "https://deadline.com/2026/12/lord-of-the-rings-hunt-for-gollum-trailer-1237249576/",
+          "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+          "url": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
+          "source": "TVLine"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "christmas music",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+          "url": "https://eia.media/en/article/world/spanish-city-murcia-christmas-music-edict",
+          "source": "eia.media"
+        },
+        {
+          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+          "url": "https://www.aol.co.uk/articles/not-merrily-high-spanish-city-151249000.html",
+          "source": "AOL.co.uk"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jumanji",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "‘Jumanji’ Stars Dwayne Johnson and Kevin Hart Insist ‘Open World’ Is Franchise’s Last Film: ‘Nobody Believes Us’",
+          "url": "https://variety.com/2026/film/columns/jumanji-dwayne-johnson-kevin-hart-open-world-last-film-1236977893/",
+          "source": "Variety"
+        },
+        {
+          "title": "‘Jumanji: Open World’ Red Carpet: Dwayne Johnson, Nick Jonas, Kevin Hart & More",
+          "url": "https://deadline.com/gallery/jumanji-open-world-red-carpet-photos/",
           "source": "Deadline"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "anthropic",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Introducing Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "source": "Anthropic"
         },
         {
-          "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-          "url": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-          "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-          "source": "WIRED"
+          "title": "Dwayne Johnson Reveals Hidden Nod to Robin Williams in Jumanji: Open World",
+          "url": "https://www.eonline.com/news/1438900/dwayne-johnson-reveals-necklace-is-robin-williams-nod-in-final-jumanji",
+          "source": "E! News"
         }
       ],
       "geos": [
@@ -402,95 +437,23 @@
       ]
     },
     {
-      "title": "fantastic four",
+      "title": "明天的天氣",
       "traffic": 200,
       "news": [
         {
-          "title": "Avengers: Doomsday Toy Leak Ties Back to This Infamous Doctor Doom Story",
-          "url": "https://www.polygon.com/avengers-doomsday-latverian-witches/",
-          "source": "Polygon.com"
+          "title": "明天天氣北台灣高溫約26℃ 冷氣團周六入夜南下 下周一晚間低溫探11℃",
+          "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%8C%97%E5%8F%B0%E7%81%A3%E9%AB%98%E6%BA%AB%E7%B4%8426%E2%84%83-%E5%86%B7%E6%B0%A3%E5%9C%98%E5%91%A8%E5%85%AD%E5%85%A5%E5%A4%9C%E5%8D%97%E4%B8%8B-%E4%B8%8B%E5%91%A8%E4%B8%80%E6%99%9A%E9%96%93%E4%BD%8E%E6%BA%AB%E6%8E%A211%E2%84%83-095655507.html",
+          "source": "Yahoo新聞"
         },
         {
-          "title": "Avengers: Doomsday's Multiversal Cannons & Power Sources Finally Unite The Fantastic Four With The X-Men, Wakandans, and Avengers",
-          "url": "https://thedirect.com/article/avengers-doomsdays-multiversal-cannons-power-source",
-          "source": "The Direct"
+          "title": "冰箱門要開了！冷空氣再增強專家警告超冷：非階梯式降溫- 生活",
+          "url": "https://www.chinatimes.com/realtimenews/20261218002759-260405",
+          "source": "中時新聞網"
         },
         {
-          "title": "Avengers: Doomsday: Doctor Doom's Connection To The Fantastic Four Explained",
-          "url": "https://www.looper.com/2348749/avengers-doomsday-doctor-doom-connection-fantastic-four-explained/",
-          "source": "Looper"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "pacers vs trail blazers",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Portland Trail Blazers vs Indiana Pacers Prediction, Picks & Odds | NBA Thursday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-indiana-pacers-prediction-odds-6019974/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Polymarket Promo Code: Get a $25 Bonus on Portland Trail Blazers at Indiana Pacers",
-          "url": "https://www.oddschecker.com/us/insight/nba/cng205-20261217-polymarket-promo-code-get-a-$25-bonus-on-portland-trail-blazers-at-indiana-pacers",
-          "source": "Oddschecker"
-        },
-        {
-          "title": "Indiana Pacers hope to continue home surge vs. Ja Morant, Trail Blazers: Preview, Starters, Injuries, How to Watch",
-          "url": "https://www.si.com/nba/pacers/onsi/indiana-pacers-hope-to-continue-home-surge-vs-ja-morant-trail-blazers-preview-starters-injuries-how-to-watch-01ma30ttkvta",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "james marsden",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
-          "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
-          "source": "Den of Geek"
-        },
-        {
-          "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
-          "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
-          "source": "People.com"
-        },
-        {
-          "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
-          "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "love island australia season 8 finale",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Which ‘Love Island Australia’ Couples Are Still Together After Season 8?",
-          "url": "https://www.cadillacnews.com/entertainment/which-love-island-australia-couples-are-still-together-after-season-8/article_b802d1b7-8a32-56db-94ad-284751976803.html",
-          "source": "Cadillac News"
-        },
-        {
-          "title": "Love Island Australia’s Zach and Nat have ‘split’ and he’s reportedly seeing someone new",
-          "url": "https://thetab.com/realityshrine/2026/12/15/love-island-australias-zach-and-nat-have-split-and-hes-reportedly-seeing-someone-new/",
-          "source": "The Tab"
-        },
-        {
-          "title": "Which ‘Love Island Australia’ Season 8 Couples Are Still Together?",
-          "url": "https://www.yahoo.com/entertainment/slideshows/love-island-australia-season-8-201421267.html",
-          "source": "Yahoo"
+          "title": "全台變天了！挑戰強烈大陸冷氣團 「斷崖式跌10℃」急凍時間曝",
+          "url": "https://www.teepr.com/1970778/mollylin/%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1-334/",
+          "source": "TEEPR 亮新聞"
         }
       ],
       "geos": [
@@ -498,23 +461,47 @@
       ]
     },
     {
-      "title": "george kittle",
+      "title": "caroline elliott",
       "traffic": 200,
       "news": [
         {
-          "title": "George Kittle and Seth Rollins Share an Unexpected WWE Connection That 49ers Fans Should Know",
-          "url": "https://www.si.com/onsi/athlete-lifestyle/george-kittle-and-seth-rollins-share-an-unexpected-wwe-connection-that-49ers-fans-should-know",
-          "source": "Sports Illustrated"
+          "title": "B.C. First Nations leaders call AG Elliott’s new litigation path ‘political theatre’",
+          "url": "https://www.biv.com/news/economy-law-politics/bc-first-nations-leaders-call-ag-elliotts-new-litigation-path-political-theatre-13145397",
+          "source": "Business in Vancouver"
         },
         {
-          "title": "Kaelon Black puts 49ers back on top with 8-yard TD",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kaelon-black-puts-49ers-back-on-top-with-8-yard-td",
-          "source": "NBC Sports"
+          "title": "Rescinding of Civil Litigation Directives is Political Theatre that Signals a Return to Adversarial Approaches",
+          "url": "https://www.newswire.ca/fr/news-releases/rescinding-of-civil-litigation-directives-is-political-theatre-that-signals-a-return-to-adversarial-approaches-895099567.html",
+          "source": "PR Newswire Canada"
         },
         {
-          "title": "Purdy's pump-fake TD pass finds Kittle for a 6-yard score",
-          "url": "https://www.nfl.com/videos/purdy-s-pump-fake-td-pass-finds-kittle-for-a-6-yard-score",
+          "title": "B.C. Conservatives to let government lawyers argue Indigenous title is ‘extinguished’",
+          "url": "https://vancouversun.com/news/bc-conservatives-move-to-allow-government-lawyers-to-argue-extinguishment-of-indigenous-title/",
+          "source": "Vancouver Sun"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "chargers standings",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How Chargers interim OC Shane Day got Justin Herbert back on track in 3-TD outing vs. Raiders",
+          "url": "https://www.nfl.com/news/how-chargers-interim-oc-shane-day-got-justin-herbert-back-on-track-in-3-td-outing-vs-raiders",
           "source": "NFL.com"
+        },
+        {
+          "title": "Can Shane Day keep Chargers' offense, Justin Herbert rolling against 49ers?",
+          "url": "https://www.espn.com/nfl/story/_/id/50800762/los-angeles-chargers-justin-herbert-shane-day-first-game",
+          "source": "ESPN"
+        },
+        {
+          "title": "Raiders: How Justin Herbert picked apart Rob Leonard’s 3rd down defense",
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/148942/raiders-chargers-justin-herbert-rob-leonard-3rd-down",
+          "source": "Silver And Black Pride"
         }
       ],
       "geos": [
@@ -522,180 +509,22 @@
       ]
     },
     {
-      "title": "man overboard",
+      "title": "loki",
       "traffic": 200,
       "news": [
         {
-          "title": "Search Underway for Cruise Passenger Who Went Overboard Off New Zealand Coast: Reports",
-          "url": "https://people.com/cruise-passenger-overboard-new-zealand-coast-search-underway-12389365",
-          "source": "People.com"
+          "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
+          "url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+          "source": "Collider"
         },
         {
-          "title": "Passenger overboard from cruise ship off Hawke's Bay, search underway",
-          "url": "https://www.1news.co.nz/2026/12/17/passenger-overboard-from-cruise-ship-off-hawkes-bay-search-underway/",
-          "source": "1News"
+          "title": "Everything From Loki You Need To Know To Understand Avengers: Doomsday (TVA, World Heart, & More)",
+          "url": "https://screenrant.com/loki-avengers-doomsday-need-to-know-world-heart-multiverse-tree/",
+          "source": "ScreenRant"
         },
         {
-          "title": "Mayday calls broadcast overnight in search for person overboard from cruise ship",
-          "url": "https://www.stuff.co.nz/nz-news/361072546/mayday-calls-broadcast-overnight-search-person-overboard-cruise-ship",
-          "source": "Stuff"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jacob duffy",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "What does New Zealand's bowling bench look like?",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-2nd-test-jacob-duffy-ajaz-patel-michael-rae-and-matt-fisher-are-options-for-new-zealand-1567070",
-          "source": "Cricinfo"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "scott boland",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
-          "url": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "‘Bro, you are sick': Rival left in awe of Aussie hero's 'unreal' act",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/alex-carey-devon-conway-exchange-interview-video-day-one-second-test-australia-new-zealand/10n0betjbp30j1dx4rhuuladgz",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "‘Better than Marsh’: Aussies’ only certainty as flat tracks reveal brutal truths",
-          "url": "https://www.codesports.com.au/cricket/alex-careys-brilliance-the-only-certainty-for-australia-as-flat-pitches-reveal-questions-over-pace-attack-captaincy-succession/news-story/708ebcc7169f66df1ef73372a912476b",
-          "source": "CODE Sports"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jaylen brown",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Jaylen Brown could return to 76ers' lineup Thursday vs. Mavs",
-          "url": "https://www.nba.com/news/jaylen-brown-could-return-thursday-vs-mavs",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Full injury report for Sixers-Mavericks",
-          "url": "https://www.phillyvoice.com/sixers-76ers-news-analysis-vs-mavericks-injury-report-jaylen-brown-dean-wade-return-date-nba-rumors/",
-          "source": "PhillyVoice"
-        },
-        {
-          "title": "The 76ers need Jaylen Brown back just to quiet the trade drama",
-          "url": "https://thesixersense.com/the-76ers-need-jaylen-brown-back-just-to-quiet-the-trade-drama",
-          "source": "The Sixer Sense"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "florence pugh",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Don’t Expect Florence Pugh to Partake in ‘Pughsday’",
-          "url": "https://www.vulture.com/article/florence-pugh-dune-doomsday-pughsday.html",
-          "source": "Vulture"
-        },
-        {
-          "title": "\"Not Your Average Workday—With 30 Superheroes on Set\"",
-          "url": "https://www.bluewin.ch/en/people/not-your-average-workday-with-30-superheroes-on-set-li.3712708",
-          "source": "blue News"
-        },
-        {
-          "title": "‘Pughsday’ Is Here as Florence Pugh Stars in ‘Avengers: Doomsday’ and ‘Dune 3’",
-          "url": "https://www.mensjournal.com/entertainment/pughsday-is-here-as-florence-pugh-stars-in-avengers-doomsday-and-dune-3",
-          "source": "Men's Journal"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "tyrese maxey",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "76ers’ Nick Nurse isn’t ready to give up on Tyrese Maxey-Anfernee Simons pairing just yet",
-          "url": "https://sports.yahoo.com/nba/articles/76ers-nick-nurse-isn-t-005930753.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Nick Nurse Keeps Maxey Simons Partnership in 76ers Rotation",
-          "url": "https://www.suaralandak.co.id/en/nurse-maxey-simons-76ers-partnership",
-          "source": "www.suaralandak.co.id"
-        },
-        {
-          "title": "76ers Coach Nick Nurse Keeps Maxey Simons Pairing in Rotation",
-          "url": "https://demokratis.co.id/en/nurse-maxey-simons-pairing",
-          "source": "Demokratis.co.id"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "guhle",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Ivan Demidov, Kaiden Guhle, Chris Kreider To Travel With Canadiens",
-          "url": "https://www.prohockeyrumors.com/2026/12/ivan-demidov-kaiden-guhle-chris-kreider-to-travel-with-canadiens.html",
-          "source": "Pro Hockey Rumors"
-        },
-        {
-          "title": "Canadiens’ Kreider, Guhle, Demidov to travel with team on three-game road trip",
-          "url": "https://www.tsn.ca/nhl/article/canadiens-kreider-guhle-demidov-to-travel-with-team-on-three-game-road-trip/",
-          "source": "TSN"
-        },
-        {
-          "title": "Canadiens Practice Notes: Potential All-Stars, Injury Updates",
-          "url": "https://sportsnaut.com/nhl/montreal-canadiens/canadiens-all-stars-voting-injuries-kreider-demidov-guhle",
-          "source": "Sportsnaut"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "tobey maguire",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The [SPOILER] suit from Avengers: Doomsday's opening is a concept idea 25 years in the making",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/spoiler-suit-avengers-doomsdays-opening-115912580.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Avengers: Doomsday Finally Answers the Big Question About Tobey Maguire",
-          "url": "https://www.superherohype.com/movies/717995-tobey-maguire-avengers-doomsday-cameo",
-          "source": "SuperHeroHype"
-        },
-        {
-          "title": "Does Spider-Man Die In Avengers: Doomsday? Fans Are Split Over Two Peters And The Reports Say Something Very Different",
-          "url": "https://www.mcgoo.com.au/does-spider-man-die-in-doomsday/",
+          "title": "'Imagine if it was variant of loki': Did Doom Kill Loki to Create Battleworld for Secret Wars — or Was It Only a Variant?",
+          "url": "https://www.mcgoo.com.au/imagine-if-it-was-variant-of-loki-did-doom-kill-loki-to-create-battleworld-for-secret-wars-or-was-it-only-a-variant/",
           "source": "www.mcgoo.com.au"
         }
       ],
@@ -704,23 +533,23 @@
       ]
     },
     {
-      "title": "anne nguyen ministre",
-      "traffic": 100,
+      "title": "viola davis",
+      "traffic": 200,
       "news": [
         {
-          "title": "«Je n’ai jamais menti sur mon CV»: Anne Nguyen donne sa première entrevue depuis le scandale",
-          "url": "https://www.tvanouvelles.ca/2026/12/17/je-nai-jamais-menti-sur-mon-cv-anne-nguyen-donne-sa-premiere-entrevue-depuis-le-scandale",
-          "source": "TVA Nouvelles"
+          "title": "Viola Davis, 61, Coordinates With Daughter Genesis, 16, for Rare Red-Carpet Outing",
+          "url": "https://www.instyle.com/viola-davis-coordinates-daughter-genesis-rare-red-carpet-appearance-avengers-premiere-12383050",
+          "source": "InStyle"
         },
         {
-          "title": "Le fil politique | D’Astous plaide le « gros bon sens » pour les bâtiments patrimoniaux",
-          "url": "https://www.lapresse.ca/actualites/politique/2026-12-17/le-fil-politique/d-astous-plaide-le-gros-bon-sens-pour-les-batiments-patrimoniaux.php",
-          "source": "La Presse"
+          "title": "VIOLA DAVIS AND DAUGHTER GENESIS ATTEND ‘AVENGERS: DOOMSDAY’ PREMIERE",
+          "url": "https://bckonline.com/2026/12/15/viola-davis-and-daughter-genesis-attend-avengers-doomsday-premiere/",
+          "source": "BCK Online"
         },
         {
-          "title": "« Je n'ai jamais prétendu avoir des qualifications que je n'ai pas », dit Anne Nguyen",
-          "url": "https://ici.radio-canada.ca/videos/1-10838871/je-n-ai-jamais-pretendu-avoir-qualifications-que-je-n-ai-pas-dit-anne-nguyen",
-          "source": "Radio-Canada"
+          "title": "Viola Davis stuns in black satin with daughter at Doomsday",
+          "url": "https://rollingout.com/2026/12/18/viola-davis-empty-nest-daughter-genesis/",
+          "source": "Rolling Out"
         }
       ],
       "geos": [
@@ -728,71 +557,47 @@
       ]
     },
     {
-      "title": "keenan allen",
-      "traffic": 100,
+      "title": "paul walter",
+      "traffic": 200,
       "news": [
         {
-          "title": "49ers' Keenan Allen Revenge Game on Tap as Chargers Scramble for Answers",
-          "url": "https://ca.sports.yahoo.com/news/49ers-keenan-allen-revenge-game-230003516.html",
-          "source": "Yahoo"
+          "title": "IPL 2027 Auction | Meet ‘Tall Paul’, the 6ft 7in Englishman who took a decade to reach the IPL",
+          "url": "https://openthemagazine.com/sports/ipl-2027-auction-meet-tall-paul-the-6ft-7in-englishman-who-took-a-decade-to-reach-the-ipl",
+          "source": "Open Magazine"
         },
         {
-          "title": "Allen prepares for reunion against Chargers as 1st-time division champ",
-          "url": "https://www.thescore.com/news/3685258/allen-prepares-for-reunion-against-chargers-as-1-st-time-division-champ",
-          "source": "theScore"
+          "title": "Who knew Paul Walter, Sonny Baker? For DC and LSG, they were already ‘family’",
+          "url": "https://indianexpress.com/article/sports/cricket/who-knew-paul-walter-sonny-baker-dc-lsg-already-family-11010302/",
+          "source": "The Indian Express"
         },
         {
-          "title": "Keenan Allen is a MUST START in Fantasy Football for Week 15",
-          "url": "https://www.yardbarker.com/nfl/articles/keenan_allen_is_a_must_start_in_fantasy_football_for_week_15/s1_17814_44728112",
-          "source": "Yardbarker"
+          "title": "IPL 2027 Auction: Paul Walter sold to Delhi Capitals for Rs 5.2 crore",
+          "url": "https://www.rediff.com/cricket/commentary/2026/dec/16/ipl-2027-auction-paul-walter-sold-to-delhi-capitals-for-rs-5.2-crore/0ed2bd88ccb8404301da4c572c523c0e",
+          "source": "Rediff.com"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "celine dion",
-      "traffic": 100,
+      "title": "hau hoang",
+      "traffic": 200,
       "news": [
         {
-          "title": "Céline Dion’s new documentary ‘I Will Go On’ follows return to the stage",
-          "url": "https://globalnews.ca/news/12196388/celine-dion-new-documentary-i-will-go-on-details/",
-          "source": "Global News"
+          "title": "Cuộc đời ngắn ngủi và tươi đẹp của Hậu Hoàng",
+          "url": "https://vnexpress.net/cuoc-doi-ngan-ngui-va-tuoi-dep-cua-hau-hoang-5157439.html",
+          "source": "VnExpress"
         },
         {
-          "title": "Céline Dion to Open Up About Returning to the Stage After Stiff-Person Syndrome Diagnosis in New Documentary",
-          "url": "https://people.com/celine-dion-speak-performing-stiff-person-syndrome-diagnosis-new-doc-12385552",
-          "source": "People.com"
+          "title": "21 ngày chống chọi ung thư của Hậu Hoàng trước khi qua đời",
+          "url": "https://znews.vn/21-ngay-chong-choi-ung-thu-cua-hau-hoang-truoc-khi-qua-doi-post1704203.html",
+          "source": "Znews"
         },
-        {
-          "title": "Céline Dion’s return to the stage chronicled in forthcoming Prime Video documentary",
-          "url": "https://montreal.citynews.ca/2026/12/16/celine-dions-return-to-the-stage-chronicled-in-forthcoming-prime-video-documentary/",
-          "source": "CityNews Montreal"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "hậu hoàng",
-      "traffic": 100,
-      "news": [
         {
           "title": "Hậu Hoàng qua đời ở tuổi 32",
           "url": "https://tuoitre.vn/hau-hoang-qua-doi-100261217075331152.htm",
           "source": "Báo Tuổi Trẻ"
-        },
-        {
-          "title": "Hậu Hoàng qua đời ở tuổi 32",
-          "url": "https://dantri.com.vn/giai-tri/hau-hoang-qua-doi-o-tuoi-32-20261216194311313.htm",
-          "source": "Báo Dân trí"
-        },
-        {
-          "title": "Hậu Hoàng ra đi ở tuổi 32: Vì sao ung thư máu diễn tiến quá nhanh?",
-          "url": "https://znews.vn/hau-hoang-ra-di-o-tuoi-32-vi-sao-ung-thu-mau-dien-tien-qua-nhanh-post1704127.html",
-          "source": "Znews"
         }
       ],
       "geos": [
@@ -800,23 +605,191 @@
       ]
     },
     {
-      "title": "kyra pollard",
+      "title": "uganda national cricket team vs united arab emirates national cricket team standings",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "UAE v Uganda | Match Highlights | Cricket World Cup Qualifier Play-off 2026",
+          "url": "https://www.icc-cricket.com/videos/uae-v-uganda-match-highlights-cricket-world-cup-qualifier-play-off-2026",
+          "source": "ICC"
+        },
+        {
+          "title": "UAE Secures Dominant 9-Wicket Victory Over Uganda in ICC Cricket World Cup Qualifier Play-off",
+          "url": "https://english.ratopati.com/story/91437/uaes-stunning-win-over-uganda-moves-them-up-to-third-place",
+          "source": "Ratopati"
+        },
+        {
+          "title": "Khuzaima Tanveer Takes Four Wickets Against Uganda",
+          "url": "https://www.suaralandak.co.id/en/tanveer-four-wickets-uganda",
+          "source": "www.suaralandak.co.id"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "xqc",
       "traffic": 100,
       "news": [
         {
-          "title": "Star confirms Aussie romance with pash pic",
-          "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/benson-boone-goes-instagramofficial-with-aussie-tiktok-star-kyra-pollard-in-kissing-photo/news-story/edd3a650e4109e32dac6458a0c7171f0",
-          "source": "News.com.au"
+          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html",
+          "source": "Yahoo Tech"
         },
         {
-          "title": "Why millions of people around the world just learned this Aussie’s name",
-          "url": "https://www.nine.com.au/entertainment/celebrity/benson-boone-girlfriend-kyra-pollard-relationship-who-is-australian-tiktok-star-20261218-p61nhk.html",
-          "source": "Nine.com.au"
+          "title": "xQc Builds Game with AI Swarms and Zero Code",
+          "url": "https://x.com/i/trending/2131792954289422681",
+          "source": "X"
         },
         {
-          "title": "Benson Boone and Girlfriend Kyra Pollard Go Instagram Official",
-          "url": "https://people.com/benson-boone-and-girlfriend-kyra-pollard-go-instagram-official-12388800",
+          "title": "The Worst People You’ve Heard Of Are Giving Themselves AI Psychosis Live On Twitch",
+          "url": "https://aftermath.site/xqc-asmongold-ai-vibecoding-twitch-kick/",
+          "source": "Aftermath"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "andrew garfield",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Andrew Garfield Can’t Help but Laugh as Humanity’s Future Rests in the Hands of AI",
+          "url": "https://www.thewrap.com/industry-news/tech/andrew-garfield-artificial-intelligence-sam-altman-ai-future/",
+          "source": "TheWrap"
+        },
+        {
+          "title": "Andrew Garfield Reveals Why It Was ‘Harder’ Playing OpenAI’s Sam Altman Than Facebook Co-Founder",
+          "url": "https://people.com/andrew-garfield-says-playing-sam-altman-was-harder-than-eduardo-saverin-12385753",
           "source": "People.com"
+        },
+        {
+          "title": "Andrew Garfield Says Playing Sam Altman Was Harder Than Role In The Social Network",
+          "url": "https://www.yahoo.com/entertainment/videos/andrew-garfield-says-playing-sam-110000400.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "hugh jackman",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
+          "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Hugh Jackman & Ridley Scott's Adaptation of 143-Year-Old Classic Adds 3 TV Stars",
+          "url": "https://movieweb.com/treasure-island-hugh-jackman-ridley-scott-cast-update/",
+          "source": "MovieWeb"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "cillian murphy",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'Avengers: Doomsday’ Reinforces a Major Doom Fan Theory With This Important Reveal",
+          "url": "https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/",
+          "source": "Collider"
+        },
+        {
+          "title": "Avengers: Doomsday Finally Settles Cillian Murphy Rumors With Doctor Doom Detail",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-finally-settles-cillian-010000804.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "EXCLUSIVE: Avengers Doomsday directors address Cillian Murphy rumours, tease Colin Farrell team-up",
+          "url": "https://www.joe.ie/movies-tv/avengers-doomsday-cillian-murphy-dr-doom-colin-farrell-russo-brothers-interview-899543",
+          "source": "JOE.ie"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "sicario",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Asesinan a hombre y lesionan a mujer en estacionamiento",
+          "url": "https://diario.mx/juarez/2026/dec/17/asesinan-a-hombre-y-lesionan-a-mujer-en-estacionamiento-1153609.html",
+          "source": "El Diario"
+        },
+        {
+          "title": "Sujetos Armados Atacan a Pareja en Plaza Comercial de Ciudad Juárez; Hay un Muerto",
+          "url": "https://www.nmas.com.mx/chihuahua/seguridad/balaceras/sujetos-armados-atacan-a-pareja-en-plaza-comercial-de-ciudad-juarez-hay-un-muerto/",
+          "source": "N+"
+        },
+        {
+          "title": "Lo asesinan en estacionamiento de Plaza Juárez Mall🎦",
+          "url": "https://puentelibre.mx/local/ciudadjuarez-sspm-homicidio-plaza-comercial-17-diciembre-2026/",
+          "source": "Puente Libre"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "insurer",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Fitch Downgrades EquiTrust, the Insurer Sold by Magic Johnson",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-18/fitch-downgrades-equitrust-the-insurer-sold-by-magic-johnson",
+          "source": "Bloomberg"
+        },
+        {
+          "title": "Cornwall sees 46 new charities registered as community groups grow",
+          "url": "https://www.falmouthpacket.co.uk/news/26824477.cornwall-sees-46-new-charities-registered-past-year/",
+          "source": "Falmouth Packet"
+        },
+        {
+          "title": "Ceredigion sees 10 new charities as insurer warns of responsibilities",
+          "url": "https://www.tivysideadvertiser.co.uk/news/26827861.10-new-charities-registered-ceredigion-insurer-warns/",
+          "source": "Tivyside Advertiser"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "steve witkoff",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+          "source": "The Guardian"
+        },
+        {
+          "title": "World news, G20 live: Donald Trump’s son-in-law and chief negotiator gives ‘jaw-dropping’ answer on Ukraine",
+          "url": "https://www.adelaidenow.com.au/news/world/world-news-g20-live/live-coverage/06b98f2a43de30943eb35ae864263e5e",
+          "source": "Adelaide Now"
+        },
+        {
+          "title": "Trump’s peace negotiating team won’t say Russia invaded Ukraine",
+          "url": "https://www.ms.now/11th-hour/watch/trump-s-peace-negotiating-team-won-t-say-russia-invaded-ukraine-2524152899900",
+          "source": "MS NOW"
         }
       ],
       "geos": [
@@ -824,23 +797,23 @@
       ]
     },
     {
-      "title": "joel embiid",
+      "title": "ash barty united cup perth",
       "traffic": 100,
       "news": [
         {
-          "title": "Agent touts Joel Embiid's impact for 76ers, says it'll continue as rumors swirl",
-          "url": "https://www.espn.com.au/nba/story/_/id/50801114/nick-nurse-says-76ers-looking-trade-joel-embiid",
-          "source": "ESPN"
+          "title": "‘Really special’: Barty’s shock return",
+          "url": "https://www.theaustralian.com.au/breaking-news/ash-barty-to-make-return-alongside-mark-philippoussis-at-united-cup-in-perth/news-story/cd3e10c2eb1bd3092e5f9ee1e5f5f71b",
+          "source": "The Australian"
         },
         {
-          "title": "Trade Rumors: Davis, Embiid, Kings, Nets, Pacers, Pistons, Celtics",
-          "url": "https://www.hoopsrumors.com/2026/12/trade-rumors-davis-embiid-kings-nets-pacers-pistons-celtics.html",
-          "source": "Hoops Rumors"
+          "title": "Ashleigh Barty set to participate in ‘legends match’ tennis event alongside Mark Philippoussis",
+          "url": "https://malaysia.news.yahoo.com/ashleigh-barty-set-participate-legends-113000546.html",
+          "source": "Yahoo"
         },
         {
-          "title": "NBA trade rumors 2026-27: What direction will 76ers go at deadline? Chase Anthony Davis?",
-          "url": "https://www.nbcsports.com/nba/news/nba-trade-rumors-2026-27-what-direction-will-76ers-go-at-deadline-chase-anthony-davis",
-          "source": "NBC Sports"
+          "title": "Ash Barty Joins United Cup Legends Match in Perth",
+          "url": "https://www.suaralandak.co.id/en/ash-barty-united-cup-perth",
+          "source": "www.suaralandak.co.id"
         }
       ],
       "geos": [
