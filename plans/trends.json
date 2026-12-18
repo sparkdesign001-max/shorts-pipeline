@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:32:59.214Z",
+  "fetchedAt": "2026-12-18T20:21:01.041Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,74 @@
   ],
   "trends": [
     {
-      "title": "netflix",
-      "traffic": 6000,
+      "title": "lecce vs inter",
+      "traffic": 6200,
       "news": [
         {
-          "title": "U.S. Congressional reps question FIFA over Netflix World Cup deal",
-          "url": "https://www.nytimes.com/athletic/7871644/2026/12/18/netflix-fifa-world-cup-congress-moments-caucus/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-          "url": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-          "source": "ESPN"
-        },
-        {
-          "title": "Netflix wins US rights for 2030 & 2034 World Cups",
-          "url": "https://www.bbc.com/sport/football/articles/cmy9771elvwjo",
+          "title": "Lecce vs Inter Milan: Italian Serie A stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/cqx2xz4rn868t",
           "source": "BBC"
+        },
+        {
+          "title": "Chivu demands Inter finds winning form immediately",
+          "url": "https://www.beinsports.com/en-nz/football/serie-a/articles/chivu-demands-inter-finds-winning-form-immediately-2026-12-17",
+          "source": "beIN SPORTS"
+        },
+        {
+          "title": "Lecce vs Inter LIVE at 8.45pm: latest team news, Provedel favoured over Martinez",
+          "url": "https://www.goal.com/en/news/lecce-vs-inter-live-at-8-45pm-latest-team-news-provedel-favoured-over-martinez/bltded8460e03e27cf4",
+          "source": "Goal.com"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA",
+        "AU"
+      ]
+    },
+    {
+      "title": "bayern vs werder",
+      "traffic": 20500,
+      "news": [
+        {
+          "title": "Watch: Bundesliga - Bayern Munich v Werder Bremen",
+          "url": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: FC Bayern vs. Werder Bremen, Bundesliga",
+          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-bayern-vs.-werder-bremen-bundesliga-md14",
+          "source": "FC Bayern"
+        },
+        {
+          "title": "Breaking: Aleksandar Pavlović out for Bayern Munich vs. Werder Bremen",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/295680/breaking-aleksandar-pavlovic-out-for-bayern-munich-vs-werder-bremen",
+          "source": "Bavarian Football Works"
+        }
+      ],
+      "geos": [
+        "US",
+        "AU"
+      ]
+    },
+    {
+      "title": "astartes 2",
+      "traffic": 600,
+      "news": [
+        {
+          "title": "Watch Astartes II on Warhammer TV right now",
+          "url": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/",
+          "source": "Warhammer Community"
+        },
+        {
+          "title": "Astartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere",
+          "url": "https://www.bubbleblabber.com/2026/12/astartes-ii-final-trailer-drops-ahead-of-december-18-warhammer-premiere/",
+          "source": "Bubbleblabber"
+        },
+        {
+          "title": "'Astartes II' Hits Warhammer TV December 18",
+          "url": "https://www.awn.com/news/astartes-ii-hits-warhammer-tv-december-18",
+          "source": "Animation World Network"
         }
       ],
       "geos": [
@@ -33,23 +84,23 @@
       ]
     },
     {
-      "title": "ncaa volleyball championships",
-      "traffic": 50000,
+      "title": "bayern - werder bremen",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Louisville sweeps Penn State, reaches 3rd NCAA women's volleyball final",
-          "url": "https://www.espn.com/college-sports/story/_/id/50814336/louisville-sweeps-penn-state-reaches-3rd-ncaa-women-volleyball-final",
-          "source": "ESPN"
+          "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
+          "url": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel",
+          "source": "Kicker"
         },
         {
-          "title": "UofL advances to National Championship",
-          "url": "https://www.wlky.com/article/uofl-advances-to-national-championship-volleyball/74738092",
-          "source": "WLKY"
+          "title": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
+          "url": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942",
+          "source": "BILD"
         },
         {
-          "title": "Louisville Heads South to Face Penn State in National Semifinal",
-          "url": "https://gocards.com/news/2026/12/16/womens-volleyball-louisville-heads-south-to-face-penn-state-in-national-semifinal",
-          "source": "gocards.com"
+          "title": "FC Bayern vor dem Spiel gegen Werder Bremen: Kompany trotzt den Besserwissern - Sport - SZ.de",
+          "url": "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647",
+          "source": "SZ.de"
         }
       ],
       "geos": [
@@ -57,215 +108,47 @@
       ]
     },
     {
-      "title": "louise millington",
-      "traffic": 2000,
+      "title": "christmas number 1",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Sir Ranulph Fiennes’s wife stripped of power of attorney",
-          "url": "https://www.telegraph.co.uk/news/2026/12/18/ranulph-fiennes-wife-stripped-of-power-of-attorney/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "Ranulph Fiennes’s wife stripped of power of attorney by court",
-          "url": "https://www.thetimes.com/uk/law/article/ranulph-fiennes-wife-power-of-attorney-stripped-l6hjtrks9",
-          "source": "The Times"
-        },
-        {
-          "title": "Ranulph Fiennes’ friends to seek court order to see explorer before ‘it’s too late’",
-          "url": "https://www.independent.co.uk/news/uk/home-news/ranulph-fiennes-courts-wife-b3099187.html",
-          "source": "The Independent"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "japan earthquake",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Major magnitude 7.1 earthquake strikes off coast of northern Japan, along the Pacific Ring of Fire",
-          "url": "https://www.foxweather.com/weather-news/magnitude-7-2-earthquake-strikes-off-coast-northern-japan",
-          "source": "FOX Weather"
-        },
-        {
-          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan's weather agency says",
-          "url": "https://abcnews.com/International/wireStory/quake-recording-magnitude-72-shakes-eastern-hokkaido-japans-139034695",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "A quake recording magnitude 7.2 shakes eastern Hokkaido, Japan’s weather agency says",
-          "url": "https://apnews.com/article/japan-earthquake-72-hokkaido-57d880a85382001640df3bd35cbeea68",
-          "source": "AP News"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "crime",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "'We're tackling mental health, not crime': Why police want to stop answering these 999 calls",
-          "url": "https://www.bbc.co.uk/news/articles/cwz0kz2gglpeo",
-          "source": "BBC"
-        },
-        {
-          "title": "Police may need to be stricter about response to mental health calls – Farrell",
-          "url": "https://www.independent.co.uk/news/uk/home-news/police-nhs-scotland-government-b3105047.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Should the police be responding to mental health calls?",
-          "url": "https://www.bbc.co.uk/news/videos/cmjeqqk02g4vo",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "vera",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Beloved ITV detective series starring Brenda Blethyn set for reboot – with a twist",
-          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/vera-itv-prequel-series-brenda-blethyn-b3104732.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Huge ITV drama Vera set to be rebooted just a year after being axed – but with a major twist",
-          "url": "https://www.thesun.co.uk/tv/41415023/vera-itv-drama-reboot-twist/",
-          "source": "The Sun"
-        },
-        {
-          "title": "Brenda Blethyn's beloved detective Vera tipped to return to screens in new prequel series played by new star",
-          "url": "https://www.radiotimes.com/tv/drama/vera-brenda-blethyn-prequel-itv-newsupdate/",
-          "source": "Radio Times"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "earthquake today",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Magnitude 7.1 earthquake felt in Russia, Japan; tsunami threat issued",
-          "url": "https://www.usatoday.com/story/news/world/2026/12/18/earthquake-japan-russa-at-magnitude-tsunami-threat/93292557007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Magnitude 7.1 earthquake strikes Russia's Shikotan region, USGS says",
-          "url": "https://www.reuters.com/business/environment/magnitude-71-earthquake-strikes-russias-shikotan-region-usgs-says-2026-12-18/",
-          "source": "Reuters"
-        },
-        {
-          "title": "Magnitude 7.1 earthquake strikes near Russia's Kuril Islands, triggering tsunami threat",
-          "url": "https://www.accuweather.com/en/weather-news/magnitude-7-1-earthquake-strikes-near-russias-kuril-islands-triggering-tsunami-threat/1976327",
-          "source": "AccuWeather"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "hbomax",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "An R-Rated Batman Movie Is Climbing The HBO Max Streaming Charts",
-          "url": "https://www.bgr.com/2348078/batman-knightfall-part-1-r-rated-movie-streaming-hbo-max/",
-          "source": "BGR"
-        },
-        {
-          "title": "‘Batman: Knightfall Part 2: Knightquest’ Review: DC’s Most Brutal Batman Movie in Years Is Nearly Perfect",
-          "url": "https://collider.com/batman-knightfall-part-2-knightquest-review/",
-          "source": "Collider"
-        },
-        {
-          "title": "DC Studios' 76-Minute R-Rated Batman Sequel Is a Streaming Hit After Just 1 Day",
-          "url": "https://www.cbr.com/batman-knightfall-part-2-knightquest-superhero-success-pvod-december-2026/",
-          "source": "Comic Book Resources"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "stranger things",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Stranger Things Meets It: Welcome To Derry In Netflix’s 26-Part Sci-Fi Masterpiece",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/stranger-things-meets-welcome-derry-020017293.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "HBO’s Best Stephen King Adaptation Highlights What Stranger Things Was Missing",
-          "url": "https://screenrant.com/it-welcome-to-derry-more-horror-than-stranger-things/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Stranger Things Season 6: Netflix Reveals What's Next for the Franchise After the Finale",
-          "url": "https://aktualita.co/en/entertainment/stranger-things-season-6-netflix-spinoff",
-          "source": "Aktualita.co"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "le journal de montréal",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "L'avion utilisé par un fugitif américain pour fuir vers la Russie a été retrouvé au Québec",
-          "url": "https://www.journaldemontreal.com/2026/12/17/lavion-utilise-par-un-fugitif-americain-pour-fuire-vers-la-russie-a-ete-retrouve-au-quebec",
-          "source": "Le Journal de Montréal"
-        },
-        {
-          "title": "Chasse à l’homme au Québec: l’avion d’un fugitif américain retrouvé à Saint-Hyacinthe",
-          "url": "https://www.noovo.info/nouvelles/patrouille/article/chasse-a-lhomme-au-quebec-lavion-dun-fugitif-americain-retrouve-a-saint-hyacinthe/",
-          "source": "Noovo Info"
-        },
-        {
-          "title": "«Y'a TELLEMENT de questions!»: l'avion d'un fugitif russe retrouvé… au Québec",
-          "url": "https://www.qub.ca/video/20261218-07-26-55-203-2010001750",
-          "source": "QUB radio"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "sonny baker",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Fast-rising Sonny Baker becomes IPL’s most expensive England player",
-          "url": "https://www.theguardian.com/sport/2026/dec/16/england-sonny-baker-signed-delhi-capitals-ipl-auction-cricket",
+          "title": "Elton John breaks Kate Bush’s record for longest path to UK No 1 with Step Into Christmas",
+          "url": "https://www.theguardian.com/music/2026/dec/18/elton-john-breaks-kate-bushs-record-for-longest-path-to-uk-no-1-with-step-into-christmas",
           "source": "The Guardian"
         },
         {
-          "title": "'Baker is a huge punt on an untested commodity'",
-          "url": "https://www.cricinfo.com/cricket-videos/ipl-2027-auction-sonny-baker-is-a-huge-punt-on-an-untested-commodity-1567313",
-          "source": "Cricinfo"
+          "title": "Elton John’s Step Into Christmas finally reaches No 1 after 53 years",
+          "url": "https://www.telegraph.co.uk/news/2026/12/18/elton-johns-step-into-christmas-charts/",
+          "source": "The Telegraph"
         },
         {
-          "title": "Sonny Baker’s £2m deal shows the cricket world has gone mad",
-          "url": "https://www.thetimes.com/sport/cricket/article/ben-stokes-ipl-bidding-war-md39lszhp",
-          "source": "The Times"
+          "title": "Elton John breaks unusual record after Step Into Xmas makes No1 for 1st time",
+          "url": "https://www.thesun.co.uk/tvandshowbiz/41439122/elton-john-record-christmas-charts/",
+          "source": "The Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "the guardian australia",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+          "url": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Fresh detail from Akram investigation suggests the royal commission might be right on one point",
+          "url": "https://www.smh.com.au/politics/federal/fresh-detail-from-akram-investigation-suggests-the-royal-commission-might-be-right-on-one-point-20261219-p61nku.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Bondi massacre inquiry’s 74 findings blasted for failing to tackle Islamic extremism",
+          "url": "https://www.theaustralian.com.au/nation/politics/nofault-failure-virginia-bells-final-bondi-royal-commission-report-finds-noone-to-blame/news-story/0b3366f5cc46300057a9c7e1e184d4ce",
+          "source": "The Australian"
         }
       ],
       "geos": [
@@ -273,22 +156,70 @@
       ]
     },
     {
-      "title": "swimming australia olympic swimmers feud",
-      "traffic": 500,
+      "title": "jon scheyer",
+      "traffic": 2000,
       "news": [
         {
-          "title": "‘The girls carry the team’: Social media feud erupts between Olympic swimming stars",
-          "url": "https://www.smh.com.au/sport/swimming/the-girls-carry-the-team-social-media-feud-erupts-between-olympic-swimming-stars-20261218-p61nj7.html",
-          "source": "SMH.com.au"
+          "title": "Williams, Howard set career highs as Duke rolls past Grambling State, 99-64",
+          "url": "https://247sports.com/college/duke/article/williams-howard-set-career-highs-as-duke-rolls-past-grambling-state-99-64-294536219/",
+          "source": "247Sports"
         },
         {
-          "title": "Aussie swim stars in ugly spat, feud exposed",
-          "url": "https://www.dailytelegraph.com.au/sport/olympics/swimming/rift-exposed-as-aussie-swimming-stars-in-ugly-social-media-spat/news-story/9b4092bc96ba712da8011609f0b54251",
-          "source": "The Daily Telegraph"
+          "title": "What Scheyer Said After The Grambling Game",
+          "url": "https://www.dukebasketballreport.com/main/98976/what-scheyer-said-after-the-grambling-game",
+          "source": "Duke Basketball Report"
         },
         {
-          "title": "‘The girls carry’: Aussie swim stars caught in fiery exchange with male teammates",
-          "url": "https://www.nine.com.au/sport/swimming/news-mollie-ocallaghan-kaylee-mckeown-flynn-south-kyle-chalmers-social-media-exchange-swimming-australia-response-20261218-p61nmh.html",
+          "title": "Duke 99-64 Grambling (Dec 17, 2026) Game Recap",
+          "url": "https://www.espn.com/mens-college-basketball/recap/_/gameId/401909691",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "lecce - inter",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Lecce-Inter, le probabili formazioni: torna Bisseck, ma Chivu cambia a centrocampo",
+          "url": "https://video.gazzetta.it/video-lecce-inter-le-probabili-formazioni-torna-bisseck-ma-chivu-cambia-a-centrocampo/23d392cb-f3e8-4c05-92c2-c4bfc6b69xlk",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Lecce Inter DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/lecce-inter-diretta-e-foto_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
+          "source": "ANSA"
+        },
+        {
+          "title": "XVIª Giornata girone d’andata: LECCE vs INTER – Le Formazioni Ufficiali",
+          "url": "https://www.lecceoggi.com/xvia-giornata-girone-dandata-lecce-vs-inter-le-formazioni-ufficiali/",
+          "source": "LecceOggi"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "brisbane weather",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Perth’s official Christmas Day weather forecast revealed",
+          "url": "https://www.perthnow.com.au/news/christmas/christmas-day-weather-in-perth-official-bureau-of-meteorology-forecast-tips-38c-sunny-conditions-c-23317417",
+          "source": "PerthNow"
+        },
+        {
+          "title": "Rain cools off Queensland this weekend, uncertainty around tropical low",
+          "url": "https://www.abc.net.au/news/2026-12-19/showers-storms-qld-this-weekend-low-chance-tropical-low/107516994",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "What will the weather be like in your city on Christmas Day?",
+          "url": "https://www.nine.com.au/australia-news/christmas-day-weather-forecast-australia-20261218-p61nm5.html",
           "source": "Nine.com.au"
         }
       ],
@@ -297,205 +228,23 @@
       ]
     },
     {
-      "title": "cbc kids",
-      "traffic": 200,
+      "title": "steam games",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Your answers: Are you a firework fan or critic? | story | Kids News",
-          "url": "https://www.cbc.ca/kidsnews/post/your-answers-are-you-a-firework-fan-or-critic",
-          "source": "CBC"
+          "title": "6 underappreciated games to buy in the Steam Winter Sale",
+          "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+          "source": "PC Gamer"
         },
         {
-          "title": "WATCH — Where is winter? Here’s why it’s been so mild across Canada | videoclip | Kids News",
-          "url": "https://www.cbc.ca/kidsnews/post/watch-where-is-winter-heres-why-its-been-so-mild-across-canada",
-          "source": "CBC"
+          "title": "Deal | Best Steam Deck games under $10 in Steam's Winter Sale",
+          "url": "https://www.notebookcheck.net/Best-Steam-Deck-games-under-10-in-Steam-s-Winter-Sale.1481920.0.html",
+          "source": "Notebookcheck"
         },
         {
-          "title": "Nice weather, eh!",
-          "url": "https://thehighlander.ca/2026/12/16/nice-weather-eh/",
-          "source": "thehighlander.ca"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "the handmaid's tale",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "'Mare of Easttown' Meets 'The Handmaid's Tale' in Hulu's 7-Part Thriller Miniseries",
-          "url": "https://collider.com/under-the-banner-of-heaven-mare-of-easttown-meets-handmaids-tale-hulu-thriller/",
-          "source": "Collider"
-        },
-        {
-          "title": "Yvonne Strahovski unpacks surprise ‘Handmaid’s Tale’ reunion in ‘Bad Monkey’ Season 2",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/yvonne-strahovski-unpacks-surprise-handmaid-204500243.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "world chess",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "World Chess signs exclusive chess betting memorandum with BETBY",
-          "url": "https://uk.finance.yahoo.com/news/world-chess-signs-exclusive-chess-073300665.html",
-          "source": "Yahoo Finance UK"
-        },
-        {
-          "title": "Betby signs MoU to bring more chess events to sportsbooks",
-          "url": "https://www.intergameonline.com/sports-betting/news/betby-signs-mou-to-bring-more-chess-events-to-sportsbooks",
-          "source": "InterGame Online"
-        },
-        {
-          "title": "World Chess Signs Exclusive Partnership Memorandum With BETBY",
-          "url": "https://demokratis.co.id/en/world-chess-betby-partnership",
-          "source": "Demokratis.co.id"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "denny hamlin",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Denny Hamlin 2026 season in review",
-          "url": "https://www.nascar.com/news-media/2026/12/15/denny-hamlin-2026-season-in-review/",
-          "source": "NASCAR.com"
-        },
-        {
-          "title": "Autosport Top 50 of 2026: #8 Denny Hamlin",
-          "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-8-denny-hamlin/10883292/",
-          "source": "Autosport"
-        },
-        {
-          "title": "Denny Hamlin, Chase Briscoe Rehash Indianapolis Controversy",
-          "url": "https://heavy.com/sports/nascar/denny-hamlin-chase-briscoe-rehash-indianapolis-controversy/",
-          "source": "Heavy.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "tom shaw",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Former Lincoln City Head Coach Bags League One Role",
-          "url": "https://staceywest.net/2026/12/18/former-lincoln-city-head-coach-bags-league-one-role/",
-          "source": "The Stacey West"
-        },
-        {
-          "title": "Wycombe Wanderers appoint former Lincoln City boss as assistant coach",
-          "url": "https://www.bucksfreepress.co.uk/highwycombe/26829358.ex-lincoln-city-boss-tom-shaw-joins-wycombe-wanderers/",
-          "source": "Bucks Free Press"
-        },
-        {
-          "title": "Sacked Lincoln City Boss Finds New League One Role",
-          "url": "https://footballlowdown.com/sacked-lincoln-city-boss-finds-new-league-one-role/",
-          "source": "Football Lowdown"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "jessica biel",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Jessica Biel admits deep resentment over Justin Timberlake’s acting career: ‘This is f–ked up’",
-          "url": "https://pagesix.com/2026/12/17/celebrity-news/jessica-biel-admits-resentment-over-husband-justin-timberlakes-acting-career/",
-          "source": "Page Six"
-        },
-        {
-          "title": "Justin Timberlake Felt ‘Abandoned’ After Jessica Biel Took Role That Kept Her from Tour",
-          "url": "https://people.com/justin-timberlake-felt-abandoned-after-jessica-biel-took-role-that-kept-her-from-tour-12383873",
-          "source": "People.com"
-        },
-        {
-          "title": "Justin Timberlake & Jessica Biel Reveal Issues in Their Marriage Due to Work, Discuss Feelings of Resentment & Abandonment",
-          "url": "https://www.justjared.com/2026/12/18/justin-timberlake-jessica-biel-reveal-issues-in-their-marriage-due-to-work-discuss-feelings-of-resentment-abandonment/",
-          "source": "Just Jared"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "when is will best hosting itv's this morning",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Strictly's Will Best lands major TV hosting job after announcing radio exit",
-          "url": "https://www.digitalspy.com/tv/reality-tv/a74740893/strictly-will-best-tv-hosting-this-morning/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "'Nervous' Strictly star Will Best bags huge new TV hosting job in 'pinch-me moment' after quitting radio show",
-          "url": "https://www.thesun.co.uk/tv/41427631/strictly-star-bags-huge-tv-job/",
-          "source": "The Sun"
-        },
-        {
-          "title": "Will Best to host This Morning with Josie Gibson next week as he admits he's 'nervous'",
-          "url": "https://www.tvguide.co.uk/articles/will-best-this-morning-christmas-guest-host/",
-          "source": "TVGuide.co.uk"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "colchester united f.c.",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Teddy Sheringham makes his feelings clear on Cowleys and Colchester’s future",
-          "url": "https://www.gazette-news.co.uk/sport/colchesterunited/26828288.teddy-sheringham-danny-cowley-colchester-united/",
-          "source": "Colchester Gazette"
-        },
-        {
-          "title": "BACK THE BOYS AT EXETER",
-          "url": "https://www.cu-fc.com/news/2026/december/18/back-the-boys-at-exeter/",
-          "source": "Colchester United FC"
-        },
-        {
-          "title": "Colchester Opens Ticket Sales for Exeter Away Match",
-          "url": "https://cwibc.co.id/en/colchester-exeter-away-tickets",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "willie geist",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "EXCLUSIVE: Savannah Guthrie 'Wants' Willie Geist on 'Today'",
-          "url": "https://ca.style.yahoo.com/exclusive-savannah-guthrie-wants-willie-120000239.html",
-          "source": "Yahoo Lifestyle Canada"
-        },
-        {
-          "title": "Why is Willie Geist leaving 'Morning Joe'? The MS NOW split and his expanded NBC News role",
-          "url": "https://www.clarin.com/us-news/why-is-willie-geist-leaving-morning-joe-the-ms-now-split-and-his-expanded-nbc-news-role_0_MItbi63fbr.html",
-          "source": "Clarin.com"
+          "title": "Mythwright Unveils Mega Discounts With Up To 80% Off At The Steam Winter Sale",
+          "url": "https://www.gamespress.com/Mythwright-Unveils-Mega-Discounts-With-Up-To-80-Off-At-The-Steam-Winte",
+          "source": "Games Press"
         }
       ],
       "geos": [
@@ -503,23 +252,71 @@
       ]
     },
     {
-      "title": "haïti",
-      "traffic": 200,
+      "title": "uc football",
+      "traffic": 500,
       "news": [
         {
-          "title": "A rare chance to rescue Haiti from rule by gangsters",
-          "url": "https://www.economist.com/leaders/2026/12/17/a-rare-chance-to-rescue-haiti-from-rule-by-gangsters",
-          "source": "The Economist"
+          "title": "Is Jay Hill coaching in Gasparilla Bowl? Who is coaching Cincinnati vs Alabama?",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/big12/2026/12/18/cincinnati-football-gasparilla-bowl-coach-nic-cardwell-jay-hill/93249749007/",
+          "source": "USA Today"
         },
         {
-          "title": "Thousands Flee by Sea as Haiti Gang Raid Unravels",
-          "url": "https://www.nytimes.com/2026/12/16/world/americas/haiti-gang-raid-carrefour-evacuations.html",
-          "source": "The New York Times"
+          "title": "Rapid fire Cincinnati questions with new UC Bearcats football coach",
+          "url": "https://sports.yahoo.com/college-football/articles/rapid-fire-cincinnati-questions-uc-180713215.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "International force claims progress in fight against Haiti’s gangs",
-          "url": "https://www.semafor.com/article/12/17/2026/international-force-claims-progress-against-haitis-gangs-as-death-toll-rises",
-          "source": "Semafor"
+          "title": "Cincinnati Announces Cardwell, Grant and Palazeti to Return in 2027",
+          "url": "https://gobearcats.com/news/2026/12/09/cincinnati-announces-cardwell-grant-and-palazeti-to-return-in-2027",
+          "source": "University of Cincinnati Athletics"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "fau basketball",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Florida Atlantic vs Loyola Chicago Prediction, Picks & Odds | 18 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/florida-atlantic-owls-vs-loyola-chicago-ramblers-prediction-odds-2026-12-18/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Loyola Chicago vs FAU Prediction, Odds, Start Time: Expert College Basketball Picks for Friday, Dec. 18",
+          "url": "https://www.actionnetwork.com/ncaab/loyola-chicago-ramblers-vs-fau-owls-prediction-pick-odds-college-basketball-friday-december-18",
+          "source": "Action Network"
+        },
+        {
+          "title": "Texas Legends College Classic Next on the Docket for the Owls",
+          "url": "https://fausports.com/news/2026/12/17/texas-legends-college-classic-next-on-the-docket-for-the-owls",
+          "source": "Florida Atlantic University Athletics"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "serie a",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Frosinone-Lazio, trappola per Gattuso: la lezione del Milan e gli errori da evitare",
+          "url": "https://www.dazn.com/it-IT/news/calcio/frosinone-lazio-trappola-per-gattuso-la-lezione-del-milan-e-gli-errori-da-evitare/1qkdd9klpjp971rtl1v3fthq2k",
+          "source": "DAZN"
+        },
+        {
+          "title": "Lazio, lo spettacolo continua: sei gol a Frosinone, Gattuso a +8 su Inter e Milan",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/frosinone-lazio-live-risultato-e-gol-in-diretta-serie-a.shtml",
+          "source": "La Gazzetta dello Sport"
+        },
+        {
+          "title": "Classifica serie A: Lazio a +8 su Inter e Milan",
+          "url": "https://askanews.it/2026/12/18/classifica-serie-a-lazio-a-8-su-inter-e-milan/",
+          "source": "Askanews"
         }
       ],
       "geos": [
@@ -527,23 +324,23 @@
       ]
     },
     {
-      "title": "sylvester stallone",
-      "traffic": 200,
+      "title": "gold coast weather",
+      "traffic": 500,
       "news": [
         {
-          "title": "How the little guy behind the Rocky legend missed his Hollywood ending",
-          "url": "https://www.smh.com.au/culture/movies/how-the-little-guy-behind-the-rocky-legend-missed-his-hollywood-ending-20261217-p61m9k.html",
-          "source": "SMH.com.au"
+          "title": "Weather report for Gold Coast",
+          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/945c684d7fd0f291680f08c9856a5efb",
+          "source": "Gold Coast Bulletin"
         },
         {
-          "title": "The Underdog Behind the Underdog",
-          "url": "https://www.splicetoday.com/moving-pictures/the-underdog-behind-the-underdog",
-          "source": "Splice Today"
+          "title": "Weather report for Gold Coast",
+          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/d6a66660cc7a2560b744407a62170d45",
+          "source": "Gold Coast Bulletin"
         },
         {
-          "title": "Friday Film Review | 'I Play Rocky'",
-          "url": "https://www.kpcw.org/arts-culture/2026-12-17/friday-film-review-i-play-rocky",
-          "source": "KPCW"
+          "title": "Weather report for Gold Coast",
+          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/947f945be41b02eb232fb8e7bf5056f7",
+          "source": "Gold Coast Bulletin"
         }
       ],
       "geos": [
@@ -551,128 +348,32 @@
       ]
     },
     {
-      "title": "cornwall live",
-      "traffic": 100,
+      "title": "michael neser",
+      "traffic": 500,
       "news": [
         {
-          "title": "Former Cornwall Methodist leader jailed for sex assaults",
-          "url": "https://www.bbc.co.uk/news/articles/c6reggnn1qrxo",
-          "source": "BBC"
+          "title": "The ‘daft’ Ashes error Aussies can’t make",
+          "url": "https://www.townsvillebulletin.com.au/sport/cricket/steve-smith-takes-stunning-onehanded-catch-at-adelaide-oval-to-remove-daryl-mitchell/news-story/28278d25026e6bc98fd6b3f04e59dc54",
+          "source": "Townsville Bulletin"
         },
         {
-          "title": "Church leader to be sentenced for molesting women for years",
-          "url": "https://www.cornwalllive.com/news/cornwall-news/cornwall-church-leader-sentenced-molesting-11284918",
-          "source": "Cornwall Live"
+          "title": "Head, Smith scrap to lay perfect foundation for Aussies",
+          "url": "https://www.cricket.com.au/news/4625563/match-report-australia-v-new-zealand-day-two-second-test-test-series-stats-highlights-latest-news-travis-head-steve-smith-classic-catch-latham-drop",
+          "source": "cricket.com.au"
         },
         {
-          "title": "Sentencing of former Methodist minister Rev Steven Wild due today",
-          "url": "https://www.thepost.uk.com/news/courts/sentencing-of-former-methodist-minister-due-today-982227",
-          "source": "Cornish & Devon Post"
+          "title": "Hometown hero Head comes out firing after Kiwis post 384",
+          "url": "https://www.smh.com.au/sport/cricket/adelaide-test-day-two-live-updates-new-zealand-return-to-the-crease-as-australian-bowlers-hunt-for-wickets-20261218-p61ngp.html",
+          "source": "SMH.com.au"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "ftq",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "adviso accueille le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ dans son actionnariat pour accélérer sa croissance",
-          "url": "https://www.lesaffaires.com/sans-section/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat-pour-accelerer-sa-croissance/",
-          "source": "Les Affaires"
-        },
-        {
-          "title": "Le Fonds de solidarité FTQ et les Fonds régionaux de solidarité FTQ entrent dans l'actionnariat d'adviso",
-          "url": "https://lienmultimedia.com/spip.php?article116253",
-          "source": "Lien Multimédia"
-        },
-        {
-          "title": "adviso accueille le Fonds de solidarité FTQ dans son actionnariat",
-          "url": "https://www.grenier.qc.ca/actualites/60067/adviso-accueille-le-fonds-de-solidarite-ftq-et-les-fonds-regionaux-de-solidarite-ftq-dans-son-actionnariat",
-          "source": "| Grenier aux nouvelles"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "cryptocurrency",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Spyker Has Sold Its First Car For Cryptocurrency",
-          "url": "https://www.motor1.com/news/819326/spyker-c8-preliator-crypto-payment/",
-          "source": "Motor1.com"
-        },
-        {
-          "title": "Spyker just sold its first 800 hp C8 Preliator XXV using crypto",
-          "url": "https://www.thesupercarblog.com/spyker-just-sold-its-first-800-hp-c8-preliator-xxv-using-crypto/",
-          "source": "The Supercar Blog"
-        },
-        {
-          "title": "Spyker Sells Its First $1.6M C8 Preliator XXV for Crypto, But the Car Stays Fully Analog",
-          "url": "https://www.autoevolution.com/news/spyker-sells-its-first-16m-c8-preliator-xxv-for-crypto-but-the-car-stays-fully-analog-279696.html",
-          "source": "autoevolution"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "christmas music",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Kansas City Chiefs Reveal Santa Claus's Biggest Holiday Secret in New Musical Holiday Campaign, \"Santa Confessions'",
-          "url": "https://www.chiefs.com/news/kansas-city-chiefs-reveal-santa-claus-s-biggest-holiday-secret-in-new-musical-holiday-campaign-santa-confessions",
-          "source": "Kansas City Chiefs"
-        },
-        {
-          "title": "The latest Christmas song comes from… the Kansas City Chiefs?!",
-          "url": "https://musically.com/2026/12/18/the-latest-christmas-song-comes-from-the-kansas-city-chiefs/",
-          "source": "Music Ally"
-        },
-        {
-          "title": "How the Kansas City Chiefs Are Doing Christmas Differently This Year (Exclusive)",
-          "url": "https://people.com/how-kansas-city-chiefs-are-doing-christmas-differently-this-year-exclusive-12388387",
-          "source": "People.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "prix",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Voici le meilleur boîtier photo à prix abordable de notre comparatif",
-          "url": "https://www.lesnumeriques.com/reflex-hybride/voici-le-meilleur-boitier-photo-a-prix-abordable-de-notre-comparatif-n269809.html",
-          "source": "Les Numériques"
-        },
-        {
-          "title": "Voici le meilleur aspirateur balai de l’année – Frandroid Awards 2026 avec Navimow",
-          "url": "https://www.frandroid.com/actualites-generales/3366825_voici-le-meilleur-aspirateur-balai-de-lannee-frandroid-awards-2026-avec-navimow",
-          "source": "Frandroid"
-        },
-        {
-          "title": "Pour Noël, Roborock sacrifie le prix de ses aspirateurs laveurs avec des promos jusqu’à -300 €",
-          "url": "https://www.01net.com/bons-plans/pour-noel-roborock-sacrifie-le-prix-de-ses-aspirateurs-laveurs-avec-des-promos-jusqua-300-e.html",
-          "source": "01net.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "f1 news",
-      "traffic": 100,
+      "title": "adrian sutil",
+      "traffic": 500,
       "news": [
         {
           "title": "F1 news: Ex-F1 driver faces six years in jail amid Elvis car mystery",
@@ -695,47 +396,229 @@
       ]
     },
     {
-      "title": "florence pugh",
-      "traffic": 100,
+      "title": "keelon russell",
+      "traffic": 200,
       "news": [
         {
-          "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at Avengers: Doomsday Premiere",
-          "url": "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331",
-          "source": "People.com"
+          "title": "How good can Alabama’s Keelon Russell be in 2027?",
+          "url": "https://www.al.com/alabamafootball/2026/12/how-good-can-alabamas-keelon-russell-be-in-2027.html",
+          "source": "AL.com"
         },
         {
-          "title": "Florence Pugh style: Her best fashion from the Dune: Part Three, Avengers: Doomsday and East of Eden red carpets",
-          "url": "https://www.nine.com.au/lifestyle/fashion-beauty/florence-pugh-style-red-carpet-fashion-dune-part-three-avengers-doomsday-east-of-eden-20261215-p61mon.html",
-          "source": "Nine.com.au"
+          "title": "'No thought about it': Alabama QB Keelon Russell talks re-signing, excitement around new OC Charlie Weis Jr.",
+          "url": "https://247sports.com/college/alabama/article/no-thought-about-it-alabama-qb-keelon-russell-talks-re-signing-excitement-around-new-oc-charlier-weis-jr-294446113/",
+          "source": "247Sports"
         },
         {
-          "title": "Heidi Klum and Lou Samuel Do Mother-Daughter Monochrome Dressing With a Festive Twist",
-          "url": "https://www.vogue.com/article/heidi-klum-and-lou-samuel-mother-daughter-monochrome-festive-dressing-2026-12-16",
-          "source": "Vogue"
+          "title": "Keelon Russell's 2027 Heisman Campaign Begins Today",
+          "url": "https://www.cbssports.com/watch/college-football/video/keelon-russells-2027-heisman-campaign-begins-today",
+          "source": "CBS Sports"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "chris evans",
-      "traffic": 100,
+      "title": "enrique iglesias",
+      "traffic": 200,
       "news": [
         {
-          "title": "Chris Evans Would Choose 'Avengers: Doomsday' Co-Star Pedro Pascal to Babysit His Daughter",
-          "url": "https://parade.com/news/chris-evans-would-choose-avengers-doomsday-co-star-pedro-pascal-to-babysit-his-daughter",
+          "title": "Chábeli Iglesias despide con tristeza a su querida 'seño', Elvira Olivares, con una inédita foto con su abuela: \"Hoy las dos están juntas en el cielo\"",
+          "url": "https://www.hola.com/actualidad/20261217941658/chabeli-iglesias-despide-seno-elvira-olivares/",
+          "source": "HOLA"
+        },
+        {
+          "title": "Tamara Falcó recupera la sonrisa tras la muerte de su 'seño'",
+          "url": "https://www.todoalicante.es/gente-estilo/tamara-falc-recupera-sonrisa-tras-muerte-20261217102509-vi.html",
+          "source": "todoalicante.es"
+        },
+        {
+          "title": "Muere la conquense que cuidó a los hijos de Isabel Presyler y Julio Iglesias y a Tamara Falcó",
+          "url": "https://www.vocesdecuenca.com/provincia/lamancha/muere-la-conquense-que-cuido-a-los-hijos-de-isabel-presyler-y-julio-iglesias-y-a-tamara-falco/",
+          "source": "Voces de Cuenca"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "david mitchell",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "British TV favourite reveals he secretly spent THREE YEARS pining for the woman who became his wife",
+          "url": "https://closeronline.co.uk/celebrity/news/british-tv-favourite-reveals-he-secretly-spent-three-years-pining-for-the-woman-who-became-his-wife/",
+          "source": "Closer"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "alabama vs cincinnati",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Cincinnati Set to Take on Alabama in Union Home Mortgage Gasparilla Bowl on Friday",
+          "url": "https://gobearcats.com/news/2026/12/14/cincinnati-set-to-take-on-alabama-in-union-home-mortgage-gasparilla-bowl-on-friday",
+          "source": "University of Cincinnati Athletics"
+        },
+        {
+          "title": "Alabama's Roster Will Look Significantly Different During Friday's Bowl Game",
+          "url": "https://sports.yahoo.com/college-football/articles/alabamas-roster-look-significantly-different-190436632.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Polymarket Promo Code AL25BONUS: Get $25 bonus for Alabama vs. Cincinnati in Gasparilla Bowl",
+          "url": "https://www.al.com/betting/2026/12/polymarket-promo-code-al25bonus-get-25-bonus-for-alabama-vs-cincinnati-in-gasparilla-bowl.html",
+          "source": "AL.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jacob elordi",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Jacob Elordi shows off his new mullet with Kendall Jenner in Aspen",
+          "url": "https://pagesix.com/2026/12/18/photos/jacob-elordi-shows-off-new-mullet-haircut-as-he-shops-with-beaming-kendall-jenner-is-aspen/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Kendall Jenner and Jacob Elordi Enjoy Ski Date in Aspen",
+          "url": "https://www.tmz.com/2026/12/17/kendall-jenner-jacob-elordi-aspen-ski-date/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Kendall Jenner and Jacob Elordi Look Cozy and in Love on Romantic Winter Getaway",
+          "url": "https://parade.com/news/kendall-jenner-and-jacob-elordi-look-cozy-and-in-love-on-romantic-winter-getaway",
           "source": "Parade Magazine"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "queen's park vs raith rovers",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Watch: Queen's Park v Raith Rovers in Scottish Championship",
+          "url": "https://www.bbc.co.uk/sport/football/live/ckeq4872xdqgt",
+          "source": "BBC"
         },
         {
-          "title": "Pedro Pascal Puts His Own Spin on Babysitting Chris Evans’ Daughter",
-          "url": "https://littlethings.com/entertainment/pedro-pascal-babysit-chris-evans-daughter",
-          "source": "LittleThings.com"
+          "title": "Queen’s Park v Raith Rovers: Match Preview",
+          "url": "https://www.raithrovers.net/queens-park-v-raith-rovers-match-preview-2/",
+          "source": "Raith Rovers Football Club"
         },
         {
-          "title": "Chris Evans Reveals How Welcoming Baby Affected How He Approached His ‘Avengers’ Role",
-          "url": "https://people.com/chris-evans-reveals-how-welcoming-baby-affected-how-he-approached-his-avengers-role-12383032",
-          "source": "People.com"
+          "title": "Queen's Park vs Raith Rovers Tips & Latest Odds | Scottish Championship",
+          "url": "https://www.freebets.com/tips/queens-park-vs-raith-rovers-tips-predictions-latest-odds/",
+          "source": "FreeBets"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "thomas castellanos",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing",
+          "source": "ESPN"
+        },
+        {
+          "title": "CFP weighs in on Tommy Castellanos' eligibility",
+          "url": "https://www.dazn.com/en-CA/news/football/college-football-texas-tech-red-raiders-tommy-castellanos-joey-mcguire/1dgxjon2gkd7y17ctxnnn1xp6a",
+          "source": "DAZN"
+        },
+        {
+          "title": "How does clearance of Texas Tech’s Castellanos impact betting line vs. Miami?",
+          "url": "https://www.sportsnet.ca/video/how-does-clearance-of-texas-techs-castellanos-impact-betting-line-vs-miami/",
+          "source": "Sportsnet.ca"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "lecce – inter",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Chivu: \"Bisseck ha ammesso l'errore, a Lecce sarà convocato\". Recuperato anche Bastoni: le ultime di formazione",
+          "url": "https://www.dazn.com/it-IT/news/calcio/chivu-bisseck-ha-ammesso-lerrore-a-lecce-sara-convocato-recuperato-anche-bastoni-le-ultime-di-formazione/ultu4yhycgxp1ebhz52gya3cm",
+          "source": "DAZN"
+        },
+        {
+          "title": "Lecce Inter DIRETTA e FOTO",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/lecce-inter-diretta-e-foto_a8a6d264-51f3-4d9c-970f-aa702f477687.html",
+          "source": "ANSA"
+        },
+        {
+          "title": "Lecce, Veiga a Dazn: \"Giochiamo contro una grande squadra ma vogliamo vincere\"",
+          "url": "https://www.fcinternews.it/l-avversario/lecce-veiga-dazn-giochiamo-squadra-vogliamo-vincere-1025809",
+          "source": "FC Inter News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "cincinnati vs alabama",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Why Alabama Wanted to Play in an Early Bowl Game",
+          "url": "https://ca.sports.yahoo.com/news/why-alabama-wanted-play-early-214500457.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of 2027",
+          "url": "https://www.cbssports.com/college-football/news/why-alabama-is-playing-in-gasparilla-bowl-cincinnati-2027/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Is Alabama's Ryan Coleman-Williams playing in Gasparilla Bowl? What to know",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/18/ryan-coleman-williams-gasparilla-bowl-status-absence-nfl-draft-alabama-wide-receiver/93245460007/",
+          "source": "USA Today"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "天气",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "最新气候状况报告显示，澳大利亚面临极端天气的风险正在增加-yeeyi",
+          "url": "https://www.yeeyi.com/news/details/3315726/",
+          "source": "yeeyi"
+        },
+        {
+          "title": "澳洲圣诞天气大分化！西澳内陆恐飙破40℃，北部迎季风暴雨，悉尼、布里斯班或有阵雨",
+          "url": "https://www.1688.com.au/hot_topic/2026/12/18/1831251",
+          "source": "1688澳洲新闻网"
+        },
+        {
+          "title": "熱浪捲土重來 四首府城市將迎來高溫",
+          "url": "https://www.epochtimes.com/gb/26/12/10/n14904225.htm",
+          "source": "大紀元"
         }
       ],
       "geos": [
@@ -743,95 +626,167 @@
       ]
     },
     {
-      "title": "timothee chalamet",
-      "traffic": 100,
+      "title": "날씨",
+      "traffic": 200,
       "news": [
         {
-          "title": "Every Timothée Chalamet Performance, Ranked",
-          "url": "https://www.esquire.com/entertainment/movies/a74712261/timothee-chalamet-movies-ranked-2026/",
-          "source": "Esquire"
+          "title": "'주말 더 춥다' 서울 영하 5도‥일요일 또다시 눈·비",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001675_37004.html",
+          "source": "MBC 뉴스"
         },
-        {
-          "title": "Timothée Chalamet's Best Performances, Ranked",
-          "url": "https://www.complex.com/pop-culture/a/khal/timothee-chalamet-best-performances",
-          "source": "Complex"
-        },
-        {
-          "title": "The famous filming locations that stood in for the sci-fi worlds of every Dune film",
-          "url": "https://www.cntraveller.com/article/where-was-dune-filmed",
-          "source": "CN Traveller"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "marco jansen",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Pietersen: Jansen IPL speculation has affected his Test performance",
-          "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-pietersen-jansen-ipl-speculation-has-affected-his-test-performance-1567583",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Marco Jansen never sought NOC to play in the PSL, Cricket South Africa clarifies",
-          "url": "https://www.indiatoday.in/sports/cricket/story/marco-jansen-psl-noc-cricket-south-africa-denies-blocking-move-3063923-2026-12-18",
-          "source": "India Today"
-        },
-        {
-          "title": "‘It’s a sign of times to come, says Temba Bavuma on Marco Jansen’s IPL retirement",
-          "url": "https://indianexpress.com/article/sports/cricket/its-a-sign-of-times-to-come-says-temba-bavuma-on-marco-jansens-ipl-retirement-11009586/",
-          "source": "The Indian Express"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "one championship",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The Inner Circle 43 And ONE Friday Fights 183 – Results And Highlights For Every Match",
-          "url": "https://www.onefc.com/news/the-inner-circle-43-and-one-friday-fights-183-results-and-highlights-for-every-match/",
-          "source": "ONE Championship"
-        },
-        {
-          "title": "Nico Carrillo ready for first \"massive\" ONE World Title defense against Nabil Anane",
-          "url": "https://www.bjpenn.com/mma-news/one-championship/nico-carrillo-ready-for-first-massive-one-world-title-defense-against-nabil-anane/",
-          "source": "BJPenn.com"
-        },
-        {
-          "title": "17-Year-Old Fighter Sandro Bosi Looks To Close 2026 With A Statement At ONE Friday Fights 183",
-          "url": "https://www.beinsports.com/en-us/mixed-martial-arts/one-championship/articles/17-year-old-fighter-sandro-bosi-looks-to-close-2026-with-a-statement-at-one-friday-fights-183-2026-12-17",
-          "source": "beIN SPORTS"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "내일 날씨",
-      "traffic": 100,
-      "news": [
         {
           "title": "내일 서울 체감 -7도 강추위…일요일 곳곳 눈비",
           "url": "https://www.yonhapnewstv.co.kr/news/MYH20261218152251II0",
           "source": "연합뉴스TV"
         },
         {
-          "title": "25도에 ‘겨울 장마’ 지나 영하 8도…동지 앞두고 진짜 겨울 온다",
-          "url": "https://www.kyeonggi.com/article/20261217580215",
+          "title": "이번 주말 날씨 ‘비상’…영하 8도 한파에 20㎝ 눈 ‘펑펑’",
+          "url": "https://www.kyeonggi.com/article/20261218580170",
           "source": "경기일보"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "proxies netflix",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "‘Knives Out’ Meets Harlan Coben in Netflix’s New Streaming Hit",
+          "url": "https://collider.com/proxies-netflix-spanish-murder-mystery-streaming-success-december-2026/",
+          "source": "Collider"
         },
         {
-          "title": "강원 산간 또 20cm 폭설...주말 추위 속 남부에도 눈",
-          "url": "https://www.ytn.co.kr/_ln/0108_202612181754216891",
-          "source": "YTN"
+          "title": "Netflix Scores Big as Intense New 88%-Rated Crime Thriller Becomes a #1 Global Streaming Hit",
+          "url": "https://movieweb.com/proxies-stream-netflix-december-2026/",
+          "source": "MovieWeb"
+        },
+        {
+          "title": "‘Proxies’ Soundtrack Released",
+          "url": "https://filmmusicreporter.com/2026/12/18/netflix-proxies-en-nombre-de-otro-soundtrack-released/",
+          "source": "Film Music Reporter"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "marcus wareing",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Industry News: Old Course Hotel to welcome Marcus Wareing MBE for its spring Chef Series",
+          "url": "https://scottishtourismalliance.co.uk/2026/12/17/old-course-hotel-marcus-wareing-chef/",
+          "source": "Scottish Tourism Alliance"
+        },
+        {
+          "title": "Marcus Wareing to take over kitchen at luxury Scottish hotel for one-off event",
+          "url": "https://www.heraldscotland.com/news/26829921.luxury-hotel-scotland-host-masterchef-judge-kitchen-takeover/",
+          "source": "The Herald"
+        },
+        {
+          "title": "Celebrity chef Wareing coming to St Andrews",
+          "url": "https://www.fifetoday.co.uk/business/celebrity-chef-wareing-coming-to-st-andrews-9512127",
+          "source": "Fife Today"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "world juniors",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Doan delivers the ‘C’ and some advice to newest Team Canada captain Reschny",
+          "url": "https://www.tsn.ca/world-juniors/article/doan-delivers-the-c-and-some-advice-to-newest-team-canada-captain-reschny/",
+          "source": "TSN"
+        },
+        {
+          "title": "'It's Being A Leader Of Leaders' | Calgary Flames",
+          "url": "https://www.nhl.com/flames/news/reschny-honoured-grateful-for-canadian-captaincy",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Cole Reschny named Canada’s captain for 2027 World Juniors",
+          "url": "https://www.dailyfaceoff.com/news/cole-reschny-named-canada-captain-2027-world-juniors",
+          "source": "Daily Faceoff"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "world juniors schedule",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "NHL power rankings: Every team's world juniors cohort",
+          "url": "https://www.sportsnet.ca/nhl/article/nhl-power-rankings-every-teams-world-juniors-cohort/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Mads Kongsbak Klyvø, Emil Saaby Jakobsen lead standouts from 2027 World Junior Championship Division 1A",
+          "url": "https://www.eliteprospects.com/news/world-juniors-2027/mads-kongsbak-klyvo-emil-saaby-jakobsen-lead-standouts-from-2027-world-junior-championship-division-1a",
+          "source": "Elite Prospects"
+        },
+        {
+          "title": "2027 World Junior Preview: Never, ever count Finland out",
+          "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-team-finland-preview-roster-schedule-projection",
+          "source": "Daily Faceoff"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "chicago blackhawks",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Blackhawks Face New Questions After Levshunov’s Latest Meltdown",
+          "url": "https://thehockeywriters.com/blackhawks-face-new-questions-after-levshunovs-latest-meltdown/",
+          "source": "The Hockey Writers"
+        },
+        {
+          "title": "Video - Blackhawks Head Coach Jeff Blashill Speaks On Scratching Artyom Levshunov & Oliver Moore",
+          "url": "https://thehockeynews.com/nhl/chicago-blackhawks/video/blackhawks-head-coach-jeff-blashill-speaks-on-scratching-artyom-levshunov-oliver-moore",
+          "source": "The Hockey News"
+        },
+        {
+          "title": "Levshunov AND Moore Scratched in Winnipeg | Blackhawks Defensive Outlook in Rebuild",
+          "url": "https://www.wthr.com/video/sports/locked-on/lo-chicago/blackhawks-show/levshunov-and-moore-scratched-in-winnipeg-blackhawks-defensive-outlook-in-rebuild/535-288e30b3-3d9c-4cb0-8aa2-a20b9d355420",
+          "source": "WTHR"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "frosinone vs lazio",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Bundesliga - Bayern Munich v Werder Bremen",
+          "url": "https://www.reutersconnect.com/item/bundesliga-bayern-munich-v-werder-bremen/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkVMRkY",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Licensable picture: Chile is the third-largest digital infrastructure market in Latin America",
+          "url": "https://www.reutersconnect.com/item/chile-is-the-third-largest-digital-infrastructure-market-in-latin-america/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk05UEFQTzA4VA",
+          "source": "Reuters Connect"
+        },
+        {
+          "title": "Licensable picture: Serie A - Lecce v Inter Milan",
+          "url": "https://www.reutersconnect.com/item/serie-a-lecce-v-inter-milan/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0kxSkQxRkQ",
+          "source": "Reuters Connect"
         }
       ],
       "geos": [
