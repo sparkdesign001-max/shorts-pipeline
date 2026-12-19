@@ -84,7 +84,7 @@ jobs:
           VOICE_ENGINE: ${{ vars.VOICE_ENGINE || 'kokoro' }}
           KOKORO_VOICE: ${{ vars.KOKORO_VOICE || 'af_heart' }}
           MUSIC_SOURCE: ${{ vars.MUSIC_SOURCE || 'mix' }}
-          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown,line-tree,line-steps,line-graph' }}
+          ANIMATION_STYLES: ${{ vars.ANIMATION_STYLES || 'stick-figure,graph,minimal-graphics,breakdown,line-tree,line-steps,line-graph,paper-map,space-scale' }}
         run: npm run create
       - name: Post to YouTube and Instagram
         id: publish

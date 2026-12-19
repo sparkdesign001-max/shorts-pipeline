@@ -20,11 +20,13 @@ const STYLE_GUIDE: Record<Style, string> = {
   'line-tree': 'black-and-white hairline art: one dot grows into a branching tree while one or two short lowercase lines swap. Fits a hook, a takeaway or a closing line about choices, growth or things multiplying.',
   'line-steps': 'black-and-white line art: steps rise one by one and a dot hops up them, with one or two short lowercase lines. Fits progress, step-by-step or "small things add up" lines.',
   'line-graph': 'a smooth line draws itself while one big number counts up to the final value. Fits one headline number with a trend (growth, a record, a price rise). Needs real numbers.',
+  'paper-map': 'a Vox-style paper collage on a desk: a folded relief map of anywhere in the world, push pins with name strips, a red yarn route (with a paper plane for long trips), an area that pops up like a pop-up book, a serif headline with a highlighter swipe and one yellow label. Fits "why does this place..." and geography or trade-route stories. Needs real coordinates. Slow to render: 1 or 2 shots.',
+  'space-scale': 'flat-vector space (Kurzgesagt look): planets, moons, stars or anything else lined up to real scale, dropping in one by one with bright name pills, then a payoff tag. Fits "how big is X compared to Y". Needs real sizes.',
   diorama: 'a soft, toy-like 3D world (ground with a cut-away, houses, rivers, pylons, pipes, gears, coils, wheels) where the machine really moves, glowing flows show energy or water travelling, and black pill labels point at parts. Fits "how it works" explainers of physical things. One world for the whole short; each shot is a camera move through it.',
 };
 const SUPPORT: Style[] = ['graph', 'minimal-graphics'];
 // 3D styles show one place or one product and are slow to render: use them for the key shots only.
-const KEY_ONLY: Partial<Record<Style, number>> = { 'map-route': 2, breakdown: 2 };
+const KEY_ONLY: Partial<Record<Style, number>> = { 'map-route': 2, breakdown: 2, 'paper-map': 2 };
 
 async function skillDocs(style: Style): Promise<string> {
   if (style === 'map-route') {

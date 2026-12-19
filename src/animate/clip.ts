@@ -11,7 +11,9 @@ import { chromium, type Browser } from 'playwright';
 
 // The first five are from maverickmaltin/claude-animate-skills; the line-* ones are GSAP (HyperFrames) templates
 // from artemnovitckii/claude-animation-skills (MIT), drawn by seeking their timeline. diorama is our own 3D world (animate/diorama).
-export const STYLES = ['stick-figure', 'graph', 'minimal-graphics', 'map-route', 'breakdown', 'line-tree', 'line-steps', 'line-graph', 'diorama'] as const;
+// paper-map (Vox-style paper collage map) and space-scale (Kurzgesagt-style flat space) are built on the same repo's
+// vox and kurzgesagt skills, with scenes rewritten to take any place or any set of objects.
+export const STYLES = ['stick-figure', 'graph', 'minimal-graphics', 'map-route', 'breakdown', 'line-tree', 'line-steps', 'line-graph', 'diorama', 'paper-map', 'space-scale'] as const;
 export type Style = (typeof STYLES)[number];
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -36,6 +38,7 @@ async function serve(): Promise<number> {
     const url = (req.url ?? '').split('?')[0];
     const html = pages.get(url);
     if (html) { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(html); return; }
+    if (url === '/paper-map/world.json') { res.writeHead(200, { 'content-type': 'application/json' }).end(await readFile(path.join(animateDir, 'paper-map', 'world.json'))); return; }
     if (url === '/vendor/gsap.min.js') { res.writeHead(200, { 'content-type': 'text/javascript' }).end(await readFile(path.join(root, 'node_modules/gsap/dist/gsap.min.js'))); return; }
     const font = url.match(/^\/fonts\/([\w.-]+\.(woff2|ttf))$/);
     if (font) { try { res.writeHead(200, { 'content-type': font[2] === 'ttf' ? 'font/ttf' : 'font/woff2' }).end(await readFile(path.join(animateDir, 'fonts', font[1]))); } catch { res.writeHead(404).end(); } return; }
@@ -108,7 +111,8 @@ export async function renderClip(browser: Browser, style: Style, spec: Record<st
     }
     // The 3D map waits for map tiles on every frame, which is slow on CPU-only machines: draw it at 15 fps
     // and let ffmpeg repeat frames. Every style gets a time cap so one slow shot can't sink the whole run.
-    const drawFps = style === 'map-route' ? Math.min(15, fps) : fps;
+    // paper-map moves its paper in 12-a-second stop-motion steps anyway, so it is drawn at 15 fps too.
+    const drawFps = style === 'map-route' || style === 'paper-map' ? Math.min(15, fps) : fps;
     const n = Math.round(duration * drawFps);
     const deadline = Date.now() + (o.maxSeconds ?? 600) * 1000;
     const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-framerate', String(drawFps), '-c:v', 'mjpeg', '-i', '-',
