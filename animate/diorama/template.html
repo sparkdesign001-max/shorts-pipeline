@@ -271,14 +271,28 @@ KIT.wire = p => { // sagging cable between points (local)
   for (let i = 0; i < pts.length - 1; i++) for (let k = 0; k <= 16; k++) { if (i && !k) continue; const u = k / 16; const q = pts[i].clone().lerp(pts[i + 1], u); q.y -= Math.sin(u * Math.PI) * sag; all.push(q); }
   return mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(all), all.length * 2, p.width ?? 0.04, 5, false), M(p, '#2b2b2e'), { cast: false });
 };
-KIT.figure = p => { // a chunky little person, the viewer's stand-in
-  const s = p.size ?? 1; const g = new THREE.Group();
+KIT.figure = p => { // a chunky little person, the viewer's stand-in. "arms": "down" | "up" | "wave" | "out", "pose": "stand" | "sit"
+  const s = p.size ?? 1; const g = new THREE.Group(); const sit = p.pose === 'sit';
   const body = mesh(new THREE.CapsuleGeometry(0.32 * s, 0.6 * s, 6, 14), M({ color: p.shirt || '#f2b632' })); body.position.y = 0.95 * s; g.add(body);
   const head = mesh(new THREE.SphereGeometry(0.3 * s, 20, 16), M({ color: p.skin || '#c98b5e' })); head.position.y = 1.62 * s; g.add(head);
   const hair = mesh(new THREE.SphereGeometry(0.31 * s, 20, 16, 0, Math.PI * 2, 0, Math.PI * 0.5), M({ color: p.hair || '#2a1d17' })); hair.position.y = 1.66 * s; g.add(hair);
   for (const x of [-0.11, 0.11]) { const e = mesh(new THREE.SphereGeometry(0.045 * s, 10, 8), mat('#1a1a1a')); e.position.set(x * s, 1.64 * s, 0.27 * s); g.add(e); }
-  for (const x of [-0.15, 0.15]) { const l = mesh(new THREE.CapsuleGeometry(0.11 * s, 0.4 * s, 4, 8), M({ color: p.pants || '#3557a8' })); l.position.set(x * s, 0.32 * s, 0); g.add(l); }
-  return g;
+  if (p.smile !== false) { const m = mesh(new THREE.TorusGeometry(0.08 * s, 0.018 * s, 6, 12, Math.PI), mat('#1a1a1a')); m.rotation.z = Math.PI; m.position.set(0, 1.55 * s, 0.28 * s); g.add(m); }
+  for (const x of [-0.15, 0.15]) {
+    const hip = new THREE.Group(); hip.position.set(x * s, 0.62 * s, 0); g.add(hip);
+    const l = mesh(new THREE.CapsuleGeometry(0.11 * s, 0.4 * s, 4, 8), M({ color: p.pants || '#3557a8' })); l.position.y = -0.3 * s; hip.add(l);
+    if (sit) hip.rotation.x = -Math.PI / 2;
+  }
+  const arms = p.arms || 'down', armM = M({ color: p.sleeve || p.shirt || '#f2b632' }), handM = M({ color: p.skin || '#c98b5e' });
+  for (const sd of [-1, 1]) {
+    const sh = new THREE.Group(); sh.position.set(sd * 0.36 * s, 1.18 * s, 0); g.add(sh);
+    const a = mesh(new THREE.CapsuleGeometry(0.09 * s, 0.36 * s, 4, 8), armM); a.position.y = -0.24 * s; sh.add(a);
+    const h = mesh(new THREE.SphereGeometry(0.1 * s, 10, 8), handM); h.position.y = -0.5 * s; sh.add(h);
+    const deg = arms === 'up' ? 160 : arms === 'out' ? 80 : arms === 'wave' ? (sd > 0 ? 150 : 12) : 12;
+    sh.rotation.z = sd * deg * Math.PI / 180;
+  }
+  if (sit) g.position.y = -0.62 * s;   // the seat is the origin
+  const w = new THREE.Group(); w.add(g); return w;
 };
 KIT.car = p => { const g = new THREE.Group(); const c = M({ color: p.color || '#d8453b' });
   const b = mesh(rbox(2, 0.6, 1.1, 0.15), c); b.position.y = 0.55; g.add(b); const t = mesh(rbox(1.1, 0.5, 1, 0.12), c); t.position.set(-0.1, 1.05, 0); g.add(t);
@@ -290,6 +304,172 @@ KIT.arrow = p => { // a solid 3D arrow pointing along local +x
   const l = p.size ?? 1.5; const g = new THREE.Group(); const m = mat(p.color || '#4a90e2', { emissive: p.color || '#4a90e2', emissiveIntensity: 0.35 });
   const s = mesh(new THREE.CylinderGeometry(l * 0.07, l * 0.07, l * 0.65, 12), m, { cast: false }); s.rotation.z = -Math.PI / 2; s.position.x = l * 0.325; g.add(s);
   const h = mesh(new THREE.ConeGeometry(l * 0.17, l * 0.35, 16), m, { cast: false }); h.rotation.z = -Math.PI / 2; h.position.x = l * 0.82; g.add(h); return g; };
+
+// ---------- tracks and rides (roller coasters, trains, conveyor runs) ----------
+// track: two rails along a smooth path of [x, y, z] points (local), cross ties, a spine under them and support columns
+// down to y 0. Frames along it are carried round loops without flipping. "chain": [u0, u1] adds a moving lift chain,
+// "teeth": [u0, u1] a saw-tooth anti-rollback strip (u = 0 at the start of the path, 1 at the end).
+const chains = [];
+KIT.track = p => {
+  const pts = (p.path || [[-10, 1, 0], [10, 1, 0]]).map(q => v3(q));
+  const closed = !!p.closed;
+  const curve = new THREE.CatmullRomCurve3(pts, closed, 'catmullrom', p.tension ?? 0.5);
+  const L = curve.getLength(), n = Math.max(60, Math.ceil(L * 5)), gauge = p.gauge ?? 1.0;
+  const F = [];                                    // parallel-transport frames: point, tangent, side, up
+  let side = null;
+  for (let i = 0; i <= n; i++) {
+    const u = i / n, c = curve.getPointAt(u), tn = curve.getTangentAt(u).normalize();
+    if (!side) { side = new THREE.Vector3(-tn.z, 0, tn.x); if (side.lengthSq() < 1e-6) side.set(0, 0, 1); side.normalize(); }
+    else { const q = new THREE.Quaternion().setFromUnitVectors(F[i - 1].tn, tn); side = side.clone().applyQuaternion(q); side.sub(tn.clone().multiplyScalar(side.dot(tn))).normalize(); }
+    const up = side.clone().cross(tn).normalize();
+    F.push({ c, tn, side, up });
+  }
+  const at = s => { // frame at s metres along the track (wraps on closed tracks, clamps on open ones)
+    let u = s / L; u = closed ? ((u % 1) + 1) % 1 : clamp(u); const x = u * n, i = Math.min(n - 1, Math.floor(x)), k = x - i, a = F[i], b = F[i + 1];
+    return { c: a.c.clone().lerp(b.c, k), tn: a.tn.clone().lerp(b.tn, k).normalize(), side: a.side.clone().lerp(b.side, k).normalize(), up: a.up.clone().lerp(b.up, k).normalize() };
+  };
+  const g = new THREE.Group();
+  const railM = M({ color: p.color || '#f2b632', metal: 0.3 }), spineM = M({ color: p.spine || p.support || '#6b4fd8' });
+  const tube = (off, r, m) => { const path = new THREE.CatmullRomCurve3(F.map(f => f.c.clone().addScaledVector(f.side, off[0]).addScaledVector(f.up, off[1])), closed && false); g.add(mesh(new THREE.TubeGeometry(path, n * 2, r, 8, false), m)); };
+  tube([-gauge / 2, 0], 0.07, railM); tube([gauge / 2, 0], 0.07, railM); tube([0, -0.32], 0.13, spineM);
+  // cross ties and spine braces
+  const tieN = Math.floor(L / 0.7), tie = new THREE.InstancedMesh(new THREE.BoxGeometry(0.1, 0.1, gauge + 0.1), M({ color: p.ties || '#4a4a52' }), tieN);
+  const brace = new THREE.InstancedMesh(new THREE.BoxGeometry(0.08, 0.34, 0.08), spineM, tieN);
+  const m4 = new THREE.Matrix4(), dummy = new THREE.Object3D();
+  const place = (inst, i, f, offUp, offSide = 0) => { m4.makeBasis(f.tn, f.up, f.tn.clone().cross(f.up)); dummy.position.copy(f.c).addScaledVector(f.up, offUp).addScaledVector(f.side, offSide); dummy.quaternion.setFromRotationMatrix(m4); dummy.scale.set(1, 1, 1); dummy.updateMatrix(); inst.setMatrixAt(i, dummy.matrix); };
+  for (let i = 0; i < tieN; i++) { const f = at((i + 0.5) * L / tieN); place(tie, i, f, -0.04); place(brace, i, f, -0.17); }
+  tie.castShadow = brace.castShadow = true; g.add(tie, brace);
+  // support columns, straight down to the ground, where the track is above it and roughly upright
+  if (p.supports !== false) {
+    const every = p.supportEvery ?? 3.2, cols = [];
+    for (let s = every / 2; s < L; s += every) { const f = at(s); const bottom = f.c.clone().addScaledVector(f.up, -0.4); if (bottom.y > 0.5 && f.up.y > 0.2) cols.push(bottom); }
+    const colM = M({ color: p.support || '#6b4fd8' }), cg = new THREE.CylinderGeometry(0.16, 0.2, 1, 10); cg.translate(0, -0.5, 0);
+    const inst = new THREE.InstancedMesh(cg, colM, cols.length || 1); inst.count = cols.length;
+    cols.forEach((b, i) => { dummy.position.copy(b); dummy.quaternion.identity(); dummy.scale.set(1, b.y + 0.1, 1); dummy.updateMatrix(); inst.setMatrixAt(i, dummy.matrix); });
+    inst.castShadow = true; g.add(inst);
+  }
+  // anti-rollback teeth: a row of little wedges between the rails, sloped so a car can slide forward over them, not back
+  if (Array.isArray(p.teeth)) {
+    const [a, b] = p.teeth.map(u => u * L), k = Math.floor((b - a) / 0.32), sh = new THREE.Shape();
+    sh.moveTo(-0.15, 0); sh.lineTo(0.15, 0); sh.lineTo(0.15, 0.16); sh.closePath();
+    const wg = new THREE.ExtrudeGeometry(sh, { depth: 0.16, bevelEnabled: false }); wg.translate(0, 0, -0.08);
+    const inst = new THREE.InstancedMesh(wg, M({ color: p.teethColor || '#c9ced6', metal: 0.5 }), k);
+    for (let i = 0; i < k; i++) place(inst, i, at(a + (i + 0.5) * 0.32), -0.02, gauge * 0.22);
+    inst.castShadow = true; g.add(inst);
+  }
+  // lift chain: dark links between the rails that run uphill
+  if (Array.isArray(p.chain)) {
+    const [a, b] = p.chain.map(u => u * L), k = Math.floor((b - a) / 0.22);
+    const inst = new THREE.InstancedMesh(new THREE.BoxGeometry(0.16, 0.07, 0.2), M({ color: '#2c2c31', metal: 0.4 }), k);
+    inst.castShadow = true; g.add(inst);
+    chains.push({ inst, a, b, k, speed: p.chainSpeed ?? 1.2, at, place });
+  }
+  g.userData.track = { at, L, closed };
+  return g;
+};
+function updateChains(t) {
+  for (const c of chains) { const len = c.b - c.a; for (let i = 0; i < c.k; i++) { const s = c.a + (((i * len / c.k) + (t + T0) * c.speed) % len); c.place(c.inst, i, c.at(s), 0.03); } c.inst.instanceMatrix.needsUpdate = true; }
+}
+
+// coaster: a train of open cars along local +x, riders optional. Ride it on a track with {"type": "ride"}.
+KIT.coaster = p => {
+  const g = new THREE.Group(), cars = [], n = p.cars ?? 3, gap = p.gap ?? 2.5, riders = p.riders ?? 2;
+  const colors = [].concat(p.color || ['#e8453c', '#f2b632', '#3aa0e8']);
+  const shirts = ['#3aa0e8', '#f2b632', '#9b59d0', '#2ecc71', '#e8453c', '#ff8a3d'], skins = ['#f1c7a3', '#c98b5e', '#8d5a3b', '#e0ac82'], hairs = ['#2a1d17', '#6b3e1e', '#d9a441', '#111111'];
+  for (let i = 0; i < n; i++) {
+    const car = new THREE.Group(), c = M({ color: colors[i % colors.length] });
+    const body = mesh(rbox(2.1, 0.55, 1.35, 0.18), c); body.position.y = 0.5; car.add(body);
+    const back = mesh(rbox(0.25, 0.75, 1.3, 0.1), c); back.position.set(-0.85, 0.95, 0); car.add(back);
+    if (i === 0) { const nose = mesh(new THREE.SphereGeometry(0.55, 20, 14, 0, Math.PI * 2, 0, Math.PI / 2), c); nose.rotation.z = -Math.PI / 2; nose.scale.set(1, 1.1, 1.2); nose.position.set(1.05, 0.55, 0); car.add(nose); }
+    const bar = mesh(new THREE.TorusGeometry(0.42, 0.05, 8, 20, Math.PI), M({ color: '#d9dde3', metal: 0.5 })); bar.rotation.y = Math.PI / 2; bar.position.set(0.55, 0.78, 0); car.add(bar);
+    for (const [x, z] of [[-0.6, 0.62], [0.6, 0.62], [-0.6, -0.62], [0.6, -0.62]]) { const w = mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.14, 14), M({ color: '#33333a' })); w.rotation.x = Math.PI / 2; w.position.set(x, 0.12, z); car.add(w); }
+    if (p.dog !== false) { // the anti-rollback arm ("dog") under the back of each car, hinged so it drags over the teeth
+      const dog = mesh(new THREE.BoxGeometry(0.55, 0.07, 0.12), M({ color: '#c9ced6', metal: 0.5 })); dog.geometry.translate(-0.27, 0, 0); dog.position.set(-0.7, -0.02, 0.22); dog.rotation.z = 0.35; car.add(dog); }
+    for (let r = 0; r < riders; r++) {
+      const k = i * 3 + r; const f = KIT.figure({ size: 0.62, pose: 'sit', arms: p.arms || (k % 3 === 1 ? 'down' : 'up'), shirt: shirts[k % 6], skin: skins[(k * 7) % 4], hair: hairs[(k * 5) % 4] });
+      f.rotation.y = Math.PI / 2; f.position.set(-0.25, 0.62, riders > 1 ? (r ? 0.32 : -0.32) : 0); car.add(f);
+    }
+    car.position.x = -i * gap; g.add(car); cars.push(car);
+  }
+  g.userData.cars = cars; g.userData.gap = gap;
+  return g;
+};
+
+// ---------- markers and dials ----------
+// badge: a numbered disc that always faces the camera (white with a black ring by default)
+KIT.badge = p => {
+  const s = p.size ?? 1.2, text = String(p.text ?? '1');
+  const t = canvasTex(256, 256, (g, w, h) => {
+    g.fillStyle = p.ring || '#111111'; g.beginPath(); g.arc(w / 2, h / 2, w / 2 - 4, 0, Math.PI * 2); g.fill();
+    g.fillStyle = p.bg || '#ffffff'; g.beginPath(); g.arc(w / 2, h / 2, w / 2 - 22, 0, Math.PI * 2); g.fill();
+    g.fillStyle = p.fg || '#111111'; g.textAlign = 'center'; g.textBaseline = 'middle'; let fs = text.length > 2 ? 90 : 130; g.font = `900 ${fs}px Nunito, sans-serif`;
+    g.fillText(text, w / 2, h / 2 + fs * 0.06);
+  });
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: t, toneMapped: false, depthTest: p.onTop ? false : true })); sp.scale.set(s, s, 1); if (p.onTop) sp.renderOrder = 10;
+  const g = new THREE.Group(); g.add(sp); return g;
+};
+// gauge: a half-round dial, green to yellow to red, with a needle. "value" 0..1; animate it with {"type": "gauge", "to": 0.9}.
+KIT.gauge = p => {
+  const s = p.size ?? 2, g = new THREE.Group();
+  const t = canvasTex(512, 300, (c, w, h) => {
+    const cx = w / 2, cy = h - 30, r = 230;
+    c.fillStyle = '#ffffff'; c.beginPath(); c.arc(cx, cy, r + 14, Math.PI, 0); c.lineTo(cx + r + 14, cy + 20); c.lineTo(cx - r - 14, cy + 20); c.closePath(); c.fill();
+    c.lineWidth = 10; c.strokeStyle = '#222'; c.stroke();
+    const segs = [['#2ecc71', 0, 0.45], ['#f2c12e', 0.45, 0.72], ['#e8453c', 0.72, 1]];
+    for (const [cc, a, b] of segs) { c.strokeStyle = cc; c.lineWidth = 46; c.beginPath(); c.arc(cx, cy, r - 40, Math.PI + a * Math.PI, Math.PI + b * Math.PI); c.stroke(); }
+    c.strokeStyle = '#222'; c.lineWidth = 5; for (let i = 0; i <= 10; i++) { const a = Math.PI + i / 10 * Math.PI; c.beginPath(); c.moveTo(cx + Math.cos(a) * (r - 70), cy + Math.sin(a) * (r - 70)); c.lineTo(cx + Math.cos(a) * (r - 92), cy + Math.sin(a) * (r - 92)); c.stroke(); }
+  });
+  const face = mesh(new THREE.PlaneGeometry(s, s * 300 / 512), new THREE.MeshBasicMaterial({ map: t, transparent: true, side: THREE.DoubleSide, toneMapped: false }), { cast: false });
+  face.position.y = s * 300 / 512 / 2; g.add(face);
+  const pivot = new THREE.Group(); pivot.position.set(0, s * 30 / 512, 0.02); g.add(pivot);
+  const needle = mesh(new THREE.BoxGeometry(s * 0.035, s * 0.4, 0.02), mat('#1a1a1a'), { cast: false }); needle.position.y = s * 0.2; pivot.add(needle);
+  const hub = mesh(new THREE.CylinderGeometry(s * 0.045, s * 0.045, 0.04, 16), mat('#1a1a1a'), { cast: false }); hub.rotation.x = Math.PI / 2; pivot.add(hub);
+  const set = v => { pivot.rotation.z = (0.5 - clamp(v)) * Math.PI * 0.94; };
+  set(p.value ?? 0); g.userData.gauge = set; return g;
+};
+
+// ---------- theme-park and fairground pieces ----------
+const stripes = (a, b, n, vertical = true) => { const t = canvasTex(256, 256, (g, w, h) => { for (let i = 0; i < n; i++) { g.fillStyle = i % 2 ? b : a; vertical ? g.fillRect(i * w / n, 0, w / n + 1, h) : g.fillRect(0, i * h / n, w, h / n + 1); } }); return t; };
+// tent: a round striped tent or carousel top with a flag
+KIT.tent = p => {
+  const d = p.size ?? 4, h = p.height ?? d * 0.55, g = new THREE.Group(), a = p.color || '#e8453c', b = p.color2 || '#ffffff';
+  const wall = mesh(new THREE.CylinderGeometry(d / 2, d / 2, h, 32, 1, true), new THREE.MeshStandardMaterial({ map: stripes(a, b, 16), roughness: 0.8, side: THREE.DoubleSide })); wall.position.y = h / 2; g.add(wall);
+  const roof = mesh(new THREE.ConeGeometry(d / 2 + 0.35, d * 0.45, 32), new THREE.MeshStandardMaterial({ map: stripes(a, b, 16), roughness: 0.8 })); roof.position.y = h + d * 0.225; g.add(roof);
+  const pole = mesh(new THREE.CylinderGeometry(0.04, 0.04, 0.8, 6), M({ color: '#555' })); pole.position.y = h + d * 0.45 + 0.4; g.add(pole);
+  const flag = mesh(new THREE.BoxGeometry(0.45, 0.28, 0.02), M({ color: p.flag || '#f2b632' })); flag.position.set(0.24, h + d * 0.45 + 0.65, 0); g.add(flag);
+  return g;
+};
+// stall: a little booth with a striped awning
+KIT.stall = p => {
+  const [w, h, d] = sz(p, [2.4, 1.8, 1.6]), g = new THREE.Group();
+  const base = mesh(rbox(w, h * 0.55, d, 0.06), M({ color: p.wall || '#f4efe4' })); base.position.y = h * 0.275; g.add(base);
+  for (const x of [-w / 2 + 0.08, w / 2 - 0.08]) { const post = mesh(new THREE.BoxGeometry(0.1, h, 0.1), M({ color: '#8a5a36' })); post.position.set(x, h / 2, d / 2 - 0.08); g.add(post); }
+  const aw = mesh(new THREE.BoxGeometry(w + 0.3, 0.08, d * 0.8), new THREE.MeshStandardMaterial({ map: stripes(p.color || '#2f8f5b', '#ffffff', 8), roughness: 0.8 })); aw.position.set(0, h + 0.05, d * 0.25); aw.rotation.x = 0.25; g.add(aw);
+  return g;
+};
+const wheels = [];   // [wheel, rpm]: ferris wheels that turn on the reel's clock
+// ferris: a big wheel on two legs; spin it with {"type": "spin", "axis": "z", "rpm": 2}. Put the spin on a group around it
+// or on the wheel itself: the wheel's own centre is its origin, at "height" above the ground.
+KIT.ferris = p => {
+  const d = p.size ?? 10, r = d / 2, g = new THREE.Group(), steel = M({ color: p.color || '#3a7bd5', metal: 0.3 });
+  const wheel = new THREE.Group(); wheel.position.y = r + 1;
+  for (const z of [-0.6, 0.6]) { const rim = mesh(new THREE.TorusGeometry(r, 0.09, 8, 64), steel); rim.position.z = z; wheel.add(rim); for (let i = 0; i < 12; i++) { const sp = mesh(new THREE.BoxGeometry(0.06, d, 0.06), steel); sp.rotation.z = i * Math.PI / 12; sp.position.z = z; wheel.add(sp); } }
+  const cab = ['#e8453c', '#f2b632', '#2ecc71', '#9b59d0', '#ff8a3d', '#3aa0e8'];
+  for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; const c = mesh(new THREE.SphereGeometry(0.45, 14, 10), M({ color: cab[i % 6] })); c.position.set(Math.cos(a) * r, Math.sin(a) * r, 0); wheel.add(c); }
+  const hub = mesh(new THREE.CylinderGeometry(0.3, 0.3, 1.5, 16), M({ color: '#d9dde3' })); hub.rotation.x = Math.PI / 2; wheel.add(hub);
+  for (const z of [-0.8, 0.8]) for (const s of [-1, 1]) { const leg = mesh(new THREE.CylinderGeometry(0.12, 0.16, Math.hypot(r * 0.6, r + 1), 8), M({ color: '#d9dde3' })); leg.position.set(s * r * 0.3, (r + 1) / 2, z); leg.rotation.z = -s * Math.atan2(r * 0.6, r + 1); g.add(leg); }
+  g.add(wheel); g.userData.wheel = wheel;
+  if (p.rpm) wheels.push([wheel, p.rpm]);
+  return g;
+};
+// tower: a tall drop tower or lookout with a striped top
+KIT.tower = p => {
+  const h = p.height ?? 12, g = new THREE.Group();
+  const mast = mesh(new THREE.CylinderGeometry(0.35, 0.45, h, 12), new THREE.MeshStandardMaterial({ map: stripes('#ffffff', p.color || '#e8453c', 10, false), roughness: 0.7 })); mast.position.y = h / 2; g.add(mast);
+  const top = mesh(new THREE.ConeGeometry(0.9, 1.4, 12), M({ color: p.color2 || '#f2b632' })); top.position.y = h + 0.7; g.add(top);
+  const ring = mesh(new THREE.TorusGeometry(0.9, 0.18, 8, 24), M({ color: p.ringColor || '#9b59d0' })); ring.rotation.x = Math.PI / 2; ring.position.y = h * 0.62; g.add(ring);
+  return g;
+};
 
 // ---------- build the world (parts can nest with "parts") ----------
 const byId = {};
@@ -347,6 +527,22 @@ function applyAnims(o, list, t) {
       case 'move': { const k = (ease[a.ease] || ease.inOut)(on); const to = v3(a.to, b.pos.toArray()); o.position.lerp(to, k); break; }
       case 'rotate': { const k = (ease[a.ease] || ease.inOut)(on); o.rotation[ax] += (a.deg ?? 90) * Math.PI / 180 * k; break; }
       case 'scale': { const k = (ease[a.ease] || ease.inOut)(on); const s = lerp(a.from ?? 0, a.to ?? 1, k); if (ax === 'all' || !a.axis) o.scale.multiplyScalar(Math.max(0.001, s)); else o.scale[ax] *= Math.max(0.001, s); break; }
+      case 'ride': { // follow a track: "keys" [[shot seconds, u], ...], or from/to u over at/dur, or "lap" seconds per lap on the reel clock
+        const tro = byId[a.track], tr = tro?.userData.track; if (!tr) break;
+        let u;
+        if (a.lap) u = (a.start ?? 0) + tg / a.lap;
+        else if (Array.isArray(a.keys) && a.keys.length) { const K = a.keys; if (tt <= K[0][0]) u = K[0][1]; else if (tt >= K[K.length - 1][0]) u = K[K.length - 1][1]; else { let i = 0; while (tt > K[i + 1][0]) i++; const kk = (tt - K[i][0]) / (K[i + 1][0] - K[i][0]); u = lerp(K[i][1], K[i + 1][1], ease.inOut(kk) * 0.5 + kk * 0.5); } }
+        else u = lerp(a.from ?? 0, a.to ?? 1, (ease[a.ease] || ease.inOut)(on));
+        const cars = o.userData.cars || [o], gap = o.userData.cars ? (o.userData.gap ?? 2.5) : 0;
+        if (o.userData.cars) { o.position.set(0, 0, 0); o.rotation.set(0, 0, 0); }
+        tro.updateMatrixWorld(true); const q0 = new THREE.Quaternion(); tro.getWorldQuaternion(q0);
+        cars.forEach((c, i) => {
+          const f = tr.at(u * tr.L - i * gap), up = f.up.clone().applyQuaternion(q0), tn = f.tn.clone().applyQuaternion(q0);
+          c.position.copy(tro.localToWorld(f.c.clone().addScaledVector(f.up, (a.lift ?? 0.2))));
+          const m = new THREE.Matrix4().makeBasis(tn, up, tn.clone().cross(up)); c.quaternion.setFromRotationMatrix(m);
+        });
+        break; }
+      case 'gauge': { if (o.userData.gauge) o.userData.gauge(lerp(a.from ?? o.userData.spec.value ?? 0, a.to ?? 1, (ease[a.ease] || ease.out)(on)) + (a.wobble ? Math.sin(tg * 23) * a.wobble : 0)); break; }
       case 'glow': case 'color': {
         const k = (ease.out)(on); o.traverse(m => { if (!m.isMesh || !m.material.emissive) return; if (a.type === 'glow') { m.material.emissive.set(a.color || '#ffd84a'); m.material.emissiveIntensity = (a.intensity ?? 1.2) * k * (a.pulse ? 0.75 + 0.25 * Math.sin(tt * 8) : 1); }
           else { m.userData.c0 = m.userData.c0 || m.material.color.clone(); m.material.color.copy(m.userData.c0).lerp(col(a.to), k); } });
@@ -407,6 +603,10 @@ function placeCamera(t) {
   if (c.orbit) {
     const o = c.orbit; const ang = lerp(o.from ?? 0, o.to ?? 30, k) * Math.PI / 180; const r = lerp(o.radius ?? 10, o.radiusTo ?? o.radius ?? 10, k); const h = lerp(o.height ?? 4, o.heightTo ?? o.height ?? 4, k);
     look = v3(o.look); pos = new THREE.Vector3(look.x + Math.sin(ang) * r, look.y + h, look.z + Math.cos(ang) * r);
+  } else if (c.follow) { // ride along: {"target": id, "car": 0, "offset": [behind, up, side], "ahead": 4}
+    const fo = c.follow, ob = byId[fo.target]; const car = ob ? (ob.userData.cars ? ob.userData.cars[fo.car ?? 0] : ob) : null;
+    if (car) { car.updateMatrixWorld(true); const off = fo.offset || [-4, 2.2, 0]; pos = car.localToWorld(v3([lerp(off[0], (fo.offsetTo || off)[0], k), lerp(off[1], (fo.offsetTo || off)[1], k), lerp(off[2], (fo.offsetTo || off)[2], k)])); look = car.localToWorld(v3([fo.ahead ?? 4, fo.lookUp ?? 0.6, 0])); }
+    else { pos = v3([0, 6, 18]); look = v3([0, 1, 0]); }
   } else if (c.path) {
     const curve = new THREE.CatmullRomCurve3(c.path.map(q => v3(q))); pos = curve.getPointAt(k);
     const looks = (c.looks || [c.look || [0, 0, 0]]); look = looks.length > 1 ? new THREE.CatmullRomCurve3(looks.map(q => v3(q))).getPointAt(k) : v3(looks[0]);
@@ -448,7 +648,8 @@ function drawUI(t) {
     const p = anchorOf(l).project(camera); if (p.z > 1) continue;
     const ax = (p.x + 1) / 2 * W, ay = (1 - p.y) / 2 * H;
     const dx = l.dx ?? (ax > W / 2 ? -170 : 170), dy = l.dy ?? -150;
-    const lx = clamp(ax + dx, 150, W - 150), ly = clamp(ay + dy, 520, H - 260); // the top fifth is for captions
+    const ck0 = l.count ? 1 : 1; ui.font = `900 ${l.size ?? 46}px ${FONT}`; const half = Math.min(W / 2 - 20, (ui.measureText(fmt(l, ck0)).width + (l.size ?? 46) * 0.9) / 2);
+    const lx = clamp(ax + dx, half + 24, W - half - 24), ly = clamp(ay + dy, 520, H - 260); // the top fifth is for captions; pills stay inside the frame
     ui.save(); ui.globalAlpha = a; ui.strokeStyle = 'rgba(22,22,24,0.9)'; ui.lineWidth = 4; ui.beginPath(); ui.moveTo(ax, ay); ui.lineTo(lerp(ax, lx, k), lerp(ay, ly, k)); ui.stroke();
     ui.fillStyle = '#ffffff'; ui.strokeStyle = 'rgba(22,22,24,0.95)'; ui.lineWidth = 4; ui.beginPath(); ui.arc(ax, ay, 9, 0, Math.PI * 2); ui.fill(); ui.stroke(); ui.restore();
     const ck = l.count ? ease.inOut(clamp((t - s0 - 0.2) / (l.count.dur ?? 1.5))) : 1;
@@ -470,6 +671,8 @@ function frame(t) {
   const lit = S.lightsOn != null ? clamp((t - S.lightsOn) / 0.3) : (WORLD.lightsOn ? 1 : 0);
   scene.traverse(o => { if (o.userData.lamp) o.userData.lamp.material.emissiveIntensity = 1.6 * lit; });
   updateFlows(t);
+  updateChains(t);
+  for (const [w, rpm] of wheels) w.rotation.z = (t + T0) * rpm / 60 * Math.PI * 2;
   placeCamera(t);
   scene.updateMatrixWorld(true);
   renderer.render(scene, camera);

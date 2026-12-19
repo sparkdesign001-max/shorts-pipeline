@@ -149,7 +149,9 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   in the first shot; later shots reuse it and only give `cams`, `labels`, `flows`, `anim` and an optional `chapter`.
   Make every shot diorama when you can. Change the camera every 1.5 to 3 seconds, go close on the part each line
   talks about, and keep labels out of the top fifth. Full format: `animate/diorama/SKILL.md`; worked examples:
-  `animate/diorama/examples/hand-pump.json` (an explainer) and `animate/diorama/examples/twin-storms.json` (a trend
+  `animate/diorama/examples/hand-pump.json` (an explainer), `animate/diorama/examples/roller-coaster.json` (a
+  busy theme park: a track with a riding train, a follow camera, close-ups, badges and a gauge) and
+  `animate/diorama/examples/twin-storms.json` (a trend
   staged as a 3D scene, built only from primitives). Render a still of each shot to check it before queueing.
 - `paper-map`: a Vox-style paper collage map of anywhere in the world: pins with name strips, red yarn between them
   (`"route": "plane"` adds a paper plane for long trips), an `area` that pops up out of the map, a serif headline card
