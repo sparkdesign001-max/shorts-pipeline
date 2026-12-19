@@ -40,6 +40,26 @@ Kinds (main options):
 - Primitives: `box` (`size [w, h, d]`, `radius`), `cylinder` (`size [diameter, height]`, `top` = top radius), `sphere`, `cone`,
   `torus` (`size [diameter, thickness]`, `arc`). `"anchor": "bottom"` puts the base at the part's y (use it for things
   that grow, like a rising water column).
+- People: `figure` takes `"arms": "down" | "up" | "wave" | "out"` and `"pose": "sit"` (the seat is its origin). Faces +z.
+- Rides and tracks:
+  - `track`: two rails along a smooth `path` of `[x, y, z]` points, with ties, a spine and support columns down to
+    the ground. `closed: true` for a circuit, `gauge` (1), `color` (rails), `support` (columns and spine),
+    `supportEvery` (3.2 m), `chain: [u0, u1]` a lift chain that runs uphill between those fractions of the path
+    (0 = start, 1 = end), `teeth: [u0, u1]` an anti-rollback ratchet strip. Loops and banks are fine: frames follow
+    the path without flipping. Works for coasters, trains, mine carts, conveyor runs.
+  - `coaster`: a train of open cars along +x: `cars` (3), `gap` (2.5), `riders` per car (2, seated, mostly arms up),
+    `color` (one or a list), `dog: false` hides the anti-rollback arm under each car.
+  - Ride anything on a track with the anim `{"type": "ride", "track": "trackId", ...}`: either `keys` `[[seconds,
+    u], ...]` (put it on the world part so it runs on the reel's clock: slow climb, fast drop), or `from`/`to` (u)
+    with `at`/`dur`, or `lap` (seconds per lap, loops). `lift` raises it off the rails (0.2). A `coaster` places each
+    car on the curve; any other part rides as one piece, facing along the track (+x forward).
+- Theme park and fairground: `tent` (round striped tent or carousel top: `size`, `color`, `color2`, `flag`),
+  `stall` (booth with a striped awning), `ferris` (big wheel: `size`, `rpm` turns it on the reel's clock, `color`),
+  `tower` (striped drop tower or lookout: `height`).
+- Markers and dials: `badge` (a numbered disc that always faces the camera: `text` "1", `size`, `bg`, `fg`, `ring`,
+  `onTop: true` to show through things), `gauge` (half-round green-yellow-red dial with a needle: `size`, `value`
+  0..1; in a shot, `{"type": "gauge", "at", "dur", "from", "to", "wobble"}` swings the needle). Show a badge only in
+  the shots that talk about it (`hide` it elsewhere).
 - `lines`: `[{"from": "pylonA", "to": "pylonB", "count": 4}]` hangs cables between two pylons.
 
 Animations (`anim` on a part runs on the reel's clock so it carries on across cuts):
@@ -65,7 +85,10 @@ Animations (`anim` on a part runs on the reel's clock so it carries on across cu
 ```
 
 - `cams`: a new angle every 1.5 to 3 seconds (hard cuts), each one gliding. `from`/`to` with `pos` and `look`, or `orbit`
-  around `look` (`from`/`to` in degrees, 0 = in front, +z), or `path` (camera points) with `looks`. Optional `fov` (38),
+  around `look` (`from`/`to` in degrees, 0 = in front, +z), or `path` (camera points) with `looks`, or `follow` to ride
+  along with a moving part: `{"follow": {"target": "train", "car": 0, "offset": [-5, 2.5, 3], "offsetTo": [...],
+  "ahead": 5}}` (offset in the car's own axes: +x forward, +y up, +z to its side; the camera looks `ahead` metres
+  along it). Optional `fov` (38),
   `ease` (inOut, out, in, linear). Times are seconds into the shot and must fit inside it. Start wide and readable, go close
   on the part the line talks about, and never put the camera below the ground slab's bottom.
 - `labels`: black pills with a leader line to a part (`target` = id, `offset` from its origin) or a point (`point`).
@@ -106,6 +129,11 @@ spinning globe on a stand).
   deck and `cylinder` towers, a stadium from a green slab with white lines (thin boxes) and stands (stepped boxes).
 - **People and everyday life**: `figure`s (vary `shirt`, `pants`, `skin`, `hair`) on a slab used as a floor, walls as
   thin boxes (leave the front open, like a doll's house), furniture from boxes, a `bulb` that lights with `lightsOn`.
+- **Rides, trains and anything on rails**: a `track` with a `coaster` (or a `box`/`car` riding it) and a world
+  `ride` anim with `keys`; a `follow` camera behind or beside the cars for the onboard feel, close-ups on the part
+  the line names (the chain, the teeth, the arm under the car), `badge`s to number sections, a `gauge` for speed.
+  Fill the park with `tent`s, `stall`s, a `ferris` wheel, a `tower`, trees, clouds and a few `figure`s waving. Worked
+  example: `examples/roller-coaster.json`.
 - **Sports rules**: a pitch slab in the sport's colours, goals or hoops from cylinders and tori, players as figures,
   the ball as a `sphere` that `move`s along the play, the rule's key spot glowing.
 - **Inside the body or tiny things**: a big cut-away slab in pinks and reds, tubes (`pipe` with `material: glass`)

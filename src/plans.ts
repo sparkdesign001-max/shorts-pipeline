@@ -51,6 +51,20 @@ export const PlanSchema = z.object({
       if (first && !(w && Array.isArray(w.parts) && w.parts.length)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'world'], message: 'the first diorama shot needs a world with parts (later shots reuse it)' });
       if (s.spec.cams != null && !Array.isArray(s.spec.cams)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'cams'], message: 'cams must be a list of camera moves' });
     }
+    if (s.style === 'paper-map') {
+      const ok = (q: any) => q && typeof q.lat === 'number' && typeof q.lon === 'number' && Math.abs(q.lat) <= 90 && Math.abs(q.lon) <= 180;
+      const places = s.spec.places, area = s.spec.area;
+      if (places != null && !(Array.isArray(places) && places.length <= 3 && places.every(ok))) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'places'], message: 'paper-map places: 1 to 3 of {name, lat, lon}' });
+      if (area != null && !ok(area)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'area'], message: 'paper-map area needs lat and lon' });
+      if (!(Array.isArray(places) && places.length) && area == null) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec'], message: 'paper-map needs places or an area' });
+      const t = s.spec.title, hl = s.spec.highlight;
+      if (!(Array.isArray(t) && t.length >= 1 && t.length <= 2)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'title'], message: 'paper-map title: 1 or 2 short lines' });
+      else if (hl && !t.some((l) => String(l).includes(String(hl)))) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'highlight'], message: 'paper-map highlight must be a piece of the title, as written' });
+    }
+    if (s.style === 'space-scale') {
+      const it = s.spec.items;
+      if (!(Array.isArray(it) && it.length >= 2 && it.length <= 7 && it.every((x: any) => x && x.name && typeof x.size === 'number' && x.size > 0))) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'items'], message: 'space-scale needs 2 to 7 items of {name, size > 0}' });
+    }
     if (s.style === 'stick-figure' && !Array.isArray(s.spec.beats)) ctx.addIssue({ code: 'custom', path: ['shots', i, 'spec', 'beats'], message: 'stick-figure needs beats' });
   });
 });

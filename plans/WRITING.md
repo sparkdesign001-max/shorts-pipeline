@@ -57,7 +57,7 @@ Across any 8 shorts in a row (a day), aim for roughly:
   (format in section 4b). Never two in a row, and never the same scene twice in a row.
 
 So at least 6 of every 8 shorts are diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
-breakdown) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
+breakdown, paper-map, space-scale) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
 a single shot in another style is fine only where the 3D world truly can't show that line.
 
 YouTube demonetizes repetitive, template-like uploads, so with one main style the variety has to come from inside it:
@@ -149,8 +149,21 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   in the first shot; later shots reuse it and only give `cams`, `labels`, `flows`, `anim` and an optional `chapter`.
   Make every shot diorama when you can. Change the camera every 1.5 to 3 seconds, go close on the part each line
   talks about, and keep labels out of the top fifth. Full format: `animate/diorama/SKILL.md`; worked examples:
-  `animate/diorama/examples/hand-pump.json` (an explainer) and `animate/diorama/examples/twin-storms.json` (a trend
+  `animate/diorama/examples/hand-pump.json` (an explainer), `animate/diorama/examples/roller-coaster.json` (a
+  busy theme park: a track with a riding train, a follow camera, close-ups, badges and a gauge) and
+  `animate/diorama/examples/twin-storms.json` (a trend
   staged as a 3D scene, built only from primitives). Render a still of each shot to check it before queueing.
+- `paper-map`: a Vox-style paper collage map of anywhere in the world: pins with name strips, red yarn between them
+  (`"route": "plane"` adds a paper plane for long trips), an `area` that pops up out of the map, a serif headline card
+  with a highlighter swipe and one yellow `label` (`{"title": ["Why planes", "avoid Tibet"], "highlight": "Tibet",
+  "label": "avg 14,800 ft", "places": [{"name": "Europe", "lat": 45, "lon": 15}, ...], "area": {"name": "Tibet", "lat":
+  32.5, "lon": 88, "km": 900}}`). For "why does this place..." stories, straits, mountains, trade and flight routes.
+  Real coordinates only. It is slow to render, so 1 or 2 shots per short at most. No rivers or borders are drawn.
+  Format: `animate/paper-map/SKILL.md`, examples in `animate/paper-map/examples/`.
+- `space-scale`: Kurzgesagt-style flat space: 2 to 7 bodies lined up top to bottom at real scale with name pills, then
+  a payoff `tag` (`{"items": [{"name": "Sun", "label": "1,392,700 km", "size": 1392700}, {"name": "Earth", "size":
+  12742}], "tag": "109× wider"}`). For "how big is X next to Y" in space. Sizes are diameters in one unit and must be
+  right. Leave `lines` out (the voice captions are already there). Format: `animate/space-scale/SKILL.md`.
 - `map-route`: off by default (too slow on GitHub's runners). Don't use it unless `ANIMATION_STYLES` includes it.
 
 Pick one main style per short (`style`), normally `diorama`, and use it for the first shot and at least half of the
