@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T20:14:07.512Z",
+  "fetchedAt": "2026-12-20T02:23:33.556Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,48 @@
   ],
   "trends": [
     {
-      "title": "mammoth vs oilers",
-      "traffic": 3000,
+      "title": "nuggets vs lakers",
+      "traffic": 1200,
       "news": [
         {
-          "title": "Mammoth at Oilers projected lineups",
-          "url": "https://www.nhl.com/news/utah-mammoth-edmonton-oilers-game-preview-december-19-2026",
+          "title": "Nuggets' newcomers to debut vs. Lakers; Doncic ruled out",
+          "url": "https://www.espn.com/nba/story/_/id/50829165/hachimura-jones-dunn-make-nuggets-debut-vs-lakers",
+          "source": "ESPN"
+        },
+        {
+          "title": "Why are Los Angeles Lakers being cautious with Luka Doncic?",
+          "url": "https://uk.sports.yahoo.com/news/why-los-angeles-lakers-being-012541034.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Rui Hachimura will start in Denver debut",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/rui-hachimura-will-start-in-denver-debut",
+          "source": "NBC Sports"
+        }
+      ],
+      "geos": [
+        "GB",
+        "AU"
+      ]
+    },
+    {
+      "title": "sharks vs canucks",
+      "traffic": 700,
+      "news": [
+        {
+          "title": "Sharks vs Canucks Prediction, Picks & Odds for Tonight’s NHL Game",
+          "url": "https://www.covers.com/nhl/sharks-vs-canucks-prediction-picks-dec-19-2026",
+          "source": "Covers.com"
+        },
+        {
+          "title": "Canucks Return to Rogers Arena on Saturday Night to Face Sharks",
+          "url": "https://www.nhl.com/canucks/news/canucks-return-to-rogers-arena-on-saturday-night-to-face-sharks",
           "source": "NHL.com"
         },
         {
-          "title": "Utah Mammoth vs Edmonton Oilers Prediction, Picks & Odds | 19 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/utah-mammoth-vs-edmonton-oilers-prediction-odds-2026-12-19/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Pre-Scout: Oilers eye new streak against surging Mammoth",
-          "url": "https://oilersnation.com/news/oilers-mammoth-pre-scout-eye-new-streak",
-          "source": "Oilers Nation"
+          "title": "How to watch Sharks vs. Canucks: TV channel and streaming options for December 19",
+          "url": "https://www.nytimes.com/athletic/7875426/2026/12/19/sharks-vs-canucks-stream-how-to-watch-dec-19/",
+          "source": "The New York Times"
         }
       ],
       "geos": [
@@ -33,71 +58,48 @@
       ]
     },
     {
-      "title": "post credit scenes avengers doomsday",
-      "traffic": 5000,
+      "title": "goliath",
+      "traffic": 300,
       "news": [
         {
-          "title": "Avengers: Doomsday ending: well, Marvel just hit the “f*ck it” button",
-          "url": "https://www.gq-magazine.co.uk/article/avengers-doomsday-ending-explained-december-2026",
-          "source": "British GQ"
+          "title": "Prime Video’s ‘Goliath’ Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
+          "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
+          "source": "What's on Netflix"
         },
         {
-          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
-          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/",
-          "source": "Engadget"
+          "title": "‘Landman’ Star’s Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix",
+          "url": "https://collider.com/billy-bob-thornton-lincoln-lawyer-replacement-goliath-streaming-netflix-december-2026/",
+          "source": "Collider"
         },
         {
-          "title": "Disney Confirms Avengers: Doomsday Post-Credits Scene Limited Only to Infinity Vision Screenings",
-          "url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
-          "source": "IGN"
+          "title": "Netflix Just Surprise-Dropped All of Goliath, and Billy Bob Thornton Has Never Been Haughtier",
+          "url": "https://totallythebomb.com/goliath-netflix-surprise-drop/",
+          "source": "Totally The Bomb"
         }
       ],
       "geos": [
-        "GB"
+        "US",
+        "CA"
       ]
     },
     {
-      "title": "roblox 2026 wrapped",
+      "title": "super bowl 2027",
       "traffic": 2000,
       "news": [
         {
-          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
-          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
-          "source": "Roblox"
-        },
-        {
-          "title": "Gamefam: Roblox attracts 138m DAUs in 2026, up 102% over three years",
-          "url": "https://www.gamesindustry.biz/gamefam-roblox-attracts-138m-daus-in-2026-up-102-over-three-years",
-          "source": "GamesIndustry.biz"
-        },
-        {
-          "title": "A Hawkesbury family guide to the online games Australians played most in 2026",
-          "url": "https://www.hawkesburygazette.com/a-hawkesbury-family-guide-to-the-online-games-australians-played-most-in-2026/",
-          "source": "Hawkesbury Gazette"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "hbo max",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Unwatchable R-Rated Batman Movie Makes The Dark Knight Rises Look Like a Masterpiece",
-          "url": "https://www.polygon.com/batman-knightquest-review/",
+          "title": "Star Wars Officially Has Big Super Bowl Plans for 2027",
+          "url": "https://www.polygon.com/star-wars-super-bowl-2027-disney-plus/",
           "source": "Polygon.com"
         },
         {
-          "title": "Forget 'The Dark Knight,' HBO Max's Near-Perfect Thriller Is the Perfect Replacement",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/forget-dark-knight-hbo-maxs-050812511.html",
-          "source": "Yahoo"
+          "title": "Jay-Z's Super Bowl halftime debut could be a family affair",
+          "url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+          "source": "ESPN"
         },
         {
-          "title": "After a Terrific First Movie, Batman: Knightfall Part 2 - Knightquest Fails to Keep the Animated Trilogy's Momentum Going",
-          "url": "https://www.ign.com/articles/batman-knightfall-part-2-knightquest-review",
-          "source": "IGN"
+          "title": "Beyonce will reportedly join Jay-Z for the 2027 halftime show performance",
+          "url": "https://www.cbssports.com/nfl/news/beyonce-join-jay-z-2027-halftime-show-performance-report/",
+          "source": "CBS Sports"
         }
       ],
       "geos": [
@@ -105,383 +107,71 @@
       ]
     },
     {
-      "title": "national league",
-      "traffic": 1000,
+      "title": "james cook",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Match Report: Boston United 1 Yeovil Town 3",
-          "url": "https://gloverscast.co.uk/match-report-boston-united-1-yeovil-town-3-2/",
-          "source": "Gloverscast"
+          "title": "James Cook III can set record for consecutive games with rushing TD",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td",
+          "source": "NBC Sports"
         },
         {
-          "title": "Preview - Yeovil Town",
-          "url": "https://www.bostonunited.co.uk/news/preview--yeovil-town-3013074.html",
-          "source": "Boston United Football Club"
+          "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown | OutKick",
+          "url": "https://www.foxnews.com/outkick-sports/bills-star-james-cook-verge-setting-nfl-record-most-consecutive-games-touchdown",
+          "source": "Fox News"
         },
         {
-          "title": "Match Report: Boston United 1-3 Yeovil Town",
-          "url": "https://ytfc.net/2026/12/match-report-boston-united-1-3-yeovil-town-2/",
-          "source": "Yeovil Town Football Club"
+          "title": "James Cook can break NFL touchdown record held by 2 Hall of Famers vs. Bears",
+          "url": "https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/19/james-cook-nfl-record-rushing-touchdown-streak-bills-bears/93298044007/",
+          "source": "Democrat and Chronicle"
         }
       ],
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "title": "real sociedad",
-      "traffic": 500,
+      "title": "ryan reynolds",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
+          "title": "Wrexham send visiting co-owner Reynolds home with 'important win'",
+          "url": "https://www.espn.com/soccer/story/_/id/50828782/wrexham-ryan-reynolds-owner-qpr-championship-phil-parkinson",
+          "source": "ESPN"
+        },
+        {
+          "title": "Phil Parkinson interview: ‘There’s so much more to come in the Wrexham story’ - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7838769/2026/12/16/phil-parkinson-wrexham-story/",
           "source": "The New York Times"
         },
         {
-          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "source": "BBC"
-        },
-        {
-          "title": "FC Barcelona announce squad for La Liga match against Real Sociedad",
-          "url": "https://www.barcablaugranes.com/barcelona-la-liga/141291/barcelona-real-sociedad-la-liga-team-news-squad-list",
-          "source": "Barca Blaugranes"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "rb leipzig vs borussia dortmund standings",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "BVB defender goes from hero to zero in title race decider 🟥",
-          "url": "https://sports.yahoo.com/soccer/articles/bvb-defender-goes-hero-zero-182000045.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "How to watch RB Leipzig vs Borussia Dortmund live today: TV channel and stream",
-          "url": "https://www.goal.com/en-us/news/how-to-watch-rb-leipzig-vs-borussia-dortmund-live-today-tv-channel-and-stream/bltc662a937dfa9cdd7",
-          "source": "Goal.com"
-        },
-        {
-          "title": "Leipzig vs Borussia Dortmund Expert Picks, Best Bets & Goalscorer Predictions (Dec 19)",
-          "url": "https://www.sportsbettingdime.com/news/soccer/leipzig-vs-dortmund-expert-picks-goalscorer-predictions-december-19-2026/",
-          "source": "Sports Betting Dime"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "evening news ratings december 7",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "THE #1 NEWSCAST IS ‘ABC WORLD NEWS TONIGHT WITH DAVID MUIR,’ WINNING ACROSS THE BOARD IN TOTAL VIEWERS, ADULTS 25-54 AND ADULTS 18-49 — LEADING NBC BY 1.5 MILLION VIEWERS AND CBS BY 4.2 MILLION",
-          "url": "https://www.detpress.com/abcnews/pressrelease/the-1-newscast-on-broadcast-and-cable-is-abc-world-news-tonight-with-david-muir-winning-total-viewers-adults-25-54-and-adults-18-49-and-leading-nbc-by-1-5-million-viewers/",
-          "source": "detpress.com"
-        },
-        {
-          "title": "Week of Dec. 1 Evening News Ratings: Nightly News Sole Broadcast with Gains",
-          "url": "https://www.adweek.com/tvnewser/week-of-dec-1-2026-evening-news-ratings/",
-          "source": "ADWEEK"
-        },
-        {
-          "title": "ABC, NBC & CBS Evening News Ratings Gap Widens in Week of December 7",
-          "url": "https://www.tvinsider.com/1344671/nbc-abc-cbs-evening-news-ratings-december-7-week/",
-          "source": "TV Insider"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "original x-men avengers doomsday farewell",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "James Marsden Shares ‘Avengers: Doomsday’ Set Photos: ‘Proud to Bring Cyclops Back’ 26 Years After Debuting in First ‘X-Men’ Movie",
-          "url": "https://www.imdb.com/news/ni66159788/?ref_=int_nwr_5",
-          "source": "IMDb"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Cast Share Never-Before-Seen BTS Photos from the Movie’s Set",
-          "url": "https://people.com/avengers-doomsday-cast-share-never-before-seen-photos-12393567",
-          "source": "People.com"
-        },
-        {
-          "title": "Original X-Men Star Says Goodbye to Marvel After Avengers: Doomsday",
-          "url": "https://www.cbr.com/original-x-men-star-says-goodbye-to-marvel-after-avengers-doomsday/",
-          "source": "Comic Book Resources"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "kendall jenner",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Jacob Elordi and Kendall Jenner Take Aspen in His-And-Hers Arc’teryx",
-          "url": "https://www.gq.com/story/jacob-elordi-kendall-jenner-in-matching-arcteryx",
-          "source": "GQ"
-        },
-        {
-          "title": "Jacob Elordi Debuts Dramatic Hair Transformation During Romantic Date With Kendall Jenner",
-          "url": "https://www.instyle.com/jacob-elordi-debuts-mullet-hair-transformation-12393514",
-          "source": "InStyle"
-        },
-        {
-          "title": "Kendall Jenner & Jacob Elordi Hit the Slopes in Coordinating Ski Gear During Aspen Getaway (Photos)",
-          "url": "https://www.justjared.com/2026/12/18/kendall-jenner-jacob-elordi-hit-the-slopes-in-coordinating-ski-gear-during-aspen-getaway-photos/",
-          "source": "Just Jared"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "saint-pierre milizac – paris-sg",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Saint-Pierre de Milizac - PSG : les compositions sont tombées",
-          "url": "https://www.footmercato.net/a4625690684525436806-saint-pierre-de-milizac-psg-les-compositions-sont-tombees",
-          "source": "Foot Mercato"
-        },
-        {
-          "title": "Suivez Saint-Pierre-Milizac - PSG En direct - Coupe de France - 32e de finale",
-          "url": "https://www.eurosport.fr/football/coupe-de-france/2026-2027/st-pierre-milizac-paris-saint-germain_mtc22043335/live-commentary.shtml",
-          "source": "Eurosport"
-        },
-        {
-          "title": "Saint-Pierre Milizac - Paris Saint-Germain : à quelle heure et sur quelle chaîne TV voir le match",
-          "url": "https://www.dazn.com/fr-FR/news/football/saint-pierre-milizac-paris-saint-germain-a-quelle-heure-et-sur-quelle-chaine-tv-voir-le-match/14xot29l8zbbb1g8dcf90xs7gh",
-          "source": "DAZN"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "saint-pierre milizac vs psg",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt",
-          "source": "BBC"
-        },
-        {
-          "title": "Hakimi leads PSG absentees for Coupe de France tie",
-          "url": "https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601",
-          "source": "Goal.com"
-        },
-        {
-          "title": "PSG include multiple brilliant future talents in squad for cup game tonight",
-          "url": "https://sports.yahoo.com/soccer/articles/psg-multiple-brilliant-future-talents-154400631.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "au.news.yahoo.com",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "New mobile phone laws carry $11,000 fines for Aussies from this week",
-          "url": "https://au.news.yahoo.com/new-mobile-phone-laws-carry-11000-fines-for-aussies-from-this-week-231102379.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Cops granted major powers in crime gang fight",
-          "url": "https://www.news.com.au/national/nsw-act/crime/nsw-police-gain-new-powers-to-unlock-phones-in-major-organised-crime-crackdown/news-story/df71b4adf40ccec906c0d7e8159781f9",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Minns Government’s tough new police powers to target organised crime take effect from today",
-          "url": "https://www.sydneytimes.net.au/news/news-australia/minns-governments-tough-new-police-powers-to-target-organised-crime-take-effect-from-today/",
-          "source": "Sydney Times"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "afc bournemouth vs coventry city fc standings",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Bournemouth 1-1 Coventry City: Sakamoto's late equaliser earns draw for Sky Blues",
-          "url": "https://www.bbc.com/sport/football/live/ckg5r9r9jl3rt",
-          "source": "BBC"
-        },
-        {
-          "title": "Sakamoto grabs late point for Coventry as Bournemouth’s struggles continue",
-          "url": "https://www.theguardian.com/football/2026/dec/19/bournemouth-coventry-premier-league-match-report",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Bournemouth 1-1 Coventry highlights & rate the players",
-          "url": "https://www.skysports.com/football/live-blog/13610631/bournemouth-vs-coventry-live-premier-league-match-updates-news-and-score",
-          "source": "Sky Sports"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "barcelona vs real sociedad",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
-          "source": "BBC"
-        },
-        {
-          "title": "Barcelona vs. Real Sociedad Predictions: Why Raphinha Goal Is Not Guaranteed",
-          "url": "https://www.si.com/soccer/barcelona-vs-real-sociedad-predictions-la-liga-12-19-26",
+          "title": "Ryan Reynolds Knows What Wrexham Need in January Transfer Window",
+          "url": "https://www.si.com/soccer/ryan-reynolds-knows-wrexham-need-january-transfer-window",
           "source": "Sports Illustrated"
         }
       ],
       "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "marvel avengers doomsday movie",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-          "source": "Rotten Tomatoes"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-          "source": "IndieWire"
-        },
-        {
-          "title": "Avengers: Doomsday: deaths, disappointments and doppelgangers – discuss with spoilers",
-          "url": "https://www.theguardian.com/film/2026/dec/19/avengers-doomsday-discuss-with-spoilers",
-          "source": "The Guardian"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "charlie sheen",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
-          "url": "https://www.foxnews.com/entertainment/charlie-sheen-eyes-escape-california-rampant-crime-soaring-taxes",
-          "source": "Fox News"
-        },
-        {
-          "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
-          "url": "https://www.wwbl.com/2026/12/19/charlie-sheen-eyes-escape-from-california-over-rampant-crime-and-soaring-taxes/",
-          "source": "www.wwbl.com"
-        },
-        {
-          "title": "Martin Sheen praises son Charlie Sheen’s healing and sobriety: ‘You’ve become your true self now more than ever’",
-          "url": "https://ew.com/martin-sheen-praises-son-charlie-healing-and-sobriety-12385563",
-          "source": "Entertainment Weekly"
-        }
-      ],
-      "geos": [
         "US"
       ]
     },
     {
-      "title": "héctor fort",
-      "traffic": 200,
+      "title": "bills vs bears",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Héctor Fort da un paso al frente en la Real Sociedad",
-          "url": "https://www.sport.es/es/noticias/barca/hector-fort-da-paso-frente-137149171",
-          "source": "SPORT"
+          "title": "Greg Rousseau OUT",
+          "url": "https://www.draftsharks.com/fantasy-football-news/85052/greg-rousseau-out",
+          "source": "Draft Sharks"
         },
         {
-          "title": "La nueva vida de Héctor Fort en San Sebastián",
-          "url": "https://es.ara.cat/deportes/fc-barcelona/nueva-vida-hector-fort-san-sebastian_1_5948448.html",
-          "source": "Diari ARA"
+          "title": "Bears Catch a Huge Break in Bills' Latest Injury Update Ahead of Week 15 Showdown",
+          "url": "https://www.si.com/nfl/bears/onsi/bears-catch-break-bills-injury-update-week-15-showdown",
+          "source": "Sports Illustrated"
         },
         {
-          "title": "Las rotaciones motivan el cierre del año de Héctor Fort",
-          "url": "https://www.futbolfantasy.com/laliga/noticias/157738-a-hector-fort-le-salen-las-cuentas-para-volver-a-casa",
-          "source": "FútbolFantasy"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ben affleck",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Matt Damon Says He's a Better Actor Than Ben Affleck Per Netflix Data",
-          "url": "https://variety.com/2026/film/news/matt-damon-better-actor-ben-affleck-1236978598/",
-          "source": "Variety"
-        },
-        {
-          "title": "Matt Damon Says Netflix Math Proves He’s a Better Actor Than Ben Affleck",
-          "url": "https://www.pajiba.com/news/matt-damon-says-netflix-math-proves-hes-a-better-actor-than-ben-affleck.php",
-          "source": "Pajiba"
-        },
-        {
-          "title": "Matt Damon says data shows he is a better actor than Ben Affleck",
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/18/matt-damon-ben-affleck-movies-better-actor-netflix-data/93296354007/",
-          "source": "USA Today"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "برشلونة ضد ريال سوسيداد",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "تحدٍ من نوع خاص.. فليك يغامر بنجمه في موقعة ريال سوسيداد",
-          "url": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D8%AD%D8%AF%D9%8D-%D9%85%D9%86-%D9%86%D9%88%D8%B9-%D8%AE%D8%A7%D8%B5--%D9%81%D9%84%D9%8A%D9%83-%D9%8A%D8%BA%D8%A7%D9%85%D8%B1-%D8%A8%D9%86%D8%AC%D9%85%D9%87-%D9%81%D9%8A-%D9%85%D9%88%D9%82%D8%B9%D8%A9-%D8%B1%D9%8A%D8%A7%D9%84-%D8%B3%D9%88%D8%B3%D9%8A%D8%AF%D8%A7%D8%AF/blt506c7c2025a8e667",
-          "source": "Kooora"
-        },
-        {
-          "title": "الدوري الإسباني: موندو ديبورتيفو: برشلونة فاز في 2 فقط من آخر 6 مباريات ختام العام منذ 2020",
-          "url": "https://m.dongqiudi.com/ar/article/100096630",
-          "source": "懂球帝"
-        },
-        {
-          "title": "معاينة برشلونة ضد ريال سوسييداد في الدوري الإسباني: برشلونة الذي لا يمكن إيقافه يدافع عن سجله المثالي على أرضه",
-          "url": "https://www.goal.com/ar/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%B6%D8%AF-%D8%B1%D9%8A%D8%A7%D9%84-%D8%B3%D9%88%D8%B3%D9%8A%D9%8A%D8%AF%D8%A7%D8%AF-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%95%D8%B3%D8%A8%D8%A7%D9%86%D9%8A-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D8%A7%D9%84%D8%B0%D9%8A-%D9%84%D8%A7-%D9%8A%D9%85%D9%83%D9%86-%D8%A7%D9%95%D9%8A%D9%82%D8%A7%D9%81%D9%87-%D9%8A%D8%AF%D8%A7%D9%81%D8%B9-%D8%B9%D9%86-%D8%B3%D8%AC%D9%84%D9%87-%D8%A7%D9%84%D9%85%D8%AB%D8%A7%D9%84%D9%8A-%D8%B9%D9%84%D9%89-%D8%A7%D9%94%D8%B1%D8%B6%D9%87/blt5929385ddecfb96f",
-          "source": "Goal.com"
+          "title": "Kyren Williams (toe) to play against Cowboys",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/kyren-williams-toe-to-play-against-cowboys",
+          "source": "NBC Sports"
         }
       ],
       "geos": [
@@ -489,143 +179,71 @@
       ]
     },
     {
-      "title": "roma - juventus",
-      "traffic": 200,
+      "title": "cyberattaque",
+      "traffic": 1000,
       "news": [
         {
-          "title": "LIVE Alle 20.45 Roma-Juve, le ufficiali: Gasperini sceglie Dybala, Spalletti ritrova Kolo Muani",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Juventus/19-12-2026/roma-juventus-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "source": "La Gazzetta dello Sport"
+          "title": "Cyberattaque en Alberta : pas de réponse du ministre Glubish",
+          "url": "https://ici.radio-canada.ca/article/info/2308516/silence-ministre-fuite-donnee-hack-pirate-nas",
+          "source": "Radio-Canada"
         },
         {
-          "title": "Roma-Juve, De Roon vince il ballottaggio con Koné",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-formazione-de-roon-news-1148532",
-          "source": "Sky Sport"
+          "title": "Cyberattaque menée contre l’Alberta | Les renseignements de 350 000 Albertains volés, affirme le gouvernement",
+          "url": "https://www.lapresse.ca/actualites/national/2026-12-19/cyberattaque-menee-contre-l-alberta/les-renseignements-de-350-000-albertains-voles-affirme-le-gouvernement.php",
+          "source": "La Presse"
         },
         {
-          "title": "Serie A | Roma-Juventus | Le formazioni ufficiali",
-          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-formazioni-ufficiali",
-          "source": "Juventus.com"
+          "title": "Cyberattaques: comment savoir si vos données ont été piratées?",
+          "url": "https://www.journaldemontreal.com/2026/12/16/cyberattaques-comment-savoir-si-vos-donnees-ont-ete-piratees",
+          "source": "Le Journal de Montréal"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "who is delta on strictly",
-      "traffic": 200,
+      "title": "buffalo bills",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Delta Goodrem is the best dancer on Strictly – but she won’t win",
-          "url": "https://inews.co.uk/culture/television/delta-goodrem-best-dancer-strictly-wont-win-4981796",
-          "source": "The i Paper"
+          "title": "Landon Jackson Injury Update: Bills DE Hurt vs. Bears",
+          "url": "https://heavy.com/sports/nfl/buffalo-bills/landon-jackson-injury-update-bills-de-hurt-vs-bears/",
+          "source": "Heavy.com"
         },
         {
-          "title": "'Delta Goodrem is the Strictly Come Dancing winner we need this year'",
-          "url": "https://www.dailystar.co.uk/tv/delta-goodrem-strictly-come-dancing-37990006",
-          "source": "Daily Star"
+          "title": "Landon Jackson Injury: Enters concussion protocol",
+          "url": "https://www.rotowire.com/football/headlines/landon-jackson-injury-enters-concussion-protocol-654139",
+          "source": "RotoWire"
         },
         {
-          "title": "Joanne Clifton Defends Delta Goodrem Before Strictly Final",
-          "url": "https://cwibc.co.id/en/joanne-clifton-defends-delta-goodrem",
+          "title": "Bills Defender Landon Jackson Leaves Bears Game With Injury",
+          "url": "https://cwibc.co.id/en/landon-jackson-injury-bills-bears",
           "source": "cwibc.co.id"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "robbie williams",
-      "traffic": 200,
+      "title": "car",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Queens of the Stone Age and Robbie Williams Lead Genre-Spanning Lineup for Spain's O Son do Camiño 2027",
-          "url": "https://consequence.net/2026/12/queens-of-the-stone-age-o-son-do-camino-lineup/",
-          "source": "Consequence of Sound"
+          "title": "Ranked: The Most Reliable Car Brands in 2027",
+          "url": "https://www.visualcapitalist.com/ranked-most-reliable-car-brands-2027/",
+          "source": "Visual Capitalist"
         },
         {
-          "title": "O Son Do Camiño 2027: dates, 17 to 19 June",
-          "url": "https://modofestival.es/en/o-son-do-camino-2027-dates-announced-17-to-19-june-at-monte-do-gozo/",
-          "source": "modofestival.es"
+          "title": "The Most Reliable Car for 2027 Isn’t a Toyota or Honda",
+          "url": "https://www.autoblog.com/news/the-most-reliable-car-for-2027-isnt-a-toyota-or-honda",
+          "source": "Autoblog"
         },
         {
-          "title": "O Son do Camiño 2027: first 30 acts and ticket details",
-          "url": "https://karlobag.eu/en/music/o-son-do-camino-2027-robbie-williams-queens-of-the-stone-age-and-becky-g-lead-fi-twnnm/",
-          "source": "KarloBag.eu"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "strictly tour 2027",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Strictly Come Dancing winner 'confirmed' as show shares Liverpool announcement",
-          "url": "https://www.liverpoolecho.co.uk/whats-on/theatre-news/strictly-come-dancing-winner-confirmed-35052643",
-          "source": "Liverpool Echo"
-        },
-        {
-          "title": "West Olympian to join Strictly tour next year | Western Daily Press - newspaper",
-          "url": "https://www.magzter.com/stories/newspaper/Western-Daily-Press/WEST-OLYMPIAN-TO-JOIN-STRICTLY-TOUR-NEXT-YEAR",
-          "source": "Magzter"
-        },
-        {
-          "title": "Strictly Come Dancing 2027 live tour: Full celebrity and professional dancers line-up revealed",
-          "url": "https://sg.news.yahoo.com/strictly-come-dancing-2027-live-181641307.html",
-          "source": "Yahoo News Singapore"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "denis villeneuve",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "L'homme qu'on a aimé par cadreum",
-          "url": "https://www.senscritique.com/film/dune_troisieme_partie/critique/348293747",
-          "source": "SensCritique"
-        },
-        {
-          "title": "\"La Bola Negra\", \"Avengers: Doomsday\", \"Dune. Troisième partie\"... Quels sont les films à voir (ou pas) cette semaine au cinéma",
-          "url": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/la-bola-negra-avengers-doomsday-dune-troisieme-partie-quels-sont-les-films-a-voir-ou-pas-cette-semaine-au-cinema_8331777.html",
-          "source": "Franceinfo"
-        },
-        {
-          "title": "Parlez-vous le langage de « Dune » ? 21 mots pour comprendre la saga",
-          "url": "https://bullesdeculture.com/dune-lexique-signification-mots/",
-          "source": "Bulles de Culture"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "roma – juventus",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Roma, Rensch: \"Juventus ottima squadra, dobbiamo credere in noi stessi\"",
-          "url": "https://www.tuttomercatoweb.com/serie-a/roma-rensch-juventus-ottima-squadra-credere-stessi-2305431",
-          "source": "TUTTOmercatoWEB"
-        },
-        {
-          "title": "Serie A, oggi Roma-Juve: Spalletti contro Gasperini – Diretta",
-          "url": "https://www.touchpoint.news/2026/12/19/serie-a-oggi-roma-juve-spalletti-contro-gasperini-diretta/",
-          "source": "Touchpoint News"
-        },
-        {
-          "title": "Serie A | Roma-Juventus | Le formazioni ufficiali",
-          "url": "https://www.juventus.com/it/news/articoli/serie-a-roma-juventus-le-formazioni-ufficiali",
-          "source": "Juventus.com"
+          "title": "Subaru Forester Named Most Reliable Car by Consumer Reports, Subaru Crosstrek Named Most Reliable Subcompact SUV",
+          "url": "https://media.subaru.com/pressrelease/2521/1/subaru-forester-named-most-reliable-car-consumer-reports",
+          "source": "Subaru U.S. Media Center"
         }
       ],
       "geos": [
@@ -633,47 +251,119 @@
       ]
     },
     {
-      "title": "fredric gary comeau décès",
-      "traffic": 200,
+      "title": "jean smart",
+      "traffic": 500,
       "news": [
         {
-          "title": "Le poète acadien Fredric Gary Comeau s’éteint à l’âge de 56 ans",
-          "url": "https://ici.radio-canada.ca/article/info/2308495/deces-fredric-gary-comeau",
-          "source": "Radio-Canada"
+          "title": "Jean Smart Movies and TV Shows: Hacks, Mare of Easttown and More",
+          "url": "https://adigitalboom.com/culture/jean-smart-movies-and-tv-shows/",
+          "source": "Digital Boom"
         },
         {
-          "title": "Le poète Fredric Gary Comeau a rendu l’âme à 56 ans",
-          "url": "https://www.ledevoir.com/lire/1033775/poete-fredric-gary-comeau-rendu-ame-56-ans",
-          "source": "Le Devoir"
+          "title": "Here’s how to still see the sold-out ‘Christmas Carol’ starring Bryan Cranston, Noah Wyle, Jean Smart",
+          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-17/how-to-see-sold-out-christmas-carol-starring-bryan-cranston",
+          "source": "Los Angeles Times"
         },
         {
-          "title": "Le poète et musicien Fredric Gary Comeau n’est plus",
-          "url": "https://www.acadienouvelle.com/arts-et-spectacles/2026/12/18/le-poete-et-musicien-fredric-gary-comeau-nest-plus/",
-          "source": "Acadie Nouvelle"
+          "title": "Noah Wyle, Bryan Cranston perform 'A Christmas Carol' for charity",
+          "url": "https://www.newsbreak.com/upi-news-510013/5078134608216-noah-wyle-bryan-cranston-perform-a-christmas-carol-for-charity",
+          "source": "NewsBreak: Local News & Alerts"
         }
       ],
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "title": "cyber attacks supermarket shortages australia",
-      "traffic": 200,
+      "title": "chicago",
+      "traffic": 500,
       "news": [
         {
-          "title": "How to prepare for a crisis when cyber attacks clear supermarket shelves",
-          "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
+          "title": "The last Saturday before Christmas means it’s time for millions of people to go shopping",
+          "url": "https://apnews.com/article/shopping-super-saturday-inflation-5e64cc04e2c0a309e88e63e9d3aca818",
+          "source": "AP News"
+        },
+        {
+          "title": "The Streets at Southpoint crowded with last-minute holiday shoppers on Super Saturday",
+          "url": "https://www.wral.com/news/local/super-saturday-shopping-streets-at-southpoint-dec-2026/",
+          "source": "WRAL"
+        },
+        {
+          "title": "Still shopping for gifts? These Super Saturday deals will arrive in time",
+          "url": "https://www.nbcnews.com/select/shopping/super-saturday-sales-2026-rcna615385",
+          "source": "NBC News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "chicago bears",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "NFL playoff race: Bears v Bills is a riveting potential Super Bowl preview",
+          "url": "https://www.theguardian.com/sport/2026/dec/18/nfl-playoff-race-bears-bills-panthers-giants-dolphins",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Magicians at work: Josh Allen, Caleb Williams meet in showcase of NFL's most elusive star QBs",
+          "url": "https://www.cbssports.com/nfl/news/josh-allen-caleb-williams-bears-bills-showcase-of-nfls-most-elusive-star-qbs/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Bears go for their first nine-game winning streak since 1985-86",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-go-for-their-first-nine-game-winning-streak-since-1985-86",
+          "source": "NBC Sports"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "nfl scores",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+          "source": "NFL.com"
+        },
+        {
+          "title": "Four division titles could be clinched, with three weeks left",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "NFL Playoff Bracket Picture 2026-27, Standings, Scenarios After 49ers' Win vs. Chargers",
+          "url": "https://bleacherreport.com/articles/25546490-nfl-playoff-bracket-picture-2026-27-standings-scenarios-after-49ers-win-vs-chargers",
+          "source": "Bleacher Report"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "alex carey",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Australia v New Zealand - New Zealand in Australia 2026/2027, 2nd Test - Cricket Score Centre - Live Cricket Scores",
+          "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-18/aus-nzl/67304",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "‘Rocket behind’ banks as AI cyberattacks spark fears of crippling hack",
-          "url": "https://www.news24.com.au/business/tech-and-innovation/rocket-behind-australias-major-banks-as-aipowered-cyberattacks-spark-fears-of-crippling-hack/news-story/60d6e657f0355f063e85bf9ac9b93d8c",
-          "source": "News24"
+          "title": "Cricket Live Scores: New Zealand tour of Australia, 2026/27 Australia vs New Zealand | Nine Wide World of Sports",
+          "url": "https://www.nine.com.au/sport/cricket/live-scores/australia-v-new-zealand-new-zealand-tour-of-australia-2026-27/aunz12172026270222",
+          "source": "Nine.com.au"
         },
         {
-          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
-          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
-          "source": "The Guardian"
+          "title": "Cummins faced a barrage for the second time this summer – and saved Australia",
+          "url": "https://www.smh.com.au/sport/cricket/cummins-faced-a-barrage-for-the-second-time-this-summer-and-saved-australia-20261215-p61m6l.html",
+          "source": "SMH.com.au"
         }
       ],
       "geos": [
@@ -681,71 +371,119 @@
       ]
     },
     {
-      "title": "roma vs juventus",
+      "title": "seahawks standings",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "NFL WEEK 15 PREVIEW: Massive divisional contests on tap",
+          "url": "https://thewest.com.au/sport/nfl/nfl-first-down-under-playoff-clinching-scenarios-could-send-panthers-lions-and-broncos-to-the-postseason-c-23319230",
+          "source": "The West Australian"
+        },
+        {
+          "title": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+          "source": "NFL.com"
+        },
+        {
+          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+          "source": "NBC Sports"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "tre'davious white",
       "traffic": 200,
       "news": [
         {
-          "title": "Roma vs Juventus LIVE: Italian Serie A - watch live coverage and follow stats",
-          "url": "https://www.bbc.com/sport/football/live/cv62pkpkyw9zt",
-          "source": "BBC"
+          "title": "Bills elevate CB Tre'Davious White from practice squad for Week 15",
+          "url": "https://www.buffalobills.com/news/bills-elevate-cb-tre-davious-white-from-practice-squad-for-week-15",
+          "source": "Buffalo Bills"
         },
         {
-          "title": "Roma vs Juventus: Classic match - Old Lady scripts seven-minute miracle in the Eternal City",
-          "url": "https://www.goal.com/en-au/news/roma-juventus-classic-match-szczesny-seven-minute-comeback-olimpico/blt7158735e5440abce",
-          "source": "Goal.com"
+          "title": "Buffalo Bills elevate veteran cornerback from practice squad for Week 15",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-news/148107/buffalo-bills-elevate-veteran-cornerback-from-practice-squad",
+          "source": "Buffalo Rumblings"
         },
         {
-          "title": "Probable Formation: Roma vs. Juventus",
-          "url": "https://www.chiesaditotti.com/roma-matchday-coverage/44719/probable-formation-roma-vs-juventus",
-          "source": "Chiesa Di Totti"
+          "title": "Buffalo elevates popular CB for tonight's game: Bills vs. Bears updates",
+          "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-updates-weather-223023200.html",
+          "source": "Yahoo Sports"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "wsl surf",
+      "title": "bears coach",
       "traffic": 200,
       "news": [
         {
-          "title": "Official Surfline Update: World Champions ready to be crowned in more solid swell at Pipeline",
-          "url": "https://www.worldsurfleague.com/posts/564496/official-surfline-update-world-champions-ready-to-be-crowned-in-more-solid-swell-at-pipeline",
-          "source": "World Surf League"
+          "title": "Bears Coach Ben Johnson Wife: Who Is Jessica Johnson?",
+          "url": "https://www.mensjournal.com/news/ben-johnson-wife-who-is-jessica-johnson-country-star-chase-rice-says-the-bears-coach-stole-his-middle-school-dance-date",
+          "source": "Men's Journal"
         },
         {
-          "title": "World title wait continues in Hawaii for Aussie Picklum",
-          "url": "https://www.canberratimes.com.au/story/9412190/world-title-wait-continues-in-hawaii-for-aussie-picklum/",
-          "source": "The Canberra Times"
+          "title": "He played for the Bears. His best friend coaches them. He roots for the Bills | Erik Brady",
+          "url": "https://buffalonews.com/sports/column/article_365c1856-218a-4fb2-bb66-d600fe3557c3.html",
+          "source": "Buffalo News"
         },
         {
-          "title": "Day 3: 2026 Pipeline Masters",
-          "url": "https://www.swellnet.com/news/form-guide/2026/12/18/day-3-2026-pipeline-masters",
-          "source": "Swellnet"
+          "title": "'You tell them 99 times': Bears coach Ben Johnson frustrated with poor execution on screen passes",
+          "url": "https://chicago.suntimes.com/bears/2026/12/17/you-tell-them-99-times-bears-coach-ben-johnson-frustrated-with-poor-execution-on-screen-passes",
+          "source": "Chicago Sun-Times"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "tamworth fc",
-      "traffic": 100,
+      "title": "michelle pfeiffer",
+      "traffic": 200,
       "news": [
         {
-          "title": "US investors pile into Iseq stocks as trading almost doubles",
-          "url": "https://www.businesspost.ie/markets/us-investor-trading-in-iseq-companies-almost-doubles-in-past-three-years/",
-          "source": "Business Post"
+          "title": "Michelle Pfeiffer Movies and TV Shows: The Madison and More",
+          "url": "https://adigitalboom.com/culture/michelle-pfeiffer-movies-and-tv-shows/",
+          "source": "Digital Boom"
         },
         {
-          "title": "Eoghan O’Mara Walsh’s Diary: From assessing the year for tourism to a very personal radio interview",
-          "url": "https://www.businesspost.ie/life-luxury/eoghan-omara-walshs-diary-from-assessing-the-year-for-tourism-to-a-very-personal-radio-interview/",
-          "source": "Business Post"
+          "title": "Michelle Pfeiffer Reveals Bizarre Childhood Habit That Sparked Her Love of Interior Design—Inside Her Quiet Life at Home With Husband David E. Kelley",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/michelle-pfeiffer-reveals-bizarre-childhood-171442356.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Panathinaikos v Brighton 17/12/2026, Lineups",
-          "url": "https://www.flashscore.com/match/football/brighton-2XrRecc3/panathinaikos-SENMmweG/summary/lineups/",
-          "source": "Flashscore.com"
+          "title": "Michelle Pfeiffer Reveals Childhood Habit That Sparked Her Love of Interior Design",
+          "url": "https://www.realtor.com/news/celebrity-real-estate/michelle-pfeiffer-bizzare-childhood-habit-rearrange-furniture/",
+          "source": "Realtor.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "mavericks vs bulls",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Chicago Bulls vs Dallas Mavericks Prediction, Picks & Odds | NBA Saturday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-dallas-mavericks-prediction-odds-6019951/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Cooper Flagg, Mavericks bid to slow down charging Bulls",
+          "url": "https://www.joxfm.com/2026/12/19/cooper-flagg-mavericks-bid-to-slow-down-charging-bulls/",
+          "source": "WJOX-FM"
+        },
+        {
+          "title": "Chicago Bulls @ Dallas Mavericks Odds",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/chicago-bulls-@-dallas-mavericks-36446938",
+          "source": "FanDuel Sportsbook"
         }
       ],
       "geos": [
@@ -753,71 +491,47 @@
       ]
     },
     {
-      "title": "free weekend games december 2026",
-      "traffic": 100,
+      "title": "fantastic four",
+      "traffic": 200,
       "news": [
         {
-          "title": "Steam Players Can Officially Claim a Cozy Sim for Free Before 2027",
-          "url": "https://www.polygon.com/steam-holiday-express-train-simulator-free-december-2026/",
-          "source": "Polygon.com"
+          "title": "Doctor Doom's Powers and Abilities, Explained",
+          "url": "https://www.cbr.com/doctor-doom-powers-explained/",
+          "source": "Comic Book Resources"
         },
         {
-          "title": "Steam Makes 2013 Game Free To Keep If Claimed Before January 4",
-          "url": "https://screenrant.com/steam-free-game-2013-free-keep-forever-january-2027/",
-          "source": "ScreenRant"
+          "title": "'Avengers: Doomsday' Never Explains Doom’s Powers — But These Comics Do",
+          "url": "https://www.inverse.com/entertainment/doctor-doom-powers-explained-marvel-comics",
+          "source": "Inverse"
         },
         {
-          "title": "Steam Makes 2013 PC Game Available for Free",
-          "url": "https://comicbook.com/gaming/news/steam-pc-game-2013-free-download/",
-          "source": "ComicBook.com"
+          "title": "AVENGERS: DOOMSDAY’s Ending May Have Just Unleashed the Fantastic Four’s Most Dangerous Member",
+          "url": "https://geektyrant.com/news/avengers-doomsdays-ending-may-have-just-unleashed-the-fantastic-fours-most-dangerous-member",
+          "source": "GeekTyrant"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "oilers game today",
-      "traffic": 100,
+      "title": "gary trent jr",
+      "traffic": 200,
       "news": [
         {
-          "title": "BLOG: Oilers quick to make Brazeau, new teammates feel comfortable in Edmonton",
-          "url": "https://www.nhl.com/oilers/news/blog-oilers-quick-to-make-brazeau-new-teammates-feel-comfortable-in-edmonton",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Justin Brazeau trade the first of many dominoes to fall for Penguins",
-          "url": "https://www.dailyfaceoff.com/news/justin-brazeau-trade-first-domino-pittsburgh-penguins-kyle-dubas-nhl",
-          "source": "Daily Faceoff"
-        },
-        {
-          "title": "Brazeau brings big things to Edmonton Oilers lineup ahead of holidays",
-          "url": "https://edmontonjournal.com/sports/hockey/edmonton-oilers/justin-brazeau-edmonton-oilers/",
-          "source": "Edmonton Journal"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "pfl",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Bafode Gassama sets PFL record with 8-second KO",
-          "url": "https://www.espn.com/video/clip/_/id/50829308/bafode-gassama-sets-pfl-record-8-second-ko",
+          "title": "Sources: NBA finds Bucks guilty of circumventing cap with Trent's deal",
+          "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
           "source": "ESPN"
         },
         {
-          "title": "Watch Bafode Gassama Record Fastest KO in PFL History in Trending Video from Bradford Fight",
-          "url": "https://bleacherreport.com/articles/25546996-watch-bafode-gassama-record-fastest-ko-pfl-history-trending-video-bradford-fight",
-          "source": "Bleacher Report"
+          "title": "Gary Trent Jr. investigation: Bucks stripped of two first-round picks, fined $15M for circumventing salary cap",
+          "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-salary-cap-circumvention/",
+          "source": "CBS Sports"
         },
         {
-          "title": "PFL Lyon star suffers brutal face-plant KO in fastest knockout in promotion history at final-ever event",
-          "url": "https://bloodyelbow.com/2026/12/19/pfl-lyon-star-suffers-brutal-face-plant-ko-in-fastest-knockout-in-promotion-history-at-final-ever-event/",
-          "source": "Bloody Elbow"
+          "title": "NBA finds Bucks guilty of salary-cap circumvention, strips two first-round picks",
+          "url": "https://www.sportsnet.ca/nba/article/nba-finds-bucks-guilty-of-salary-cap-circumvention-strips-two-first-round-picks/",
+          "source": "Sportsnet.ca"
         }
       ],
       "geos": [
@@ -825,23 +539,71 @@
       ]
     },
     {
-      "title": "날씨",
-      "traffic": 100,
+      "title": "dj moore",
+      "traffic": 200,
       "news": [
         {
-          "title": "당분간 영하의 추위…내일 대부분 비·눈 [12시 날씨]",
-          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743263",
-          "source": "KBS 뉴스"
+          "title": "Why the Bills traded for DJ Moore ahead of the WR's crucial matchup vs. Bears",
+          "url": "https://www.espn.com/nfl/story/_/id/50800102/bills-dj-moore-trade-face-bears",
+          "source": "ESPN"
         },
         {
-          "title": "일요일 강원 중심 많은 눈·비, 최대 30㎝ 폭설…대구도 눈소식",
-          "url": "https://www.yna.co.kr/view/AKR20261219036300530",
-          "source": "연합뉴스"
+          "title": "Ben Johnson on leadership in Bears' receiver room after DJ Moore trade",
+          "url": "https://ca.sports.yahoo.com/news/ben-johnson-leadership-bears-receiver-130136468.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "이번 주말 날씨 ‘비상’…영하 8도 한파에 20㎝ 눈 ‘펑펑’",
-          "url": "https://www.kyeonggi.com/article/20261218580170",
-          "source": "경기일보"
+          "title": "DJ Moore approaching former team as any other game",
+          "url": "https://buffalonews.com/sports/professional/nfl/bills/article_3d9a8cd8-a471-469b-bdef-eb02af2c951d.html",
+          "source": "Buffalo News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "billy bob thornton landman season 3",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast",
+          "url": "https://collider.com/taylor-sheridan-landman-season-3-cast-change-pay-raises/",
+          "source": "Collider"
+        },
+        {
+          "title": "‘Landman’ stars Ali Larter, Billy Bob Thornton spark fan frenzy with dramatic Season 3 photos: ‘Let’s gooo’",
+          "url": "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo",
+          "source": "Fox News"
+        },
+        {
+          "title": "The oil drama \"Landman\" is returning for a third season: what we know about the renewal",
+          "url": "https://www.unian.info/en/light/the-oil-drama-landman-is-returning-for-a-third-season-what-w-6791",
+          "source": "www.unian.info"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "australia major banks hack fears",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Here’s what you need to know about cyber security during the holidays",
+          "url": "https://www.kpbs.org/news/science-technology/2026/12/18/heres-what-you-need-to-know-about-cyber-security-during-the-holidays",
+          "source": "KPBS"
+        },
+        {
+          "title": "‘Verify everything’: Warning after cyber chaos",
+          "url": "https://www.news24.com.au/latest/australians-face-major-scam-onslaught-as-cybercriminals-weaponise-stolen-data/news-story/5d7c6887ffc008ce79c817a8a20c4e77",
+          "source": "News24"
+        },
+        {
+          "title": "Cyberattacks Cause Chaos Before Christmas",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/ai-powered-cyberattacks-cause-chaos-in-australia",
+          "source": "Bloomberg"
         }
       ],
       "geos": [
@@ -849,13 +611,23 @@
       ]
     },
     {
-      "title": "rb leipzig vs dortmund",
-      "traffic": 100,
+      "title": "multan sultans",
+      "traffic": 200,
       "news": [
         {
-          "title": "How to watch RB Leipzig vs Borussia Dortmund live today: TV channel and stream",
-          "url": "https://www.goal.com/en-au/news/how-to-watch-rb-leipzig-vs-borussia-dortmund-live-today-tv-channel-and-stream/bltc662a937dfa9cdd7",
-          "source": "Goal.com"
+          "title": "Ashton Turner to lead Multan Sultans in PSL 12",
+          "url": "https://www.pakistantoday.com.pk/2026/12/18/ashton-turner-to-lead-multan-sultans-in-psl-12",
+          "source": "Pakistan Today"
+        },
+        {
+          "title": "Multan Sultans retain Arafat Minhas for PSL 12",
+          "url": "https://minutemirror.com.pk/multan-sultans-retain-arafat-minhas-for-psl-12-674238/",
+          "source": "Minute Mirror"
+        },
+        {
+          "title": "Ashton Turner named Multan Sultans captain for PSL 12",
+          "url": "https://dailyausaf.com/en/sports/ashton-turner-named-multan-sultans-captain-for-psl-12/",
+          "source": "Daily Ausaf"
         }
       ],
       "geos": [
@@ -863,23 +635,191 @@
       ]
     },
     {
-      "title": "lfc",
+      "title": "psl",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "PSL bombshell as Head offered largest EVER franchise deal ... that makes Marsh's look tiny",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/travis-head-offered-23-million-contract-from-pakistan-super-league/mc40a9133tfb1l9kmpg2rettu",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Australian superstar offered largest contract in franchise cricket history",
+          "url": "https://www.sen.com.au/news/2026/12/19/cricket-2027-australian-superstar-travis-head-offered-largest-contract-in-franchise-cricket-history-psl",
+          "source": "SEN"
+        },
+        {
+          "title": "Head: No franchise cricket for next ten months",
+          "url": "https://www.cricinfo.com/story/travis-head-no-franchise-cricket-for-next-ten-months-1567729",
+          "source": "Cricinfo"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "aew worlds end 2026",
       "traffic": 100,
       "news": [
         {
-          "title": "U18s match report: Liverpool 4-0 Newcastle United",
-          "url": "https://www.liverpoolfc.com/news/u18s-match-report-liverpool-4-0-newcastle-united",
-          "source": "Liverpool FC"
+          "title": "AEW Worlds End Preview: Match Card, Start Time, How to Watch, More",
+          "url": "https://www.allelitewrestling.com/news/aew-worlds-end-preview-match-card-start-time-how-to-watch-more",
+          "source": "AEW"
         },
         {
-          "title": "Liverpool captain reaches 16 goals as Reds thrash Newcastle United",
-          "url": "https://www.daveockop.com/latest-news/liverpool-captain-reaches-16-goals-as-reds-thrash-newcastle-united/",
-          "source": "DaveOCKOP"
+          "title": "MJF Eyes History at AEW Worlds End and Reflects on Wrestling's 'Difficult' Losses in 2026 (Exclusive)",
+          "url": "https://www.mensjournal.com/sports/mjf-aew-worlds-end-wrestling-losses-2026-interview-exclusive",
+          "source": "Men's Journal"
         },
         {
-          "title": "Liverpool v Tottenham Hotspur: Team news",
-          "url": "https://www.liverpoolfc.com/news/liverpool-v-tottenham-hotspur-team-news-dec-2026",
-          "source": "Liverpool FC"
+          "title": "AEW Worlds End 2026 results, live match coverage",
+          "url": "https://www.cagesideseats.com/aew/492695/aew-worlds-end-2026-results-live-match-coverage",
+          "source": "Cageside Seats"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "bills",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Landon Jackson injury update: Latest on Bills DL’s status in Week 15",
+          "url": "https://www.thebiglead.com/landon-jackson-buffalo-bills-injury-week-15/",
+          "source": "The Big Lead"
+        },
+        {
+          "title": "Bills Lose Landon Jackson to Head Injury Against Bears",
+          "url": "https://demokratis.co.id/en/bills-landon-jackson-head-injury",
+          "source": "Demokratis.co.id"
+        },
+        {
+          "title": "Bills Lose Landon Jackson to Injury Against Bears",
+          "url": "https://www.limapagi.id/en/bills-landon-jackson-injury-bears",
+          "source": "Limapagi"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jonathan majors",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Avengers: Doomsday May Have A Stealthy Reference To The Fate Of Kang The Conqueror",
+          "url": "https://www.slashfilm.com/2351044/avengers-doomsday-what-happened-jonathan-majors-kang/",
+          "source": "SlashFilm"
+        },
+        {
+          "title": "Does Avengers: Doomsday Mention Kang? Fate of Jonathan Majors' MCU Character Revealed",
+          "url": "https://comicbook.com/movies/feature/does-avengers-doomsday-mention-kang-fate-of-jonathan-majors-mcu-character-revealed/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "Doctor Doom’s Kang Trophy Confirms What Happened To Avengers 5's Original Villain In Doomsday (SPOILERS)",
+          "url": "https://thedirect.com/article/doctor-doom-kang-trophy-avengers-5-villain-doomsday",
+          "source": "The Direct"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "rogers telus bell fee lawsuit",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "White Rock woman leads class action over alleged illegal cellphone fees",
+          "url": "https://globalnews.ca/news/12199038/white-rock-woman-leads-class-action-alleged-illegal-cellphone-fees/",
+          "source": "Global News"
+        },
+        {
+          "title": "Cell phone 'junk fees' challenged by B.C. woman",
+          "url": "https://ca.news.yahoo.com/cell-phone-junk-fees-challenged-005015152.html",
+          "source": "Yahoo News Canada"
+        },
+        {
+          "title": "Rogers, Telus and Bell Face Proposed Class Action Over Cellphone Fees",
+          "url": "https://www.iphoneincanada.ca/2026/12/19/bell-rogers-telus-cellphone-fees-class-action-bc/",
+          "source": "iPhone in Canada"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "andy burnham",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Burnham demands anonymous briefings against King Charles ‘stop immediately’",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+          "source": "The Guardian"
+        },
+        {
+          "title": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?",
+          "url": "https://www.cnn.com/2026/12/18/uk/house-of-lords-andy-burnham-palace-king-charles-response-intl",
+          "source": "CNN"
+        },
+        {
+          "title": "Burnham denies rift with King Charles III over UK leader's plan to replace House of Lords",
+          "url": "https://ca.finance.yahoo.com/news/burnham-denies-rift-king-charles-133048052.html",
+          "source": "Yahoo! Finance Canada"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "ja morant",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Nuggets' Nikola Jokic, Blazers' Ja Morant fined $25K each for late-game scuffle",
+          "url": "https://www.espn.com.au/nba/story/_/id/50809853/nuggets-nikol-jokic-blazers-ja-morant-fined-25k-each",
+          "source": "ESPN"
+        },
+        {
+          "title": "Stars tossed after fight in fiery scenes; Wemby wrath turns up heat on coach - NBA Wrap",
+          "url": "https://www.foxsports.com.au/en-AU/news/basketball/nikola-jokic-ja-morant-fight-video-nba-scores-results-highlights-latest-news/cdz4fxskaedq12zllx94ebnob",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Nuggets center Nikola Jokić and Trail Blazers guard Ja Morant fined",
+          "url": "https://www.nba.com/news/nuggets-center-nikola-jokic-and-trail-blazers-guard-ja-morant-fined",
+          "source": "NBA.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "optus stadium",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "End of Optus Stadium: Telco giant walks away from $50m deal",
+          "url": "https://thewest.com.au/politics/state-politics/optus-stadium-name-to-change-as-telco-walks-away-from-50m-naming-rights-deal-opening-door-to-perth-stadium-c-23318955",
+          "source": "The West Australian"
+        },
+        {
+          "title": "Optus set to end $50 million Perth Stadium naming rights partnership",
+          "url": "https://www.ausleisure.com.au/news/optus-set-to-end-50-million-perth-stadium-naming-rights-partnership",
+          "source": "Australasian Leisure Management Magazine"
+        },
+        {
+          "title": "Optus admits It Never Received The Reminder Text To Renew Perth Stadium Naming Rights Because They Were With Optus",
+          "url": "https://www.thebelltowertimes.com/optus-admits-it-never-received-the-reminder-text-to-renew-perth-stadium-naming-rights-because-they-were-with-optus/",
+          "source": "The Bell Tower Times"
         }
       ],
       "geos": [
