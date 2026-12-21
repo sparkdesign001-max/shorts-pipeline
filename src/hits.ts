@@ -19,6 +19,8 @@ export type Rated = Reel & { ratio: number; verdict: 'hit' | 'flop' | 'normal' }
 
 export const HIT = 3; // 3x the channel's normal
 export const FLOP = 1 / 3;
+// While the channel is small, 3x a normal of 6 views is noise, so a hit also needs this many views.
+export const MIN_HIT_VIEWS = 100;
 
 export function median(xs: number[]): number {
   if (!xs.length) return 0;
@@ -33,15 +35,15 @@ export function rate(reels: Reel[], window = 20): { normal: number; reels: Rated
   const normal = median(newest.slice(0, window).map((r) => r.views));
   const rated = newest.map((r): Rated => {
     const ratio = normal > 0 ? r.views / normal : 0;
-    return { ...r, ratio: Math.round(ratio * 100) / 100, verdict: normal > 0 && ratio >= HIT ? 'hit' : normal > 0 && ratio <= FLOP ? 'flop' : 'normal' };
+    return { ...r, ratio: Math.round(ratio * 100) / 100, verdict: normal > 0 && ratio >= HIT && r.views >= MIN_HIT_VIEWS ? 'hit' : normal > 0 && ratio <= FLOP ? 'flop' : 'normal' };
   });
   return { normal, reels: rated };
 }
 
-/** What the writer should do next, from the newest reels. */
+/** What the writer should do next: copy the strongest hit of the newest 10 reels, or change the idea. */
 export function advice(rated: Rated[]): string {
   const recent = rated.slice(0, 10);
-  const hit = rated.slice(0, 8).find((r) => r.verdict === 'hit');
+  const hit = recent.filter((r) => r.verdict === 'hit').sort((a, b) => b.ratio - a.ratio)[0];
   if (hit) {
     return `"${hit.topic}" got ${hit.ratio}x our normal views. Make the next scripts like it: same kind (${hit.kind ?? '?'}), series (${hit.series ?? '?'}), style (${hit.style ?? '?'}), the same kind of idea and hook, with a new topic.`;
   }

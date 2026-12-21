@@ -88,7 +88,7 @@ if (!reels.length) throw new Error('No view counts found; nothing saved.');
 const { normal, reels: rated } = rate(reels);
 const result = {
   fetchedAt: new Date().toISOString(),
-  rule: 'normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more; flop = a third or less',
+  rule: 'normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less',
   normal,
   advice: advice(rated),
   hits: rated.filter((r) => r.verdict === 'hit'),

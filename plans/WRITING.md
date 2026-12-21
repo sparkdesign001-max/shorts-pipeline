@@ -26,7 +26,7 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/hits.json?ref=daily-plans" --jq .content | base64 -d`.
    It rates each recent reel against our own normal (the median views of our last 20), not against big channels.
    Follow its `advice`:
-   - **After a hit** (3x normal or more, in the last 8 reels): at least 2 of the scripts you add copy its recipe: same
+   - **After a hit** (3x normal or more and 100+ views, in the last 10 reels): at least 2 of the scripts you add copy its recipe: same
      kind, series and style, the same kind of idea and the same hook type and first-frame idea, with a new topic.
      Hits come in streaks, so don't jump to something new right after one.
    - **10 reels with no hit:** change the idea (a different kind of everyday thing, a different hook type), not the
