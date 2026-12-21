@@ -6,8 +6,6 @@ on:
   schedule:
     - cron: '20 0 * * *' # 5:50 AM India time, before the morning writing run
   workflow_dispatch: {}
-  push:
-    branches: [claude/project-thread-w6f9zo] # temporary, to test before merging
 
 permissions:
   contents: write
@@ -33,7 +31,6 @@ jobs:
           npx tsx src/tools/save-hits.ts "$RUNNER_TEMP/hits.json"
           jq '{normal, advice, hits: [.hits[] | {topic, views, ratio, kind, style}], reels: [.reels[:12][] | {topic, views, ratio, verdict}]}' "$RUNNER_TEMP/hits.json"
       - name: Save to the daily-plans branch
-        if: github.event_name != 'push'
         run: |
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
