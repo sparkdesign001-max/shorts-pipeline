@@ -28,7 +28,7 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    (the full numbers per short are in `performance.json` next to it). Follow its **Takeaways for the writer**: give a
    kind, style or series that clearly wins one more slot in today's mix and one that clearly loses one fewer, and write
    new topics in the spirit of the top 5 (never the same topic). Shorts under 2 days old haven't settled yet, so don't
-   judge them. Keep at least one of each kind and the rules in 2a; the takeaways tilt the mix, they don't replace it.
+   judge them. Keep the mix and rules in 2a; the takeaways tilt the mix, they don't replace it.
    If the file is missing or lists missing data, carry on without it.
 6. **The weekly lessons.** Every Sunday the weekly review scores the past weeks' reels and Claude writes
    **Lessons for the writer** as a comment on the newest open issue labelled `weekly-review`:
@@ -37,8 +37,18 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    Follow it: every **Change** applies to each short you write this week. For each **Try this week** experiment, write
    about the share of shorts it asks for that way, and put the experiment's name in the plan as `"experiment": "<name>"`
    so next week's review can compare them with the rest. Where the lessons and this file disagree, the lessons win for
-   that week, except the rules on facts, safety, the audience and at least 6 of 8 shorts in diorama. If there is no
+   that week, except the rules on facts, safety, the audience and the one-format rule in 2a (3D "How It Works"). If there is no
    such comment, carry on without it.
+7. **Copy what's working.** Read our hits, refreshed every morning:
+   `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/hits.json?ref=daily-plans" --jq .content | base64 -d`.
+   It rates each recent reel against our own normal (the median views of our last 20), not against big channels.
+   Follow its `advice`:
+   - **After a hit** (3x normal or more and 100+ views, in the last 10 reels): at least 2 of the scripts you add copy its recipe: same
+     kind, series and style, the same kind of idea and the same hook type and first-frame idea, with a new topic.
+     Hits come in streaks, so don't jump to something new right after one.
+   - **10 reels with no hit:** change the idea (a different kind of everyday thing, a different hook type), not the
+     length or posting time, which barely matter.
+   If the file is missing or old, skip this step.
 
 ## 2. Audience
 
@@ -50,35 +60,38 @@ reads American English.
 
 ## 2a. Pick the mix
 
+**One format, repeated.** Channels that win on Shorts have a format you get in one second and repeat it with a new
+idea every time; channels that jump between random topics and styles stall around 1,000 views. Ours is **"How It
+Works" in 3D**: the hidden mechanism inside something people see or use every day. Every script should fit that
+promise, even trends and mysteries.
+
 **The look of the channel is the 3D `diorama` style**: a colourful, toy-like 3D world where the thing really moves,
 glowing flows show what travels, and one-word captions pop in a black pill. That's what Thejas wants most of the
 reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0). So pick topics that become a little
 3D world, and write them in diorama.
 
 Across any 8 shorts in a row (a day), aim for roughly:
-- **4 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
+- **6 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
   dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
   `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
   a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
-- **2 trends** (`"kind": "trend"`, series "Explained in 60 Seconds" or "In One Minute"): what the English-speaking
-  world is searching and talking about right now, explained: the story, the number, the why. Skip deaths, crime,
-  tragedies, elections, religion and anything about a private person. **Prefer trends you can stage as a 3D scene**
-  (a storm over an ocean slab, a rocket on its pad, a stadium, a new bridge, a heatwave over a city, a price as bars
-  rising out of the ground; recipes in `animate/diorama/SKILL.md` section 4). Use diorama for those. Only when a trend
-  is mostly numbers with nothing physical to show, use graph or line-graph instead.
-- **1 rotating** (`"kind": "other"`): "Why do we...?" everyday mysteries, numbered lists ("3 things..."), money in
-  one minute (how something works, never personal advice), sports rules explained (NFL, NBA, soccer, F1), "what if"
-  scenarios, and in late December, 2026 recaps. Diorama by default (a figure in a little world, a pitch, a room);
-  stick-figure only when the idea is all about people's feelings or a joke diorama can't stage.
-- **1 satisfying** (`"kind": "satisfying"`, series "Oddly Satisfying"): a 10 to 20 second ASMR loop with no voice
-  (format in section 4b). Never two in a row, and never the same scene twice in a row.
+- **1 everyday mystery** (`"kind": "other"`, series "Everyday Mysteries"), diorama: a "why does...?" about a thing
+  people use, answered by its mechanism (why frozen pipes burst, why car batteries die in the cold, why cars hydroplane).
+- **1 trend, told as "how it works"** (`"kind": "trend"`, series "Explained in 60 Seconds"): only when a story people
+  are searching right now has a machine or physical process at its heart, and the script explains that mechanism
+  (how the rocket that launched today lands itself, how the new bridge holds up, how the storm gets its strength).
+  Diorama, staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
+  elections, religion and anything about a private person. If no trend fits, write another explainer instead.
 
-So at least 6 of every 8 shorts are diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
+No satisfying loops, numbered lists, money, sports-rules or stick-figure "what if" shorts for now: they're off-format.
+(The satisfying format in 4b stays in case it comes back.)
+
+So all 8 shorts are normally diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
 breakdown, paper-map, space-scale) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
 a single shot in another style is fine only where the 3D world truly can't show that line.
 
 YouTube demonetizes repetitive, template-like uploads, so with one main style the variety has to come from inside it:
-- No two shorts in a row of the same kind, and never the same setting twice in a row. Rotate settings: countryside,
+- Never the same machine family twice in a row (two engines, two kitchen gadgets), and never the same setting twice in a row. Rotate settings: countryside,
   city street, kitchen or room (the slab as a floor), ocean, desert, snow, a factory, a stadium, a launch pad, outer
   space (dark sky, no slab or a small rock slab).
 - Change the palette every time: `sky` colours (day, dusk, night, stormy), the slab's `grass` and `layers`, the
@@ -100,7 +113,7 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
   "kind": "explainer",
   "series": "How It Works",
   "topic": "How a hydroelectric dam works",
-  "title": "How does a dam make electricity? #shorts",
+  "title": "How does a dam make electricity? #howitworks #shorts",
   "hook": "This wall of concrete is secretly a power station.",
   "hookScore": 41,
   "titleScore": 98,
@@ -123,6 +136,8 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
 The script:
 - Length: trends and lists 60 to 90 spoken words (20 to 35 seconds); explainers 110 to 140 words (40 to 55 seconds).
   3 to 8 beats.
+- Length: as long as the mechanism needs and not a second longer. Cut any beat that doesn't move the explanation;
+  the study of 3,098 Shorts found no magic length, and padding only costs retention.
 - The hook comes first, under 4 seconds to say (about 15 words at most), with the payoff, a number or a question. No
   intro, no "hey guys", no "in this video".
 - **Pick the hook with the hook scorer** (from the yt-script skill in `.claude/skills/yt-script`): draft 5 hooks of
@@ -138,6 +153,8 @@ The script:
 - The cta is a "send this to..." line (DM shares are the strongest reach signal on Instagram), or a line that loops
   back into the hook. Never "smash that like button".
 - Numbers as digits ("25%", "1,450 MW"); the voice reads them fine.
+- The title ends with 2 hashtags: one topic tag (#howitworks, #science, #engineering...) and #shorts. It's a small
+  edge (about +5% in the study), and it's free. Keep the whole title under 100 characters.
 
 The title, description and tags (from the yt-package and yt-seo skills in `.claude/skills/`):
 - **Title**: write 5, then run `npm run titlecheck -- --thumb "<the first shot's big text>" "title 1" ... "title 5"`.
@@ -160,6 +177,13 @@ The title, description and tags (from the yt-package and yt-seo skills in `.clau
 The animation (`shots`): exactly one shot per spoken part, in order: hook, each beat, cta. A shot lasts as long as its
 line takes to say (about 2.6 words a second, plus a quarter second). The first shot should be moving at once, with
 big text that states the hook.
+
+**The silent first frame.** Most Shorts that stall near 1,000 views lose people in the first second. Shot 1 must
+open on the most surprising moment of the story, already happening, close up: the pipe already bursting, the turbine
+already spinning with water pouring through, the battery gauge already dropping. Not a slow wide establishing shot of
+the scene; save that for later and explain the moment afterwards. Before queueing, render a still of shot 1 at 0.0 s
+and ask: **with the sound off, can someone tell what's going on and why it's strange or interesting?** If not, change
+the opening camera, the hook text or the moment you open on.
 
 Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spec" for the line-* styles) for the spec format and look at
 `animate/<style>/examples/*.json`:

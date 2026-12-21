@@ -17,7 +17,10 @@ Work in the shorts-pipeline repo (main, `git pull`, `npm ci`).
 2. Last week's lessons: the newest closed `weekly-review` issue, its comment starting `## Lessons for the writer`.
    Did last week's **Try this week** experiments win? The review's "By experiment" table compares each one with the
    rest. An experiment needs 3+ reels to judge; if it had fewer, carry it on.
-3. If the issue lists **Missing data**, say so in your summary with the fix it names (usually Thejas re-running
+3. Our hits, from the daily **Find our hits** workflow (`plans/hits.json` on `daily-plans`): each reel's views
+   against our own normal (median of our last 20). A hit is 3x normal with 100+ views. This works even when the
+   analytics data is missing, because it reads public view counts.
+4. If the issue lists **Missing data**, say so in your summary with the fix it names (usually Thejas re-running
    `npm run youtube-auth`). Don't try to sign in or enter tokens yourself. With no numbers at all, write no lessons;
    just report what's missing.
 
@@ -32,6 +35,9 @@ For the best 3 and the weakest 3 reels in the review:
 - Use the yt-retention and ig-viral thinking: a hook that takes over 3 seconds to say, a slow beat before the
   payoff, an ending that doesn't loop back to the hook, a title that repeats the hook. Instagram's skip rate is the
   share of viewers who left in the first 3 seconds: that is the hook's grade. YouTube's % viewed is the pacing's.
+
+Also look at every hit of the week from `hits.json`, even if it isn't in the best 3: what is its recipe (kind, series,
+idea, hook type, first frame)? Hits come in streaks, so a recipe that hit should be repeated, not dropped.
 
 Look for what the best share and the weakest lack: hook type and length, topic, setting, colour, camera moves,
 speaking pace, length, payoff timing, posting time.
@@ -58,12 +64,20 @@ Post one comment on the open `weekly-review` issue
 **Render notes** (only if the stills or numbers show a problem in how reels are made, not written)
 - e.g. captions too small, music too loud under the voice, cameras too close. Say what to change and where.
 
+**Copy this** (from the week's hits)
+- The recipe of each hit, in one line the writer can reuse: "Everyday Mysteries about sports gear, question hook,
+  first frame = the ball already in flight (golf dimples, 972 views, 162x normal)".
+
 **Last week's experiments:** won / lost / not enough reels, with the numbers.
 ```
 
 Rules for the lessons:
-- The 3D diorama look stays the channel's main style (at least 6 of every 8 reels). Lessons can tune how dioramas
-  are made, and can move one slot between kinds or series, but not drop the look or a kind.
+- One format, repeated: every reel is 3D "How It Works" (plans/WRITING.md 2a). Lessons can tune how dioramas are made
+  and move slots between explainers, Everyday Mysteries and trends, but not bring back off-format kinds or styles.
+- **10 reels in a row with no hit:** the **Change** section must change the idea (a new kind of everyday thing, a new
+  hook type or first-frame idea), not the length, posting time or hashtags, which the 3,098-Shorts study found barely
+  matter.
+- Judge every first frame with the sound off: can a scroller tell what's happening and why it's strange?
 - Never change the rules on facts, safety, the audience (plans/WRITING.md section 2) or the sources.
 - A lesson needs a gap of about 15 score points over 3+ reels on each side. Below that, it's a hunch: put it under
   **Try this week**, not **Change**.

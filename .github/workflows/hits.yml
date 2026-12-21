@@ -1,0 +1,39 @@
+name: Find our hits
+# Once a day, compares each recent Short's views with our own normal (the median of our last 20) and saves
+# plans/hits.json on the daily-plans branch. The Claude writing task reads it: after a hit (3x normal), the next
+# scripts copy what worked; after 10 reels with no hit, it changes the idea. See plans/WRITING.md step 1.5.
+on:
+  schedule:
+    - cron: '20 0 * * *' # 5:50 AM India time, before the morning writing run
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: read
+
+concurrency: daily-plans
+
+jobs:
+  hits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Rate recent shorts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          npx tsx src/tools/save-hits.ts "$RUNNER_TEMP/hits.json"
+          jq '{normal, advice, hits: [.hits[] | {topic, views, ratio, kind, style}], reels: [.reels[:12][] | {topic, views, ratio, verdict}]}' "$RUNNER_TEMP/hits.json"
+      - name: Save to the daily-plans branch
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git fetch -q origin daily-plans && git checkout -q -B daily-plans origin/daily-plans
+          mkdir -p plans && cp "$RUNNER_TEMP/hits.json" plans/hits.json
+          git add -A && { git commit -qm "Hits $(TZ=Asia/Kolkata date '+%F %H:%M')" || exit 0; } && git push -q origin daily-plans
