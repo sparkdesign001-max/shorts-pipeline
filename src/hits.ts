@@ -13,6 +13,7 @@ export type Reel = {
   style?: string;
   title?: string;
   hook?: string;
+  experiment?: string;
 };
 
 export type Rated = Reel & { ratio: number; verdict: 'hit' | 'flop' | 'normal' };
@@ -51,4 +52,18 @@ export function advice(rated: Rated[]): string {
     return 'No hit in the last 10 reels. Change the idea (a new kind of topic or hook inside "How It Works"), not the posting time or length.';
   }
   return 'No recent hit yet. Keep the core format and give every first frame a strong silent moment.';
+}
+
+export type ExperimentResult = { name: string; reels: number; hits: number; avgRatio: number; verdict: 'winning' | 'losing' | 'too early' };
+
+/** How each named experiment is doing: 3+ reels to judge; a hit or an average of 2x normal is winning. */
+export function experiments(rated: Rated[]): ExperimentResult[] {
+  const by = new Map<string, Rated[]>();
+  for (const r of rated) if (r.experiment) by.set(r.experiment, [...(by.get(r.experiment) ?? []), r]);
+  return [...by].map(([name, rs]): ExperimentResult => {
+    const hits = rs.filter((r) => r.verdict === 'hit').length;
+    const avgRatio = Math.round((rs.reduce((a, r) => a + r.ratio, 0) / rs.length) * 100) / 100;
+    const verdict = hits > 0 || (rs.length >= 3 && avgRatio >= 2) ? 'winning' : rs.length >= 3 ? 'losing' : 'too early';
+    return { name, reels: rs.length, hits, avgRatio, verdict };
+  }).sort((a, b) => b.avgRatio - a.avgRatio);
 }

@@ -29,7 +29,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           npx tsx src/tools/save-hits.ts "$RUNNER_TEMP/hits.json"
-          jq '{normal, advice, hits: [.hits[] | {topic, views, ratio, kind, style}], reels: [.reels[:12][] | {topic, views, ratio, verdict}]}' "$RUNNER_TEMP/hits.json"
+          jq '{normal, advice, experiments, hits: [.hits[] | {topic, views, ratio, kind, style}], reels: [.reels[:12][] | {topic, views, ratio, verdict}]}' "$RUNNER_TEMP/hits.json"
       - name: Save to the daily-plans branch
         run: |
           git config user.name "shorts-bot"

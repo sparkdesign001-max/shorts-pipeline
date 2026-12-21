@@ -7,7 +7,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
-import { advice, rate, type Reel } from '../hits.js';
+import { advice, experiments, rate, type Reel } from '../hits.js';
 
 const out = process.argv[2];
 if (!out) throw new Error('usage: save-hits.ts <out.json>');
@@ -17,7 +17,7 @@ const SETTLE_MS = 48 * 3600 * 1000;
 // Same as planFromBody in queue.ts (importing that file would run its command line).
 const planFromBody = (body: string): unknown => JSON.parse(body.match(/```json\s*\n([\s\S]*?)\n```/)![1]);
 
-type H = { id: string; topic: string; publishedAt?: string; youtube?: string; kind?: string; style?: string };
+type H = { id: string; topic: string; publishedAt?: string; youtube?: string; kind?: string; style?: string; experiment?: string };
 const history = JSON.parse(await readFile('state/history.json', 'utf8')) as H[];
 const ytId = (u: string) => u.match(/(?:shorts\/|v=)([\w-]{11})/)?.[1];
 const settled = history
@@ -81,6 +81,7 @@ for (const h of settled) {
     id: h.id, topic: h.topic, url: h.youtube!, publishedAt: h.publishedAt!, views: views.get(id)!,
     kind: (p.kind as string) ?? h.kind, series: p.series as string | undefined, style: (p.style as string) ?? h.style,
     title: p.title as string | undefined, hook: p.hook as string | undefined,
+    experiment: (p.experiment as string | undefined) ?? h.experiment,
   });
 }
 if (!reels.length) throw new Error('No view counts found; nothing saved.');
@@ -92,6 +93,8 @@ const result = {
   normal,
   advice: advice(rated),
   hits: rated.filter((r) => r.verdict === 'hit'),
+  // The writer's daily experiments (plans/WRITING.md 2b): winning ones get more reels.
+  experiments: experiments(rated),
   reels: rated,
 };
 await mkdir(path.dirname(out), { recursive: true });

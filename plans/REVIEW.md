@@ -68,17 +68,23 @@ Post one comment on the open `weekly-review` issue
 - The recipe of each hit, in one line the writer can reuse: "Everyday Mysteries about sports gear, question hook,
   first frame = the ball already in flight (golf dimples, 972 views, 162x normal)".
 
-**Last week's experiments:** won / lost / not enough reels, with the numbers.
+**Last week's experiments:** won / lost / not enough reels, with the numbers. This includes the writer's own daily
+experiment reels (plans/WRITING.md 2b; also listed by name in `hits.json` → `experiments`).
 ```
 
 Rules for the lessons:
 - One format, repeated: every reel is 3D "How It Works" (plans/WRITING.md 2a). Lessons can tune how dioramas are made
-  and move slots between explainers, Everyday Mysteries and trends, but not bring back off-format kinds or styles.
+  and move slots between explainers, Everyday Mysteries and trends; off-format kinds or styles come back only as a
+  promoted experiment (below).
 - **10 reels in a row with no hit:** the **Change** section must change the idea (a new kind of everyday thing, a new
   hook type or first-frame idea), not the length, posting time or hashtags, which the 3,098-Shorts study found barely
   matter.
 - Judge every first frame with the sound off: can a scroller tell what's happening and why it's strange?
 - Never change the rules on facts, safety, the audience (plans/WRITING.md section 2) or the sources.
+- **Promote winning experiments.** A daily experiment with a hit, or that beat the rest by ~15 score points over 3+
+  reels, gets a regular slot: say so under **Change** ("make `what-if` 1 of every 8 reels"), and once it has held for
+  2 weeks put it in plans/WRITING.md 2a by pull request. That is the one way an off-format kind or style comes back.
+  An experiment that lost after 3+ reels: say "drop it" so the writer stops repeating it.
 - A lesson needs a gap of about 15 score points over 3+ reels on each side. Below that, it's a hunch: put it under
   **Try this week**, not **Change**.
 - Keep it short. The writer reads it four times a day.
