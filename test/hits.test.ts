@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { advice, median, rate, type Reel } from '../src/hits.js';
+import { advice, experiments, median, rate, type Reel } from '../src/hits.js';
 
 const reel = (i: number, views: number, extra: Partial<Reel> = {}): Reel => ({
   id: `r${i}`, topic: `t${i}`, url: `https://youtube.com/shorts/x${i}`, views,
@@ -32,4 +32,15 @@ test('a tiny channel needs 100+ views for a hit', () => {
 test('ten reels with no hit says change the idea', () => {
   const reels = Array.from({ length: 10 }, (_, i) => reel(i, 100));
   assert.match(advice(rate(reels).reels), /Change the idea/);
+});
+
+test('experiments: a hit wins, 3 weak reels lose, fewer is too early', () => {
+  const reels = [
+    ...Array.from({ length: 10 }, (_, i) => reel(i, 100)),
+    reel(20, 500, { experiment: 'what-if' }),
+    reel(21, 50, { experiment: 'paper-map' }), reel(22, 40, { experiment: 'paper-map' }), reel(23, 60, { experiment: 'paper-map' }),
+    reel(24, 150, { experiment: 'cinematic' }),
+  ];
+  const e = Object.fromEntries(experiments(rate(reels).reels).map((x) => [x.name, x.verdict]));
+  assert.deepEqual(e, { 'what-if': 'winning', 'paper-map': 'losing', cinematic: 'too early' });
 });

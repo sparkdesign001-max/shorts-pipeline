@@ -71,7 +71,7 @@ reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0)
 3D world, and write them in diorama.
 
 Across any 8 shorts in a row (a day), aim for roughly:
-- **6 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
+- **5 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
   dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
   `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
   a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
@@ -83,12 +83,36 @@ Across any 8 shorts in a row (a day), aim for roughly:
   Diorama, staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
   elections, religion and anything about a private person. If no trend fits, write another explainer instead.
 
-No satisfying loops, numbered lists, money, sports-rules or stick-figure "what if" shorts for now: they're off-format.
-(The satisfying format in 4b stays in case it comes back.)
+- **1 experiment a day** (see 2b): a new style or a new kind of content, so we find out what else works.
 
-So all 8 shorts are normally diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
+Outside the daily experiment, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
+shorts: they're off-format.
+
+So 7 of every 8 shorts are normally diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
 breakdown, paper-map, space-scale) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
 a single shot in another style is fine only where the 3D world truly can't show that line.
+
+## 2b. The daily experiment
+
+Thejas wants one reel a day that tries something new, so we can see how it performs and make more of it if it works.
+- **Once a day.** Before writing one, check the `experiment` field of the queued issues and of the last 8 made ones
+  (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=all&per_page=8"`, plan in the body). If
+  none of the last 8 made or currently queued shorts is an experiment, the next script you add is the experiment.
+- **What to try**: something our core reels don't do, one change at a time so the result means something. Either a
+  new style (cinematic, paper-map, space-scale, breakdown, stick-figure, graph, a satisfying loop, or a new look made
+  inside diorama, like a night-only world or a single long camera move) or a new kind of content (a "what if", a
+  numbered list, a sports rule, a "bigger than you think" scale story, a myth busted, a history-of-an-invention, a
+  satisfying loop with a new scene). Good ideas also come from what's working on other channels right now.
+- **Tag it**: `"experiment": "<short-name>"` in the plan, a short kebab-case name of what's being tested, the same
+  name every time you repeat that test (`"what-if"`, `"satisfying-loop"`, `"cinematic-history"`, `"paper-map"`). Put
+  it in the issue's first line too: `Kind: ... · Style: ... · Experiment: <name>`.
+- **Rotate**: don't repeat an experiment name that's had 3 reels unless the hits check or the weekly review says it
+  won. Any idea you're testing needs at least 2 or 3 reels before it's judged, so give each one 2 or 3 tries across
+  the week before moving on.
+- **If it works, make more**: `plans/hits.json` lists every experiment's reels and views against our normal. When an
+  experiment has a hit (3x normal, 100+ views) or its reels average 2x normal over 3+ reels, use it in 2 of the next
+  8 reels (keep tagging them), and the weekly review decides whether it becomes a regular slot.
+- Facts, safety and audience rules still apply in full.
 
 YouTube demonetizes repetitive, template-like uploads, so with one main style the variety has to come from inside it:
 - Never the same machine family twice in a row (two engines, two kitchen gadgets), and never the same setting twice in a row. Rotate settings: countryside,
