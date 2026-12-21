@@ -1,0 +1,84 @@
+# The weekly reel review (for the scheduled Claude review task)
+
+Once a week, after the **Weekly review** workflow has scored the reels, a scheduled Claude session reads the numbers,
+looks at the best and weakest reels, and writes **Lessons for the writer**. The writing task follows the newest
+lessons (plans/WRITING.md, step 1.6), so what you write here steers next week's reels. Everything posts without a
+human check, so only write lessons the numbers support, and say plainly when something is a hunch.
+
+## 1. Read the numbers
+
+Work in the shorts-pipeline repo (main, `git pull`, `npm ci`).
+
+1. The newest open issue labelled `weekly-review` (opened Sunday ~8:10 AM India time):
+   `gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=weekly-review&state=open&per_page=1" --jq '.[0] | .number, .html_url, .body'`.
+   If there is none from the last 2 days, run the workflow
+   (`gh api -X POST repos/sparkdesign001-max/shorts-pipeline/actions/workflows/weekly-review.yml/dispatches -f ref=main`),
+   wait ~3 minutes, and read it again. The full numbers per reel are in `plans/weekly-review.json` on `daily-plans`.
+2. Last week's lessons: the newest closed `weekly-review` issue, its comment starting `## Lessons for the writer`.
+   Did last week's **Try this week** experiments win? The review's "By experiment" table compares each one with the
+   rest. An experiment needs 3+ reels to judge; if it had fewer, carry it on.
+3. If the issue lists **Missing data**, say so in your summary with the fix it names (usually Thejas re-running
+   `npm run youtube-auth`). Don't try to sign in or enter tokens yourself. With no numbers at all, write no lessons;
+   just report what's missing.
+
+## 2. Look at the reels
+
+For the best 3 and the weakest 3 reels in the review:
+- Read the plan (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=closed&per_page=100"`,
+  match on the topic). Read the hook, the beats, the cta, the title and the shots.
+- Render stills of the first shot and one middle shot (plans/WRITING.md and the writing-run notes describe the stills
+  helper: `boardFromPlan` + `fitSpec` + `renderClip({ still })`, `REMOTION_BROWSER=/opt/pw-browsers/chromium`).
+  Judge the first frame like a scroller would: is the subject big, clear and already moving? Is the caption readable?
+- Use the yt-retention and ig-viral thinking: a hook that takes over 3 seconds to say, a slow beat before the
+  payoff, an ending that doesn't loop back to the hook, a title that repeats the hook. Instagram's skip rate is the
+  share of viewers who left in the first 3 seconds: that is the hook's grade. YouTube's % viewed is the pacing's.
+
+Look for what the best share and the weakest lack: hook type and length, topic, setting, colour, camera moves,
+speaking pace, length, payoff timing, posting time.
+
+## 3. Write the lessons
+
+Post one comment on the open `weekly-review` issue
+(`gh api repos/sparkdesign001-max/shorts-pipeline/issues/N/comments -F body=@lessons.md`), in this shape:
+
+```
+## Lessons for the writer (week to Dec 20)
+
+**Keep doing**
+- (up to 3, each with its evidence: "question hooks score 64 vs 41 for plain statements, 9 vs 6 reels")
+
+**Change**
+- (up to 3 concrete rules the writer can follow in every plan: "hook under 12 words", "first shot shows the
+  thing already moving", "length 35-45 s". Each with evidence.)
+
+**Try this week**
+- `<short-name>`: what to do differently, in 2 of every 8 reels. (1 or 2 experiments. Pick them from hunches the
+  numbers can't settle yet, or from what's working on other channels in our niches.)
+
+**Render notes** (only if the stills or numbers show a problem in how reels are made, not written)
+- e.g. captions too small, music too loud under the voice, cameras too close. Say what to change and where.
+
+**Last week's experiments:** won / lost / not enough reels, with the numbers.
+```
+
+Rules for the lessons:
+- The 3D diorama look stays the channel's main style (at least 6 of every 8 reels). Lessons can tune how dioramas
+  are made, and can move one slot between kinds or series, but not drop the look or a kind.
+- Never change the rules on facts, safety, the audience (plans/WRITING.md section 2) or the sources.
+- A lesson needs a gap of about 15 score points over 3+ reels on each side. Below that, it's a hunch: put it under
+  **Try this week**, not **Change**.
+- Keep it short. The writer reads it four times a day.
+
+## 4. Make lasting changes (pull requests only)
+
+- A **Change** that has held for 2 weeks in a row belongs in plans/WRITING.md itself. A **Render note** that needs a
+  code or setting change (caption size, music level, voice speed, default camera distance) belongs in the code.
+- For those, push a branch `claude/weekly-lessons-<date>` with the edit and open a pull request with the evidence,
+  assigned to `sparkdesign001-max`. Never merge it, never push to `main` or `daily-plans`, and never change repository
+  secrets or variables.
+
+## 5. Report
+
+End with a short summary for Thejas, under 120 words, in plain sentences: this week's reels and median views
+compared with last week, the 2 or 3 most useful lessons, the experiments for next week, any missing data with its fix,
+and links to the review issue and any pull request.
