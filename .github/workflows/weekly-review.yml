@@ -1,0 +1,61 @@
+name: Weekly review
+# Every Sunday at 8:10 AM India time: scores the last 4 weeks of reels on YouTube and Instagram and compares the
+# choices behind them (hooks, kinds, styles, length, pace, camera moves, posting time). Opens the result as an issue
+# labelled `weekly-review` (closing last week's) and saves plans/weekly-review.json/.md on the daily-plans branch.
+# The weekly Claude review then comments "Lessons for the writer" on the issue; plans/WRITING.md tells the writer
+# to follow the newest one.
+on:
+  schedule:
+    - cron: '40 2 * * 0' # Sunday 8:10 AM India time
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: daily-plans
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Score the reels
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          # Last week's numbers, for the week-on-week line.
+          gh api "repos/${{ github.repository }}/contents/plans/weekly-review.json?ref=daily-plans" --jq .content 2>/dev/null | base64 -d > "$RUNNER_TEMP/previous.json" || true
+          npx tsx src/tools/weekly-review.ts "$RUNNER_TEMP/weekly" "$RUNNER_TEMP/previous.json"
+          cat "$RUNNER_TEMP/weekly/weekly-review.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Open the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          R=repos/${{ github.repository }}
+          gh api $R/labels -f name=weekly-review -f color=5319E7 >/dev/null 2>&1 || true
+          for n in $(gh api "$R/issues?labels=weekly-review&state=open&per_page=20" --jq '.[].number'); do
+            gh api -X PATCH $R/issues/$n -f state=closed >/dev/null
+          done
+          head -c 60000 "$RUNNER_TEMP/weekly/weekly-review.md" > body.md
+          gh api $R/issues -f title="Weekly reel review: week to $(TZ=Asia/Kolkata date '+%b %-d')" -F body=@body.md -f "labels[]=weekly-review" --jq .html_url
+      - name: Save to the daily-plans branch
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin daily-plans >/dev/null; then
+            git fetch -q origin daily-plans && git checkout -q -B daily-plans origin/daily-plans
+          else
+            git checkout -q --orphan daily-plans && git rm -rqf . && printf '# Daily plans\n\nWritten by the workflows, read by the Claude writing task. See plans/WRITING.md on main.\n' > README.md
+          fi
+          mkdir -p plans && cp "$RUNNER_TEMP"/weekly/weekly-review.* plans/
+          git add -A && { git commit -qm "Weekly review $(TZ=Asia/Kolkata date '+%F')" || exit 0; } && git push -q origin daily-plans
