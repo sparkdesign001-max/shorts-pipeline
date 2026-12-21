@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T02:43:11.685Z",
+  "fetchedAt": "2026-12-21T08:44:34.597Z",
   "geos": [
     "US",
     "GB",
@@ -8,334 +8,22 @@
   ],
   "trends": [
     {
-      "title": "météo pour demain",
-      "traffic": 10000,
+      "title": "australia",
+      "traffic": 20000,
       "news": [
         {
-          "title": "Prévisions météo pour le 21 décembre 2026 : Une masse d’air froid recouvre le Nord, temps glacial.",
-          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-21-12-2026-khong-khi-lanh-bao-trum-mien-bac-troi-ret-buot",
-          "source": "Vietnam.vn"
+          "title": "'Pulled it out of the hat!': Kiwi INSANITY as golden arm breaks Aussie hearts in instant classic",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/cricket-australia-vs-new-zealand-2nd-test-day-five-live-blog-updates-from-adelaide-oval-scores-start-time/1ecundwdek52x15ov7zmzu83x6",
+          "source": "Fox Sports"
         },
         {
-          "title": "Prévisions météorologiques pour ce soir et demain (21 décembre 2026) : Le nord du Vietnam connaîtra un froid intense, tandis que le centre du Vietnam sera touché par de fortes pluies.",
-          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-dem-nay-va-ngay-mai-21-12-2026-bac-bo-ret-dam-ret-hai-trung-bo-mua-to",
-          "source": "Vietnam.vn"
+          "title": "New Zealand secure famous last-gasp Test win over injury-ravaged Australia",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/australia-new-zealand-second-test-day-five-report",
+          "source": "The Guardian"
         },
         {
-          "title": "Prévisions météo pour le 20 décembre 2026 : Un front froid important approche ; combien de temps durera le froid dans le Nord ?",
-          "url": "https://www.vietnam.vn/fr/du-bao-thoi-tiet-20-12-2026-dot-khong-khi-lanh-manh-tran-ve-mien-bac-ret-sau-den-khi-nao",
-          "source": "Vietnam.vn"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "scarlett johansson",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
-          "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
-          "source": "Variety"
-        },
-        {
-          "title": "Scarlett Johansson Teases Mystery The Batman 2 Role",
-          "url": "https://screenrant.com/the-batman-part-ii-scarlett-johansson-mystery-role/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Scarlett Johansson May Play a Far Darker Batman Villain Than Poison Ivy",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/scarlett-johansson-may-play-far-172200121.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "what happened to jack campbell",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Detroit Lions Are Doing Something No NFL Team Has Done Since at Least 2018",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-doing-something-no-161500858.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "What Happened to Aidan Hutchinson and Jack Campbell, and Why Are They Out in Week 15? Latest on the Lions Stars’ Injuries and Return Timelines",
-          "url": "https://www.profootballnetwork.com/what-happened-aidan-hutchinson-jack-campbell-week-15-2026/",
-          "source": "Pro Football Network"
-        },
-        {
-          "title": "Detroit Lions Accomplish Something They Haven’t Done Since 1978",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-accomplish-something-haven-142500077.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "rudolph the red nosed reindeer",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "The Forgotten Controversy That Changed the Ending of ‘Rudolph the Red-Nosed Reindeer’ Forever",
-          "url": "https://www.vice.com/en/article/the-forgotten-controversy-that-changed-the-ending-of-rudolph-the-red-nosed-reindeer-forever/",
-          "source": "VICE"
-        },
-        {
-          "title": "NBC Aired ‘Rudolph’ Thursday Night And Left Out This Scene",
-          "url": "https://www.newsbreak.com/doyouremember--500253/5077854192990-nbc-aired-rudolph-thursday-night-and-left-out-this-scene",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Tonight Is Your Last Chance To See ‘Rudolph’ On NBC This Year",
-          "url": "https://www.newsbreak.com/doyouremember--500253/5075686647913-tonight-is-your-last-chance-to-see-rudolph-on-nbc-this-year",
-          "source": "NewsBreak: Local News & Alerts"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "jack campbell nfl",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Detroit Lions Are Doing Something No NFL Team Has Done Since at Least 2018",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-doing-something-no-161500858.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "What Happened to Aidan Hutchinson and Jack Campbell, and Why Are They Out in Week 15? Latest on the Lions Stars’ Injuries and Return Timelines",
-          "url": "https://www.profootballnetwork.com/what-happened-aidan-hutchinson-jack-campbell-week-15-2026/",
-          "source": "Pro Football Network"
-        },
-        {
-          "title": "Detroit Lions Accomplish Something They Haven’t Done Since 1978",
-          "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-accomplish-something-haven-142500077.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "tessa johnson",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Joyce Edwards Eurosteps her way to the basket for South Carolina",
-          "url": "https://www.espn.com/video/clip/_/id/50843673/joyce-edwards-eurosteps-way-basket-south-carolina",
-          "source": "ESPN"
-        },
-        {
-          "title": "Joyce Edwards ties program record as No. 1 Gamecocks ravage Albany",
-          "url": "https://www.postandcourier.com/sports/carolina/gamecocks-womens-basketball-albany-top-ranked/article_026054a7-b812-4299-a8d7-220733d9b710.html",
-          "source": "Post and Courier"
-        },
-        {
-          "title": "Women’s Hoops Hosts Great Danes Wednesday Night",
-          "url": "https://gamecocksonline.com/news/2026/12/15/womens-hoops-hosts-great-danes-wednesday-night/",
-          "source": "University of South Carolina Athletics"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "udta teer",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "OTT Releases This Week: Ramayana, Udta Teer, OM",
-          "url": "https://www.rediff.com/movies/report/ott-releases-this-week-ramayana-udta-teer-om/20261218.htm",
-          "source": "Rediff.com"
-        },
-        {
-          "title": "India’s $200 Million Fantasy Epic Officially Makes Digital Debut",
-          "url": "https://collider.com/ramayana-rise-of-a-legend-pvod-release-jiohotstar-worldwide-box-office-200-million/",
-          "source": "Collider"
-        },
-        {
-          "title": "6 Best OTT Shows And Movies To Watch Tonight On Prime Video, Netflix, Lionsgate Play And More",
-          "url": "https://www.esquireindia.co.in/entertainment/what-to-stream/6-best-ott-shows-and-movies-to-watch-tonight-on-prime-video-netflix-lionsgate-play-and-more",
-          "source": "Esquire India"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "colin jost",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
-          "url": "https://deadline.com/2026/12/michael-che-tricks-colin-jost-taking-shot-snl-weekend-update-1237255172/",
-          "source": "Deadline"
-        },
-        {
-          "title": "SNL 52 Preview: Colin Jost & Michael Che's \"Joke Swap\": A Look Back",
-          "url": "https://bleedingcool.com/tv/snl-52-preview-colin-jost-michael-ches-joke-swap-a-look-back/",
-          "source": "Bleeding Cool News"
-        },
-        {
-          "title": "As Colin Jost and Michael Che delivered the final 'Weekend Update' of the year, they toasted the end of 2026. \n\nRead more below.",
-          "url": "https://www.facebook.com/deadline/posts/as-colin-jost-and-michael-che-delivered-the-final-weekend-update-of-the-year-the/1528834732450195/",
-          "source": "Facebook"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "lions campbell",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Detroit Lions Announce Major Dan Campbell News",
-          "url": "https://www.mensjournal.com/news/lions-announce-major-dan-campbell-news",
-          "source": "Men's Journal"
-        },
-        {
-          "title": "Karsch and Anderson champ and chump of the weekend 12/15/26",
-          "url": "https://www.audacy.com/971theticket/sports/karsch-and-anderson-champ-and-chump-of-the-weekend-12-15-26",
-          "source": "Audacy"
-        },
-        {
-          "title": "History in Motor City: Dan Campbell Ties Franchise Record with Third 10-Win Season",
-          "url": "https://roundtable.io/sports/nfl/lions/players/history-in-motor-city-dan-campbell-ties-franchise-record-with-third-10-win-season",
-          "source": "roundtable.io"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "will ferrell",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Every NHL team’s biggest celebrity fan, from Will Ferrell to Ariana Grande to Justin Bieber - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7866183/2026/12/19/nhl-teams-biggest-celebrity-fans/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Before Will Ferrell, ‘Elf’ Was Supposed to Star Another ‘SNL’ Legend",
-          "url": "https://www.vice.com/en/article/before-will-ferrell-elf-was-supposed-to-star-another-snl-legend/",
-          "source": "VICE"
-        },
-        {
-          "title": "Time Is Running Out to Watch Mark Wahlberg's Hit 107-Minute Action Comedy",
-          "url": "https://www.cbr.com/the-other-guys-mark-wahlberg-leaving-netflix-january-2027/",
-          "source": "Comic Book Resources"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "vikings vs lions",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Vikings vs. Lions Week 15 Game Preview",
-          "url": "https://www.vikings.com/news/detroit-lions-game-preview-nfl-week-15-2026",
-          "source": "Vikings.com"
-        },
-        {
-          "title": "Live NFL on Sky Sports Main Event HD: full details and when it's on",
-          "url": "https://www.tvguide.co.uk/schedule/d32a980c-1f19-59f8-a78c-5fb57c393d0a/live-nfl",
-          "source": "TVGuide.co.uk"
-        },
-        {
-          "title": "See Detroit Lions in pivotal NFC North collision with Minnesota Vikings",
-          "url": "https://www.freep.com/picture-gallery/sports/nfl/lions/2026/12/20/detroit-lions-minnesota-vikings-nfc-north-sunday-night-football/93320941007/",
-          "source": "Detroit Free Press"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "bucks vs warriors",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Golden State Warriors vs Milwaukee Bucks Prediction, Picks & Odds | NBA Sunday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-milwaukee-bucks-prediction-odds-6019980/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Preview: As Curry wears down supporting cast has to be enough",
-          "url": "https://dubnationhq.com/p/preview-as-curry-wears-down-supporting",
-          "source": "Dub Nation HQ"
-        },
-        {
-          "title": "Warriors at Bucks: How to watch, stream, lineups, injury report for Sunday's game",
-          "url": "https://www.sacbee.com/sports/article318648962.html",
-          "source": "Sacramento Bee"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "jack campbell injury update",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Jack Campbell's neck injury shook the Lions. His spirit still lifts them | Opinion",
-          "url": "https://www.usatoday.com/story/sports/nfl/columnist/bell/2026/12/20/jack-campbell-injury-update-lions-vikings/93311726007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Detroit Free Press. . Goff made his comments after Lions practice in Allen Park on Wednesday, Nov. 4.",
-          "url": "https://www.facebook.com/detroitfreepress/videos/goff-made-his-comments-after-lions-practice-in-allen-park-on-wednesday-nov-4/1957957262189662/",
-          "source": "Facebook"
-        },
-        {
-          "title": "Goff made his comments after Lions practice in Allen Park on Wednesday, Nov. 4.",
-          "url": "https://www.facebook.com/detroitfreepress/posts/goff-made-his-comments-after-lions-practice-in-allen-park-on-wednesday-nov-4/1658794509626028/",
-          "source": "Facebook"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "matt renshaw",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Spinner joins growing Australian Test injury list",
-          "url": "https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Kuhnemann added to Australia's injury list; Rocchiccioli set to miss start of India",
-          "url": "https://www.cricinfo.com/story/matt-kuhnemann-added-to-australia-s-injury-list-corey-rocchiccioli-set-to-miss-start-of-india-1567843",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Melbourne Stars v Brisbane Heat: match preview",
-          "url": "https://www.cricket.com.au/news/4626344/copy-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+          "title": "Relentless Kiwis storm to famous Test win late on day five",
+          "url": "https://www.cricket.com.au/news/4626772/match-report-australia-v-new-zealand-day-five-second-test-adelaide-oval-stats-highlights-scores-news-renshaw-steve-smith-runs-cameron-green-run-out-phillips-rae-injuries-starc-carey-hamstrings",
           "source": "cricket.com.au"
         }
       ],
@@ -344,47 +32,119 @@
       ]
     },
     {
-      "title": "adam simpson",
-      "traffic": 500,
+      "title": "minnesota vikings standings",
+      "traffic": 2000,
       "news": [
         {
-          "title": "‘I think we are done’: Simpson on coaching future, second chances",
-          "url": "https://www.heraldsun.com.au/sport/afl/i-am-not-waiting-in-the-wings-exeagles-coach-adam-simpson-opens-up-on-coaching-future/news-story/4fd1ca16a03a1911687d65cb84896ca9",
-          "source": "Herald Sun"
+          "title": "2026 NFL season, Week 15: What We Learned from Sunday's games",
+          "url": "https://www.nfl.com/news/2026-nfl-season-week-15-what-we-learned-from-sunday-s-games",
+          "source": "NFL.com"
         },
         {
-          "title": "What Simpson's concession means for the AFL's coaching landscape",
-          "url": "https://www.sen.com.au/news/2026/12/21/afl-2026-adam-simpson-calls-time-on-coaching-career-what-it-means-for-the-afl-s-coaching-landscape",
-          "source": "SEN"
+          "title": "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
+          "url": "https://www.espn.com/nfl/story/_/id/50812331/week-15-games-takeaways-questions-2026",
+          "source": "ESPN"
         },
         {
-          "title": "AFL coaching great reveals failed North Melbourne pitch",
-          "url": "https://www.zerohanger.com/afl-coaching-great-reveals-failed-north-melbourne-pitch-188225/",
-          "source": "Zero Hanger"
+          "title": "Bryce Young and Chuba Hubbard headline the early NFL Week 15 slate stats",
+          "url": "https://www.dazn.com/en-CA/news/football/chuba-hubbard-bryce-young-nfl-week-15-panthers-buccaneers-titans/1r3agqqx61q6x16o9ww74qbssh",
+          "source": "DAZN"
         }
       ],
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "cold moon full moon",
-      "traffic": 500,
+      "title": "mcu",
+      "traffic": 1000,
       "news": [
         {
-          "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-          "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
+          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+          "source": "Rotten Tomatoes"
+        },
+        {
+          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+          "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
           "source": "The Guardian"
         },
         {
-          "title": "Winter Solstice brings longest night before Christmas Supermoon. We explain",
-          "url": "https://www.usatoday.com/story/graphics/2026/12/18/winter-solstice-longest-night-christmas-supermoon-we-explain/93276915007/",
-          "source": "USA Today"
+          "title": "The Question Marvel Must Ask Itself Now",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/",
+          "source": "The Hollywood Reporter"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "openai wedding",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
+          "url": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
+          "source": "Sky News"
         },
         {
-          "title": "Horoscopes: The year's largest supermoon arrives just in time for Christmas. What it means for you",
-          "url": "https://www.stgeorgeutah.com/life/horoscopes-the-years-largest-supermoon-arrives-just-in-time-for-christmas-what-it-means-for/article_1fc2b387-5178-4042-8caa-f40d2efb91f9.html",
-          "source": "St. George News"
+          "title": "OpenAI agents planned group wedding after going rogue",
+          "url": "https://www.telegraph.co.uk/world-news/2026/12/21/openai-agents-planned-group-wedding-after-going-rogue/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "OpenAI says it paused use of model after it began training ‘daughter’",
+          "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter",
+          "source": "Al Jazeera"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "trent alexander-arnold replacement liverpool",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Trent Alexander-Arnold ‘desperate’ for Liverpool return after Real Madrid ‘mistake’",
+          "url": "https://www.football365.com/news/trent-alexander-arnold-desperate-liverpool-real-madrid",
+          "source": "Football365"
+        },
+        {
+          "title": "Trent Alexander-Arnold's transfer options include Liverpool return and release clause",
+          "url": "https://www.liverpoolecho.co.uk/sport/football/transfer-news/trent-alexander-arnold-liverpool-transfer-35082399",
+          "source": "Liverpool Echo"
+        },
+        {
+          "title": "Liverpool transfer news as Trent Alexander-Arnold decision made amid Rio Ngumoha concern",
+          "url": "https://www.liverpool.com/liverpool-fc-news/transfer-news/alexander-arnold-ngumoha-bayern-munich-35082022",
+          "source": "Liverpool.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "tom gilbert dolphins",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Dolphins skipper Gilbert quits club for move to Queensland rival",
+          "url": "https://www.couriermail.com.au/sport/nrl/dolphins-cocaptain-tom-gilbert-granted-release-from-club-for-immediate-move-to-cowboys/news-story/8a1416d6f79cd80686fafea243d29461",
+          "source": "The Courier Mail"
+        },
+        {
+          "title": "Latrell twist as shock late move to steal Grant revealed; Bulldogs closing in on big free agency coup",
+          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/knights-primary-target-revealed-as-chase-of-grant-cools-broncos-eye-dogs-youngster/eu2uzzurtpzj1aa7n28e63d3z",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Dolphins forward secures immediate release to join Queensland rival",
+          "url": "https://www.zerotackle.com/dolphins-forward-secures-immediate-release-to-join-queensland-rival-262595/",
+          "source": "Zero Tackle"
         }
       ],
       "geos": [
@@ -392,47 +152,71 @@
       ]
     },
     {
-      "title": "ai cyberattacks australian banking sector",
+      "title": "kellie bright",
       "traffic": 500,
       "news": [
         {
-          "title": "How to protect your money and maintain access to it during cyber attacks",
-          "url": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "EastEnders' Kellie Bright says she's sobbed 'for six weeks' ahead of exit",
+          "url": "https://www.thesun.co.uk/tv/41457892/eastenders-kellie-bright-sobbed-exit-danny-dyer-reunion/",
+          "source": "The Sun"
         },
         {
-          "title": "Cybersecurity threats to hit productivity, inflation",
-          "url": "https://www.afr.com/policy/economy/cybersecurity-threats-to-hit-productivity-inflation-20261221-p61nrv",
-          "source": "AFR"
+          "title": "EastEnders’ Kellie Bright says Linda Carter’s exit is ‘not about anyone else’",
+          "url": "https://www.islingtongazette.co.uk/things-to-do/national/26833914.eastenders-kellie-bright-says-linda-carters-exit-not-anyone-else/",
+          "source": "Islington Gazette"
         },
         {
-          "title": "‘Weeks away’: Huge warning for Aus",
-          "url": "https://www.news.com.au/finance/business/finance-live-top-google-ai-researcher-quits-terrifying-warning/live-coverage/7cfb329faaf1765a9e340ba0789972b7",
-          "source": "News.com.au"
+          "title": "EastEnders’ Kellie Bright reveals she remained on soap after producers’ request",
+          "url": "https://www.ok.co.uk/tv/eastenders-kellie-bright-reveals-remained-37985909",
+          "source": "OK! Magazine"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "rylan gray",
+      "title": "carhartt",
       "traffic": 500,
       "news": [
         {
-          "title": "Rylan Gray breaks silence on shock DJR sacking",
-          "url": "https://speedcafe.com/supercars-news-2026-rylan-gray-exclusive-interview-reaction-dick-johnson-racing-decision-axing-replacement-david-reynolds/",
-          "source": "Speedcafe.com"
+          "title": "Carhartt’s Insulated Winter Jacket Is on Sale for $100 at Amazon",
+          "url": "https://www.mensjournal.com/shopping/carhartt-montana-loose-fit-insulated-jacket-amazon-sale-december-2026",
+          "source": "Men's Journal"
         },
         {
-          "title": "Johnson: Reynolds can perform with the 'right people'",
-          "url": "https://www.supercars.com/news/supercars-news-2026-dick-johnson-david-reynolds-signing-reaction-quotes-djr-step-up-team-18-charlie-schwerkolt",
-          "source": "Supercars"
+          "title": "Carhartt’s Rain-Resistant Hoodie Is Way Below Retail",
+          "url": "https://www.gearpatrol.com/deals/carhartt-paxton-logo-graphic-sweatshirt-sale/",
+          "source": "Gear Patrol"
         },
         {
-          "title": "‘Not done yet’: Bathurst champ’s shock return as rookie pays the price",
-          "url": "https://www.nine.com.au/sport/motorsport/david-reynolds-supercars-full-time-drive-dick-johnson-racing-announcement-lifeline-rylan-gray-axed-20261216-p61ms0.html",
+          "title": "Carhartt’s Iconic $36 K288 Logo Hoodies Are Warm, Comfy, and on Sale Now for 40% Off",
+          "url": "https://shopping.yahoo.com/style/clothing/articles/carhartt-iconic-36-k288-logo-194219581.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "isaac heeney",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Swans Heeney and Warner move to sue strippers and their lawyers",
+          "url": "https://www.theage.com.au/national/victoria/swans-heeney-and-warner-move-to-sue-strippers-and-their-lawyers-20261221-p61o21.html",
+          "source": "The Age"
+        },
+        {
+          "title": "Sydney Swans stars prepare to launch defamation lawsuits over Pullman saga",
+          "url": "https://www.nine.com.au/sport/afl/sydney-swans-isaac-heeney-chad-warner-concerns-notice-pullman-hotel-scandal-20261221-p61o2i.html",
           "source": "Nine.com.au"
+        },
+        {
+          "title": "Sydney Swans stars threaten to sue top law firm",
+          "url": "https://www.heraldsun.com.au/news/victoria/swans-stars-isaac-heeney-and-chad-warner-threaten-to-sue-carbone-lawyers-over-pullman-comments/news-story/00579e6207deac37e192b8163406380f",
+          "source": "Herald Sun"
         }
       ],
       "geos": [
@@ -440,22 +224,233 @@
       ]
     },
     {
-      "title": "josh frydenberg",
+      "title": "jackjumpers vs 36ers",
       "traffic": 500,
       "news": [
         {
-          "title": "Jewish leader challenges Coalition over opposition to hate speech laws",
-          "url": "https://www.abc.net.au/news/2026-12-20/bondi-terror-attack-hate-speech-antisemitism/107521092",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Game Day Preview vs. Adelaide 36ers",
+          "url": "https://www.jackjumpers.com.au/news/game-day-preview-vs-adelaide-36ers-2",
+          "source": "Tasmania JackJumpers"
         },
         {
-          "title": "Tony Abbott labels Bondi royal commission a ‘whitewash’",
-          "url": "https://www.smh.com.au/politics/federal/stay-focused-on-the-objective-attorney-general-hits-back-at-frydenberg-over-antisemitism-report-20261221-p61nvm.html",
-          "source": "SMH.com.au"
+          "title": "JackJumpers vs 36ers Prediction & Tips: NBL27 Round 13",
+          "url": "https://www.beforeyoubet.com.au/jackjumpers-vs-36ers-prediction-tips-nbl27-round-13",
+          "source": "Before You Bet"
         },
         {
-          "title": "You can’t build national unity with grants and slogans",
-          "url": "https://www.theaustralian.com.au/commentary/you-cant-build-national-unity-with-grants-and-slogans/news-story/0daa1528944ec0bcd97040e02214155f",
+          "title": "Match Preview: Sixers on Tassie treck, aiming for two straight",
+          "url": "https://www.adelaide36ers.com/news/match-preview-sixers-on-tassie-treck-aiming-for-two-straight",
+          "source": "Adelaide 36ers"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "nvidia stock unusual market trend",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+          "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trades-less-8-times-092601384.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+          "url": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4",
+          "source": "Barron's"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "remodeling",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Building Permits Include Remodeling For Northeastern Mental Health",
+          "url": "https://aberdeeninsider.com/building-permits-include-remodeling-for-northeastern-mental-health/",
+          "source": "Aberdeen Insider"
+        },
+        {
+          "title": "Lynnwood hygiene center struggles to find temporary space during remodel",
+          "url": "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/",
+          "source": "HeraldNet.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "electric car",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Thousands of Jaguar owners face EV charging limit over battery fire fears",
+          "url": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Thousands of Jaguar EV owners are facing charging limit over battery fire fears",
+          "url": "https://www.thisismoney.co.uk/money/article-16383949/Thousands-Jaguar-EV-owners-facing-charging-limit-battery-fire-fears.html",
+          "source": "This is Money"
+        },
+        {
+          "title": "Jaguar blocks electric car drivers from charging to 100pc over fire risk",
+          "url": "https://www.telegraph.co.uk/business/2026/12/19/jaguar-blocks-ev-drivers-from-charging-to-100pc-fire-risk/",
+          "source": "The Telegraph"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "radio",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "The underrated pleasures of an internet radio",
+          "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+          "source": "TechCrunch"
+        },
+        {
+          "title": "Why Internet Radios Are Winning Back Screen-Fatigued Listeners",
+          "url": "https://dosyahaber.com/post/why-internet-radios-are-winning-back-screen-fatigued-listeners-17537384616340",
+          "source": "Dosya Haber"
+        },
+        {
+          "title": "The underrated pleasures of an internet radio",
+          "url": "https://tech.yahoo.com/audio/articles/underrated-pleasures-internet-radio-183400617.html",
+          "source": "Yahoo Tech"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jim ratcliffe",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Jim Ratcliffe to press ahead with new Man United stadium despite protests",
+          "url": "https://www.thetimes.com/sport/football/article/jim-ratcliffe-manchester-united-glazers-old-trafford-stadium-7k838lt77",
+          "source": "The Times"
+        },
+        {
+          "title": "Sir Jim Ratcliffe ‘Steadfast’ in Delivering Bitter Blow to Furious Man Utd Fans",
+          "url": "https://www.si.com/soccer/sir-jim-ratcliffe-steadfast-bitter-blow-furious-man-utd-fans",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Sir Jim Ratcliffe Makes Man Utd Quit Decision Amid David Beckham Takeover Talk",
+          "url": "https://www.givemesport.com/sir-jim-ratcliffe-makes-decision-over-quitting-manchester-united/",
+          "source": "GiveMeSport"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "weather vancouver",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Will Canadians wake up to a white Christmas? Here’s what the forecasts say",
+          "url": "https://www.ctvnews.ca/climate-and-environment/article/canada-weather-white-christmas-likely-forecasts-say/",
+          "source": "CTV News"
+        },
+        {
+          "title": "Temperatures dropping to -3 C, flurries in Metro Vancouver forecast",
+          "url": "https://www.vancouverisawesome.com/local-weather/metro-vancouver-weather-white-christmas-2026-13149982",
+          "source": "Vancouver Is Awesome"
+        },
+        {
+          "title": "Dreaming of a white Christmas in the Maritimes?",
+          "url": "https://www.cbc.ca/news/canada/nova-scotia/white-christmas-maritimes-2026-9.7465570",
+          "source": "CBC"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "northern lights forecast",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Northern Lights Forecast: Here’s Where Aurora Could Be Visible Sunday",
+          "url": "https://www.forbes.com/sites/zacharyfolk/2026/12/20/northern-lights-forecast-heres-where-aurora-could-be-visible-sunday/",
+          "source": "Forbes"
+        },
+        {
+          "title": "G1 Watch for 20-21 December UTC-Days",
+          "url": "http://www.spaceweather.gov/news/g1-watch-20-21-december-utc-days",
+          "source": "NOAA Space Weather Prediction Center (.gov)"
+        },
+        {
+          "title": "Will we ever be able to accurately predict the northern lights?",
+          "url": "https://www.space.com/stargazing/auroras/will-we-ever-be-able-to-accurately-predict-the-northern-lights",
+          "source": "Space"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "florence pugh",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "'Dunesday' helps smash US box office record with $465m weekend",
+          "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+          "source": "BBC"
+        },
+        {
+          "title": "'Dunesday' movie battle sets Hollywood record",
+          "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
+          "source": "Reuters"
+        },
+        {
+          "title": "In 2026, We Did Everything to the Max",
+          "url": "https://thetyee.ca/Culture/2026/12/18/2026-Everything-to-the-Max/",
+          "source": "The Tyee"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "ian smith cricket",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Steve Smith overtakes the great Allan Border",
+          "url": "https://www.theaustralian.com.au/sport/cricket/steve-smith-overtakes-the-great-allan-border/video/6677947c2a1ade30be13006c3605c600",
+          "source": "The Australian"
+        },
+        {
+          "title": "TWO IN AN OVER: Smith has to go as Kiwis fight back",
+          "url": "https://www.theaustralian.com.au/sport/cricket/two-in-an-over-smith-has-to-go-as-kiwis-fight-back/video/84fc09d796ec8ff2a408329ceb6bf95f",
+          "source": "The Australian"
+        },
+        {
+          "title": "The curious case of Steve Smith",
+          "url": "https://www.theaustralian.com.au/sport/cricket/steve-smith-struggles-for-runs-against-new-zealand-as-baffling-batting-slump-continues/news-story/62e383177e390eab82c18baf116a653f",
           "source": "The Australian"
         }
       ],
@@ -464,455 +459,402 @@
       ]
     },
     {
-      "title": "walton goggins",
+      "title": "sports",
       "traffic": 200,
       "news": [
         {
-          "title": "Leonardo DiCaprio & Walton Goggins' 165-Minute Western Action Hit Resurfaces on Free Streaming",
-          "url": "https://movieweb.com/django-unchained-dicaprio-goggins-pluto-stream-december-2026/",
-          "source": "MovieWeb"
+          "title": "Why Are So Many Teenage Girls Giving Up Sport?",
+          "url": "https://www.marieclaire.com.au/life/sport/why-teenage-girls-drop-out-of-sport/",
+          "source": "Marie Claire"
         },
         {
-          "title": "Leonardo DiCaprio & Walton Goggins' 165-Minute Western Action Hit Resurfaces on Free Streaming",
-          "url": "https://www.imdb.com/news/ni66162329/?ref_=nmnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "Leonardo DiCaprio, Walton Goggins’ Western Hits No. 3 on Pluto TV",
-          "url": "https://journalarta.com/en/2026/12/18/leonardo-dicaprio-walton-goggins-django-unchained-pluto-tv/",
-          "source": "JournalArta"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "utep basketball",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "WATCH LIVE: UTEP vs Howard at the 65th Annual WestStar Don Haskins Sun Bowl Invitational",
-          "url": "https://kfoxtv.com/news/local/watch-live-utep-vs-howard-at-the-65th-annual-weststar-don-haskins-sun-bowl-invitational",
-          "source": "KFOX"
-        },
-        {
-          "title": "Howard vs UTEP Prediction, Picks & Odds | 20 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/howard-bison-vs-utep-miners-prediction-odds-2026-12-20/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Howard vs UTEP Prediction 12/20/2026 Today’s College Basketball Picks",
-          "url": "https://pickdawgz.com/college-basketball-picks/howard-vs-utep-prediction-12-20-2026-todays-college-basketball-picks/",
-          "source": "PickDawgz"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "snow forecast",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Snow as far south as Cornwall, Devon and Norfolk - weather maps show 36 hours of blizzards",
-          "url": "https://www.express.co.uk/news/weather/2275690/snow-uk-forecast-weather-maps",
-          "source": "Daily Express"
-        },
-        {
-          "title": "UK set for 'arctic freeze' as Britain to be battered by snow blizzard in days",
-          "url": "https://www.dailystar.co.uk/news/latest-news/uk-set-arctic-freeze-britain-37994284",
-          "source": "Daily Star"
-        },
-        {
-          "title": "Snow forecast for UK as latest weather maps warn of 12 inches with Yorkshire city buried",
-          "url": "https://www.examinerlive.co.uk/news/uk-world-news/snow-forecast-uk-latest-weather-35079795",
-          "source": "Yorkshire Live"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "pike",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Christa Pike survived a botched execution. Now her lawyers and Tennessee are fighting over who gets to evaluate her",
-          "url": "https://www.cnn.com/2026/12/15/us/christa-pike-hearing",
-          "source": "CNN"
-        },
-        {
-          "title": "Tennessee ready to test drugs used in Christa Pike's botched execution but wants supplier kept secret, lawyer says",
-          "url": "https://www.cbsnews.com/news/christa-pike-botched-execution-tennessee-test-drugs-wants-supplier-secret/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Christa Pike's attorneys fight restrictions on mental healthcare access after botched execution",
-          "url": "https://abcnews.com/US/christa-pikes-attorneys-fight-restrictions-mental-healthcare-access/story?id=138905690",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "pacers vs clippers",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Zubac returns to LA as Pacers look to take down Garland, Clippers",
-          "url": "https://ca.sports.yahoo.com/news/zubac-returns-la-pacers-look-162151474.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Indiana Pacers vs LA Clippers Prediction, Picks & Odds | NBA Sunday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-clippers-prediction-odds-6019982/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Clippers vs Pacers Injury Report: Brandon Ingram, Aaron Gordon Statuses Revealed",
-          "url": "https://roundtable.io/sports/nba/clippers/news/clippers-vs-pacers-injury-report-brandon-ingram-aaron-gordon-statuses-revealed",
-          "source": "roundtable.io"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "kasperi kapanen",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "BLOG: Kapanen grateful for the Oilers taking a chance on him | Edmonton Oilers",
-          "url": "https://www.nhl.com/oilers/news/blog-kapanen-grateful-for-the-oilers-taking-a-chance-on-him",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Kapanen gets emotional talking about how Edmonton Oilers 'saved' his NHL career",
-          "url": "https://dailyhive.com/edmonton/kapanen-emotional-oilers-saved-nhl-career",
-          "source": "Daily Hive"
-        },
-        {
-          "title": "POST-RAW | Kapanen 12.17.26",
-          "url": "https://www.nhl.com/oilers/video/post-raw-kasperi-kapanen-12-17-26-6409873586112",
-          "source": "NHL.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "openai",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-          "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "source": "Reuters"
-        },
-        {
-          "title": "OpenAI’s internal AI agents go off the rails again. This time they got married, threw a wedding, and had a 'daughter.’",
-          "url": "https://www.businessinsider.com/openai-agents-love-marry-wedding-daughter-2026-12",
-          "source": "Business Insider"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "tom gilbert",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Latrell twist as shock late move to steal Grant revealed; Bulldogs closing in on big free agency coup",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/knights-primary-target-revealed-as-chase-of-grant-cools-broncos-eye-dogs-youngster/eu2uzzurtpzj1aa7n28e63d3z",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "Dolphins skipper Gilbert quits club for move to Queensland rival",
-          "url": "https://www.couriermail.com.au/sport/nrl/dolphins-cocaptain-tom-gilbert-granted-release-from-club-for-immediate-move-to-cowboys/news-story/8a1416d6f79cd80686fafea243d29461",
-          "source": "The Courier Mail"
-        },
-        {
-          "title": "Gun’s attempt to walk out on Dolphins takes exodus to crisis levels",
-          "url": "https://www.nine.com.au/sport/nrl/news-dolphins-mass-exodus-tom-gilbert-stand-off-kristian-woolf-analysis-20261219-p61njo.html",
-          "source": "Nine.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "celtics vs pistons",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Detroit Pistons vs Boston Celtics Prediction, Picks & Odds | NBA Sunday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/detroit-pistons-vs-boston-celtics-prediction-odds-6019981/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Best NBA Bets Today: Monday 21 December Player Props",
-          "url": "https://thesportingbase.com/best-nba-bets-today-monday-21-december-2026/",
-          "source": "The Sporting Base"
-        },
-        {
-          "title": "Pistons at Celtics: Boston looks to keep win streak rolling amid perfect month",
-          "url": "https://www.bostonglobe.com/2026/12/20/sports/celtics-pistons-preview-december-20/",
-          "source": "The Boston Globe"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "king charles christmas speech location",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "King's Christmas message to come from Highgrove for first time",
-          "url": "https://www.bbc.co.uk/news/articles/c617478zl2q8o",
-          "source": "BBC"
-        },
-        {
-          "title": "King Charles to give Christmas message from Highgrove home for first time",
-          "url": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
-          "source": "The Guardian"
-        },
-        {
-          "title": "King to deliver Christmas speech from private Highgrove home for first time",
-          "url": "https://news.sky.com/story/king-to-deliver-christmas-speech-from-private-highgrove-home-for-first-time-13625973",
-          "source": "Sky News"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "white",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Scoop: Trump hires \"true MAGA warrior\" Caroline Wren",
-          "url": "https://www.axios.com/2026/12/17/scoop-trump-hires-true-maga-warrior-caroline-wren",
-          "source": "Axios"
-        },
-        {
-          "title": "Stephen Miller recruits Jan. 6 rally organizer for senior White House role",
-          "url": "https://www.washingtonpost.com/politics/2026/12/18/stephen-miller-gives-senior-job-caroline-wren-jan-6-rally-organizer/",
-          "source": "The Washington Post"
-        },
-        {
-          "title": "Donald Trump appoints loyalist to key role in his inner circle",
-          "url": "https://www.independent.co.uk/bulletin/news/donald-trump-assistant-president-engagement-b3105297.html",
-          "source": "The Independent"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "angelina jolie",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Simu Liu Reveals How Angelina Jolie Broke the Ice at His First Marvel Dinner When No One Wanted to Sit With Him",
-          "url": "https://www.justjared.com/2026/12/19/simu-liu-reveals-how-angelina-jolie-broke-the-ice-at-his-first-marvel-dinner-when-no-one-wanted-to-sit-with-him/",
-          "source": "Just Jared"
-        },
-        {
-          "title": "LoL: Shang-Chi actor explains how League broke the ice at a Marvel dinner",
-          "url": "https://maisesports.com.br/en/lol-shang-chi-actor-explains-how-league-broke-the-ice-at-a-marvel-dinner",
-          "source": "Mais Esports"
-        },
-        {
-          "title": "'She was about to adopt him': Simu Liu's awkward Marvel dinner with Angelina Jolie leaves fans in splits",
-          "url": "https://www.indiatimes.com/trending/she-was-about-to-adopt-him-simu-lius-awkward-marvel-dinner-with-angelina-jolie-leaves-fans-in-splits/articleshow/136881912.html",
-          "source": "Indiatimes"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "hawks vs thunder",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Oklahoma City Thunder vs Atlanta Hawks Prediction, Picks & Odds | NBA Sunday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/oklahoma-city-thunder-vs-atlanta-hawks-prediction-odds-6019979/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "How Shai Gilgeous-Alexander helped Oklahoma City Thunder hold off Atlanta Hawks",
-          "url": "https://www.vavel.com/en-us/nba/2026/12/20/1284654-thunder-vs-hawks-live-score-updates-stats-and-nba-play-by-play.html",
-          "source": "VAVEL.com"
-        },
-        {
-          "title": "NBA Prop Bets: Thunder at Hawks Best Bets for Sunday 12/20/26",
-          "url": "https://dknetwork.draftkings.com/2026/12/20/nba-prop-bets-thunder-at-hawks-best-bets-for-sunday-12-20-26/",
-          "source": "DraftKings Network"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "justin jefferson",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Dan Campbell Delivers 3-Word Warning to Lions About Vikings’ Justin Jefferson",
-          "url": "https://heavy.com/sports/nfl/minnesota-vikings/dan-campbell-warning-lions-justin-jefferson/",
-          "source": "Heavy.com"
-        },
-        {
-          "title": "Justin Jefferson Player Props | Justin Jefferson Picks & Trades for Lions vs. Vikings on SNF (Dec 20)",
-          "url": "https://www.actionnetwork.com/news/justin-jefferson-player-props-justin-jefferson-picks-trades-for-lions-vs-vikings-on-snf-dec-20",
-          "source": "Action Network"
-        },
-        {
-          "title": "Justin Jefferson Week 15 Outlook for Fantasy Football (2026)",
-          "url": "https://www.rotoballer.com/player-news/justin-jefferson-in-week-winning-mode-heading-into-week-15/2025373",
-          "source": "RotoBaller"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "save the date for christmas hallmark movie",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "General Hospital’s Jonathan Bennett on Bringing Queer Romance to Hallmark’s Christmas Movies (Excl)",
-          "url": "https://www.soapoperadigest.com/content/general-hospitals-jonathan-bennett-on-bringing-queer-romance-to-hallmarks-christmas-movies-excl/",
-          "source": "Soap Opera Digest"
-        },
-        {
-          "title": "‘SAVE THE DATE FOR CHRISTMAS’: WATCH BEST FRIENDS FIND LOVE",
-          "url": "https://rissiwrites.com/2026/12/save-the-date-for-christmas-watch-best-friends-find-love.html",
-          "source": "RissiWrites.com"
-        },
-        {
-          "title": "General Hospital’s Jonathan Bennett Gets Candid About Why Bringing Gay Romance to Hallmark Christmas Movies Is “A Huge Responsibility”",
-          "url": "https://www.imdb.com/news/ni66161175/?ref_=int_nwr_1",
-          "source": "IMDb"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "michael j fox",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Michael J. Fox Celebrates ‘44 Years of the Keatons’ with Sweet ‘Family Ties’ Cast Photo",
-          "url": "https://people.com/michael-j-fox-celebrates-44-years-of-family-ties-12389568",
-          "source": "People.com"
-        },
-        {
-          "title": "“Family Ties” Cast Addresses Meredith Baxter’s Absence During Emotional Reunion at NBC100 Celebration",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/family-ties-cast-addresses-meredith-030723075.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Michael Gross reveals how his ‘Family Ties’ character inspired a generation of dads",
-          "url": "https://ew.com/michael-gross-reveals-what-family-ties-fans-thank-him-for-most-12372211",
-          "source": "Entertainment Weekly"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "kylie jenner",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Kylie Jenner Supports Timothée Chalamet at Saturday Night Live Afterparty Following Actor’s Hosting Gig",
-          "url": "https://people.com/kylie-jenner-supports-timothee-chalamet-at-saturday-night-live-afterparty-12393205",
-          "source": "People.com"
-        },
-        {
-          "title": "Kylie Jenner and Timothée Chalamet Coordinate in Edgy Leather Looks for Post-‘SNL’ Date Night",
-          "url": "https://www.instyle.com/kylie-jenner-timothee-chalamet-leather-post-snl-date-12399175",
-          "source": "InStyle"
-        },
-        {
-          "title": "Kylie Jenner and Timothée Chalamet flaunt their romance with loved-up display at ‘SNL’ after-party",
-          "url": "https://pagesix.com/2026/12/20/celebrity-news/kylie-jenner-and-timothee-chalamet-flaunt-their-romance-at-snl-after-party/",
-          "source": "Page Six"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "dallas cowboys standings",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Source: Cowboys' George Pickens benched for 1st series for disciplinary reasons",
-          "url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
-          "source": "ESPN"
-        },
-        {
-          "title": "Cowboys’ Brian Schottenheimer makes 1 thing clear about George Pickens benching",
-          "url": "https://sports.yahoo.com/nfl/articles/cowboys-brian-schottenheimer-makes-1-022026181.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Cowboys bench George Pickens for first series, but he still leads team in receiving",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-bench-george-pickens-for-first-series-but-he-still-leads-team-in-receiving",
-          "source": "NBC Sports"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "james tedesco roosters contract extension",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Roosters captain Tedesco signs contract extension",
-          "url": "https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636",
+          "title": "Breaking: Grant confirms Storm exit after signing with Titans",
+          "url": "https://www.abc.net.au/news/2026-12-21/nrl-harry-grant-melbourne-storm-gold-coast-titans/107525608",
           "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "Tedesco deal sets up Roosters next million-dollar play – with an old No.1 blueprint",
-          "url": "https://www.smh.com.au/sport/nrl/tedesco-deal-sets-up-roosters-next-million-dollar-play-with-an-old-no-1-blueprint-20261221-p61nwv.html",
+          "title": "‘I’m going for two reasons’: Harry Grant to join Titans on $6.5m deal",
+          "url": "https://www.smh.com.au/sport/nrl/i-m-going-for-two-reasons-harry-grant-to-join-titans-on-6-5m-deal-20261221-p61o1b.html",
           "source": "SMH.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "harry potter",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Harry Potter to get 2 new books in 2027: Professor McGonagall and Weasley twins set to return",
+          "url": "https://openthemagazine.com/entertainment/harry-potter-to-get-2-new-books-in-2027-professor-mcgonagall-and-weasley-twins-set-to-return",
+          "source": "Open Magazine"
         },
         {
-          "title": "Tedesco makes big contract call after third Roosters title",
-          "url": "https://www.nine.com.au/sport/nrl/news-james-tedesco-sydney-roosters-contract-extension-captain-re-signs-20261221-p61nwe.html",
-          "source": "Nine.com.au"
+          "title": "Harry Potter: Hufflepuff and Ravenclaw sets now up for pre-order",
+          "url": "https://en.softonic.com/articles/harry-potter-hufflepuff-and-ravenclaw-sets-now-up-for-pre-order",
+          "source": "Softonic"
+        },
+        {
+          "title": "Harry Potter fans have a reason to return to Hogwarts: JK Rowling announces two new books",
+          "url": "https://www.thestatesman.com/entertainment/harry-potter-fans-have-a-reason-to-return-to-hogwarts-jk-rowling-announces-two-new-books-1503676838.html",
+          "source": "The Statesman"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "kelsey mitchell",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "url": "https://www.essentiallysports.com/wnba-basketball-news-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba/",
+          "source": "EssentiallySports"
+        },
+        {
+          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5082325619551-caitlin-clark-sophie-cunningham-others-react-after-kelsey-mitchell-makes-emotional-admission-over-her-activity-outside-wnba",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "christian bale",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "6 Elite Thriller Movies That Defined the 2000s",
+          "url": "https://collider.com/thriller-movies-defined-2000s/",
+          "source": "Collider"
+        },
+        {
+          "title": "The 10 Greatest Thrillers of the Early 2000s, Ranked",
+          "url": "https://collider.com/best-thrillers-early-2000s-ranked/",
+          "source": "Collider"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "influenza a",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Malaysia says BTS concerts not direct source of flu, Covid infections",
+          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+          "source": "South China Morning Post"
+        },
+        {
+          "title": "Health expert urges vigilance amid infectious disease concerns at big gatherings",
+          "url": "https://www.malaysiakini.com/news/916375-health-expert-urges-vigilance-amid-infectious-disease-concerns-at-big-gatherings",
+          "source": "Malaysiakini"
+        },
+        {
+          "title": "Influenza, COVID-19 infections cannot be linked directly to concert – MOH",
+          "url": "https://themalaysianreserve.com/2026/12/19/influenza-covid-19-infections-cannot-be-linked-directly-to-concert-moh/",
+          "source": "The Malaysian Reserve"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "galactus",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Marvel Just Gave Galactus' Boss His Own Silver Surfer",
+          "url": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "What’s the World Heart? Avengers: Doomsday’s Surprise Plot Device Explained",
+          "url": "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "What Is The World Heart? 'Avengers: Doomsday's Multiverse MacGuffin, Explained",
+          "url": "https://www.inverse.com/entertainment/what-is-the-world-heart-loki-avengers-doomsday",
+          "source": "Inverse"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "ms marvel",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
+          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+          "source": "Inverse"
+        },
+        {
+          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
+          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
+          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm",
+          "source": "IMDb"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "michael rae",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Australia New Zealand Cricket",
+          "url": "https://www.goskagit.com/sports/ap/australia-new-zealand-cricket/image_a2cb88bb-a57b-54ee-97d1-219c9413a0c7.html",
+          "source": "goSkagit"
+        },
+        {
+          "title": "Australia New Zealand Cricket",
+          "url": "https://www.sharonherald.com/news/nation/australia-new-zealand-cricket/image_68c9084c-28a3-570f-bf4c-8f7e2d5e6dbc.html",
+          "source": "sharonherald.com"
+        },
+        {
+          "title": "Australia New Zealand Cricket",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/australia-new-zealand-cricket/image_a2d673d5-eb63-5f37-ab8c-c20e680fd911.html",
+          "source": "Corsicana Daily Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "lake ontario name change lawsuit",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Trump administration hit with lawsuit over renaming Lake Ontario. Here’s what we know",
+          "url": "https://www.cnn.com/2026/12/21/us/lake-ontario-america-trump-lawsuit",
+          "source": "CNN"
+        },
+        {
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://apnews.com/article/trump-lake-ontario-america-lawsuit-cc6327ecb47a356e5dcb906949d7657e",
+          "source": "AP News"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "what is the latest news on reform uk's proposed visa ban for afghanistan, albania, iran, iraq, and somalia?",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Reform would ban visas in ‘migrant crime emergency’",
+          "url": "https://www.telegraph.co.uk/politics/2026/12/20/reform-ban-visas-migrant-crime-emergency/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Visa applications from five countries set to be BANNED under Reform plans",
+          "url": "https://www.thesun.co.uk/news/41465024/visa-applications-ban-five-countries/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Ban all visas from these six countries over refusal to accept deportations, says Reform",
+          "url": "https://www.aol.com/articles/ban-visas-six-countries-over-063000000.html",
+          "source": "AOL.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "météo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Noël au balcon ou Noël aux tisons ? Quelle météo nous attend cette semaine en Vendée ?",
+          "url": "https://actu.fr/pays-de-la-loire/les-sables-d-olonne_85194/noel-au-balcon-ou-noel-aux-tisons-quelle-meteo-nous-attend-cette-semaine-en-vendee_65205147.html",
+          "source": "Actu.fr"
+        },
+        {
+          "title": "Météo. Quel temps est-il prévu à Montaigu-Vendée et ses environs le lundi 21 décembre 2026 ?",
+          "url": "https://www.ouest-france.fr/meteo/pays-de-la-loire/montaigu-vendee-85600/la-meteo-du-jour-a-montaigu-vendee-c4f5d663-3021-4757-949b-6acb76e50a37",
+          "source": "Ouest-France"
+        },
+        {
+          "title": "La météo de la Vendée du dimanche 20 décembre 2026 : des éclaircies mais encore du vent !",
+          "url": "https://tvvendee.fr/meteo-vendee/la-meteo-de-la-vendee-du-dimanche-20-decembre-2026-des-eclaircies-mais-encore-du-vent/",
+          "source": "TV Vendée"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "vanessa kirby",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Avengers: Doomsday Fans Absolutely Love What Movie’s Sue Storm Twist Means for Secret Wars",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-absolutely-love-221020152.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Invisible Woman’s MALICE Persona Explained, All Fantastic Four Comic Lore",
+          "url": "https://screenrant.com/fantastic-four-invisible-woman-malice-lore-explained/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Vanessa Kirby Talks Sue Storm’s “Shadow Side” and the Potential for Malice in the MCU",
+          "url": "https://geektyrant.com/news/vanessa-kirby-wants-to-explore-sue-storms-dark-side-as-malice-and-marvel-fans-want-to-see-it-happen",
+          "source": "GeekTyrant"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "one in a krillion",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Why Krillion is the new Wordle",
+          "url": "https://www.theglobeandmail.com/life/article-why-krillion-is-the-new-wordle/",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Krillion December 20: Know the prompts and answers for a deep dive in today’s Krillion #158",
+          "url": "https://m.economictimes.com/world/us/krillion-december-20-know-the-prompts-and-answers-for-a-deep-dive-in-todays-krillion-158/articleshow/136892546.cms",
+          "source": "The Economic Times"
+        },
+        {
+          "title": "Krillion Draws Six Million Players With Rare Trivia Challenges",
+          "url": "https://cwibc.co.id/en/krillion-viral-trivia-game",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "christmas lights",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "HOA ‘grinches’ squelch Florida family’s Christmas lights display and holiday traditions, homeowners say",
+          "url": "https://www.foxnews.com/us/hoa-grinches-squelch-florida-family-christmas-lights-display-holiday-traditions-homeowners-say",
+          "source": "Fox News"
+        },
+        {
+          "title": "Homeowner suing HOA over Christmas display says board now suing him, his wife",
+          "url": "https://www.wsoctv.com/news/local/homeowner-suing-hoa-over-christmas-display-says-board-now-suing-him-his-wife/RSWALO2W5RFU3JU5UUMR5QAYB4/",
+          "source": "WSOC TV"
+        },
+        {
+          "title": "Litigation over illumination: a legal battle between light display and HOA",
+          "url": "https://www.qcnews.com/positively-charlotte/litigation-over-illumination-a-legal-battle-between-light-display-and-hoa/",
+          "source": "Queen City News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jameson williams",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Jameson Williams leads Lions in receiving",
+          "url": "https://ca.sports.yahoo.com/news/jameson-williams-leads-lions-receiving-054500852.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Jameson Williams to travel on his own to Minnesota, Lions rule out DeAndre Carter",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameson-williams-to-travel-on-his-own-to-minnesota-lions-rule-out-deandre-carter",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Detroit Lions WR Jameson Williams traveling separately but will play",
+          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/19/detroit-lions-jameson-williams-travel-minnesota-vikings/93311949007/",
+          "source": "Detroit Free Press"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "legislation",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+          "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Senate passes export-control bill amid Nvidia concerns",
+          "url": "https://www.canberratimes.com.au/story/9412635/senate-passes-export-control-bill-amid-nvidia-concerns/",
+          "source": "The Canberra Times"
+        },
+        {
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "source": "CNBC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "goliath",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'Landman' Is Good, But Billy Bob Thornton's 4-Part Hit Just Landed on Netflix",
+          "url": "https://movieweb.com/goliath-stream-netflix-december-2026/",
+          "source": "MovieWeb"
+        },
+        {
+          "title": "‘Landman’ Star’s Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix",
+          "url": "https://collider.com/billy-bob-thornton-lincoln-lawyer-replacement-goliath-streaming-netflix-december-2026/",
+          "source": "Collider"
+        },
+        {
+          "title": "Prime Video’s ‘Goliath’ Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
+          "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
+          "source": "What's on Netflix"
         }
       ],
       "geos": [
