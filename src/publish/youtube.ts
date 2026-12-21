@@ -7,7 +7,7 @@ export async function uploadToYouTube(file: string, meta: { title: string; descr
   const auth = new google.auth.OAuth2(yt.clientId, yt.clientSecret);
   auth.setCredentials({ refresh_token: yt.refreshToken });
   const youtube = google.youtube({ version: 'v3', auth });
-  const title = meta.title.includes('#Shorts') ? meta.title : `${meta.title} #Shorts`.slice(0, 100);
+  const title = /#shorts\b/i.test(meta.title) ? meta.title : `${meta.title} #Shorts`.slice(0, 100);
   const res = await youtube.videos.insert({
     part: ['snippet', 'status'],
     requestBody: {
