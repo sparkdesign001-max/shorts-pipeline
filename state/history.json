@@ -971,5 +971,20 @@
     "publishedAt": "2026-12-21T07:55:54.163Z",
     "youtube": "https://youtube.com/shorts/3bbdx4NB2xU",
     "instagram": "https://www.instagram.com/reel/DhM_YROOLpx/"
+  },
+  {
+    "id": "2026-12-21-how-a-transformer-turns-7-200-volts-into",
+    "topic": "How a transformer turns 7,200 volts into 120 (the gray can on the pole)",
+    "createdAt": "2026-12-21T10:30:18.385Z",
+    "style": "diorama",
+    "kind": "explainer",
+    "title": "What does the gray can on a power pole do? #shorts",
+    "series": "How It Works",
+    "hook": "Before that can on your pole: 7,200 volts. After it: 120 at your outlet.",
+    "hookScore": 62,
+    "seconds": 50.011875,
+    "publishedAt": "2026-12-21T10:30:16.017Z",
+    "youtube": "https://youtube.com/shorts/X4oPn2T8COM",
+    "instagram": "https://www.instagram.com/reel/DhNQ_lbBxrA/"
   }
 ]
