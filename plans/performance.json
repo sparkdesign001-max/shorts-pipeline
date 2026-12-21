@@ -1,0 +1,2123 @@
+{
+  "updatedAt": "2026-12-21T07:54:11.738Z",
+  "problems": [
+    "Instagram views and shares: (#10) Application does not have permission for this action (the token needs the insights permission; likes and comments still work)."
+  ],
+  "takeaways": [
+    "By kind: \"explainer\" has a median of 21 views over 36 shorts, \"satisfying\" 2 over 15. Lean toward explainer, but keep variety.",
+    "By style: \"satisfying-dominoes\" has a median of 487.5 views over 4 shorts, \"satisfying-ring\" 0 over 4. Lean toward satisfying-dominoes, but keep variety.",
+    "Average viewed is 65.3% of each short. Shorts that hold under ~70% rarely get pushed: tighten hooks and cut the slowest beat (shorter scripts)."
+  ],
+  "groups": {
+    "kind": [
+      {
+        "group": "explainer",
+        "shorts": 36,
+        "medianViews": 21,
+        "avgViewPercent": 57.1,
+        "subscribersGained": 6
+      },
+      {
+        "group": "other",
+        "shorts": 16,
+        "medianViews": 8,
+        "avgViewPercent": 70,
+        "subscribersGained": 3
+      },
+      {
+        "group": "trend",
+        "shorts": 22,
+        "medianViews": 5,
+        "avgViewPercent": 48.9,
+        "subscribersGained": 1
+      },
+      {
+        "group": "satisfying",
+        "shorts": 15,
+        "medianViews": 2,
+        "avgViewPercent": 113.9,
+        "subscribersGained": 5
+      }
+    ],
+    "style": [
+      {
+        "group": "stick-figure",
+        "shorts": 2,
+        "medianViews": 1066,
+        "avgViewPercent": 67.6,
+        "subscribersGained": 0
+      },
+      {
+        "group": "breakdown",
+        "shorts": 2,
+        "medianViews": 605.5,
+        "avgViewPercent": 50.4,
+        "subscribersGained": 0
+      },
+      {
+        "group": "satisfying-dominoes",
+        "shorts": 4,
+        "medianViews": 487.5,
+        "avgViewPercent": 87.2,
+        "subscribersGained": 4
+      },
+      {
+        "group": "satisfying-galton",
+        "shorts": 4,
+        "medianViews": 460.5,
+        "avgViewPercent": 72.9,
+        "subscribersGained": 1
+      },
+      {
+        "group": "minimal-graphics",
+        "shorts": 2,
+        "medianViews": 146,
+        "avgViewPercent": 38.1,
+        "subscribersGained": 0
+      },
+      {
+        "group": "graph",
+        "shorts": 1,
+        "medianViews": 34,
+        "avgViewPercent": 40.5,
+        "subscribersGained": 0
+      },
+      {
+        "group": "satisfying-slice",
+        "shorts": 3,
+        "medianViews": 26,
+        "avgViewPercent": 203.2,
+        "subscribersGained": 0
+      },
+      {
+        "group": "diorama",
+        "shorts": 68,
+        "medianViews": 7,
+        "avgViewPercent": 58.9,
+        "subscribersGained": 10
+      },
+      {
+        "group": "satisfying-ring",
+        "shorts": 4,
+        "medianViews": 0,
+        "avgViewPercent": 48.8,
+        "subscribersGained": 0
+      }
+    ],
+    "series": [],
+    "hook score": []
+  },
+  "top": [
+    {
+      "topic": "Domino spiral falls to the center (sunset)",
+      "kind": "satisfying",
+      "style": "satisfying-dominoes",
+      "views": 1564,
+      "avgViewPercent": 102.8,
+      "ageDays": 10,
+      "youtube": "https://youtube.com/shorts/L_VibVZzmdc"
+    },
+    {
+      "topic": "How a wind turbine makes electricity",
+      "kind": "explainer",
+      "style": "diorama",
+      "views": 1377,
+      "avgViewPercent": 65.5,
+      "ageDays": 10.2,
+      "youtube": "https://youtube.com/shorts/nK3VSG__EdQ"
+    },
+    {
+      "topic": "How a ceiling fan works",
+      "kind": "explainer",
+      "style": "breakdown",
+      "views": 1205,
+      "avgViewPercent": 58,
+      "ageDays": 11,
+      "youtube": "https://youtube.com/shorts/8i__aevNXFM"
+    },
+    {
+      "topic": "Why the NBA shot clock is 24 seconds (the 19-18 game)",
+      "kind": "other",
+      "style": "diorama",
+      "views": 1138,
+      "avgViewPercent": 46.7,
+      "ageDays": 5,
+      "youtube": "https://youtube.com/shorts/MEHbmxZ7zes"
+    },
+    {
+      "topic": "Kinetic sand sliced layer by layer (pastel)",
+      "kind": "satisfying",
+      "style": "satisfying-slice",
+      "views": 1117,
+      "avgViewPercent": 85.9,
+      "ageDays": 9.2,
+      "youtube": "https://youtube.com/shorts/-GiuG-HONGw"
+    }
+  ],
+  "bottom": [
+    {
+      "topic": "How a redesigned nose makes supersonic jets quiet",
+      "views": 0,
+      "ageDays": 0,
+      "youtube": "https://youtube.com/shorts/1Y2SetiXl5o"
+    },
+    {
+      "topic": "Why frozen pipes burst where there is no ice",
+      "kind": "other",
+      "style": "diorama",
+      "views": 0,
+      "ageDays": 0.4,
+      "youtube": "https://youtube.com/shorts/76p36OVknj0"
+    },
+    {
+      "topic": "Three balls race to fill the circle (night)",
+      "kind": "satisfying",
+      "style": "satisfying-ring",
+      "views": 0,
+      "ageDays": 0.8,
+      "youtube": "https://youtube.com/shorts/iPvhZDZyMZg"
+    },
+    {
+      "topic": "Tardigrades could survive on Mars for 1,000 years (new study)",
+      "kind": "trend",
+      "style": "diorama",
+      "views": 0,
+      "ageDays": 1.2,
+      "youtube": "https://youtube.com/shorts/9tbclnAsnH0"
+    },
+    {
+      "topic": "Galton board builds a bell curve (sunset)",
+      "kind": "satisfying",
+      "style": "satisfying-galton",
+      "views": 0,
+      "ageDays": 2.8,
+      "youtube": "https://youtube.com/shorts/Gcml0i680u0"
+    }
+  ],
+  "shorts": [
+    {
+      "id": "2026-12-07-vrinda-dinesh-5-sixes-against-england-a",
+      "topic": "Vrinda Dinesh 5 sixes against England A",
+      "publishedAt": "2026-12-07T04:08:08Z",
+      "youtube": "https://youtube.com/shorts/0TqsnEV_kSo",
+      "seconds": 37,
+      "ageDays": 14.2,
+      "views": 70,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 16,
+      "avgViewPercent": 44.8,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    {
+      "id": "2026-12-07-kuno-national-park-cheetah-adoption",
+      "topic": "Kuno National Park cheetah adoption",
+      "publishedAt": "2026-12-07T19:48:37Z",
+      "youtube": "https://youtube.com/shorts/wagbR2OEbOQ",
+      "seconds": 37,
+      "ageDays": 13.5,
+      "views": 66,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 15,
+      "avgViewPercent": 41.5,
+      "shares": 0,
+      "subscribersGained": 0
+    },
+    {
+      "id": "2026-12-10-trident-share-price-jump-and-us-patent",
+      "topic": "Trident share price jump and US patent",
+      "style": "stick-figure",
+      "publishedAt": "2026-12-10T04:57:37.811Z",
+      "instagram": "https://www.instagram.com/reel/DgwWOJEhbJ-/",
+      "ageDays": 11.1,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-how-a-ceiling-fan-works",
+      "topic": "How a ceiling fan works",
+      "kind": "explainer",
+      "style": "breakdown",
+      "publishedAt": "2026-12-10T06:45:56Z",
+      "youtube": "https://youtube.com/shorts/8i__aevNXFM",
+      "instagram": "https://www.instagram.com/reel/Dgwipi1SsMG/",
+      "seconds": 37,
+      "ageDays": 11,
+      "views": 1205,
+      "likes": 14,
+      "comments": 0,
+      "avgViewSeconds": 21,
+      "avgViewPercent": 58,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-how-a-hydroelectric-dam-makes-electricit",
+      "topic": "How a hydroelectric dam makes electricity",
+      "kind": "explainer",
+      "style": "minimal-graphics",
+      "publishedAt": "2026-12-10T13:20:06Z",
+      "youtube": "https://youtube.com/shorts/uemj7rOrqws",
+      "instagram": "https://www.instagram.com/reel/DgxPwsBPMJD/",
+      "seconds": 37,
+      "ageDays": 10.8,
+      "views": 277,
+      "likes": 2,
+      "comments": 0,
+      "avgViewSeconds": 15,
+      "avgViewPercent": 41.7,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-why-rbi-raised-the-repo-rate-to-6-in-dec",
+      "topic": "Why RBI raised the repo rate to 6% in December 2026",
+      "kind": "trend",
+      "style": "graph",
+      "publishedAt": "2026-12-10T14:31:19Z",
+      "youtube": "https://youtube.com/shorts/X3QVw9kTjuo",
+      "instagram": "https://www.instagram.com/reel/DgxX6UcNOuO/",
+      "seconds": 41,
+      "ageDays": 10.7,
+      "views": 34,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 16,
+      "avgViewPercent": 40.5,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-how-a-hand-pump-lifts-water",
+      "topic": "How a hand pump lifts water",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-10T17:40:35.202Z",
+      "youtube": "https://youtube.com/shorts/qtdYVAHLP2Y",
+      "instagram": "https://www.instagram.com/reel/Dgxti8gsOVc/",
+      "ageDays": 10.6
+    },
+    {
+      "id": "2026-12-10-how-a-pressure-cooker-cooks-faster",
+      "topic": "How a pressure cooker cooks faster",
+      "kind": "explainer",
+      "style": "breakdown",
+      "publishedAt": "2026-12-10T17:05:49Z",
+      "youtube": "https://youtube.com/shorts/Z60_Kr8CBPo",
+      "instagram": "https://www.instagram.com/reel/Dgxtr8VBzw1/",
+      "seconds": 44,
+      "ageDays": 10.6,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 18,
+      "avgViewPercent": 42.7,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-galton-board-builds-a-bell-curve-ocean",
+      "topic": "Galton board builds a bell curve (ocean)",
+      "kind": "satisfying",
+      "style": "satisfying-galton",
+      "publishedAt": "2026-12-10T19:59:56Z",
+      "youtube": "https://youtube.com/shorts/lvVqXzxex_g",
+      "instagram": "https://www.instagram.com/reel/Dgx9hKZqWHp/",
+      "seconds": 17,
+      "ageDays": 10.5,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 73,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-10-twin-cyclones-kaani-and-bertrand-straddl",
+      "topic": "Twin cyclones Kaani and Bertrand straddle the equator",
+      "kind": "trend",
+      "style": "minimal-graphics",
+      "publishedAt": "2026-12-10T22:47:42Z",
+      "youtube": "https://youtube.com/shorts/bAY63vjTmis",
+      "instagram": "https://www.instagram.com/reel/DgyQuQ8BBLF/",
+      "seconds": 33,
+      "ageDays": 10.4,
+      "views": 15,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 11,
+      "avgViewPercent": 34.4,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-how-a-wind-turbine-makes-electricity",
+      "topic": "How a wind turbine makes electricity",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T02:19:41Z",
+      "youtube": "https://youtube.com/shorts/nK3VSG__EdQ",
+      "instagram": "https://www.instagram.com/reel/Dgyo-hVvZk7/",
+      "seconds": 41,
+      "ageDays": 10.2,
+      "views": 1377,
+      "likes": 17,
+      "comments": 0,
+      "avgViewSeconds": 26,
+      "avgViewPercent": 65.5,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 13,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-how-darts-scoring-works-501-treble-20-an",
+      "topic": "How darts scoring works (501, treble 20 and finishing on a double)",
+      "kind": "other",
+      "style": "stick-figure",
+      "publishedAt": "2026-12-11T05:10:56Z",
+      "youtube": "https://youtube.com/shorts/b7ife6Tv4l8",
+      "instagram": "https://www.instagram.com/reel/Dgy8jnBRkVm/",
+      "seconds": 31,
+      "ageDays": 10.1,
+      "views": 1066,
+      "likes": 9,
+      "comments": 0,
+      "avgViewSeconds": 20,
+      "avgViewPercent": 67.6,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-domino-spiral-falls-to-the-center-sunset",
+      "topic": "Domino spiral falls to the center (sunset)",
+      "kind": "satisfying",
+      "style": "satisfying-dominoes",
+      "publishedAt": "2026-12-11T08:26:27Z",
+      "youtube": "https://youtube.com/shorts/L_VibVZzmdc",
+      "instagram": "https://www.instagram.com/reel/DgzS8xtpyHU/",
+      "seconds": 17,
+      "ageDays": 10,
+      "views": 1564,
+      "likes": 7,
+      "comments": 0,
+      "avgViewSeconds": 17,
+      "avgViewPercent": 102.8,
+      "shares": 0,
+      "subscribersGained": 2,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-how-snow-sleet-and-freezing-rain-form",
+      "topic": "How snow, sleet and freezing rain form",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T11:12:50Z",
+      "youtube": "https://youtube.com/shorts/-GNK11zprcs",
+      "instagram": "https://www.instagram.com/reel/DgzmFHHiFir/",
+      "seconds": 49,
+      "ageDays": 9.9,
+      "views": 55,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 28,
+      "avgViewPercent": 57.7,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 29,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-the-geminid-meteor-shower-peaks-december",
+      "topic": "The Geminid meteor shower peaks December 13-14, 2026",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T14:14:05Z",
+      "youtube": "https://youtube.com/shorts/REoD5Cz4kak",
+      "instagram": "https://www.instagram.com/reel/Dgz6ufChosv/",
+      "seconds": 31,
+      "ageDays": 9.7,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-how-an-elevator-works-traction-elevator-",
+      "topic": "How an elevator works (traction elevator and counterweight)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T17:09:16Z",
+      "youtube": "https://youtube.com/shorts/I45m2-BbGQs",
+      "instagram": "https://www.instagram.com/reel/Dg0O2MBxY_J/",
+      "seconds": 40,
+      "ageDays": 9.6,
+      "views": 59,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 71,
+      "avgViewPercent": 178.9,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-why-popcorn-pops",
+      "topic": "Why popcorn pops",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T20:04:39Z",
+      "youtube": "https://youtube.com/shorts/aoA4zf2kpAE",
+      "instagram": "https://www.instagram.com/reel/Dg0i1TyB9CQ/",
+      "seconds": 32,
+      "ageDays": 9.5,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 37,
+      "avgViewPercent": 118,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-11-how-a-canal-lock-lifts-a-boat-uphill",
+      "topic": "How a canal lock lifts a boat uphill",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-11T22:44:35Z",
+      "youtube": "https://youtube.com/shorts/BL2CY0fiDq8",
+      "instagram": "https://www.instagram.com/reel/Dg01JCWtb7n/",
+      "seconds": 35,
+      "ageDays": 9.4,
+      "views": 8,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 7,
+      "avgViewPercent": 22.2,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-kinetic-sand-sliced-layer-by-layer-paste",
+      "topic": "Kinetic sand sliced layer by layer (pastel)",
+      "kind": "satisfying",
+      "style": "satisfying-slice",
+      "publishedAt": "2026-12-12T02:12:37Z",
+      "youtube": "https://youtube.com/shorts/-GiuG-HONGw",
+      "instagram": "https://www.instagram.com/reel/Dg1M9PWv1iu/",
+      "seconds": 17,
+      "ageDays": 9.2,
+      "views": 1117,
+      "likes": 4,
+      "comments": 0,
+      "avgViewSeconds": 14,
+      "avgViewPercent": 85.9,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-voyager-1-sends-data-again-after-a-24-da",
+      "topic": "Voyager 1 sends data again after a 24-day silence",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T05:03:21Z",
+      "youtube": "https://youtube.com/shorts/DVCmLfRoKoI",
+      "instagram": "https://www.instagram.com/reel/Dg1gfoSszdJ/",
+      "seconds": 35,
+      "ageDays": 9.1,
+      "views": 1051,
+      "likes": 11,
+      "comments": 1,
+      "avgViewSeconds": 45,
+      "avgViewPercent": 129.4,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-how-a-toilet-flushes-and-refills",
+      "topic": "How a toilet flushes and refills",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T08:21:52Z",
+      "youtube": "https://youtube.com/shorts/Y3xkxhTf7Zg",
+      "instagram": "https://www.instagram.com/reel/Dg13Za8BMNC/",
+      "seconds": 42,
+      "ageDays": 9,
+      "views": 1063,
+      "likes": 16,
+      "comments": 0,
+      "avgViewSeconds": 23,
+      "avgViewPercent": 56.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-why-your-ears-pop-on-a-plane",
+      "topic": "Why your ears pop on a plane",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T10:46:47Z",
+      "youtube": "https://youtube.com/shorts/FDCUVCEbhB4",
+      "instagram": "https://www.instagram.com/reel/Dg2H3x1OuEH/",
+      "seconds": 35,
+      "ageDays": 8.9,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-two-balls-race-to-fill-the-circle-sunset",
+      "topic": "Two balls race to fill the circle (sunset)",
+      "kind": "satisfying",
+      "style": "satisfying-ring",
+      "publishedAt": "2026-12-12T13:55:00Z",
+      "youtube": "https://youtube.com/shorts/mm-TSm35uZ0",
+      "instagram": "https://www.instagram.com/reel/Dg2dWWZNU6t/",
+      "seconds": 17,
+      "ageDays": 8.7,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-why-december-21-2026-is-the-shortest-day",
+      "topic": "Why December 21, 2026 is the shortest day of the year (winter solstice)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T16:41:51Z",
+      "youtube": "https://youtube.com/shorts/yGvbI7ULgfs",
+      "instagram": "https://www.instagram.com/reel/Dg2wgawh1Ob/",
+      "seconds": 36,
+      "ageDays": 8.6,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 10,
+      "avgViewPercent": 29.1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-how-a-submarine-dives-and-surfaces-balla",
+      "topic": "How a submarine dives and surfaces (ballast tanks)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T19:53:56Z",
+      "youtube": "https://youtube.com/shorts/GP9ZgCqM_NY",
+      "instagram": "https://www.instagram.com/reel/Dg3GfeiOd4M/",
+      "seconds": 42,
+      "ageDays": 8.5,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 4,
+      "avgViewPercent": 10.5,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 12,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-12-the-offside-rule-in-soccer-explained",
+      "topic": "The offside rule in soccer, explained",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-12T22:45:21Z",
+      "youtube": "https://youtube.com/shorts/vFVrV_XJxV4",
+      "instagram": "https://www.instagram.com/reel/Dg3aCh1MZKU/",
+      "seconds": 30,
+      "ageDays": 8.4,
+      "views": 11,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 15,
+      "avgViewPercent": 51.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 4,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-how-a-lock-and-key-work-pin-tumbler-lock",
+      "topic": "How a lock and key work (pin tumbler lock)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T02:26:30Z",
+      "youtube": "https://youtube.com/shorts/XQtNeHnBxhE",
+      "instagram": "https://www.instagram.com/reel/Dg3zaXio-_k/",
+      "seconds": 40,
+      "ageDays": 8.2,
+      "views": 1051,
+      "likes": 17,
+      "comments": 0,
+      "avgViewSeconds": 18,
+      "avgViewPercent": 45.5,
+      "shares": 3,
+      "subscribersGained": 3,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-the-christmas-eve-2026-supermoon-the-big",
+      "topic": "The Christmas Eve 2026 supermoon, the biggest full moon of the year",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T05:40:36Z",
+      "youtube": "https://youtube.com/shorts/WUV86nL6Q3Y",
+      "instagram": "https://www.instagram.com/reel/Dg4JjwhMrXh/",
+      "seconds": 34,
+      "ageDays": 8.1,
+      "views": 540,
+      "likes": 7,
+      "comments": 0,
+      "avgViewSeconds": 13,
+      "avgViewPercent": 38.5,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-galton-board-builds-a-bell-curve-night",
+      "topic": "Galton board builds a bell curve (night)",
+      "kind": "satisfying",
+      "style": "satisfying-galton",
+      "publishedAt": "2026-12-13T08:35:46Z",
+      "youtube": "https://youtube.com/shorts/4ZnYkF_I1Yc",
+      "instagram": "https://www.instagram.com/reel/Dg4dm93hSJI/",
+      "seconds": 17,
+      "ageDays": 8,
+      "views": 914,
+      "likes": 2,
+      "comments": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 74.2,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-how-a-water-tower-keeps-the-taps-running",
+      "topic": "How a water tower keeps the taps running",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T11:04:08Z",
+      "youtube": "https://youtube.com/shorts/WDM4k03RQh4",
+      "instagram": "https://www.instagram.com/reel/Dg4ur6NO-0v/",
+      "seconds": 50,
+      "ageDays": 7.9,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 13,
+      "avgViewPercent": 26.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 20,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-why-ice-floats-and-why-lakes-freeze-from",
+      "topic": "Why ice floats (and why lakes freeze from the top down)",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T14:02:33Z",
+      "youtube": "https://youtube.com/shorts/3Lll-SmQGc8",
+      "instagram": "https://www.instagram.com/reel/Dg5DFXBo_pC/",
+      "seconds": 35,
+      "ageDays": 7.7,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-how-a-jet-engine-works-suck-squeeze-bang",
+      "topic": "How a jet engine works (suck, squeeze, bang, blow)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T16:40:23Z",
+      "youtube": "https://youtube.com/shorts/IHXUeP72y00",
+      "instagram": "https://www.instagram.com/reel/Dg5VFAOhXdP/",
+      "seconds": 47,
+      "ageDays": 7.6,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-why-norad-tracks-santa-the-1955-wrong-nu",
+      "topic": "Why NORAD tracks Santa: the 1955 wrong-number phone call",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-13T19:50:10Z",
+      "youtube": "https://youtube.com/shorts/2uoXbyLD4Uo",
+      "instagram": "https://www.instagram.com/reel/Dg5q21vB0Ff/",
+      "seconds": 33,
+      "ageDays": 7.5,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 34,
+      "avgViewPercent": 105.9,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-13-domino-spiral-falls-to-the-center-ocean",
+      "topic": "Domino spiral falls to the center (ocean)",
+      "kind": "satisfying",
+      "style": "satisfying-dominoes",
+      "publishedAt": "2026-12-13T22:35:13Z",
+      "youtube": "https://youtube.com/shorts/iuIDfE_z76Q",
+      "instagram": "https://www.instagram.com/reel/Dg59qh0PrYj/",
+      "seconds": 16,
+      "ageDays": 7.4,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 5,
+      "avgViewPercent": 36.9,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-how-a-hot-air-balloon-flies",
+      "topic": "How a hot air balloon flies",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T02:26:52Z",
+      "youtube": "https://youtube.com/shorts/1AygR88ZyuA",
+      "instagram": "https://www.instagram.com/reel/Dg6YQQ3IVK_/",
+      "seconds": 41,
+      "ageDays": 7.2,
+      "views": 126,
+      "likes": 3,
+      "comments": 0,
+      "avgViewSeconds": 20,
+      "avgViewPercent": 50.6,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-record-warm-great-lakes-and-lake-effect-",
+      "topic": "Record-warm Great Lakes and lake-effect snow",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T05:25:12Z",
+      "youtube": "https://youtube.com/shorts/KwfNo3v7L3Y",
+      "instagram": "https://www.instagram.com/reel/Dg7IvdihyXL/",
+      "seconds": 33,
+      "ageDays": 7.1,
+      "views": 123,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 16,
+      "avgViewPercent": 48.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-how-a-refrigerator-keeps-food-cold",
+      "topic": "How a refrigerator keeps food cold",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T09:10:56Z",
+      "youtube": "https://youtube.com/shorts/EkNgX3GpgPc",
+      "instagram": "https://www.instagram.com/reel/Dg7GfbrhZHr/",
+      "seconds": 43,
+      "ageDays": 6.9,
+      "views": 82,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 19,
+      "avgViewPercent": 44.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-why-is-the-ocean-salty-and-rivers-are-no",
+      "topic": "Why is the ocean salty (and rivers are not)?",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T11:34:59Z",
+      "youtube": "https://youtube.com/shorts/Ajz7wGt3I14",
+      "instagram": "https://www.instagram.com/reel/Dg7W-z2hXaV/",
+      "seconds": 48,
+      "ageDays": 6.8,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 4,
+      "avgViewPercent": 9.4,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-three-balls-race-to-fill-the-circle-ocea",
+      "topic": "Three balls race to fill the circle (ocean)",
+      "kind": "satisfying",
+      "style": "satisfying-ring",
+      "publishedAt": "2026-12-14T14:30:45Z",
+      "youtube": "https://youtube.com/shorts/18oM0PU8lJk",
+      "instagram": "https://www.instagram.com/reel/Dg7rAqph-7W/",
+      "seconds": 17,
+      "ageDays": 6.7,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 8,
+      "avgViewPercent": 48.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-how-bike-gears-make-hills-easier-gear-ra",
+      "topic": "How bike gears make hills easier (gear ratios)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T17:15:02Z",
+      "youtube": "https://youtube.com/shorts/ugOhKigLYG8",
+      "instagram": "https://www.instagram.com/reel/Dg795HyqnhB/",
+      "seconds": 49,
+      "ageDays": 6.6,
+      "views": 18,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 37,
+      "avgViewPercent": 77.1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 8,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-nasa-s-roman-space-telescope-first-image",
+      "topic": "NASA's Roman Space Telescope first images: 300 million stars",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T19:57:05Z",
+      "youtube": "https://youtube.com/shorts/h8qrXJ1-7f0",
+      "instagram": "https://www.instagram.com/reel/Dg8QXHKCnqI/",
+      "seconds": 34,
+      "ageDays": 6.5,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-14-how-a-tower-crane-lifts-heavy-loads-with",
+      "topic": "How a tower crane lifts heavy loads without tipping over",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-14T22:55:32Z",
+      "youtube": "https://youtube.com/shorts/a818rxSN4-Y",
+      "instagram": "https://www.instagram.com/reel/Dg8kwcvTosR/",
+      "seconds": 45,
+      "ageDays": 6.4,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 7,
+      "avgViewPercent": 16.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-why-you-can-see-your-breath-when-it-s-co",
+      "topic": "Why you can see your breath when it's cold",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T02:16:48Z",
+      "youtube": "https://youtube.com/shorts/AFtj-T8E4lc",
+      "instagram": "https://www.instagram.com/reel/Dg874BpB37Y/",
+      "seconds": 44,
+      "ageDays": 6.2,
+      "views": 228,
+      "likes": 4,
+      "comments": 0,
+      "avgViewSeconds": 18,
+      "avgViewPercent": 43.1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-how-a-volcano-erupts-and-why-some-explod",
+      "topic": "How a volcano erupts (and why some explode)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T05:17:19Z",
+      "youtube": "https://youtube.com/shorts/L5KfSf83s2E",
+      "instagram": "https://www.instagram.com/reel/Dg9QezgBVQw/",
+      "seconds": 47,
+      "ageDays": 6.1,
+      "views": 42,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 14,
+      "avgViewPercent": 31,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-atmospheric-rivers-soak-the-pacific-nort",
+      "topic": "Atmospheric rivers soak the Pacific Northwest (December 2026)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T08:39:24Z",
+      "youtube": "https://youtube.com/shorts/Z2vnO0JQlvs",
+      "instagram": "https://www.instagram.com/reel/Dg9nlzARwbM/",
+      "seconds": 33,
+      "ageDays": 6,
+      "views": 141,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 13,
+      "avgViewPercent": 40.6,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-kinetic-sand-sliced-layer-by-layer-night",
+      "topic": "Kinetic sand sliced layer by layer (night)",
+      "kind": "satisfying",
+      "style": "satisfying-slice",
+      "publishedAt": "2026-12-15T11:07:01Z",
+      "youtube": "https://youtube.com/shorts/dGFTzI1d62I",
+      "instagram": "https://www.instagram.com/reel/Dg94f1Izxgh/",
+      "seconds": 17,
+      "ageDays": 5.9,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-how-a-microwave-oven-heats-food",
+      "topic": "How a microwave oven heats food",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T14:26:12Z",
+      "youtube": "https://youtube.com/shorts/O8Y5XVQNOxg",
+      "instagram": "https://www.instagram.com/reel/Dg-PXKZBAU1/",
+      "seconds": 48,
+      "ageDays": 5.7,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 25,
+      "avgViewPercent": 53.5,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-why-one-bulb-can-make-a-whole-string-of-",
+      "topic": "Why one bulb can make a whole string of Christmas lights go dark",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T17:04:58Z",
+      "youtube": "https://youtube.com/shorts/Hpyhf33zJA0",
+      "instagram": "https://www.instagram.com/reel/Dg-hhdkTc0T/",
+      "seconds": 43,
+      "ageDays": 5.6,
+      "views": 13,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 10,
+      "avgViewPercent": 23.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-how-a-drawbridge-lifts-a-whole-road-basc",
+      "topic": "How a drawbridge lifts a whole road (bascule bridge)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T20:05:24Z",
+      "youtube": "https://youtube.com/shorts/5dKnNmzaVs0",
+      "instagram": "https://www.instagram.com/reel/Dg-2MoEzubw/",
+      "seconds": 46,
+      "ageDays": 5.5,
+      "views": 3,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 9,
+      "avgViewPercent": 19.6,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-15-what-counts-as-a-white-christmas-us-vs-u",
+      "topic": "What counts as a white Christmas (US vs UK) and your odds",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-15T22:51:07Z",
+      "youtube": "https://youtube.com/shorts/oaGgClWOgjA",
+      "instagram": "https://www.instagram.com/reel/Dg_JEKOTKF_/",
+      "seconds": 35,
+      "ageDays": 5.4,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 26,
+      "avgViewPercent": 77.1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 7,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-how-an-escalator-works-and-why-the-steps",
+      "topic": "How an escalator works (and why the steps go flat at the top)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T01:48:27Z",
+      "youtube": "https://youtube.com/shorts/cbZ_hnRmhlQ",
+      "instagram": "https://www.instagram.com/reel/Dg_dXgVwR_0/",
+      "seconds": 44,
+      "ageDays": 5.3,
+      "views": 1016,
+      "likes": 7,
+      "comments": 0,
+      "avgViewSeconds": 20,
+      "avgViewPercent": 47.1,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 9,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-galton-board-builds-a-bell-curve-pastel",
+      "topic": "Galton board builds a bell curve (pastel)",
+      "kind": "satisfying",
+      "style": "satisfying-galton",
+      "publishedAt": "2026-12-16T04:10:39Z",
+      "youtube": "https://youtube.com/shorts/lfCgnzd1bJM",
+      "instagram": "https://www.instagram.com/reel/Dg_tptTNJ5t/",
+      "seconds": 18,
+      "ageDays": 5.2,
+      "views": 1014,
+      "likes": 4,
+      "comments": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 71.5,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-why-the-nba-shot-clock-is-24-seconds-the",
+      "topic": "Why the NBA shot clock is 24 seconds (the 19-18 game)",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T07:43:00Z",
+      "youtube": "https://youtube.com/shorts/MEHbmxZ7zes",
+      "instagram": "https://www.instagram.com/reel/DhAGA-_hiyM/",
+      "seconds": 50,
+      "ageDays": 5,
+      "views": 1138,
+      "likes": 23,
+      "comments": 0,
+      "avgViewSeconds": 23,
+      "avgViewPercent": 46.7,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 27,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-how-a-hydraulic-car-jack-lifts-a-car-pas",
+      "topic": "How a hydraulic car jack lifts a car (Pascal's law)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T10:27:11Z",
+      "youtube": "https://youtube.com/shorts/6Xs7AK2knGM",
+      "instagram": "https://www.instagram.com/reel/DhAY0ojtn2L/",
+      "seconds": 49,
+      "ageDays": 4.9,
+      "views": 14,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 184,
+      "avgViewPercent": 376.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-satellite-sees-an-ai-data-center-s-pollu",
+      "topic": "Satellite sees an AI data center's pollution from space (MIT study, December 2026)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T13:37:48Z",
+      "youtube": "https://youtube.com/shorts/GkuGShTC23c",
+      "instagram": "https://www.instagram.com/reel/DhAuj0WB29q/",
+      "seconds": 37,
+      "ageDays": 4.8,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 21,
+      "avgViewPercent": 57.6,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-how-a-washing-machine-spins-your-clothes",
+      "topic": "How a washing machine spins your clothes dry",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T16:18:36Z",
+      "youtube": "https://youtube.com/shorts/muFJ5974p6k",
+      "instagram": "https://www.instagram.com/reel/DhBBBnsB_Gy/",
+      "seconds": 43,
+      "ageDays": 4.6,
+      "views": 141,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 18,
+      "avgViewPercent": 42.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-why-road-salt-stops-working-below-15-deg",
+      "topic": "Why road salt stops working below 15 degrees",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T19:17:25Z",
+      "youtube": "https://youtube.com/shorts/W3epdP9sTR8",
+      "instagram": "https://www.instagram.com/reel/DhBVfJ2qVwC/",
+      "seconds": 36,
+      "ageDays": 4.5,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 30,
+      "avgViewPercent": 85.2,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-16-coffee-table-sized-scorpion-that-lived-b",
+      "topic": "Coffee-table-sized scorpion that lived before trees (Praearcturus gigas)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-16T22:11:44Z",
+      "youtube": "https://youtube.com/shorts/zqF5rGh2ZhQ",
+      "instagram": "https://www.instagram.com/reel/DhBpVx4OkhW/",
+      "seconds": 34,
+      "ageDays": 4.4,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 32,
+      "avgViewPercent": 95.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-domino-spiral-falls-to-the-center-night",
+      "topic": "Domino spiral falls to the center (night)",
+      "kind": "satisfying",
+      "style": "satisfying-dominoes",
+      "publishedAt": "2026-12-17T01:31:32Z",
+      "youtube": "https://youtube.com/shorts/ZKZ8pVgdR-g",
+      "instagram": "https://www.instagram.com/reel/DhCAPfwNqEE/",
+      "seconds": 17,
+      "ageDays": 4.3,
+      "views": 974,
+      "likes": 6,
+      "comments": 0,
+      "avgViewSeconds": 20,
+      "avgViewPercent": 121.8,
+      "shares": 0,
+      "subscribersGained": 2,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-how-a-pop-up-toaster-knows-when-to-pop",
+      "topic": "How a pop-up toaster knows when to pop",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T04:20:10Z",
+      "youtube": "https://youtube.com/shorts/zDR4Xa6syA4",
+      "instagram": "https://www.instagram.com/reel/DhCTijCAIGM/",
+      "seconds": 44,
+      "ageDays": 4.1,
+      "views": 249,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 14,
+      "avgViewPercent": 33.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-why-a-kick-from-the-30-yard-line-is-a-47",
+      "topic": "Why a kick from the 30-yard line is a 47-yard field goal",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T07:39:56Z",
+      "youtube": "https://youtube.com/shorts/gfX48ZcauM0",
+      "instagram": "https://www.instagram.com/reel/DhCqYO6TgvN/",
+      "seconds": 32,
+      "ageDays": 4,
+      "views": 1009,
+      "likes": 7,
+      "comments": 0,
+      "avgViewSeconds": 20,
+      "avgViewPercent": 62.9,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 21,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-the-fire-amoeba-sets-a-heat-record-for-c",
+      "topic": "The fire amoeba sets a heat record for complex life (145°F)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T10:19:35Z",
+      "youtube": "https://youtube.com/shorts/ixrbrdiiLL0",
+      "instagram": "https://www.instagram.com/reel/DhC8qVixeyi/",
+      "seconds": 36,
+      "ageDays": 3.9,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 7,
+      "avgViewPercent": 19.9,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-how-a-car-engine-works-the-four-stroke-c",
+      "topic": "How a car engine works (the four-stroke cycle)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T13:38:10Z",
+      "youtube": "https://youtube.com/shorts/RlhARdf7EDo",
+      "instagram": "https://www.instagram.com/reel/DhDTb5Xt9KK/",
+      "seconds": 50,
+      "ageDays": 3.8,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-two-balls-race-to-fill-the-circle-pastel",
+      "topic": "Two balls race to fill the circle (pastel)",
+      "kind": "satisfying",
+      "style": "satisfying-ring",
+      "publishedAt": "2026-12-17T16:04:53Z",
+      "youtube": "https://youtube.com/shorts/FmwD8BR5TN4",
+      "instagram": "https://www.instagram.com/reel/DhDkLDAhQ7A/",
+      "seconds": 17,
+      "ageDays": 3.7,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-how-a-tsunami-grows-as-it-reaches-the-sh",
+      "topic": "How a tsunami grows as it reaches the shore",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T19:21:02Z",
+      "youtube": "https://youtube.com/shorts/cghTMwQ-6So",
+      "instagram": "https://www.instagram.com/reel/DhD6nYEiM1D/",
+      "seconds": 45,
+      "ageDays": 3.5,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 44,
+      "avgViewPercent": 98.4,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 3,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-17-planet-x2-a-hidden-earth-sized-planet-ma",
+      "topic": "Planet X2: a hidden Earth-sized planet may orbit beyond Neptune",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-17T22:04:08Z",
+      "youtube": "https://youtube.com/shorts/X_oNr7sHF70",
+      "instagram": "https://www.instagram.com/reel/DhENWjFBwL1/",
+      "seconds": 34,
+      "ageDays": 3.4,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 10,
+      "avgViewPercent": 31.8,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-how-a-vacuum-cleaner-picks-up-dirt",
+      "topic": "How a vacuum cleaner picks up dirt",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T01:42:26Z",
+      "youtube": "https://youtube.com/shorts/mavuMXmgosE",
+      "instagram": "https://www.instagram.com/reel/DhEmWbcJ04D/",
+      "seconds": 46,
+      "ageDays": 3.3,
+      "views": 539,
+      "likes": 3,
+      "comments": 2,
+      "avgViewSeconds": 13,
+      "avgViewPercent": 28.5,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-why-golf-balls-have-dimples",
+      "topic": "Why golf balls have dimples",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T04:22:08Z",
+      "youtube": "https://youtube.com/shorts/mfWrl9u5sa8",
+      "instagram": "https://www.instagram.com/reel/DhE4hrjx8aj/",
+      "seconds": 40,
+      "ageDays": 3.1,
+      "views": 972,
+      "likes": 6,
+      "comments": 0,
+      "avgViewSeconds": 17,
+      "avgViewPercent": 44.9,
+      "shares": 0,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 3,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-how-a-nuclear-power-plant-makes-electric",
+      "topic": "How a nuclear power plant makes electricity",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T07:46:58Z",
+      "youtube": "https://youtube.com/shorts/pSizKWXMX44",
+      "instagram": "https://www.instagram.com/reel/DhFQDnVoCKz/",
+      "seconds": 51,
+      "ageDays": 3,
+      "views": 44,
+      "likes": 2,
+      "comments": 0,
+      "avgViewSeconds": 17,
+      "avgViewPercent": 34.7,
+      "shares": 1,
+      "subscribersGained": 1,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-europa-clipper-slingshots-past-earth-on-",
+      "topic": "Europa Clipper slingshots past Earth on its way to Jupiter (December 2026)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T10:14:39Z",
+      "youtube": "https://youtube.com/shorts/KPumXzf8rqs",
+      "instagram": "https://www.instagram.com/reel/DhFg4yZu3VJ/",
+      "seconds": 33,
+      "ageDays": 2.9,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 0,
+      "avgViewPercent": 0,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-galton-board-builds-a-bell-curve-sunset",
+      "topic": "Galton board builds a bell curve (sunset)",
+      "kind": "satisfying",
+      "style": "satisfying-galton",
+      "publishedAt": "2026-12-18T13:26:31Z",
+      "youtube": "https://youtube.com/shorts/Gcml0i680u0",
+      "instagram": "https://www.instagram.com/reel/DhF22mmhmgL/",
+      "seconds": 17,
+      "ageDays": 2.8,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-why-pine-trees-stay-green-all-winter",
+      "topic": "Why pine trees stay green all winter",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T16:04:51Z",
+      "youtube": "https://youtube.com/shorts/5T4coeashVI",
+      "instagram": "https://www.instagram.com/reel/DhGI_KFwpHW/",
+      "seconds": 35,
+      "ageDays": 2.7,
+      "views": 50,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 125,
+      "avgViewPercent": 357.6,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-how-car-brakes-stop-a-car-disc-brakes",
+      "topic": "How car brakes stop a car (disc brakes)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T19:27:12Z",
+      "youtube": "https://youtube.com/shorts/yWk65MfMyXg",
+      "instagram": "https://www.instagram.com/reel/DhGgI_ftVCg/",
+      "seconds": 41,
+      "ageDays": 2.5,
+      "views": 4,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 11,
+      "avgViewPercent": 28.4,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-18-offshore-wind-farms-are-moving-mud-on-th",
+      "topic": "Offshore wind farms are moving mud on the North Sea floor (new study)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-18T22:04:35Z",
+      "youtube": "https://youtube.com/shorts/m8krSrUsh5M",
+      "instagram": "https://www.instagram.com/reel/DhGyHxkKAGH/",
+      "seconds": 36,
+      "ageDays": 2.4,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 33.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-how-a-smoke-detector-senses-smoke-light-",
+      "topic": "How a smoke detector senses smoke (light and ionization alarms)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T01:36:33Z",
+      "youtube": "https://youtube.com/shorts/efVUuqNNx1Q",
+      "instagram": "https://www.instagram.com/reel/DhHKdJ7i1ei/",
+      "seconds": 53,
+      "ageDays": 2.3,
+      "views": 80,
+      "likes": 1,
+      "comments": 0,
+      "avgViewSeconds": 12,
+      "avgViewPercent": 24.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-how-a-solar-panel-turns-sunlight-into-el",
+      "topic": "How a solar panel turns sunlight into electricity",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T04:14:37Z",
+      "youtube": "https://youtube.com/shorts/13umSY-8UM0",
+      "instagram": "https://www.instagram.com/reel/DhHcfGAOmWa/",
+      "seconds": 51,
+      "ageDays": 2.2,
+      "views": 12,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 22,
+      "avgViewPercent": 43.3,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 16,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-kinetic-sand-sliced-layer-by-layer-ocean",
+      "topic": "Kinetic sand sliced layer by layer (ocean)",
+      "kind": "satisfying",
+      "style": "satisfying-slice",
+      "publishedAt": "2026-12-19T07:23:45Z",
+      "youtube": "https://youtube.com/shorts/Oc3h30M3f_M",
+      "instagram": "https://www.instagram.com/reel/DhHyICcoIDG/",
+      "seconds": 17,
+      "ageDays": 2,
+      "views": 26,
+      "likes": 0,
+      "comments": 0,
+      "avgViewSeconds": 89,
+      "avgViewPercent": 523.7,
+      "shares": 0,
+      "subscribersGained": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-the-most-chemically-pristine-galaxy-ever",
+      "topic": "The most chemically pristine galaxy ever found (UMP-DLA-1)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T10:05:14Z",
+      "youtube": "https://youtube.com/shorts/vxr5f0sx6WA",
+      "instagram": "https://www.instagram.com/reel/DhIEnHhhRZy/",
+      "seconds": 32,
+      "ageDays": 1.9,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-why-nhl-hockey-pucks-are-frozen-before-g",
+      "topic": "Why NHL hockey pucks are frozen before games",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T13:23:20Z",
+      "youtube": "https://youtube.com/shorts/4eUUZLSRCLc",
+      "instagram": "https://www.instagram.com/reel/DhIbSFNoAQp/",
+      "seconds": 37,
+      "ageDays": 1.8,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 14,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-how-your-heart-pumps-blood-four-chambers",
+      "topic": "How your heart pumps blood (four chambers and valves)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T16:05:28Z",
+      "youtube": "https://youtube.com/shorts/R-gDiMu10Ts",
+      "instagram": "https://www.instagram.com/reel/DhIt4T3u2vQ/",
+      "seconds": 44,
+      "ageDays": 1.7,
+      "views": 17,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-why-dune-part-three-on-70mm-imax-film-pl",
+      "topic": "Why Dune: Part Three on 70mm IMAX film plays on only 41 screens",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-19T19:13:16Z",
+      "youtube": "https://youtube.com/shorts/0wWBtMfRO-s",
+      "instagram": "https://www.instagram.com/reel/DhJDU1TNqmf/",
+      "seconds": 33,
+      "ageDays": 1.5,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 6,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-19-domino-spiral-falls-to-the-center-pastel",
+      "topic": "Domino spiral falls to the center (pastel)",
+      "kind": "satisfying",
+      "style": "satisfying-dominoes",
+      "publishedAt": "2026-12-19T21:56:44Z",
+      "youtube": "https://youtube.com/shorts/yIhTzB-jOPo",
+      "instagram": "https://www.instagram.com/reel/DhJWB0Ns7dm/",
+      "seconds": 16,
+      "ageDays": 1.4,
+      "views": 1,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-how-an-espresso-machine-makes-a-shot-of-",
+      "topic": "How an espresso machine makes a shot of espresso",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T01:37:44Z",
+      "youtube": "https://youtube.com/shorts/mbPT6VExHBE",
+      "instagram": "https://www.instagram.com/reel/DhJvat1JV51/",
+      "seconds": 48,
+      "ageDays": 1.3,
+      "views": 6,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 18,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-tardigrades-could-survive-on-mars-for-1-",
+      "topic": "Tardigrades could survive on Mars for 1,000 years (new study)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T04:17:22Z",
+      "youtube": "https://youtube.com/shorts/9tbclnAsnH0",
+      "instagram": "https://www.instagram.com/reel/DhKBlZ9InVe/",
+      "seconds": 37,
+      "ageDays": 1.2,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 4,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-why-cars-hydroplane-on-wet-roads-and-wha",
+      "topic": "Why cars hydroplane on wet roads (and what tire grooves do)",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T07:37:33Z",
+      "youtube": "https://youtube.com/shorts/lHX05QgLtXI",
+      "instagram": "https://www.instagram.com/reel/DhKYgTcojJi/",
+      "seconds": 36,
+      "ageDays": 1,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 5,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-how-a-chimney-pulls-smoke-out-of-your-ho",
+      "topic": "How a chimney pulls smoke out of your house (the stack effect)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T10:07:21Z",
+      "youtube": "https://youtube.com/shorts/S15hkq5uDu0",
+      "instagram": "https://www.instagram.com/reel/DhKppbEqk5U/",
+      "seconds": 42,
+      "ageDays": 0.9,
+      "views": 21,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 2,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-three-balls-race-to-fill-the-circle-nigh",
+      "topic": "Three balls race to fill the circle (night)",
+      "kind": "satisfying",
+      "style": "satisfying-ring",
+      "publishedAt": "2026-12-20T13:22:12Z",
+      "youtube": "https://youtube.com/shorts/iPvhZDZyMZg",
+      "instagram": "https://www.instagram.com/reel/DhK_88SNp_i/",
+      "seconds": 17,
+      "ageDays": 0.8,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-forces-near-japan-helped-tear-baja-calif",
+      "topic": "Forces near Japan helped tear Baja California from Mexico (new study)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T16:08:02Z",
+      "youtube": "https://youtube.com/shorts/RsuX1NQ0KwU",
+      "instagram": "https://www.instagram.com/reel/DhLS7YFxbGE/",
+      "seconds": 32,
+      "ageDays": 0.7,
+      "views": 2,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-how-a-dishwasher-cleans-with-just-a-few-",
+      "topic": "How a dishwasher cleans with just a few gallons of water",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T19:25:54Z",
+      "youtube": "https://youtube.com/shorts/9dERuTXgaDY",
+      "instagram": "https://www.instagram.com/reel/DhLpoExTotp/",
+      "seconds": 48,
+      "ageDays": 0.5,
+      "views": 5,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 6,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-20-why-frozen-pipes-burst-where-there-is-no",
+      "topic": "Why frozen pipes burst where there is no ice",
+      "kind": "other",
+      "style": "diorama",
+      "publishedAt": "2026-12-20T22:13:41Z",
+      "youtube": "https://youtube.com/shorts/76p36OVknj0",
+      "instagram": "https://www.instagram.com/reel/DhL8w-ivC_3/",
+      "seconds": 31,
+      "ageDays": 0.4,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-21-how-an-electric-motor-spins-magnets-coil",
+      "topic": "How an electric motor spins (magnets, coil and commutator)",
+      "kind": "explainer",
+      "style": "diorama",
+      "publishedAt": "2026-12-21T02:03:20Z",
+      "youtube": "https://youtube.com/shorts/XxWy7gYHOo0",
+      "instagram": "https://www.instagram.com/reel/DhMXH0rhH8U/",
+      "seconds": 44,
+      "ageDays": 0.2,
+      "views": 34,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-21-one-volcanic-eruption-can-start-centurie",
+      "topic": "One volcanic eruption can start centuries of cold (new study)",
+      "kind": "trend",
+      "style": "diorama",
+      "publishedAt": "2026-12-21T04:28:47Z",
+      "youtube": "https://youtube.com/shorts/Ak0B-eSkwts",
+      "instagram": "https://www.instagram.com/reel/DhMnrw8TGr_/",
+      "seconds": 34,
+      "ageDays": 0.1,
+      "views": 55,
+      "likes": 1,
+      "comments": 0,
+      "ig": {
+        "likes": 1,
+        "comments": 0
+      }
+    },
+    {
+      "id": "2026-12-21-quiet-supersonic-jet-nose",
+      "topic": "How a redesigned nose makes supersonic jets quiet",
+      "publishedAt": "2026-12-21T07:24:46Z",
+      "youtube": "https://youtube.com/shorts/1Y2SetiXl5o",
+      "instagram": "https://www.instagram.com/reel/DhM73F_BnBv/",
+      "seconds": 40,
+      "ageDays": 0,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "ig": {
+        "likes": 0,
+        "comments": 0
+      }
+    }
+  ]
+}
