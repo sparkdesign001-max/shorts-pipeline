@@ -1,0 +1,85 @@
+name: Catch up YouTube posts
+# YouTube caps how many videos a channel may upload in a day. Reels it refused for that reason (and only that
+# reason, since other errors might hide a finished upload) are retried here on YouTube alone, oldest first.
+on:
+  schedule:
+    - cron: '0 2-23/3 * * *' # 90 minutes before each create run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency: youtube-catchup
+
+env:
+  PER_RUN: 1        # reels posted per run, so the day's new reels still find a slot
+  LIMIT_ERROR: exceeded the number of videos
+
+jobs:
+  catchup:
+    if: vars.AUTO_PUBLISH != 'false'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Retry YouTube
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          R: ${{ github.repository }}
+        run: |
+          MARK='<!-- yt-catchup -->'
+          gh api "repos/$R/issues?labels=review&state=open&per_page=100" \
+            --jq '[.[] | select(.pull_request | not) | select(.body | contains("⚠️ YouTube") and contains(env.LIMIT_ERROR))] | sort_by(.number) | .[].number' > todo.txt
+          posted=0
+          for N in $(cat todo.txt); do
+            [ "$posted" -ge "$PER_RUN" ] && break
+            BODY=$(gh api "repos/$R/issues/$N" --jq .body)
+            ID=$(echo "$BODY" | sed -n 's/.*short-id: \([^ ]*\) -->.*/\1/p' | head -1)
+            RUN=$(echo "$BODY" | sed -n 's/.*run-id: \([0-9]*\) -->.*/\1/p' | head -1)
+            [ -n "$ID" ] && [ -n "$RUN" ] || continue
+            COMMENTS=$(gh api "repos/$R/issues/$N/comments?per_page=100" --jq '.[].body')
+            # Never post twice: skip if /publish, an earlier catch-up or the history already has a YouTube link,
+            # or if a catch-up failed some other way and a person needs to look.
+            if echo "$COMMENTS" | grep -qE 'youtube\.com/shorts|YouTube catch-up stopped'; then echo "#$N: skipped, see its comments"; continue; fi
+            if jq -e --arg id "$ID" 'any(.[]; .id == $id and .youtube)' state/history.json > /dev/null; then echo "#$N: already on YouTube"; continue; fi
+            rm -rf "output/$ID"
+            gh run download "$RUN" -n "short-$ID" -D "output/$ID" -R "$R" || { echo "#$N: artifact gone"; continue; }
+            P="output/$ID/published.json"
+            # Clear the old error, so a run that dies midway isn't mistaken for the daily limit and posted again.
+            jq '.errors = []' "$P" > p.json && mv p.json "$P"
+            npm run publish -- "$ID" youtube || true
+            URL=$(jq -r '.youtube.url // empty' "$P")
+            ERR=$(jq -r '.errors | join("; ")' "$P")
+            if [ -n "$URL" ]; then
+              posted=$((posted+1))
+              printf '%s\nYouTube caught up: %s\n' "$MARK" "$URL" > c.md
+              gh api "repos/$R/issues/$N/comments" -F body=@c.md > /dev/null
+              # Only close when Instagram also went out.
+              if printf '%s\n%s' "$BODY" "$COMMENTS" | grep -q 'instagram.com/reel'; then gh api -X PATCH "repos/$R/issues/$N" -f state=closed > /dev/null; fi
+            elif [[ "$ERR" == *"$LIMIT_ERROR"* ]]; then
+              echo "#$N: still at YouTube's daily limit, trying again next run"
+              break
+            else
+              printf '%s\nYouTube catch-up stopped: %s\nCheck the channel, then comment `/publish youtube` if the reel is not there.\n' "$MARK" "${ERR:-see the workflow log}" > c.md
+              gh api "repos/$R/issues/$N/comments" -F body=@c.md > /dev/null
+            fi
+          done
+      - name: Save history
+        if: always()
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add state/history.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "YouTube catch-up"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
