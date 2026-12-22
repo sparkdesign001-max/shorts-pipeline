@@ -83,12 +83,13 @@ async function renderFrames(url: string, seconds: number, dir: string, fps = 30)
   const workers = Math.max(1, Math.min(Number(process.env.ANIMAL_WORKERS || cpus().length), 6));
   const n = Math.round(seconds * fps), per = Math.ceil(n / workers);
   const q = process.env.ANIMAL_QUALITY || '0.72';
-  const browser = await launchBrowser();
+  // one browser per worker: pages of one browser share a single GPU process, which SwiftShader keeps to about one core
+  const browsers = await Promise.all(Array.from({ length: workers }, () => launchBrowser()));
   const t0 = Date.now();
   try {
     const parts = await Promise.all(Array.from({ length: workers }, async (_, w) => {
       const out = path.join(dir, `part-${w}.mp4`);
-      const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
+      const page = await browsers[w].newPage({ viewport: { width: 1080, height: 1920 } });
       await page.goto(`${url}?q=${q}`);
       await page.waitForFunction('window.ready === true || !!window.renderError', undefined, { timeout: 300_000 });
       const err = await page.evaluate('window.renderError || null'); if (err) throw new Error(`Scene error: ${err}`);
@@ -98,7 +99,7 @@ async function renderFrames(url: string, seconds: number, dir: string, fps = 30)
         await page.evaluate((t) => (window as unknown as { render: (t: number) => void }).render(t), i / fps);
         const buf = await page.screenshot({ type: 'jpeg', quality: 93 });
         if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
-        if (w === 0 && (i - w * per) % 150 === 0) console.log(`  frame ${i - w * per}/${per} (x${workers} pages) ${((Date.now() - t0) / 1000).toFixed(0)}s`);
+        if (w === 0 && (i - w * per) % 60 === 0) console.log(`  frame ${i - w * per}/${per} (x${workers} pages) ${((Date.now() - t0) / 1000).toFixed(0)}s`);
       }
       ff.stdin.end(); await done; await page.close();
       return out;
@@ -108,7 +109,7 @@ async function renderFrames(url: string, seconds: number, dir: string, fps = 30)
     const video = path.join(dir, 'frames.mp4');
     await run('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-c', 'copy', video]);
     return video;
-  } finally { await browser.close(); }
+  } finally { await Promise.all(browsers.map((b) => b.close())); }
 }
 
 export async function makeAnimal(o: { dir: string; animal: string; lines?: string[]; keywords?: string[]; seed: number }): Promise<{ file: string; seconds: number; music: MusicCredit | null; lines: string[] }> {
