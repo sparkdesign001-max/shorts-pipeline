@@ -71,7 +71,7 @@ reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0)
 3D world, and write them in diorama.
 
 Across any 8 shorts in a row (a day), aim for roughly:
-- **5 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
+- **4 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
   dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
   `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
   a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
@@ -83,12 +83,15 @@ Across any 8 shorts in a row (a day), aim for roughly:
   Diorama, staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
   elections, religion and anything about a private person. If no trend fits, write another explainer instead.
 
+- **1 data race** (`"kind": "data-race"`, series "Data Race", see 4d): one chart that changes shape year by year.
+  Thejas asked for one every day. Before adding one, look at the queued issues and the last 8 entries of
+  `state/history.json`: if none has kind `data-race`, the next script you add is one. Never two in the same 8.
 - **1 experiment a day** (see 2b): a new style or a new kind of content, so we find out what else works.
 
-Outside the daily experiment, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
+Outside the daily experiment and the data race, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
 shorts: they're off-format.
 
-So 7 of every 8 shorts are normally diorama, and the other styles (graph, line-*, stick-figure, minimal-graphics,
+So 6 of every 8 shorts are normally diorama, one is the data race, and the other styles (graph, line-*, stick-figure, minimal-graphics,
 breakdown, paper-map, space-scale) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
 a single shot in another style is fine only where the 3D world truly can't show that line.
 
@@ -158,7 +161,7 @@ Write each plan to a scratch file (for example `/tmp/plans/1-how-a-dam-works.jso
 ```
 
 The script:
-- Length: trends and lists 60 to 90 spoken words (20 to 35 seconds); explainers 110 to 140 words (40 to 55 seconds).
+- Length (data races: see 4d): trends and lists 60 to 90 spoken words (20 to 35 seconds); explainers 110 to 140 words (40 to 55 seconds).
   3 to 8 beats.
 - Length: as long as the mechanism needs and not a second longer. Cut any beat that doesn't move the explanation;
   the study of 3,098 Shorts found no magic length, and padding only costs retention.
@@ -289,6 +292,33 @@ No script and no research: pick a scene, a palette and a short on-screen line. F
   each time. `seconds`: 10 to 20.
 - `overlay`: a short lowercase line shown at the top, like "wait for the end" or "sound on". Vary it. Leave it empty
   for none. The `topic` must differ from earlier satisfying shorts (scene + palette + overlay together).
+
+## 4d. Data race
+
+One radar-shaped chart that changes year by year while the voice says what to watch, with a flag or icon and a live
+number for each of 5 to 8 items round the edge. Example Thejas liked: `animate/data-race/examples/what-powers-the-world.json`
+(youtube.com/shorts/puy00n6ohlQ). Copy its format; field notes are in `animate/data-race/SKILL.md`.
+`animate/data-race/examples/nuclear-by-country.json` is finished and checked: queue it as the next data race if its
+topic isn't in `state/history.json` yet.
+
+1. **Pick a story, not just a dataset.** Something has to flip: an unknown climbs from nothing, a giant falls, the lead
+   changes. Print the numbers first and look for it. If number 1 and the order never change, pick another topic.
+   Science, energy, nature, technology and how the world lives are best. Plain world economics (biggest economies) is
+   fine now and then. No politics, wars, deaths, or blaming a country. Never the same topic twice, and don't do two
+   energy ones in a row.
+2. **Get the numbers with the tool, never by hand:** `npm run race-data` prints `years`, `items` (id and values) and
+   `total`, ready to paste. Built-in sets: `energy` (electricity by source and country, population), `co2` (CO2 by country,
+   per person, by fuel), `gdp` and `population`. Any other public CSV on raw.githubusercontent.com works too, if it says where
+   its numbers come from and is up to date. Examples:
+   `npm run race-data -- --csv energy --col solar_electricity --entities "China,United States,India,Japan,Germany,Brazil" --from 2005`
+   `npm run race-data -- --csv population --col Value --entities "China,India,United States,Indonesia,Pakistan,Nigeria" --from 1960 --scale 1e-6 --decimals 0`
+3. **Write 8 to 11 lines, 85 to 125 words.** Each has the `year` the chart reaches as it ends, and `focus` (what lights up).
+   The first line holds on the first year and tells people what to watch ("Keep your eye on the sun"); that item goes
+   last in `items`, because the "Watch this one" bubble points there. Slow down (few years per line) where the story
+   turns and speed through the quiet years. Say why things changed, with a source for each reason. The last line is a question.
+4. **Callouts** (`tags`, up to 2 a line): `{"item": "solar", "passes": "wind", "year": 2025}` for an overtake (the check
+   refuses it if the numbers don't show it), or `{"item": "japan", "text": "2011: Fukushima", "year": 2011}`.
+5. Every number, "first", "peak" or "a third" you say must match the numbers in the plan. Read them again after writing.
 
 ## 5. Check and queue
 

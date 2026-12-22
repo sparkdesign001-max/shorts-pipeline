@@ -1,0 +1,173 @@
+{
+  "kind": "data-race",
+  "topic": "Nuclear power by country, 1970 to 2025",
+  "title": "How Japan went from nuclear giant to zero #nuclear #shorts",
+  "heading": "Who Runs on Nuclear Power?",
+  "subtitle": "Nuclear electricity made each year, in terawatt-hours (TWh)",
+  "unit": "TWh",
+  "credit": "Our World in Data (Ember, Energy Institute)",
+  "lines": [
+    {
+      "text": "Watch Japan. It's about to become a nuclear giant, then switch it all off.",
+      "year": 1970,
+      "focus": ["japan"]
+    },
+    {
+      "text": "In the 1970s, America raced ahead.",
+      "year": 1980,
+      "focus": ["united-states"]
+    },
+    {
+      "text": "France went all in after the oil crisis. By 1990, it was second in the world.",
+      "year": 1990,
+      "focus": ["france"],
+      "tags": [
+        {
+          "item": "france",
+          "passes": "japan",
+          "year": 1981
+        }
+      ]
+    },
+    {
+      "text": "Japan kept building too, and hit its peak in 1998.",
+      "year": 1998,
+      "focus": ["japan"],
+      "tags": [
+        {
+          "item": "japan",
+          "text": "1998: Japan's peak",
+          "year": 1998
+        }
+      ]
+    },
+    {
+      "text": "Then came 2011. A tsunami wrecked the Fukushima nuclear plant.",
+      "year": 2011,
+      "focus": ["japan"],
+      "tags": [
+        {
+          "item": "japan",
+          "text": "2011: Fukushima",
+          "year": 2011
+        }
+      ]
+    },
+    {
+      "text": "By 2014, Japan's nuclear power had dropped to zero.",
+      "year": 2014,
+      "focus": ["japan"],
+      "tags": [
+        {
+          "item": "japan",
+          "text": "Japan: zero",
+          "year": 2014
+        }
+      ]
+    },
+    {
+      "text": "Meanwhile, China kept switching on new reactors. In 2020, it passed France.",
+      "year": 2020,
+      "focus": ["china"],
+      "tags": [
+        {
+          "item": "china",
+          "passes": "france",
+          "year": 2020
+        }
+      ]
+    },
+    {
+      "text": "Germany went the other way, and shut its last reactors in 2023.",
+      "year": 2024,
+      "focus": ["germany"],
+      "tags": [
+        {
+          "item": "germany",
+          "text": "Germany: zero",
+          "year": 2024
+        }
+      ]
+    },
+    {
+      "text": "Today, America still makes the most, but China is closing in.",
+      "year": 2025,
+      "focus": ["united-states", "china"]
+    },
+    {
+      "text": "So who will be number one in ten years?",
+      "year": 2025,
+      "focus": ["united-states", "china"]
+    }
+  ],
+  "description": "Nuclear power by country, year by year from 1970 to 2025. Japan built one of the world's biggest nuclear fleets, then dropped to zero after Fukushima, while China climbed past France into second place.",
+  "hashtags": ["#nuclear", "#energy", "#data", "#shorts"],
+  "tags": ["nuclear power by country", "nuclear energy", "fukushima", "japan nuclear", "china nuclear power", "data visualization", "animated chart"],
+  "searchQueries": ["nuclear power by country"],
+  "sources": [
+    {
+      "title": "EIA, Japan restarts first nuclear reactor under new safety rules",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=22472"
+    },
+    {
+      "title": "Our World in Data, energy dataset (CC BY)",
+      "url": "https://github.com/owid/energy-data"
+    },
+    {
+      "title": "CNBC, Germany shuts down last nuclear power plants",
+      "url": "https://www.cnbc.com/amp/2023/04/18/germany-shuts-down-last-nuclear-power-plants-some-scientists-aghast.html"
+    }
+  ],
+  "years": [1970, 1971, 1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+  "items": [
+    {
+      "id": "united-states",
+      "name": "United States",
+      "icon": "🇺🇸",
+      "color": "#3f6fd8",
+      "values": [23, 40.1, 56.9, 87.9, 120, 181.6, 201.2, 264.1, 291, 268.6, 264.3, 287, 297.7, 309.1, 344.9, 403.9, 435.8, 479.2, 554.7, 557.2, 607.2, 644.8, 651.3, 642.4, 674.1, 708.8, 710.2, 661.7, 709.2, 766.6, 753.9, 768.8, 780.1, 763.7, 788.5, 782, 787.2, 806.4, 806.2, 798.9, 807, 790.2, 769.3, 789, 797.2, 797.2, 805.7, 805, 807.1, 809.4, 789.9, 779.7, 771.5, 774.9, 781.9, 784.8]
+    },
+    {
+      "id": "china",
+      "name": "China",
+      "icon": "🇨🇳",
+      "color": "#e8483f",
+      "values": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1.6, 14.8, 12.8, 14.3, 14.4, 14.1, 14.9, 16.7, 17.5, 25.1, 43.3, 50.5, 53.1, 54.8, 62.1, 68.4, 70.1, 74.7, 87.2, 98.3, 111.5, 133.2, 171.4, 213.2, 248.1, 295, 348.7, 366.2, 407.5, 417.8, 434.7, 450.9, 487.6]
+    },
+    {
+      "id": "france",
+      "name": "France",
+      "icon": "🇫🇷",
+      "color": "#5b57d6",
+      "values": [5.7, 9.3, 14.6, 14.8, 14.7, 18.2, 15.8, 17.9, 30.5, 40, 61.3, 105.3, 108.9, 144.3, 191.2, 224.1, 254.2, 265.5, 275.5, 303.9, 314.1, 331.3, 338.5, 368.2, 360, 377.2, 397.3, 395.5, 388, 394.2, 415.2, 421.1, 436.8, 441.1, 448.2, 451.5, 450.2, 439.7, 439.5, 409.7, 428.5, 442.4, 425.4, 423.7, 436.5, 437.4, 403.2, 398.4, 412.9, 399, 353.8, 379.4, 294.7, 338.2, 380.5, 392.1]
+    },
+    {
+      "id": "russia",
+      "name": "Russia",
+      "icon": "🇷🇺",
+      "color": "#6b7a99",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 99.3, 105.2, 124.7, 134.8, 136.3, 118.3, 120, 119.6, 119.2, 97.8, 99.5, 109, 108.5, 103.7, 121.9, 130.7, 136.9, 141.6, 150.3, 144.7, 149.5, 156.4, 160.1, 163.1, 163.6, 170.4, 172.9, 177.5, 172.5, 180.8, 195.5, 196.6, 203.1, 204.6, 209, 215.9, 222.4, 223.7, 217.4, 215.7, 218.7]
+    },
+    {
+      "id": "south-korea",
+      "name": "South Korea",
+      "icon": "🇰🇷",
+      "color": "#14a3a0",
+      "values": [0, 0, 0, 0, 0, 0, 0, 0.1, 2.3, 3.2, 3.5, 2.9, 3.8, 9, 11.8, 16.7, 28.3, 39.3, 40.1, 47.4, 52.9, 56.3, 56.5, 58.1, 58.7, 67, 73.9, 77.1, 89.7, 103.1, 109, 112.1, 119.1, 129.7, 130.7, 146.8, 148.8, 142.9, 151, 147.8, 148.6, 154.7, 150.3, 138.8, 156.4, 164.8, 162, 148.4, 133.5, 145.9, 160.2, 158, 176.1, 180.5, 188.8, 184.7]
+    },
+    {
+      "id": "germany",
+      "name": "Germany",
+      "icon": "🇩🇪",
+      "color": "#d99a1c",
+      "values": [6.5, 6.2, 9.5, 12.1, 14.5, 24.1, 29.5, 41.3, 43.9, 52.1, 55.6, 65.5, 74.4, 78.1, 104.3, 138.6, 130.5, 141.7, 156.8, 161.7, 152.5, 147.2, 158.8, 153.3, 150.7, 153.1, 160, 170.3, 161.6, 170, 169.6, 171.3, 164.8, 165.1, 167.1, 163.1, 167.3, 140.5, 148.5, 134.9, 140.6, 108, 99.5, 97.3, 97.1, 91.8, 84.6, 76.3, 76, 75.1, 64.4, 69.1, 34.7, 7.2, 0, 0]
+    },
+    {
+      "id": "japan",
+      "name": "Japan",
+      "icon": "🇯🇵",
+      "color": "#f0648c",
+      "values": [4.6, 8, 9.5, 9.7, 19.7, 25.1, 34.1, 31.7, 59.3, 70.4, 82.6, 87.8, 102.4, 114.3, 134.3, 159.6, 165.4, 188.6, 173.9, 185.8, 194.6, 208.7, 217, 247.7, 258.2, 286.9, 296.5, 321.2, 326, 317.2, 319.1, 320.5, 314.3, 230.1, 285.9, 293, 304.3, 279, 251.7, 274.7, 292.4, 162.9, 18, 14.6, 0, 4.5, 17.7, 29.1, 49.1, 65.6, 43, 61.2, 51.8, 77.5, 84.9, 94.1]
+    }
+  ]
+}

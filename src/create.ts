@@ -18,6 +18,7 @@ import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
 import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
 import { readFile } from 'node:fs/promises';
 import { makeSatisfying } from './satisfying.js';
+import { DataRaceSchema, makeDataRace, type DataRacePlan } from './datarace.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
@@ -45,10 +46,34 @@ async function createSatisfying(plan: SatisfyingPlan): Promise<string> {
   return id;
 }
 
+async function createDataRace(plan: DataRacePlan): Promise<string> {
+  const id = `${new Date().toISOString().slice(0, 10)}-${slug(plan.topic)}`;
+  const dir = path.resolve(config.outputDir, id);
+  await mkdir(dir, { recursive: true });
+  console.log(`Data race: ${plan.topic} (${plan.years[0]} to ${plan.years.at(-1)}) -> ${dir}`);
+  const r = await makeDataRace({ dir, plan, seed: hash(id) });
+  console.log(`Rendered ${r.seconds.toFixed(1)}s`);
+  const hook = plan.lines[0].text;
+  const caption = `${plan.description}\n\nData: ${plan.credit}.\n\n${plan.hashtags.join(' ')}`;
+  const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: plan.sources, credits: [], seconds: r.seconds, style: 'data-race', kind: 'data-race', series: plan.series, hook, hookScore: plan.hookScore, titleScore: plan.titleScore, tags: plan.tags, experiment: plan.experiment };
+  await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
+  await writeFile(path.join(dir, 'review.md'), [
+    `## ${plan.title}`, '', `**Topic:** ${plan.topic} · **Length:** ${r.seconds.toFixed(0)}s · **Kind:** data race`, '',
+    '### Script', '', `> ${plan.lines.map((l) => l.text).join('\n>\n> ')}`, '', '### Caption', '', caption, '',
+    '### Fact sources', '', ...plan.sources.map((s) => `- [${s.title || s.url}](${s.url})`), '',
+    '### Visuals', '', `- Animated chart made in code from the plan's numbers (${plan.credit}).`,
+    `- Music: ${r.music ? `"${r.music.title}" by ${r.music.creator}, ${r.music.license} (${r.music.source}) ${r.music.url}` : 'made in code'}`,
+  ].join('\n'));
+  await upsertHistory({ id, topic: plan.topic, createdAt: new Date().toISOString(), style: 'data-race', kind: 'data-race' });
+  if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `id=${id}\n`, { flag: 'a' });
+  return id;
+}
+
 export async function createShort(focus?: Trend, planFile?: string): Promise<string> {
   if (planFile) {
     const raw = JSON.parse(await readFile(planFile, 'utf8'));
     if (raw?.kind === 'satisfying') return createSatisfying(SatisfyingSchema.parse(raw));
+    if (raw?.kind === 'data-race') return createDataRace(DataRaceSchema.parse(raw));
   }
   const history = await readHistory();
   const recent = history.slice(-30).map((h) => h.topic);
