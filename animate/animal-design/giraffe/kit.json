@@ -1,0 +1,157 @@
+{
+ "animal": "giraffe",
+ "name": "Giraffe",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  "You build an animal that eats the leaves no one else can reach. So you stretch its neck six feet!",
+  "But now its brain is way up here, and its heart is way down here. Blood can't climb that high. It passes out.",
+  "So you give it a huge heart, pumping twice as hard as yours.",
+  "But now all that blood gets forced down into its legs. They swell up like water balloons.",
+  "So you wrap its legs in skin so tight, it works like compression socks.",
+  "But now it's thirsty, and the water is way down there. It spreads its legs, drops its head, and all that blood rushes to its brain.",
+  "So why doesn't its head burst?",
+  "Little gates in its neck slam shut the moment its head goes down.",
+  "But bent over like that, it can't run. And something is always watching.",
+  "So you make it barely need to drink. It gets its water from the leaves.",
+  "But those leaves are wrapped in thorns.",
+  "So you give it a tongue twenty inches long, tough as leather, and spit so thick it coats every thorn.",
+  "You just built a giraffe."
+ ],
+ "gapBefore": {
+  "6": 0.15,
+  "12": 0.35
+ },
+ "endPad": 2.4,
+ "bigWord": "GIRAFFE",
+ "keywords": [
+  "LEAVES",
+  "REACH",
+  "NECK",
+  "FEET",
+  "BRAIN",
+  "HEART",
+  "HIGH",
+  "PASSES",
+  "HUGE",
+  "TWICE",
+  "LEGS",
+  "BALLOONS",
+  "WATER",
+  "TIGHT",
+  "COMPRESSION",
+  "SOCKS",
+  "THIRSTY",
+  "BURST",
+  "GATES",
+  "SLAM",
+  "SHUT",
+  "RUN",
+  "WATCHING",
+  "DRINK",
+  "THORNS",
+  "TONGUE",
+  "TWENTY",
+  "LEATHER",
+  "SPIT",
+  "THORN",
+  "GIRAFFE"
+ ],
+ "cuts": [
+  [
+   0,
+   1.6
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1.8
+  ],
+  [
+   1,
+   3.4
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   2.3
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   2.4
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   5,
+   2.6
+  ],
+  [
+   5,
+   5.4
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   8,
+   2
+  ],
+  [
+   9,
+   0
+  ],
+  [
+   9,
+   1.9
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   11,
+   3
+  ],
+  [
+   12,
+   0
+  ]
+ ],
+ "facts": "Neck ~6 ft; heart pumps about twice human pressure; tight leg skin works like compression socks; neck vein valves; gets much of its water from leaves; tongue ~20 in (18-20 in) with thick saliva.",
+ "posted": null,
+ "hold": "Thejas hasn't OK'd posting the giraffe yet (2026-12-22). Remove this line to release it."
+}

@@ -1,0 +1,169 @@
+{
+ "animal": "gecko",
+ "name": "Tokay gecko",
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  "You build a tiny animal that hunts bugs at night.",
+  "But the bugs are up on the walls. Even the ceiling.",
+  "So you send it straight up the wall. But its toes are smooth. It slides right off.",
+  "So you line every toe with pads, and cover the pads in millions of tiny hairs.",
+  "Then you split every hair into a thousand tips, so small they grip the wall molecule by molecule.",
+  "Now one foot could hold up a grown man.",
+  "But now it's stuck. How does it ever take a step?",
+  "So it peels its toes up from the tip, like tape. Fifteen thousandths of a second, and it's free.",
+  "But walls are dirty. Dust should clog every hair.",
+  "So every step flicks the dirt away. Four steps, and its feet are clean.",
+  "But it hunts in the dark. So you give it eyes that see color at night, three hundred fifty times better than yours.",
+  "But it has no eyelids. So when dust lands on its eye, it licks it clean.",
+  "Then an owl grabs its tail.",
+  "So you let the tail snap off on purpose. The blood vessels seal shut, and the tail keeps wriggling while the gecko runs.",
+  "Then it just grows a new one.",
+  "You just built a gecko."
+ ],
+ "gapBefore": {
+  "2": 0.15,
+  "6": 0.15,
+  "10": 0.15,
+  "12": 0.15,
+  "15": 0.4
+ },
+ "endPad": 1.8,
+ "bigWord": "GECKO",
+ "keywords": [
+  "BUGS",
+  "NIGHT",
+  "WALLS",
+  "CEILING",
+  "WALL",
+  "SMOOTH",
+  "SLIDES",
+  "PADS",
+  "MILLIONS",
+  "HAIRS",
+  "THOUSAND",
+  "MOLECULE",
+  "GROWN",
+  "MAN",
+  "STUCK",
+  "PEELS",
+  "TAPE",
+  "FIFTEEN",
+  "FREE",
+  "DIRTY",
+  "DUST",
+  "CLOG",
+  "FLICKS",
+  "FOUR",
+  "CLEAN",
+  "DARK",
+  "COLOR",
+  "FIFTY",
+  "EYELIDS",
+  "LICKS",
+  "OWL",
+  "TAIL",
+  "SNAP",
+  "SEAL",
+  "WRIGGLING",
+  "GROWS",
+  "NEW",
+  "GECKO"
+ ],
+ "cuts": [
+  [
+   0,
+   1.5
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1.6
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1.9
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   3,
+   2.5
+  ],
+  [
+   4,
+   0
+  ],
+  [
+   4,
+   2.6
+  ],
+  [
+   5,
+   0
+  ],
+  [
+   6,
+   0
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   9,
+   1.9
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   10,
+   1.4
+  ],
+  [
+   10,
+   4
+  ],
+  [
+   11,
+   0
+  ],
+  [
+   12,
+   0
+  ],
+  [
+   13,
+   0
+  ],
+  [
+   13,
+   4.1
+  ],
+  [
+   14,
+   0
+  ],
+  [
+   15,
+   0
+  ]
+ ],
+ "facts": "Setae: ~6.5 million per gecko, ~1,000 spatulae per seta, theoretical hold ~130 kg (Wikipedia: Gecko feet). Attach/detach ~15 ms (J Exp Biol 209). ~80% adhesion back after 4 steps (AskNature, Hansen & Autumn). Night colour vision 350x more sensitive than human (Wikipedia: Gecko). Tail autotomy with vessel sphincters, tail moves up to 30 min (Aarhus Univ.; PMC5484412).",
+ "posted": "2026-12-22 youtube.com/shorts/jQTUQwahAMQ"
+}

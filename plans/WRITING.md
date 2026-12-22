@@ -88,6 +88,8 @@ Across any 8 shorts in a row (a day), aim for roughly:
   the newest entries of `state/history.json`. If none of those 7 is a `data-race`, the next script you add is one
   (so it lands about a day after the last one). Never two in the same 8.
 - **1 experiment a day** (see 2b): a new style or a new kind of content, so we find out what else works.
+- **Animal design reels** (`"kind": "animal"`, series "You Built That", see 4c): whenever `animate/animal-design` has a
+  kit that hasn't been made yet, queue it once, in place of one explainer that day. Most days there is none.
 
 Outside the daily experiment and the data race, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
 shorts: they're off-format.
@@ -293,6 +295,31 @@ No script and no research: pick a scene, a palette and a short on-screen line. F
   each time. `seconds`: 10 to 20.
 - `overlay`: a short lowercase line shown at the top, like "wait for the end" or "sound on". Vary it. Leave it empty
   for none. The `topic` must differ from earlier satisfying shorts (scene + palette + overlay together).
+
+## 4c. Animal design reels ("You Built That")
+
+Each animal is a finished 3D scene (a kit) in `animate/animal-design/<animal>/`; you don't write shots. Queue a kit
+only if its `kit.json` has no `hold` and no `posted`, and `state/history.json` has no entry with style
+`animal-design-<animal>`. One animal reel a day at most. Format:
+
+```json
+{
+  "kind": "animal",
+  "animal": "giraffe",
+  "topic": "How a giraffe is designed",
+  "title": "How a giraffe drinks without fainting #giraffe",
+  "description": "A giraffe's brain sits six feet above its heart. Here is every fix that makes that work...",
+  "hashtags": ["#giraffe", "#animals", "#nature", "#science", "#howitworks"],
+  "sources": [{ "title": "Giraffe", "url": "https://en.wikipedia.org/wiki/Giraffe" }],
+  "tags": ["giraffe", "animal facts", "how animals work"]
+}
+```
+
+- Leave out `lines` to use the kit's script (best). If you reword, keep exactly the same number of lines in the same
+  order and keep each line's meaning, because every shot is timed to its line. The script always ends on
+  "You just built a <animal>." and never adds a "God did" line.
+- `sources`: the pages behind the kit's numbers (`facts` in `kit.json` says where they came from).
+- New animals are built by hand in a Claude session (see `animate/animal-design/README.md`); don't invent a kit.
 
 ## 4d. Data race
 
