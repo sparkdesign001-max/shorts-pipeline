@@ -105,9 +105,32 @@ export const SatisfyingSchema = z.object({
   experiment: z.string().max(60).optional(),
 });
 export type SatisfyingPlan = z.infer<typeof SatisfyingSchema>;
-export const AnyPlanSchema = z.union([SatisfyingSchema, PlanSchema]);
-export const parseAnyPlan = (raw: unknown) => ((raw as { kind?: string })?.kind === 'satisfying' ? SatisfyingSchema.parse(raw) : PlanSchema.parse(raw));
-export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan> {
+
+// A "You Built That" animal design reel: a ready-made 3D scene per animal (animate/animal-design/<animal>/).
+// lines may reword the kit's script but keep its count and order (each shot is timed to a line); leave it out to use the kit's.
+export const AnimalSchema = z.object({
+  kind: z.literal('animal'),
+  series: z.string().default('You Built That'),
+  animal: z.string().regex(/^[a-z0-9-]+$/),
+  topic: z.string().min(2),
+  title: z.string().min(5).max(100),
+  lines: z.array(z.string().min(2)).optional(),
+  keywords: z.array(z.string()).optional(),
+  description: z.string().min(10),
+  hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
+  sources: z.array(z.object({ title: z.string().optional(), url: z.string().url() })).default([]),
+  tags: z.array(z.string().min(2).max(30)).max(15).refine((t) => t.join(',').length <= 450, 'tags: under 450 characters in all').optional(),
+  searchQueries: z.array(z.string().min(3)).max(3).optional(),
+  titleScore: z.number().min(0).max(100).optional(),
+  experiment: z.string().max(60).optional(),
+});
+export type AnimalPlan = z.infer<typeof AnimalSchema>;
+export const AnyPlanSchema = z.union([SatisfyingSchema, AnimalSchema, PlanSchema]);
+export const parseAnyPlan = (raw: unknown) => {
+  const k = (raw as { kind?: string })?.kind;
+  return k === 'satisfying' ? SatisfyingSchema.parse(raw) : k === 'animal' ? AnimalSchema.parse(raw) : PlanSchema.parse(raw);
+};
+export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan | AnimalPlan> {
   return parseAnyPlan(JSON.parse(await readFile(file, 'utf8')));
 }
 
@@ -124,6 +147,15 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   for (const f of process.argv.slice(2)) {
     try {
       const p = await loadAnyPlan(f);
+      if (p.kind === 'animal') {
+        const { loadKit } = await import('./animal.js');
+        const kit = await loadKit(p.animal);
+        if (p.lines && p.lines.length !== kit.lines.length) throw new Error(`lines: the ${p.animal} kit needs exactly ${kit.lines.length} lines`);
+        if (kit.hold) throw new Error(`the ${p.animal} kit is on hold: ${kit.hold}`);
+        console.log(`OK  ${f}  (animal ${p.animal}, ${(p.lines ?? kit.lines).length} lines)`);
+        console.log(`    title ${formatTitle(checkTitle(p.title)).replace(/\n/g, '\n    ')}`);
+        continue;
+      }
       console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`);
       if (p.kind !== 'satisfying') { const s = scoreHook(p.hook); console.log(`    hook ${formatScore(s)}${s.verdict < 55 ? `\n    note: below 55; consider: ${s.fix} (only if it still sounds natural)` : ''}`); }
       const thumb = p.kind === 'satisfying' ? p.overlay : firstFrameText(p);

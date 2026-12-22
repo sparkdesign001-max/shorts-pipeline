@@ -15,7 +15,8 @@ import { readHistory, upsertHistory } from './history.js';
 import { makeReel } from './animate/reel.js';
 import { STYLES, type Style } from './animate/clip.js';
 import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
-import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
+import { loadPlan, SatisfyingSchema, AnimalSchema, type SatisfyingPlan, type AnimalPlan } from './plans.js';
+import { makeAnimal, loadKit } from './animal.js';
 import { readFile } from 'node:fs/promises';
 import { makeSatisfying } from './satisfying.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
@@ -45,10 +46,34 @@ async function createSatisfying(plan: SatisfyingPlan): Promise<string> {
   return id;
 }
 
+async function createAnimal(plan: AnimalPlan): Promise<string> {
+  const id = `${new Date().toISOString().slice(0, 10)}-${slug(plan.topic)}`;
+  const dir = path.resolve(config.outputDir, id);
+  const kit = await loadKit(plan.animal);
+  if (kit.hold && !process.env.ALLOW_HELD_KIT) throw new Error(`The ${plan.animal} kit is on hold: ${kit.hold}`);
+  console.log(`Animal design reel: ${kit.name} -> ${dir}`);
+  const r = await makeAnimal({ dir, animal: plan.animal, lines: plan.lines, keywords: plan.keywords, seed: hash(id) });
+  const caption = `${plan.description}\n\n${plan.hashtags.join(' ')}`;
+  const style = `animal-design-${plan.animal}`;
+  const credits = ['3D animation made in code (three.js)', `Voice: Kokoro (${kit.voice})`, ...(r.music ? [`Music: "${r.music.title}" by ${r.music.creator}, ${r.music.license} (${r.music.source}) ${r.music.url}`] : [])];
+  const meta = { id, topic: plan.topic, title: plan.title, description: plan.description, hashtags: plan.hashtags, caption, sources: plan.sources.map((s) => s.url), credits, seconds: r.seconds, style, kind: 'animal', series: plan.series, titleScore: plan.titleScore, tags: plan.tags, experiment: plan.experiment, hook: r.lines[0] };
+  await writeFile(path.join(dir, 'meta.json'), JSON.stringify(meta, null, 2));
+  await writeFile(path.join(dir, 'review.md'), [
+    `## ${plan.title}`, '', `**Topic:** ${plan.topic} · **Length:** ${r.seconds.toFixed(0)}s · **Kind:** animal design · **Animal:** ${kit.name}`, '',
+    '### Script', '', `> ${r.lines.join('\n>\n> ')}`, '', '### Caption', '', caption, '',
+    '### Fact sources', '', ...(plan.sources.length ? plan.sources.map((s) => `- [${s.title || s.url}](${s.url})`) : [`- Kit notes: ${kit.facts ?? 'none'}`]), '',
+    '### Visuals', '', ...credits.map((c) => `- ${c}`),
+  ].join('\n'));
+  await upsertHistory({ id, topic: plan.topic, createdAt: new Date().toISOString(), style, kind: 'animal' });
+  if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `id=${id}\n`, { flag: 'a' });
+  return id;
+}
+
 export async function createShort(focus?: Trend, planFile?: string): Promise<string> {
   if (planFile) {
     const raw = JSON.parse(await readFile(planFile, 'utf8'));
     if (raw?.kind === 'satisfying') return createSatisfying(SatisfyingSchema.parse(raw));
+    if (raw?.kind === 'animal') return createAnimal(AnimalSchema.parse(raw));
   }
   const history = await readHistory();
   const recent = history.slice(-30).map((h) => h.topic);

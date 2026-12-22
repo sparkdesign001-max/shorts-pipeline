@@ -69,6 +69,7 @@ jobs:
           git config user.name "shorts-bot"
           git config user.email "shorts-bot@users.noreply.github.com"
           cp state/history.json /tmp/new-history.json
+          git checkout -q -- state/history.json   # publish edited it; drop that so the branch switch works
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git checkout -q -B hist origin/main
             node -e '
