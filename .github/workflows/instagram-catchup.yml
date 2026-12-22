@@ -2,7 +2,7 @@ name: Catch up Instagram posts
 # Finds reels that reached YouTube but failed on Instagram and retries them, a few times at most.
 on:
   schedule:
-    - cron: '0 1-23/3 * * *' # 90 minutes after each create run
+    - cron: '0 1-23/3 * * *' # every 3 hours
   workflow_dispatch:
 
 permissions:

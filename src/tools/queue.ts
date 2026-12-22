@@ -1,6 +1,6 @@
 // The queue of written scripts lives in GitHub issues labelled "queued": the Claude writing task opens one issue
 // per short, with the plan as a ```json block in the body (see plans/WRITING.md). Create daily shorts takes the
-// oldest valid one every 3 hours.
+// oldest valid one 3 times a day.
 //   tsx src/tools/queue.ts next [count]        prints the issue numbers to make next; writes plans=[...] for Actions
 //   tsx src/tools/queue.ts fetch <n> <file>    saves issue n's plan to file
 //   tsx src/tools/queue.ts check               checks every queued issue (for the writing task)

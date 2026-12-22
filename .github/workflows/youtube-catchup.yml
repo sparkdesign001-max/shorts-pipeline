@@ -3,7 +3,7 @@ name: Catch up YouTube posts
 # reason, since other errors might hide a finished upload) are retried here on YouTube alone, oldest first.
 on:
   schedule:
-    - cron: '0 2-23/3 * * *' # 90 minutes before each create run
+    - cron: '0 2-23/3 * * *' # every 3 hours
   workflow_dispatch:
 
 permissions:
