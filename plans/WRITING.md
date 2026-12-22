@@ -84,8 +84,9 @@ Across any 8 shorts in a row (a day), aim for roughly:
   elections, religion and anything about a private person. If no trend fits, write another explainer instead.
 
 - **1 data race** (`"kind": "data-race"`, series "Data Race", see 4d): one chart that changes shape year by year.
-  Thejas asked for one every day. Before adding one, look at the queued issues and the last 8 entries of
-  `state/history.json`: if none has kind `data-race`, the next script you add is one. Never two in the same 8.
+  Thejas asked for one every day. Count back 7 shorts from the end of the line: the queued issues first, then
+  the newest entries of `state/history.json`. If none of those 7 is a `data-race`, the next script you add is one
+  (so it lands about a day after the last one). Never two in the same 8.
 - **1 experiment a day** (see 2b): a new style or a new kind of content, so we find out what else works.
 
 Outside the daily experiment and the data race, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
