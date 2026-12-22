@@ -63,7 +63,7 @@ function aim(tgt, d, az, el, fov, follow) {
 const S = (t0, t1, A, B, fov, o = {}) => [t0, t1, A[0], A[1], B[0], B[1], fov, o];
 const HC = [0, 0.06, -0.05];          // head centre (head space)
 const shots = [
-  S(0, L(0, 2.1), aim([0, 0.0, 0.1], 1.8, -35, 8, 34), aim([0, 0.01, 0.1], 1.6, -30, 6, 34), 34, { ap: 0.0015 }),
+  S(0, L(0, 2.1), aim([0, 0.06, 0.1], 1.6, -50, 12, 34), aim([0, 0.07, 0.1], 1.4, -44, 8, 34), 34, { ap: 0.0015 }),
   S(L(0, 2.1), L(1, 0), aim([0.3, -0.62, 0], 1.9, -70, 12, 36, 'wood'), aim([0.3, -0.66, 0], 1.45, -76, 6, 36, 'wood'), 36, { ap: 0.003, wood: true }),
   S(L(1, 0), L(1, 2.0), aim([0, 0.05, -0.1], 0.85, 28, 6, 34, 'head'), aim([0, 0.05, -0.11], 0.72, 22, 4, 34, 'head'), 34, { ap: 0.003 }),
   S(L(1, 2.0), L(2, 0), aim([0, 0.12, 0.06], 1.35, -38, 10, 34), aim([0, 0.13, 0.06], 1.25, -34, 8, 34), 34, { ap: 0.0025 }),
@@ -136,8 +136,8 @@ function frame(t) {
   BU.uTime.value = t; grade.uniforms.uTime.value = t;
   const o = shotAt(t)[7] || {};
   // build: x-ray skeleton first, then feathers grow up from the tail
-  const ghostBuild = 1 - ramp(t, 0.9, 1.8);
-  BU.uBuild.value = t < 3 ? ramp(t, 0.5, 2.1) * 1.05 : 1.05;
+  const ghostBuild = 1 - ramp(t, 1.2, 2.0);
+  BU.uBuild.value = t < 3 ? ramp(t, 0.15, 1.9) * 1.05 : 1.05;
   skel.visible = t < 2.2; skull.visible = t < 2.2 || !!o.xray || (t > L(2, 0.9) && t < L(3));
   brain.visible = skull.visible && t > L(2, 0.9);
   // beak grows into a chisel on "So you give it a beak"
@@ -147,7 +147,7 @@ function frame(t) {
   // x-ray
   let ghost = 0; if (o.xray) ghost = win(t, shotAt(t)[0], shotAt(t)[1], 0.3) * 0.92;
   if (t > L(2, 0.9) && t < L(3)) ghost = 0.92 * ramp(t, L(2, 0.9), L(2, 1.1));
-  BU.uGhost.value = Math.max(ghost, t < 2.2 ? 0.9 * ghostBuild * (t < 0.9 ? ramp(t, 0.1, 0.5) : 1) : 0);
+  BU.uGhost.value = Math.max(ghost, t < 2.2 ? 0.9 * ghostBuild : 0);
   BU.uBoneA.value = o.xray && t < L(4) ? 0.25 : 1;
   bodyMesh.visible = headMesh.visible = true;
   // brain: big (and hurting) on the impact, shrinks on "make its brain tiny"
@@ -217,6 +217,9 @@ function frame(t) {
   if (scene.fog) scene.fog.color.copy(FOGC).lerp(new THREE.Color('#050b14'), xr);
   barkU.uBarkS.value = 1 - xr * 0.9; leaves.visible = xr < 0.5; shafts.visible = xr < 0.5;
   sun.intensity *= 1 - xr * 0.6;
+  // opening build: light the bird from the camera side so the first second reads
+  if (t < L(0, 2.1)) { key.intensity = 9; key.distance = 6; key.angle = 0.45; key.position.copy(br(0.9, 0.9, 1.4)); key.target.position.copy(br(0, 0, 0.1)); grade.uniforms.uExpo.value = 1.25; }
+  else { key.intensity = 0; grade.uniforms.uExpo.value = 1; }
   setCamera(t);
   composer.render();
   // --- UI ---

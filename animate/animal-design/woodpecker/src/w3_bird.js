@@ -25,7 +25,7 @@ vec3 feather(vec2 g, float aa, out float h){
   return vec3(body, edge, barb + id * 0.3);
 }`;
 const BUILD_B = `
-  float bp = (vBuildY + 0.55) / 1.0 + (vnoise(vRest.xyz*40.)-0.5)*0.04;
+  float bp = (0.45 - vBuildY) / 1.0 + (vnoise(vRest.xyz*40.)-0.5)*0.04;
   if (bp > uBuild) discard;
   emit += vec3(0.5,0.85,1.0) * sst(0.035, 0.0, uBuild - bp) * step(uBuild, 0.999) * 3.0;`;
 function birdMat(kind, extra = {}) {
