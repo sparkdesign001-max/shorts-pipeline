@@ -1,0 +1,1016 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- "You built a woodpecker" anatomy reel: a pileated woodpecker is designed beat by beat on an old tree in a morning forest.
+     Deterministic: window.render(t) draws the frame for time t. Timeline (line starts, words) comes in window.TL. -->
+<style>
+  @font-face { font-family: 'Archivo'; src: url(/fonts/archivo-black-400-normal.woff2) format('woff2'); }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+</style>
+<script type="importmap">{"imports": {"three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<canvas id="ui" width="1080" height="1920"></canvas>
+<script>window.TL = /*TL*/null;
+addEventListener('error', e => { window.renderError = String(e.message || e); });</script>
+<script type="module">
+import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { BokehPass } from 'three/addons/postprocessing/BokehPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+const W = 1080, H = 1920;
+const TL = window.TL;
+window.DURATION = TL.end;
+const L = (i, a = 0) => (TL.starts[i] ?? 1e6) + a;
+const LE = (i, a = 0) => (TL.starts[i] ?? 1e6) + (TL.durs[i] ?? 0) + a;
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, k) => a + (b - a) * k;
+const smooth = k => { k = clamp(k); return k * k * (3 - 2 * k); };
+const inOut = k => { k = clamp(k); return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2; };
+const outC = k => 1 - Math.pow(1 - clamp(k), 3);
+const back = k => { k = clamp(k); const c = 1.7; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
+const ramp = (t, a, b) => clamp((t - a) / (b - a));
+const win = (t, a, b, f = 0.2) => ramp(t, a, a + f) * (1 - ramp(t, b - f, b));
+const sst = (a, b, x) => { const k = clamp((x - a) / (b - a)); return k * k * (3 - 2 * k); };
+let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+// ---------- renderer + post ----------
+const Q = Number(new URLSearchParams(location.search).get('q') || 0.72);
+const RW = Math.round(W * Q), RH = Math.round(H * Q);
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl'), antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(RW, RH, false);
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.0;
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+const scene = new THREE.Scene();
+scene.background = new THREE.Color('#06080d');
+const camera = new THREE.PerspectiveCamera(35, W / H, 0.003, 80);
+const rt = new THREE.WebGLRenderTarget(RW, RH, { type: THREE.HalfFloatType, samples: 4 });
+const composer = new EffectComposer(renderer, rt);
+composer.setPixelRatio(1); composer.setSize(RW, RH);
+composer.addPass(new RenderPass(scene, camera));
+const bokeh = new BokehPass(scene, camera, { focus: 3, aperture: 0.004, maxblur: 0.004 });
+composer.addPass(bokeh);
+// replace the bokeh gather with a golden-spiral scatter-as-gather (no blocky streaks on fine textures)
+{
+  const m = bokeh.materialBokeh; const fs = m.fragmentShader; const cut = fs.indexOf('void main()');
+  m.fragmentShader = fs.slice(0, cut) + `
+  float coc(vec2 uv){ return abs(clamp((focus + getViewZ(getDepth(uv))) * aperture, -maxblur, maxblur)); }
+  void main() {
+    vec2 asp = vec2(1.0, aspect);
+    float r0 = coc(vUv);
+    vec4 c0 = texture2D(tColor, vUv);
+    vec3 acc = c0.rgb; float ws = 1.0;
+    for (int i = 1; i < 48; i++) {
+      float fi = float(i); float r = sqrt(fi / 48.0) * maxblur; float a = fi * 2.39996;
+      vec2 uv = vUv + vec2(cos(a), sin(a)) * r * asp;
+      float cs = coc(uv);
+      float w = smoothstep(r - 0.0006, r + 0.0006, cs) * mix(1.0, smoothstep(r - 0.0006, r + 0.0006, r0 + 0.0008), 0.5);
+      acc += texture2D(tColor, uv).rgb * w; ws += w;
+    }
+    gl_FragColor = vec4(acc / ws, c0.a);
+  }`;
+  m.needsUpdate = true;
+}
+const bloom = new UnrealBloomPass(new THREE.Vector2(RW / 2, RH / 2), 0.35, 0.5, 0.92);
+composer.addPass(bloom);
+const grade = new ShaderPass({
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uGrey: { value: 0 }, uWipe: { value: -1 }, uVig: { value: 0.55 }, uExpo: { value: 1 }, uRed: { value: 0 } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime, uGrey, uWipe, uVig, uExpo, uRed; varying vec2 vUv;
+  float h(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453); }
+  void main(){
+    vec2 d = vUv-0.5; float r = length(d*vec2(0.62,1.));
+    vec2 ca = d*0.0025;
+    vec3 c = vec3(texture2D(tDiffuse, vUv+ca).r, texture2D(tDiffuse, vUv).g, texture2D(tDiffuse, vUv-ca).b) * uExpo;
+    // "your eyes at night": grey and dark left of the wipe line
+    float side = step(vUv.x, uWipe);
+    float g = dot(c, vec3(0.3,0.59,0.11));
+    vec3 human = vec3(g*0.22) + (h(vUv*vec2(731.,1311.)+uTime)-0.5)*0.05;
+    c = mix(c, human, max(uGrey, side));
+    c = mix(c, vec3(c.r*1.2+0.08, c.g*0.35, c.b*0.35), uRed*(0.5+0.5*smoothstep(0.2,0.7,r)));
+    c *= 1.0 - uVig*smoothstep(0.25, 0.85, r);
+    c += (h(vUv*vec2(1080.,1920.)+fract(uTime*7.3))-0.5)*0.035;
+    gl_FragColor = vec4(c,1.); }`,
+});
+composer.addPass(grade);
+composer.addPass(new OutputPass());
+
+// ---------- shader helpers ----------
+const GLSL_NOISE = `
+float hash13(vec3 p){ p=fract(p*.1031); p+=dot(p,p.zyx+31.32); return fract((p.x+p.y)*p.z); }
+vec3 hash33(vec3 p){ p=fract(p*vec3(.1031,.1030,.0973)); p+=dot(p,p.yxz+33.33); return fract((p.xxy+p.yxx)*p.zyx); }
+float vnoise(vec3 p){ vec3 i=floor(p),f=fract(p); f=f*f*(3.-2.*f);
+  return mix(mix(mix(hash13(i),hash13(i+vec3(1,0,0)),f.x),mix(hash13(i+vec3(0,1,0)),hash13(i+vec3(1,1,0)),f.x),f.y),
+             mix(mix(hash13(i+vec3(0,0,1)),hash13(i+vec3(1,0,1)),f.x),mix(hash13(i+vec3(0,1,1)),hash13(i+vec3(1,1,1)),f.x),f.y),f.z); }
+float fbm(vec3 p){ float s=0.,a=.5; for(int i=0;i<4;i++){ s+=a*vnoise(p); p*=2.03; a*=.5; } return s; }
+vec4 worley(vec3 p){ vec3 i=floor(p),f=fract(p); float d1=9.,d2=9.; vec3 id=vec3(0);
+  for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){ vec3 g=vec3(x,y,z); vec3 o=hash33(i+g); vec3 r=g+o-f; float d=dot(r,r);
+    if(d<d1){ d2=d1; d1=d; id=i+g; } else if(d<d2) d2=d; }
+  return vec4(sqrt(d1),sqrt(d2),hash13(id),hash13(id+7.1)); }
+float sst(float a,float b,float x){ float k=clamp((x-a)/(b-a),0.,1.); return k*k*(3.-2.*k); }
+vec3 bumpN(vec3 pos, vec3 n, float h, float sc){ vec3 dpx=dFdx(pos), dpy=dFdy(pos); float dhx=dFdx(h)*sc, dhy=dFdy(h)*sc; vec3 r1=cross(dpy,n), r2=cross(n,dpx); float det=dot(dpx,r1); vec3 g=sign(det)*(dhx*r1+dhy*r2); return normalize(abs(det)*n - g); }
+`;
+// patch a standard material: frag code sets col (diffuse), bh (bump height), bs (bump scale), rough, emit
+function patchMat(m, key, uniforms, frag, opts = {}) {
+  m.userData.u = uniforms;
+  m.customProgramCacheKey = () => key;
+  m.onBeforeCompile = sh => {
+    Object.assign(sh.uniforms, uniforms);
+    const decl = Object.entries(uniforms).map(([k, v]) => `uniform ${v.type || (typeof v.value === 'number' ? 'float' : v.value.isVector4 ? 'vec4' : v.value.isVector3 ? 'vec3' : v.value.isColor ? 'vec3' : 'vec2')} ${k};`).join('\n');
+    sh.vertexShader = sh.vertexShader.replace('#include <common>', `#include <common>\n${decl}\n${opts.attr ? 'attribute vec4 aRest;' : ''}\nvarying vec4 vRest; varying vec3 vWorld;`)
+      .replace('#include <begin_vertex>', `#include <begin_vertex>\n${opts.attr ? 'vRest = aRest;' : 'vRest = vec4(position, 1.0);'}\n${opts.vtx || ''}`)
+      .replace('#include <worldpos_vertex>', `#include <worldpos_vertex>\nvWorld = (modelMatrix * vec4(transformed,1.0)).xyz;`);
+    if (!sh.vertexShader.includes('vWorld = (')) sh.vertexShader = sh.vertexShader.replace('#include <fog_vertex>', `vWorld = (modelMatrix * vec4(transformed,1.0)).xyz;\n#include <fog_vertex>`);
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>\n${decl}\nvarying vec4 vRest; varying vec3 vWorld;\n${GLSL_NOISE}`)
+      .replace('#include <color_fragment>', `#include <color_fragment>\nvec3 col = diffuseColor.rgb; float bh = 0.0, bs = 0.0, rough = roughness, alpha = 1.0; vec3 emit = vec3(0.);\n${frag}\ndiffuseColor.rgb = col; diffuseColor.a *= alpha;`)
+      .replace('#include <roughnessmap_fragment>', '#include <roughnessmap_fragment>\nroughnessFactor = rough;')
+      .replace('#include <normal_fragment_maps>', '#include <normal_fragment_maps>\nif (bs > 0.0) normal = bumpN(-vViewPosition, normal, bh, bs);')
+      .replace('#include <emissivemap_fragment>', '#include <emissivemap_fragment>\ntotalEmissiveRadiance += emit;');
+  };
+  return m;
+}
+const U = v => ({ value: v });
+
+// ---------- morning forest: sun, sky haze, the old tree (vertical trunk along +y at the origin) ----------
+const R = 0.7;                                  // trunk radius (1 unit ~ 45 cm, the bird is about 1 unit long)
+const FOGC = new THREE.Color('#9fb3a6');
+scene.background = FOGC.clone();
+const hemi = new THREE.HemisphereLight('#d8e6ff', '#4a3c26', 0.75); scene.add(hemi);
+const sun = new THREE.DirectionalLight('#ffe2b8', 3.2); sun.position.set(5, 9, 7); sun.castShadow = true;
+sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.002;
+{ const c = sun.shadow.camera; c.left = -1.2; c.right = 1.2; c.top = 1.2; c.bottom = -1.2; c.near = 0.1; c.far = 30; }
+scene.add(sun, sun.target);
+const fill = new THREE.DirectionalLight('#bcd2ff', 0.6); fill.position.set(-6, 2, 5); scene.add(fill);
+const rimL = new THREE.DirectionalLight('#fff0d0', 0.0); scene.add(rimL, rimL.target);
+const key = new THREE.SpotLight('#fff1dc', 0, 6, 0.5, 0.8, 1.0); scene.add(key, key.target);
+
+// bark: deep vertical furrows between corky plates, moss on the shady side, lichen, plus a peck hole
+const barkU = { uHoleC: U(V(0, 3.31, R)), uHoleR: U(0.0), uBarkS: U(1) };
+const barkFrag = `
+  vec3 P = vWorld;
+  float ang = atan(P.x, P.z); float rr = length(P.xz);
+  vec2 bc = vec2(ang * ${R.toFixed(2)}, P.y);
+  vec3 q = vec3(bc.x * 7.0, bc.y * 1.6, 0.0);
+  q.x += (fbm(vec3(bc * vec2(2.0, 0.7), 3.0)) - 0.5) * 2.2;
+  vec4 w = worley(q);
+  float plate = sst(0.0, 0.32, w.y - w.x);
+  float aa = 1.0 - sst(0.003, 0.02, length(fwidth(P)));
+  float fine = mix(0.5, vnoise(vec3(bc * vec2(90., 30.), 1.)) * 0.6 + vnoise(vec3(bc * vec2(260., 120.), 2.)) * 0.4, aa);
+  float flake = sst(0.55, 0.75, vnoise(vec3(bc * vec2(18., 9.), 5.)));
+  vec3 c = mix(vec3(0.2,0.16,0.12), vec3(0.47,0.41,0.34), plate * (0.65 + 0.35 * w.z));
+  c = mix(c, vec3(0.56,0.52,0.46), flake * plate * 0.5);
+  c *= 0.78 + 0.32 * fine;
+  // moss in the furrows and on the north side, pale lichen rosettes on the plates
+  float moss = sst(0.35, 0.75, fbm(vec3(bc * 3.0, 7.0))) * (1.0 - plate * 0.6) * sst(0.5, -0.4, sin(ang + 0.6));
+  c = mix(c, mix(vec3(0.16,0.25,0.07), vec3(0.3,0.4,0.12), fine), moss * 0.85);
+  vec4 lw = worley(vec3(bc * 9.0, 11.0));
+  float lich = sst(0.32, 0.18, lw.x) * step(0.72, lw.z) * plate;
+  c = mix(c, vec3(0.62,0.68,0.55) * (0.8 + 0.3 * fine), lich * 0.8);
+  bh = plate * 1.4 + fine * 0.5 + flake * plate * 0.4 + lich * 0.3; bs = 0.022;
+  rough = 0.9;
+  // fresh peck hole: pale chipped rim, dark inside
+  if (uHoleR > 0.0) {
+    vec3 hd = P - uHoleC; hd.z *= 0.0; float dh = length(vec2(hd.x * 1.1, hd.y * 0.85));
+    float chew = (vnoise(P * 140.) - 0.5) * 0.25 * uHoleR;
+    float inside = 1.0 - sst(uHoleR - 0.004, uHoleR + 0.002, dh + chew);
+    float rim = (1.0 - sst(uHoleR, uHoleR * 1.9 + 0.01, dh + chew)) * (1.0 - inside);
+    vec3 fresh = mix(vec3(0.78,0.62,0.42), vec3(0.9,0.76,0.55), mix(0.5, vnoise(P * 300.), aa));
+    c = mix(c, fresh, rim * 0.95);
+    float deep = sst(uHoleR, 0.0, dh);
+    c = mix(c, mix(vec3(0.32,0.2,0.1), vec3(0.06,0.035,0.02), deep), inside);
+    bh = mix(bh, -1.5 - deep * 3.0 + vnoise(P * 220.) * 0.6 * aa, inside) + rim * vnoise(P * 400.) * 0.6 * aa;
+    rough = mix(rough, 0.95, rim + inside);
+  }
+  col = c * uBarkS;`;
+const barkMat = patchMat(new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.9 }), 'bark', barkU, barkFrag);
+// trunk geometry with real furrows (displaced), so the silhouette is rough too
+function trunkGeo(r, h, y0, segR, segH, seedOff = 0) {
+  const g = new THREE.CylinderGeometry(r, r * 1.04, h, segR, segH, true); g.translate(0, y0 + h / 2, 0);
+  const P = g.attributes.position;
+  const hsh = (x, y) => { const s = Math.sin(x * 127.1 + y * 311.7 + seedOff) * 43758.5453; return s - Math.floor(s); };
+  const vn = (x, y) => { const ix = Math.floor(x), iy = Math.floor(y), fx = x - ix, fy = y - iy, sx = fx * fx * (3 - 2 * fx), sy = fy * fy * (3 - 2 * fy);
+    return (hsh(ix, iy) * (1 - sx) + hsh(ix + 1, iy) * sx) * (1 - sy) + (hsh(ix, iy + 1) * (1 - sx) + hsh(ix + 1, iy + 1) * sx) * sy; };
+  for (let i = 0; i < P.count; i++) {
+    const x = P.getX(i), y = P.getY(i), z = P.getZ(i), a = Math.atan2(x, z), rr = Math.hypot(x, z);
+    const u = a * r * 7 + (vn(a * r * 2, y * 0.7) - 0.5) * 2.2;
+    const fur = Math.pow(Math.abs(Math.sin(u * Math.PI * 0.5)), 0.35);
+    const d = rr * (1 + 0.025 * fur + 0.02 * (vn(a * 3, y * 0.5) - 0.5));
+    P.setXYZ(i, x / rr * d, y, z / rr * d);
+  }
+  g.computeVertexNormals(); return g;
+}
+const trunk = new THREE.Mesh(trunkGeo(R, 30, -8, 220, 420), barkMat); trunk.receiveShadow = true; trunk.castShadow = true; scene.add(trunk);
+// a side branch stub up high (gives the tree scale)
+const stub = new THREE.Mesh(trunkGeo(0.16, 2.2, 0, 40, 40, 3), barkMat); stub.rotation.z = -1.1; stub.position.set(0.55, 5.2, 0.15); stub.castShadow = true; scene.add(stub);
+
+// forest behind: more trunks fading into the haze, light shafts
+const far = new THREE.Group(); scene.add(far);
+{
+  const farMat = new THREE.MeshStandardMaterial({ color: '#4e463c', roughness: 1 });
+  const g0 = trunkGeo(1, 30, -8, 32, 30, 7);
+  const spots = [[-2.6, -3.5, 0.55], [2.9, -4.5, 0.7], [-5.5, -8, 0.9], [5.2, -9, 0.8], [-1.0, -11, 0.75], [1.8, -15, 1.0], [-8, -14, 1.1], [8.5, -16, 1.0], [-4, -20, 1.2], [4, -24, 1.3], [-11, -24, 1.2], [12, -22, 1.1], [0, -28, 1.4], [-3.8, 3.5, 0.5], [4.5, 2.8, 0.45]];
+  spots.forEach(([x, z, r]) => { const m = new THREE.Mesh(g0, farMat); m.scale.set(r, 1, r); m.position.set(x, 0, z); far.add(m); });
+  // canopy suggestion: dark leaf clumps high up
+}
+scene.fog = new THREE.FogExp2(FOGC, 0.055);
+const shaftTex = (() => { const c = document.createElement('canvas'); c.width = 64; c.height = 256; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 64, 0); gr.addColorStop(0, 'rgba(255,240,200,0)'); gr.addColorStop(0.5, 'rgba(255,236,190,1)'); gr.addColorStop(1, 'rgba(255,240,200,0)');
+  g.fillStyle = gr; g.fillRect(0, 0, 64, 256); const g2 = g.createLinearGradient(0, 0, 0, 256); g2.addColorStop(0, 'rgba(0,0,0,0)'); g2.addColorStop(0.25, 'rgba(0,0,0,1)'); g2.addColorStop(1, 'rgba(0,0,0,0)');
+  g.globalCompositeOperation = 'destination-in'; g.fillStyle = g2; g.fillRect(0, 0, 64, 256); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const shafts = new THREE.Group(); scene.add(shafts);
+for (let i = 0; i < 9; i++) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(1.4 + rnd() * 1.8, 26), new THREE.MeshBasicMaterial({ map: shaftTex, transparent: true, opacity: 0.12 + rnd() * 0.1, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide }));
+  m.position.set(-9 + i * 2.3 + rnd(), 6, -6 - rnd() * 10); m.rotation.z = 0.45; m.rotation.y = (rnd() - 0.5) * 0.4; shafts.add(m);
+}
+// floating pollen / dust in the sun
+const motes = (() => { const n = 400, g = new THREE.BufferGeometry(), p = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { p[i * 3] = (rnd() - 0.5) * 5; p[i * 3 + 1] = 1 + rnd() * 5; p[i * 3 + 2] = R + rnd() * 4; }
+  g.setAttribute('position', new THREE.BufferAttribute(p, 3));
+  const m = new THREE.Points(g, new THREE.PointsMaterial({ color: '#fff1cf', size: 0.012, transparent: true, opacity: 0.7, blending: THREE.AdditiveBlending, depthWrite: false })); scene.add(m); return m; })();
+
+// leafy sprays in the foreground (blurred by the depth of field)
+const leafMat = patchMat(new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.55, side: THREE.DoubleSide }), 'leaf', {}, `
+  vec2 uv = vRest.xy; float vein = 1.0 - sst(0.0, 0.012, abs(uv.x));
+  col = mix(vec3(0.16,0.3,0.07), vec3(0.34,0.5,0.12), vnoise(vRest.xyz*30.+vRest.w*7.)); col = mix(col, vec3(0.5,0.6,0.25), vein*0.6); bh = vein; bs = 0.004;
+  emit += vec3(0.25,0.4,0.05) * 0.15;`, { attr: true });
+function leafGeo() {
+  const g = new THREE.PlaneGeometry(0.34, 0.42, 6, 8); const P = g.attributes.position, rest = new Float32Array(P.count * 4);
+  for (let i = 0; i < P.count; i++) { const x = P.getX(i), y = P.getY(i) + 0.21; const w = Math.sin(Math.PI * clamp(y / 0.42)) * 0.17 * (1 - y / 0.6) + 0.002; P.setXYZ(i, x / 0.17 * w, y, -Math.abs(x) * 0.35 + y * y * 0.4); rest.set([x / 0.17 * w, y, 0, 0], i * 4); }
+  g.setAttribute('aRest', new THREE.BufferAttribute(rest, 4)); g.computeVertexNormals(); return g;
+}
+const leaves = new THREE.Group(); scene.add(leaves);
+function spray(pts, n, s = 1) {
+  const lg = leafGeo(); const c = new THREE.CatmullRomCurve3(pts.map(p => V(...p)));
+  const st = new THREE.Mesh(new THREE.TubeGeometry(c, 40, 0.012 * s, 6), new THREE.MeshStandardMaterial({ color: '#3a2b1c', roughness: 0.9 })); leaves.add(st);
+  for (let i = 0; i < n; i++) { const u = 0.15 + rnd() * 0.85, p = c.getPoint(u); const l = new THREE.Mesh(lg, leafMat); l.position.copy(p); l.rotation.set(rnd() * 6.28, rnd() * 6.28, rnd() * 6.28); l.scale.setScalar((0.7 + rnd() * 0.6) * s); l.castShadow = true; leaves.add(l); }
+}
+spray([[-2.2, 1.6, 2.6], [-1.4, 2.0, 2.4], [-0.9, 2.2, 2.7]], 16);
+spray([[2.4, 4.4, 2.2], [1.6, 4.1, 2.5], [1.0, 4.3, 2.9]], 16);
+spray([[-2.4, 3.9, 1.4], [-1.6, 3.6, 1.7]], 10);
+
+// ---------- SDF tools (body mesh) ----------
+function roundCone(a, b, r1, r2) {
+  const ba = [b[0] - a[0], b[1] - a[1], b[2] - a[2]], l2 = ba[0] ** 2 + ba[1] ** 2 + ba[2] ** 2, rr = r1 - r2, a2 = l2 - rr * rr, il2 = 1 / l2;
+  return (x, y, z) => {
+    const px = x - a[0], py = y - a[1], pz = z - a[2];
+    const yy = px * ba[0] + py * ba[1] + pz * ba[2], zz = yy - l2;
+    const qx = px * l2 - ba[0] * yy, qy = py * l2 - ba[1] * yy, qz = pz * l2 - ba[2] * yy;
+    const x2 = qx * qx + qy * qy + qz * qz, y2 = yy * yy * l2, z2 = zz * zz * l2;
+    const k = Math.sign(rr) * rr * rr * x2;
+    if (Math.sign(zz) * a2 * z2 > k) return Math.sqrt(x2 + z2) * il2 - r2;
+    if (Math.sign(yy) * a2 * y2 < k) return Math.sqrt(x2 + y2) * il2 - r1;
+    return (Math.sqrt(x2 * a2 * il2) + yy * rr) * il2 - r1;
+  };
+}
+function ellipsoid(c, r, deg = 0, yaw = 0) {
+  const cs = Math.cos(-deg * Math.PI / 180), sn = Math.sin(-deg * Math.PI / 180), cy = Math.cos(-yaw * Math.PI / 180), sy = Math.sin(-yaw * Math.PI / 180);
+  return (x, y, z) => {
+    let px = x - c[0], py = y - c[1], pz = z - c[2];
+    const qx = px * cy - pz * sy, qz = px * sy + pz * cy; px = qx; pz = qz;
+    const lx = px * cs - py * sn, ly = px * sn + py * cs;
+    const k0 = Math.hypot(lx / r[0], ly / r[1], pz / r[2]), k1 = Math.hypot(lx / (r[0] * r[0]), ly / (r[1] * r[1]), pz / (r[2] * r[2]));
+    return k0 * (k0 - 1) / (k1 || 1e-9);
+  };
+}
+const smin = (a, b, k) => { const h = Math.max(k - Math.abs(a - b), 0) / k; return Math.min(a, b) - h * h * k * 0.25; };
+const smax = (a, b, k) => -smin(-a, -b, k);
+function sdfOf(list) { return (x, y, z) => { let d = 1e9; for (const [f, k, m] of list) { const v = m ? f(x, y, Math.abs(z)) : f(x, y, z); d = d > 1e8 ? v : smin(d, v, k); } return d; }; }
+function field(sdf, min, max, h) {
+  const nx = Math.ceil((max[0] - min[0]) / h) + 1, ny = Math.ceil((max[1] - min[1]) / h) + 1, nz = Math.ceil((max[2] - min[2]) / h) + 1;
+  const F = new Float32Array(nx * ny * nz);
+  for (let k = 0; k < nz; k++) for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) F[i + nx * (j + ny * k)] = sdf(min[0] + i * h, min[1] + j * h, min[2] + k * h);
+  return { F, nx, ny, nz, min, h, sdf };
+}
+function nets(fd, inset = 0) {
+  const { F, nx, ny, nz, min, h, sdf } = fd;
+  const val = (i, j, k) => F[i + nx * (j + ny * k)] + inset;
+  const cid = new Int32Array((nx - 1) * (ny - 1) * (nz - 1)).fill(-1);
+  const pos = [], nor = [], idx = [];
+  const corners = [[0, 0, 0], [1, 0, 0], [0, 1, 0], [1, 1, 0], [0, 0, 1], [1, 0, 1], [0, 1, 1], [1, 1, 1]];
+  const edges = [[0, 1], [2, 3], [4, 5], [6, 7], [0, 2], [1, 3], [4, 6], [5, 7], [0, 4], [1, 5], [2, 6], [3, 7]];
+  const cv = new Float32Array(8);
+  for (let k = 0; k < nz - 1; k++) for (let j = 0; j < ny - 1; j++) for (let i = 0; i < nx - 1; i++) {
+    let mask = 0;
+    for (let c = 0; c < 8; c++) { const o = corners[c]; cv[c] = val(i + o[0], j + o[1], k + o[2]); if (cv[c] < 0) mask |= 1 << c; }
+    if (mask === 0 || mask === 255) continue;
+    let sx = 0, sy = 0, sz = 0, n = 0;
+    for (const [a, b] of edges) {
+      if ((cv[a] < 0) === (cv[b] < 0)) continue;
+      const t = cv[a] / (cv[a] - cv[b]), A = corners[a], B = corners[b];
+      sx += A[0] + (B[0] - A[0]) * t; sy += A[1] + (B[1] - A[1]) * t; sz += A[2] + (B[2] - A[2]) * t; n++;
+    }
+    const x = min[0] + (i + sx / n) * h, y = min[1] + (j + sy / n) * h, z = min[2] + (k + sz / n) * h;
+    cid[i + (nx - 1) * (j + (ny - 1) * k)] = pos.length / 3; pos.push(x, y, z);
+    const e = h * 0.5, gx = sdf(x + e, y, z) - sdf(x - e, y, z), gy = sdf(x, y + e, z) - sdf(x, y - e, z), gz = sdf(x, y, z + e) - sdf(x, y, z - e), gl = Math.hypot(gx, gy, gz) || 1;
+    nor.push(gx / gl, gy / gl, gz / gl);
+  }
+  const C = (i, j, k) => cid[i + (nx - 1) * (j + (ny - 1) * k)];
+  for (let k = 1; k < nz - 1; k++) for (let j = 1; j < ny - 1; j++) for (let i = 1; i < nx - 1; i++) {
+    const v0 = val(i, j, k) < 0;
+    if (v0 !== (val(i + 1, j, k) < 0)) { const a = C(i, j - 1, k - 1), b = C(i, j, k - 1), c = C(i, j, k), d = C(i, j - 1, k); if (a >= 0 && b >= 0 && c >= 0 && d >= 0) v0 ? idx.push(a, b, c, a, c, d) : idx.push(a, c, b, a, d, c); }
+    if (v0 !== (val(i, j + 1, k) < 0)) { const a = C(i - 1, j, k - 1), b = C(i - 1, j, k), c = C(i, j, k), d = C(i, j, k - 1); if (a >= 0 && b >= 0 && c >= 0 && d >= 0) v0 ? idx.push(a, b, c, a, c, d) : idx.push(a, c, b, a, d, c); }
+    if (v0 !== (val(i, j, k + 1) < 0)) { const a = C(i - 1, j - 1, k), b = C(i, j - 1, k), c = C(i, j, k), d = C(i - 1, j, k); if (a >= 0 && b >= 0 && c >= 0 && d >= 0) v0 ? idx.push(a, b, c, a, c, d) : idx.push(a, c, b, a, d, c); }
+  }
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  const rest = new Float32Array(pos.length / 3 * 4);
+  for (let i = 0; i < pos.length / 3; i++) rest.set([pos[i * 3], pos[i * 3 + 1], pos[i * 3 + 2], nor[i * 3 + 1]], i * 4);
+  g.setAttribute('aRest', new THREE.BufferAttribute(rest, 4));
+  g.setIndex(idx);
+  return g;
+}
+const restify = (g, off = [0, 0, 0], dors = null) => { const P = g.attributes.position, N = g.attributes.normal, r = new Float32Array(P.count * 4); for (let i = 0; i < P.count; i++) r.set([P.getX(i) + off[0], P.getY(i) + off[1], P.getZ(i) + off[2], dors ?? N.getY(i)], i * 4); g.setAttribute('aRest', new THREE.BufferAttribute(r, 4)); return g; };
+
+// ---------- dynamic tube (limbs, toes, tail, tongue): rings of an ellipse along a centre line ----------
+// rest coordinates: aRest.x = rest0 + distance along, aRest.yz = ring offset, aRest.w = dorsal factor (sin of ring angle)
+class Tube {
+  constructor(nAlong, nRad, mat, parent) {
+    this.na = nAlong; this.nr = nRad;
+    const n = nAlong * (nRad + 1);
+    const g = new THREE.BufferGeometry();
+    this.pos = new Float32Array(n * 3); this.nor = new Float32Array(n * 3); this.rest = new Float32Array(n * 4);
+    g.setAttribute('position', new THREE.BufferAttribute(this.pos, 3));
+    g.setAttribute('normal', new THREE.BufferAttribute(this.nor, 3));
+    g.setAttribute('aRest', new THREE.BufferAttribute(this.rest, 4));
+    const idx = [];
+    for (let i = 0; i < nAlong - 1; i++) for (let j = 0; j < nRad; j++) { const a = i * (nRad + 1) + j, b = a + nRad + 1; idx.push(a, b, a + 1, a + 1, b, b + 1); }
+    g.setIndex(idx);
+    this.geo = g; this.mesh = new THREE.Mesh(g, mat); this.mesh.frustumCulled = false; this.mesh.castShadow = true; this.mesh.receiveShadow = true;
+    if (parent) parent.add(this.mesh);
+  }
+  // pts: array (nAlong) of Vector3 centres; up: preferred dorsal direction (Vector3 or array); rw/rh: functions of u (0..1) or arrays; rest0: rest x offset
+  set(pts, up, rw, rh, rest0 = 0, restScale = 1) {
+    const na = this.na, nr = this.nr, T = new THREE.Vector3(), S = new THREE.Vector3(), Up = new THREE.Vector3(), N = new THREE.Vector3();
+    let along = 0;
+    for (let i = 0; i < na; i++) {
+      const p = pts[i];
+      if (i < na - 1) T.subVectors(pts[i + 1], p); else T.subVectors(p, pts[i - 1]);
+      if (i > 0 && i < na - 1) T.subVectors(pts[i + 1], pts[i - 1]);
+      T.normalize();
+      const u0 = Array.isArray(up) ? up[i] : up;
+      S.crossVectors(T, u0); if (S.lengthSq() < 1e-8) S.set(0, 0, 1); S.normalize(); Up.crossVectors(S, T).normalize();
+      if (i > 0) along += p.distanceTo(pts[i - 1]);
+      const u = i / (na - 1), a = typeof rw === 'function' ? rw(u) : rw[i], b = typeof rh === 'function' ? rh(u) : rh[i];
+      for (let j = 0; j <= nr; j++) {
+        const th = j / nr * Math.PI * 2, c = Math.cos(th), s = Math.sin(th), k = (i * (nr + 1) + j);
+        this.pos[k * 3] = p.x + S.x * c * a + Up.x * s * b; this.pos[k * 3 + 1] = p.y + S.y * c * a + Up.y * s * b; this.pos[k * 3 + 2] = p.z + S.z * c * a + Up.z * s * b;
+        N.set(0, 0, 0).addScaledVector(S, c * b).addScaledVector(Up, s * a).normalize();
+        this.nor[k * 3] = N.x; this.nor[k * 3 + 1] = N.y; this.nor[k * 3 + 2] = N.z;
+        this.rest[k * 4] = rest0 + along * restScale; this.rest[k * 4 + 1] = s * b; this.rest[k * 4 + 2] = c * a; this.rest[k * 4 + 3] = s;
+      }
+    }
+    this.geo.attributes.position.needsUpdate = true; this.geo.attributes.normal.needsUpdate = true; this.geo.attributes.aRest.needsUpdate = true;
+    this.geo.computeBoundingSphere();
+  }
+}
+function curvePts(ctrl, n) { const c = new THREE.CatmullRomCurve3(ctrl, false, 'centripetal'); return c.getSpacedPoints(n - 1); }
+
+// ---------- the woodpecker (pileated): local frame y = up the trunk, z = out from the bark (bark at z = 0), faces -z ----------
+const BY = 3.0;
+const BIRD = new THREE.Group(); BIRD.position.set(0, BY, R + 0.012); scene.add(BIRD);
+const FOOT = V(0, -0.13, 0.03);                             // body rocks about the feet
+const BODYP = new THREE.Group(); BODYP.position.copy(FOOT); BIRD.add(BODYP);
+const BODY = new THREE.Group(); BODY.position.copy(FOOT).negate(); BODYP.add(BODY);
+const NECK = V(0, 0.27, 0.215);
+const HEADP = new THREE.Group(); HEADP.position.copy(NECK); BODY.add(HEADP);
+const BU = { uGhost: U(0), uTime: U(0), uBuild: U(1), uBristle: U(1), uWet: U(0), uBoneA: U(1) };
+const rx = (f, deg, py = 0, pz = 0) => { const c = Math.cos(deg * Math.PI / 180), s = Math.sin(deg * Math.PI / 180); return (x, y, z) => { const yy = y - py, zz = z - pz; return f(x, py + yy * c + zz * s, pz - yy * s + zz * c); }; };
+
+// shared feather shading: overlapping down-pointing feathers in (u, v), fine barbs up close, black with a blue-green sheen
+const FEATHER_GLSL = `
+vec3 feather(vec2 g, float aa, out float h){
+  float r = floor(g.y); g.x += mod(r, 2.0) * 0.5;
+  vec2 f = fract(g); float id = hash13(vec3(floor(g.x), r, 3.0));
+  vec2 d = (f - vec2(0.5, 0.05)) * vec2(1.0, 0.62);
+  float e = length(d);
+  float body = sst(1.0, 0.0, e);
+  float edge = sst(0.62, 0.5, e) * sst(0.36, 0.5, e);
+  float barb = 0.5;
+  float shaft = 1.0 - sst(0.0, 0.03, abs(f.x - 0.5));
+  h = body * 0.8 + barb * 0.15 + shaft * 0.1 * aa;
+  return vec3(body, edge, barb + id * 0.3);
+}`;
+const BUILD_B = `
+  float bp = (vBuildY + 0.55) / 1.0 + (vnoise(vRest.xyz*40.)-0.5)*0.04;
+  if (bp > uBuild) discard;
+  emit += vec3(0.5,0.85,1.0) * sst(0.035, 0.0, uBuild - bp) * step(uBuild, 0.999) * 3.0;`;
+function birdMat(kind, extra = {}) {
+  const own = { uSide: U(1) };
+  const m = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.5, sheen: 0.6, sheenRoughness: 0.4, sheenColor: new THREE.Color('#4a5a6a'), ...extra });
+  let frag = BUILD_B;
+  if (kind === 'body' || kind === 'head') frag += `
+    vec3 P = vRest.xyz;
+    float aa = 1.0 - sst(0.0003, 0.0012, length(fwidth(P)));
+    ${kind === 'body' ? `
+    vec2 g = vec2(atan(P.x, P.z - 0.12) * 0.13, P.y) * vec2(60., 46.) + vec2(vnoise(P*40.), vnoise(P*40.+3.)) * 1.2;
+    bool wing = abs(P.x) > 0.055 && P.z > 0.16 && P.y < 0.12;
+    if (wing) g = vec2(P.z * 60. + abs(P.x) * 30., P.y * 14.0) + vec2(vnoise(P*30.)) * 0.6;` : `
+    vec2 g = vec2(atan(P.x, P.z + 0.02) * 0.07, P.y + max(P.z, 0.0) * 0.4) * vec2(130., 100.) + vec2(vnoise(P*80.), vnoise(P*80.+3.)) * 1.2;`}
+    float fh; vec3 F = feather(g, aa, fh);
+    float fv = vnoise(P * 260.) * 0.5 + vnoise(P * 70.) * 0.5;
+    vec3 black = vec3(0.022, 0.022, 0.026), white = vec3(0.86, 0.85, 0.8), red = vec3(0.78, 0.05, 0.04);
+    float m = 0.0, rd = 0.0;
+    ${kind === 'body' ? `
+    // white stripe down the side of the neck to the shoulder
+    float zc = 0.205 - (0.27 - P.y) * 0.2;
+    float neckS = sst(0.012, 0.004, abs(P.z - zc)) * sst(0.028, 0.045, abs(P.x)) * sst(0.02, 0.09, P.y) * sst(0.3, 0.26, P.y);
+    m = max(m, neckS);
+    // white underwing flash hidden at rest; pale chin where the neck meets the head
+    m = max(m, sst(0.22, 0.27, P.y) * sst(0.18, 0.16, P.z) * 0.85);` : `
+    float sideK = sst(0.02, 0.05, abs(P.x));
+    // red crest (and forehead), black eye stripe, white brow line, white face stripe to the neck, red moustache
+    rd = sst(0.088, 0.1, P.y + P.z * 0.25);
+    float brow = sst(0.006, 0.002, abs(P.y - 0.094 - P.z * 0.02)) * sst(-0.03, -0.01, P.z) * sideK;
+    float face = sst(0.012, 0.004, abs(P.y - 0.04 + P.z * 0.18)) * sst(-0.085, -0.06, P.z) * sideK;
+    float chin = sst(0.025, 0.005, P.y) * sst(0.0, -0.04, P.z);
+    float must = sst(0.008, 0.003, abs(P.y - 0.022 + P.z * 0.05)) * sst(-0.08, -0.06, P.z) * sst(0.03, 0.0, P.z) * sideK;
+    m = max(max(brow, face), chin * 0.9) * (1.0 - rd);
+    rd = max(rd, must);`}
+    float fe = (F.x - 0.5) * 0.25 + (fv - 0.5) * 0.4;
+    m = sst(0.3, 0.7, m + fe); rd = sst(0.3, 0.7, rd + fe);
+    vec3 c = mix(black, white, m);
+    c = mix(c, red * (0.85 + 0.3 * fv), rd);
+    // feather structure: lit body, darker overlaps, soft fluffy edge
+    c *= 0.86 + 0.1 * F.x + 0.24 * fv;
+    c = mix(c, c * 0.85, F.y * 0.2);
+    c *= 0.94 + 0.08 * (F.z - 0.5);
+    bh = F.x * 0.7 + F.z * 0.15 * aa + fv * 0.4; bs = ${kind === 'body' ? '0.0009' : '0.0005'};
+    rough = mix(0.42, 0.65, max(m, rd));
+    float rimF = pow(1. - abs(dot(normalize(vNormal), normalize(vViewPosition))), 3.);
+    emit += mix(vec3(0.05,0.08,0.09), c * 0.4, max(m, rd)) * rimF * 0.5;
+    col = c;
+    if (uGhost > 0.0) {
+      vec3 gc = vec3(0.35,0.75,1.0) * (0.12 + rimF*1.7);
+      col = mix(col, vec3(0.0), uGhost*0.95); emit = mix(emit, gc, uGhost);
+      alpha = mix(1.0, 0.08 + rimF*0.6, uGhost); bs *= 1.0 - uGhost;
+    }`;
+  if (kind === 'beak') frag += `
+    vec3 P = vRest.xyz; float n = vnoise(P*vec3(60.,60.,900.));
+    float tipK = sst(-0.17, -0.21, P.z);
+    float ridge = 1.0 - sst(0.0, 0.006, abs(P.x)) ; ridge *= sst(0.04, 0.06, P.y);
+    vec3 c = mix(vec3(0.035,0.035,0.04), vec3(0.085,0.082,0.08), n);
+    c = mix(c, vec3(0.3,0.28,0.25), tipK*0.6);
+    c = mix(c, c * 1.8, ridge * 0.5);
+    c *= 0.85 + 0.3 * vnoise(P * vec3(300., 300., 30.));
+    float seam = 1.0 - sst(0.0, 0.0018, abs(P.y - 0.042 - (P.z + 0.06) * 0.03));
+    c *= 1.0 - seam * 0.8;
+    // nostril slits at the base
+    float nos = 1.0 - sst(0.0015, 0.003, abs(P.y - 0.058 - (P.z + 0.07) * 0.12)) ; nos *= sst(-0.064, -0.07, P.z) * sst(-0.1, -0.09, P.z) * sst(0.005, 0.012, abs(P.x));
+    c = mix(c, vec3(0.0), nos);
+    col = c; bh = n*0.5 + vnoise(P*vec3(200.,200.,40.))*0.5 + ridge * 0.6; bs = 0.0005; rough = mix(0.55, 0.4, tipK);
+    float rimF = pow(1. - abs(dot(normalize(vNormal), normalize(vViewPosition))), 3.);
+    if (uGhost > 0.0) { col = mix(col, vec3(0.), uGhost*0.9); emit += vec3(0.35,0.75,1.0)*(0.12+rimF*1.5)*uGhost; alpha = mix(1.0, 0.1 + rimF*0.6, uGhost); }`;
+  if (kind === 'bone') frag += `
+    float n = vnoise(vRest.xyz*300.);
+    col = mix(vec3(0.76,0.71,0.62), vec3(0.95,0.92,0.85), n); bh = n; bs = 0.0003; rough = 0.5;
+    float rimB = pow(1. - abs(dot(normalize(vNormal), normalize(vViewPosition))), 2.); alpha = mix(1.0, 0.1 + rimB * 0.8, 1.0 - uBoneA); emit += vec3(0.9,0.85,0.7) * rimB * (1.0 - uBoneA) * 0.4;`;
+  if (kind === 'brain') frag += `
+    vec3 P = vRest.xyz; float n = fbm(P*420.);
+    col = mix(vec3(0.75,0.38,0.42), vec3(0.95,0.62,0.62), n); bh = n; bs = 0.0004; rough = 0.35;
+    emit += vec3(1.0,0.1,0.05) * uSide * 1.5;`;
+  if (kind === 'leg') frag += `
+    vec3 P = vRest.xyz; vec4 w = worley(vec3(P.x*900., P.y*700., P.z*700.));
+    float band = fract(P.x * 260.0); float sc = sst(0.0, 0.15, band) * sst(1.0, 0.8, band) * (0.7 + 0.3 * sst(0.0, 0.25, w.y-w.x));
+    col = mix(vec3(0.13,0.13,0.14), vec3(0.3,0.29,0.28), sc*(0.6+0.4*w.z)); bh = sc; bs = 0.0003; rough = 0.55;`;
+  if (kind === 'tongue') frag += `
+    vec3 P = vRest.xyz; float n = vnoise(P*vec3(80.,600.,600.));
+    col = mix(vec3(0.72,0.38,0.4), vec3(0.9,0.55,0.55), n); bh = n; bs = 0.0003;
+    rough = mix(0.45, 0.06, uWet); emit += vec3(0.9,0.8,1.0) * uWet * pow(1. - abs(dot(normalize(vNormal), normalize(vViewPosition))), 4.) * 0.4;`;
+  patchMat(m, 'wp-' + kind, { ...BU, ...own }, frag, { attr: true, vtx: 'vBuildY = (modelMatrix * vec4(position,1.0)).y - ' + BY.toFixed(2) + ';' });
+  const ob = m.onBeforeCompile;
+  m.onBeforeCompile = sh => { ob(sh);
+    sh.vertexShader = sh.vertexShader.replace('varying vec4 vRest;', 'varying vec4 vRest; varying float vBuildY;');
+    sh.fragmentShader = sh.fragmentShader.replace('varying vec4 vRest;', 'varying vec4 vRest; varying float vBuildY;').replace('void main() {', FEATHER_GLSL + '\nvoid main() {');
+  };
+  return m;
+}
+const bodyMat = birdMat('body'), headMat = birdMat('head'), beakMat = birdMat('beak', { sheen: 0, clearcoat: 0.15, clearcoatRoughness: 0.5 });
+const boneMat = birdMat('bone', { sheen: 0, transparent: true }), brainMat = birdMat('brain', { sheen: 0, clearcoat: 0.8 }), legMat = birdMat('leg', { sheen: 0 });
+const tongueMat = birdMat('tongue', { sheen: 0, clearcoat: 1, clearcoatRoughness: 0.05 });
+[bodyMat, headMat, beakMat].forEach(m => { m.transparent = true; });
+
+// body: torso, wings folded on the back, neck, rump
+const bodySDF = sdfOf([
+  [rx(ellipsoid([0, 0.03, 0.165], [0.095, 0.185, 0.092]), -14, 0.03, 0.165), 0.05],
+  [roundCone([0, -0.06, 0.15], [0, -0.21, 0.105], 0.075, 0.032), 0.07],
+  [roundCone([0, 0.12, 0.19], [0, 0.29, 0.215], 0.062, 0.05), 0.06],
+  [(x, y, z) => roundCone([0.062, 0.1, 0.215], [0.03, -0.25, 0.165], 0.05, 0.012)(0.062 + (x - 0.062) * 1.7, y, z), 0.04, true],
+]);
+const bodyF = (x, y, z) => smax(bodySDF(x, y, z), 0.035 - z, 0.03);
+const bodyMesh = new THREE.Mesh(nets(field(bodyF, [-0.17, -0.3, 0.0], [0.17, 0.34, 0.33], 0.0042)), bodyMat);
+bodyMesh.castShadow = bodyMesh.receiveShadow = true; BODY.add(bodyMesh);
+
+// head (pivot at the neck): round skull, swept-back red crest, socket for the eye
+const EYE = [0.054, 0.072, -0.03], ER = 0.0115;
+const headSDF = (() => { const f = sdfOf([
+    [ellipsoid([0, 0.055, -0.005], [0.066, 0.068, 0.08]), 0.04],
+    [rx(ellipsoid([0, 0.1, 0.045], [0.03, 0.045, 0.085]), 28, 0.1, 0.045), 0.04],
+    [rx(ellipsoid([0, 0.118, 0.11], [0.018, 0.026, 0.05]), 40, 0.118, 0.11), 0.03],
+    [roundCone([0, 0.12, 0.08], [0, 0.135, 0.175], 0.022, 0.004), 0.03],
+    [roundCone([0, -0.06, 0.0], [0, 0.03, -0.01], 0.056, 0.058), 0.04],
+    [ellipsoid([0, 0.045, -0.06], [0.034, 0.03, 0.03]), 0.03],
+  ]);
+  return (x, y, z) => { let d = f(x, y, z); const ex = Math.abs(x) - EYE[0], ey = y - EYE[1], ez = z - EYE[2];
+    d = smin(d, Math.hypot(ex * 1.2, ey, ez) - ER * 1.25, 0.012); d = smax(d, -(Math.hypot(ex - 0.004, ey, ez) - ER * 0.98), 0.004); return d; };
+})();
+const headMesh = new THREE.Mesh(nets(field(headSDF, [-0.085, -0.07, -0.1], [0.085, 0.17, 0.2], 0.0022)), headMat);
+headMesh.castShadow = headMesh.receiveShadow = true; HEADP.add(headMesh);
+// chisel beak: wedge-shaped, slightly flattened sideways
+const beakSDF = (x, y, z) => roundCone([0, 0.046, -0.06], [0, 0.041, -0.215], 0.026, 0.002)(x * 1.45, y + Math.abs(x) * 0.6 - 0.004, z);
+const beakMesh = new THREE.Mesh(nets(field(beakSDF, [-0.035, 0.01, -0.225], [0.035, 0.08, -0.04], 0.0015)), beakMat);
+beakMesh.castShadow = true; HEADP.add(beakMesh);
+const BEAKTIP = V(0, 0.04, -0.215);
+
+// eyes with a nictitating membrane (third eyelid) that sweeps front to back
+const eyeU = { uNict: U(0), uChip: U(0) };
+function eyeMatFor(side) { return patchMat(new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.3, clearcoat: 1, clearcoatRoughness: 0.02 }), 'wpeye' + side, eyeU, `
+  vec3 d = normalize(vRest.xyz); vec3 ax = normalize(vec3(${side}.0 * 0.92, 0.12, -0.3));
+  float r = acos(clamp(dot(d, ax), -1., 1.)) / 0.95;
+  vec3 t1 = normalize(cross(ax, vec3(0.,1.,0.))); float th = atan(dot(d, cross(ax, t1)), dot(d, t1));
+  float fib = vnoise(vec3(th*10., r*5., 1.)) * 0.6 + vnoise(vec3(th*36., r*12., 3.)) * 0.4;
+  vec3 iris = mix(vec3(0.16,0.09,0.04), vec3(0.36,0.22,0.1), fib);
+  iris = mix(iris, vec3(0.3,0.22,0.1), sst(0.55, 0.95, r)*0.8);
+  float pup = 1.0 - sst(0.46, 0.49, r);
+  vec3 c = mix(iris, vec3(0.004), pup);
+  c = mix(c, vec3(0.05,0.04,0.035), sst(0.92, 1.0, r));
+  col = c; rough = 0.3;`); }
+const membraneMat = patchMat(new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.15, transparent: true, depthWrite: false, clearcoat: 1 }), 'nict', eyeU, `
+  vec3 d = normalize(vRest.xyz);
+  float front = (d.z + 1.0) * 0.5;                        // 0 at the beak side, 1 at the back
+  float cover = 1.0 - sst(uNict - 0.04, uNict + 0.01, 1.0 - front);
+  float edge = (1.0 - sst(0.0, 0.05, abs((1.0 - front) - uNict))) * step(0.02, uNict) * step(uNict, 0.98);
+  col = mix(vec3(0.78,0.84,0.9), vec3(1.0), vnoise(vRest.xyz*900.)*0.3);
+  alpha = cover * 0.78 + edge * 0.3; emit += vec3(0.6,0.75,0.9) * (edge * 0.6 + cover * 0.08);`);
+const eyes = [1, -1].map(s => {
+  const e = new THREE.Mesh(new THREE.SphereGeometry(ER, 40, 28), eyeMatFor(s)); e.position.set(EYE[0] * s, EYE[1], EYE[2]); HEADP.add(e);
+  const mb = new THREE.Mesh(new THREE.SphereGeometry(ER * 1.07, 40, 28), membraneMat); e.add(mb); mb.renderOrder = 3; return e;
+});
+
+// x-ray insides of the head: skull shell, tiny brain, hyoid horns + tongue
+const skullSDF = (x, y, z) => { const a = Math.hypot(x / 0.056, (y - 0.058) / 0.058, (z - 0.0) / 0.068) - 1; const b = roundCone([0, 0.045, -0.06], [0, 0.041, -0.2], 0.02, 0.002)(x * 1.2, y, z); let d = smin(a * 0.056, b, 0.02); d = smax(d, -(Math.hypot(Math.abs(x) - EYE[0] + 0.005, y - EYE[1], z - EYE[2]) - ER * 1.05), 0.004); return smax(d, -(a * 0.056 + 0.0075), 0.002); };
+const skull = new THREE.Mesh(nets(field(skullSDF, [-0.07, -0.01, -0.21], [0.07, 0.13, 0.08], 0.0014)), boneMat); HEADP.add(skull);
+const brain = new THREE.Mesh(nets(field((x, y, z) => Math.hypot(x / 0.032, (y - 0.062) / 0.03, (z - 0.012) / 0.036) - 1 + 0.0 * Math.sin(x * 900) , [-0.05, 0.02, -0.04], [0.05, 0.11, 0.06], 0.0015)), brainMat); HEADP.add(brain);
+brain.geometry.center(); brain.position.set(0, 0.062, 0.012);
+// hyoid path: horn ends on top of the skull -> around the back -> under the jaw -> along the beak floor -> tongue tip (and out of the beak)
+const HYO = new THREE.CatmullRomCurve3([V(0, 0.1, -0.052), V(0, 0.119, -0.01), V(0, 0.112, 0.04), V(0, 0.078, 0.07), V(0, 0.03, 0.068), V(0, 0.0, 0.035), V(0, 0.006, -0.02), V(0, 0.034, -0.07), V(0, 0.038, -0.14), V(0, 0.039, -0.2), V(0, 0.04, -0.3), V(0, 0.04, -0.42), V(0, 0.04, -0.56)], false, 'centripetal');
+const HYOLEN = HYO.getLength();
+const HYO_TIP0 = (() => { let best = 0; for (let i = 0; i <= 400; i++) { const p = HYO.getPointAt(i / 400); if (p.z > -0.2) best = i / 400; } return best; })();   // tongue tip sits just inside the beak at rest
+const hyoMat = new THREE.MeshStandardMaterial({ color: '#ff9a7a', emissive: '#ff5a2a', emissiveIntensity: 0.8, roughness: 0.4, transparent: true, depthTest: false });
+const horns = [1, -1].map(s => { const tb = new Tube(90, 10, hyoMat, HEADP); tb.mesh.renderOrder = 6; tb.mesh.castShadow = false; tb.side = s; return tb; });
+const tongue = new Tube(60, 14, tongueMat, HEADP); tongue.mesh.castShadow = false;
+// barbed tip + saliva beads
+const tipG = new THREE.Group(); HEADP.add(tipG);
+const barbs = [];
+{ const bg = new THREE.ConeGeometry(0.0006, 0.0032, 6); bg.translate(0, 0.0016, 0);
+  const bm = new THREE.MeshPhysicalMaterial({ color: '#f0d8c8', roughness: 0.2, clearcoat: 1 });
+  for (let i = 0; i < 30; i++) { const b = new THREE.Mesh(bg, bm); const a = i * 2.4, along = (i % 10) * 0.0022; b.userData = { a, along }; tipG.add(b); barbs.push(b); } }
+const beadMat = new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.02, transmission: 0.6, transparent: true, opacity: 0.55, clearcoat: 1, ior: 1.33 });
+const beads = Array.from({ length: 10 }, (_, i) => { const b = new THREE.Mesh(new THREE.SphereGeometry(0.0016 + (i % 3) * 0.0006, 12, 8), beadMat); tipG.add(b); return b; });
+function setTongue(ext, xray, barbK, wet) {
+  // ext 0 = stowed (tip just inside the beak), 1 = full reach; the whole hyoid slides along its path
+  const sh = ext * 0.62 / HYOLEN * HYOLEN;   // in curve fraction units below
+  const tipU = Math.min(1, HYO_TIP0 + ext * (1 - HYO_TIP0)), baseU = Math.max(0, tipU - HYO_TIP0);
+  const tongueU0 = Math.max(baseU, 0.5);
+  const ptsH = [], ptsT = [];
+  for (const tb of horns) {
+    const pts = []; for (let i = 0; i < 90; i++) { const u = baseU + (tipU - baseU) * (i / 89) * 0.5; const p = HYO.getPointAt(u); p.x = tb.side * (0.006 + 0.02 * (1 - clamp(p.y / 0.11)) * clamp((p.z + 0.03) / 0.05)); pts.push(p); }
+    tb.set(pts, V(1, 0, 0), () => 0.0028, () => 0.0028); tb.mesh.visible = xray > 0.02;
+  }
+  hyoMat.opacity = xray;
+  const tp = []; const tu0 = baseU + (tipU - baseU) * 0.48; for (let i = 0; i < 60; i++) tp.push(HYO.getPointAt(lerp(tu0, tipU, i / 59)));
+  tongue.set(tp, V(0, 1, 0), u => 0.004 * (1 - Math.pow(u, 6) * 0.75), u => 0.0034 * (1 - Math.pow(u, 6) * 0.75));
+  const tip = HYO.getPointAt(tipU), tan = HYO.getTangentAt(tipU);
+  tipG.position.copy(tip); tipG.quaternion.setFromUnitVectors(V(0, 0, -1), tan);
+  barbs.forEach(b => { const { a, along } = b.userData; b.position.set(Math.cos(a) * 0.0028, Math.sin(a) * 0.0024, along - 0.0005); b.lookAt(tipG.localToWorld(V(Math.cos(a) * 0.02, Math.sin(a) * 0.02, along + 0.02))); b.rotateX(Math.PI / 2); b.scale.setScalar(barbK); b.visible = barbK > 0.01; });
+  beads.forEach((b, i) => { b.position.set(Math.cos(i * 1.9) * 0.0033, Math.sin(i * 1.9) * 0.003, -0.003 + i * 0.0035); b.visible = wet > 0.05; b.scale.setScalar(wet); });
+  tongueMat.userData.u.uWet.value = wet;
+  tongue.mesh.visible = ext > 0.001 || xray > 0.02;
+  return tipG;
+}
+
+// nostril bristles: tiny stiff feathers that grow forward over the nostril slits
+const bristles = (() => { const g = new THREE.ConeGeometry(0.0006, 0.013, 4); g.translate(0, 0.0065, 0); const n = 360;
+  const m = new THREE.InstancedMesh(g, new THREE.MeshStandardMaterial({ color: '#4e4438', roughness: 0.5, emissive: '#120e0a' }), n); const data = [];
+  for (let i = 0; i < n; i++) { const s = i % 2 ? 1 : -1; const a = rnd() * 1.4 - 0.2; data.push({ s, x: s * (0.004 + Math.cos(a) * 0.022), y: 0.046 + Math.sin(a) * 0.022, z: -0.08 - rnd() * 0.012, k: rnd(), a }); }
+  m.userData.data = data; HEADP.add(m); m.castShadow = true; m.frustumCulled = false; return m; })();
+function setBristles(k) {
+  const M = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler();
+  bristles.userData.data.forEach((d, i) => { const g = clamp(k * 1.4 - d.k * 0.4); e.set(-1.45 - d.k * 0.12, 0, -d.s * (0.15 + d.k * 0.25) * Math.cos(d.a) + 0.0); q.setFromEuler(e); M.compose(V(d.x, d.y, d.z), q, V(1, g * (0.8 + d.k * 0.5), 1)); bristles.setMatrixAt(i, M); });
+  bristles.instanceMatrix.needsUpdate = true; bristles.visible = k > 0.01;
+}
+
+// legs + zygodactyl toes gripping the bark (toes are tubes that hug the trunk, claws dig in)
+const legs = [1, -1].map(s => { const t = new Tube(10, 10, legMat, BODY); return t; });
+const toes = [1, -1].map(s => [0, 1, 2, 3].map(() => new Tube(16, 8, legMat, BIRD)));
+const clawMat = new THREE.MeshStandardMaterial({ color: '#1a1714', roughness: 0.35 });
+const claws = [1, -1].map(() => [0, 1, 2, 3].map(() => { const c = new Tube(10, 8, clawMat, BIRD); return c; }));
+const pads = [1, -1].map(() => { const m = new THREE.Mesh(new THREE.SphereGeometry(0.009, 16, 12), new THREE.MeshStandardMaterial({ color: '#3a3836', roughness: 0.6 })); m.scale.set(1, 1, 0.6); m.castShadow = true; BIRD.add(m); return m; });
+const FEET = [V(0.05, -0.135, 0.02), V(-0.05, -0.135, 0.02)];
+const TOE_LEN = [0.07, 0.066, 0.056, 0.064];
+function setFeet(zygo, curl = 0) {
+  // toe angle from "up", positive toward the outside of that foot; zygo 0 = three toes forward + one back, 1 = two forward + two back
+  const ANG = [-0.38, 0.12, Math.PI - 0.25, lerp(0.75, 2.6, zygo)];
+  [0, 1].forEach(fi => {
+    const s = fi === 0 ? 1 : -1, F = FEET[fi];
+    const hipL = BIRD.worldToLocal(BODY.localToWorld(V(0.045 * s, -0.11, 0.08)));
+    const ankle = F.clone().add(V(0, 0.01, 0.02));
+    legs[fi].mesh.parent !== BIRD && BIRD.add(legs[fi].mesh); pads[fi].position.copy(F).add(V(0, 0, 0.004));
+    legs[fi].set(curvePts([hipL, hipL.clone().lerp(ankle, 0.5).add(V(0.005 * s, -0.01, 0.01)), ankle, F.clone().add(V(0, 0, 0.004))], 10), V(s, 0, 0), u => lerp(0.0075, 0.0045, u), u => lerp(0.0085, 0.0045, u));
+    [0, 1, 2, 3].forEach(ti => {
+      const a = ANG[ti], d = V(Math.sin(a) * s, Math.cos(a), 0);
+      const len = TOE_LEN[ti]; const pts = [];
+      for (let i = 0; i < 16; i++) { const u = i / 15; const p = F.clone().addScaledVector(d, len * u); const wx = BIRD.position.x + p.x; p.z = Math.sqrt(R * R - wx * wx) - R + 0.008 + 0.008 * Math.sin(u * Math.PI) * (1 - curl) + 0.004 * (1 - u); pts.push(p); }
+      toes[fi][ti].set(pts, V(0, 0, 1), u => lerp(0.0078, 0.0045, u), u => lerp(0.0068, 0.004, u));
+      const cp = []; for (let i = 0; i < 10; i++) { const u = i / 9, an = u * 1.9; cp.push(pts[15].clone().addScaledVector(d, Math.sin(an) * 0.011).add(V(0, 0, (Math.cos(an) - 1) * 0.011 + 0.002))); }
+      claws[fi][ti].set(cp, V(0, 0, 1), u => lerp(0.0032, 0.0004, u), u => lerp(0.0036, 0.0005, u));
+    });
+  });
+}
+
+// tail: eight stiff black feathers fanned down, tips pressed on the bark (the kickstand)
+const tailU = { uStiff: U(0) };
+const tailMat = patchMat(new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.6, side: THREE.DoubleSide }), 'tail', { ...tailU, uGhost: BU.uGhost, uBuild: BU.uBuild }, `
+  vec2 uv = vRest.xy; float w = vRest.z;
+  float shaft = 1.0 - sst(0.0, 0.0022, abs(uv.x));
+  float barb = 0.5 + 0.5 * sin(abs(uv.x) * 900.0 - uv.y * 1400.0);
+  float aa = 1.0 - sst(0.0006, 0.002, length(fwidth(vRest.xyz)));
+  barb = mix(0.5, barb, aa);
+  vec3 c = vec3(0.025,0.025,0.03) * (0.8 + 0.4 * barb);
+  c = mix(c, vec3(0.08,0.075,0.07), shaft * 0.8);
+  c *= 0.8 + 0.4 * vnoise(vec3(uv * vec2(20., 200.), w));
+  col = c; bh = barb * 0.6 + shaft; bs = 0.0006; rough = 0.45;
+  emit += vec3(1.0,0.7,0.25) * shaft * uStiff * (0.6 + 0.4 * sin(uv.y * 60.0 - uTime * 10.0));`, { attr: true });
+tailMat.userData.u.uTime = BU.uTime;
+const tailFeathers = [];
+for (let i = 0; i < 8; i++) {
+  const off = (i - 3.5) / 3.5;
+  const g = new THREE.PlaneGeometry(1, 1, 6, 24); const P = g.attributes.position, rest = new Float32Array(P.count * 4);
+  const len = 0.3 - Math.abs(off) * 0.06;
+  for (let k = 0; k < P.count; k++) {
+    const u = P.getX(k), v = P.getY(k) + 0.5;               // u -0.5..0.5 across, v 0 (base) .. 1 (tip)
+    const wid = 0.056 * (1 - Math.pow(v, 3) * 0.6) * (v > 0.9 ? (1 - (v - 0.9) * 8) : 1);
+    const x = u * wid, y = -v * len, z = -v * v * 0.07 - Math.abs(u) * wid * 0.25 + Math.sin(v * Math.PI) * 0.01;
+    P.setXYZ(k, x, y, z); rest.set([x, y, i, 0], k * 4);
+  }
+  g.setAttribute('aRest', new THREE.BufferAttribute(rest, 4)); g.computeVertexNormals();
+  const m = new THREE.Mesh(g, tailMat); m.castShadow = true;
+  m.position.set(off * 0.04, -0.17, 0.1 - Math.abs(off) * 0.012); m.rotation.set(0.12, off * 0.2, off * 0.22); m.userData.off = off;
+  BODY.add(m); tailFeathers.push(m);
+}
+
+// skeleton for the build: spine, ribs, wing bones (shown only while the bird is assembled)
+const skel = new THREE.Group(); BODY.add(skel);
+{
+  const spine = new THREE.CatmullRomCurve3([V(0, -0.26, 0.11), V(0, -0.14, 0.17), V(0, 0.0, 0.215), V(0, 0.14, 0.215), V(0, 0.22, 0.2), V(0, 0.3, 0.215)]);
+  for (let i = 0; i < 26; i++) { const u = i / 25, p = spine.getPointAt(u); const v = new THREE.Mesh(new THREE.SphereGeometry(0.011 - u * 0.002, 12, 8), boneMat); v.position.copy(p); v.scale.set(1.3, 0.8, 1.1); skel.add(v); }
+  for (let i = 0; i < 6; i++) { const y = 0.08 - i * 0.032; [1, -1].forEach(s => { const c = new THREE.CatmullRomCurve3([V(0.006 * s, y, 0.2), V(0.075 * s, y - 0.01, 0.17), V(0.085 * s, y - 0.03, 0.1), V(0.04 * s, y - 0.045, 0.05)]); const m = new THREE.Mesh(new THREE.TubeGeometry(c, 16, 0.0045, 6), boneMat); skel.add(m); }); }
+  const keel = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.2, 0.05), boneMat); keel.position.set(0, -0.02, 0.06); skel.add(keel);
+  [1, -1].forEach(s => { const c = new THREE.CatmullRomCurve3([V(0.07 * s, 0.12, 0.2), V(0.1 * s, 0.02, 0.25), V(0.095 * s, -0.1, 0.22), V(0.085 * s, -0.24, 0.2)]); skel.add(new THREE.Mesh(new THREE.TubeGeometry(c, 20, 0.006, 6), boneMat)); });
+}
+
+// ---------- rest pose of the head (cameras for macro shots use it, so they don't shake with every peck) ----------
+BIRD.updateMatrixWorld(true);
+const HEAD_REST = HEADP.matrixWorld.clone(), BIRD_REST = BIRD.matrixWorld.clone();
+const hr = (x, y, z) => V(x, y, z).applyMatrix4(HEAD_REST);
+const br = (x, y, z) => V(x, y, z).applyMatrix4(BIRD_REST);
+const HOLE = hr(BEAKTIP.x, BEAKTIP.y, BEAKTIP.z);
+barkU.uHoleC.value.copy(HOLE);
+
+// ---------- wood chips (instanced slivers) and sawdust ----------
+const CHIPS = 240;
+const chipMat = patchMat(new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.85 }), 'chip', {}, `
+  float k = hash13(floor(vRest.xyz * 9.0 + 3.0));
+  col = mix(vec3(0.8,0.64,0.42), vec3(0.42,0.33,0.25), step(0.6, k)) * (0.8 + 0.4 * vnoise(vRest.xyz * 3000.));`);
+const chips = new THREE.InstancedMesh(new THREE.BoxGeometry(0.012, 0.004, 0.018), chipMat, CHIPS); chips.castShadow = true; chips.frustumCulled = false; scene.add(chips);
+const dustN = 500;
+const dustPts = new THREE.Points(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(new Float32Array(dustN * 3), 3)),
+  new THREE.PointsMaterial({ color: '#e8d2a8', size: 0.0009, transparent: true, opacity: 0.85, depthWrite: false }));
+dustPts.frustumCulled = false; scene.add(dustPts);
+const dustSeeds = Array.from({ length: dustN }, () => [rnd(), rnd(), rnd(), rnd()]);
+
+// ---------- shock rings for the impact shot ----------
+const ringMat = new THREE.MeshBasicMaterial({ color: new THREE.Color('#bfe8ff').multiplyScalar(2.5), transparent: true, depthTest: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide });
+const rings = Array.from({ length: 3 }, () => { const m = new THREE.Mesh(new THREE.TorusGeometry(1, 0.06, 8, 48), ringMat.clone()); m.renderOrder = 8; HEADP.add(m); return m; });
+function setRings(k, t0) {
+  rings.forEach((m, i) => {
+    const a = (k - i * 0.12);
+    m.visible = a > 0 && a < 1;
+    if (!m.visible) return;
+    const z = lerp(BEAKTIP.z, 0.07, a), r = lerp(0.006, 0.05, Math.sqrt(a));
+    m.position.set(0, lerp(BEAKTIP.y, 0.06, a), z); m.scale.set(r, r, r * 0.6 + 0.002);
+    m.material.opacity = (1 - a) * 0.9;
+  });
+}
+
+// ---------- cutaway of the tree: a grub in its tunnel (set far away, scaled x3) ----------
+const WOOD = V(0, 0, 60);
+const woodG = new THREE.Group(); woodG.position.copy(WOOD); scene.add(woodG);
+const TUN = [[-1.05, 0.95], [-0.7, 0.86], [-0.42, 0.62], [-0.3, 0.3], [-0.05, 0.05], [0.25, -0.05], [0.42, -0.32], [0.38, -0.62], [0.2, -0.82]].map(([x, y]) => V(x, y, 0));
+const tunCurve = new THREE.CatmullRomCurve3(TUN, false, 'centripetal');
+const tunPts = tunCurve.getSpacedPoints(80);
+const segDist = (x, y, z) => { let d = 1e9; for (let i = 0; i < tunPts.length - 1; i++) { const a = tunPts[i], b = tunPts[i + 1]; const bx = b.x - a.x, by = b.y - a.y; const h = clamp(((x - a.x) * bx + (y - a.y) * by) / (bx * bx + by * by)); const dx = x - a.x - bx * h, dy = y - a.y - by * h; d = Math.min(d, Math.hypot(dx, dy, z)); } return d; };
+const woodSDF = (x, y, z) => {
+  const bx = Math.max(Math.abs(x) - 1.0, Math.abs(y) - 1.6, Math.abs(z + 0.3) - 0.3);
+  const rr = 0.075 + 0.01 * Math.sin(x * 20 + y * 13);
+  return smax(bx, -(segDist(x, y, z) - rr), 0.02);
+};
+const woodMat = patchMat(new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: 0.8 }), 'woodcut', {}, `
+  vec3 P = vRest.xyz;
+  float ring = sin((P.x + fbm(vec3(P.y * 1.5, P.x * 2., 0.)) * 0.12) * 70.0);
+  float grain = vnoise(vec3(P.x * 220., P.y * 9., 0.)) * 0.6 + vnoise(vec3(P.x * 700., P.y * 30., 2.)) * 0.4;
+  vec3 c = mix(vec3(0.58,0.4,0.22), vec3(0.42,0.27,0.13), sst(-0.2, 0.9, ring));
+  c *= 0.82 + 0.3 * grain;
+  float bark = sst(-0.86, -0.92, P.x);
+  vec3 barkC = mix(vec3(0.18,0.13,0.09), vec3(0.38,0.3,0.22), vnoise(P * 40.)) * (0.8 + 0.3 * vnoise(P * 300.));
+  c = mix(c, barkC, bark);
+  c = mix(c, vec3(0.58,0.44,0.3), sst(-0.8, -0.86, P.x) * (1.0 - bark) * 0.7);   // cambium
+  // tunnel walls: darker, packed with frass
+  float inT = sst(-0.01, -0.03, P.z);
+  c = mix(c, mix(vec3(0.16,0.1,0.05), vec3(0.36,0.25,0.14), vnoise(P * 260.)), inT);
+  col = c; bh = grain * 0.5 + ring * 0.15 + inT * vnoise(P * 500.); bs = 0.004; rough = 0.8;`, { attr: true });
+{
+  const g = nets(field(woodSDF, [-1.1, -1.7, -0.65], [1.1, 1.7, 0.05], 0.012));
+  const w = new THREE.Mesh(g, woodMat); w.receiveShadow = true; w.castShadow = true; woodG.add(w);
+}
+const grubMat = patchMat(new THREE.MeshPhysicalMaterial({ color: '#ffffff', roughness: 0.35, clearcoat: 0.6, transmission: 0 }), 'grub', {}, `
+  vec3 P = vRest.xyz; float seg = 0.5 + 0.5 * cos(P.x * 120.0);
+  col = mix(vec3(0.93,0.86,0.7), vec3(0.8,0.7,0.52), seg * 0.6) * (0.9 + 0.15 * vnoise(P * 400.));
+  bh = 1.0 - seg; bs = 0.003;
+  float rimF = pow(1. - abs(dot(normalize(vNormal), normalize(vViewPosition))), 2.);
+  emit += vec3(0.5,0.4,0.25) * rimF * 0.25;`, { attr: true });
+const grub = new Tube(40, 16, grubMat, woodG);
+const grubHead = new THREE.Mesh(new THREE.SphereGeometry(0.05, 20, 14), new THREE.MeshStandardMaterial({ color: '#5a3418', roughness: 0.35 })); woodG.add(grubHead);
+// the beak and tongue as they appear in the cutaway (x3 scale)
+const woodBeak = new THREE.Mesh(beakMesh.geometry, beakMat); woodBeak.scale.setScalar(3); woodG.add(woodBeak);
+const woodTongue = new Tube(90, 12, tongueMat, woodG);
+const woodTip = new THREE.Group(); woodG.add(woodTip);
+{ const bg = new THREE.ConeGeometry(0.0035, 0.016, 6); bg.translate(0, 0.008, 0); const bm = new THREE.MeshPhysicalMaterial({ color: '#f0d8c8', roughness: 0.2, clearcoat: 1 });
+  for (let i = 0; i < 14; i++) { const b = new THREE.Mesh(bg, bm); const a = i * 2.4; b.position.set(-(i % 5) * 0.011, Math.cos(a) * 0.011, Math.sin(a) * 0.011); b.rotation.set(a, 0, Math.PI / 2 + 0.6); woodTip.add(b); } }
+function setWood(t, grubPull, tongueK) {
+  // grub: curled at the end of the tunnel, wriggling; pulled back along the tunnel by the tongue
+  const endU = 1 - grubPull;
+  const pts = [];
+  for (let i = 0; i < 40; i++) { const u = clamp(endU - 0.17 * (i / 39)); const p = tunCurve.getPointAt(u); const tn = tunCurve.getTangentAt(u); const w = Math.sin(t * 5 + i * 0.4) * 0.012 * (1 - grubPull * 0.5); p.x += -tn.y * w; p.y += tn.x * w; p.z = -0.005; pts.push(p); }
+  pts.reverse();
+  grub.set(pts, V(0, 0, 1), u => 0.048 * Math.sin(Math.PI * (0.12 + u * 0.8)), u => 0.045 * Math.sin(Math.PI * (0.12 + u * 0.8)));
+  grubHead.position.copy(pts[pts.length - 1]).add(tunCurve.getTangentAt(clamp(endU)).multiplyScalar(0.02));
+  // tongue: from the entrance along the tunnel to the grub
+  const entr = tunCurve.getPointAt(0).clone().add(V(-0.25, 0.05, 0));
+  woodBeak.position.copy(entr).add(V(-0.62 + 0.06 * tongueK, -0.12, 0.0)); woodBeak.rotation.set(0, -Math.PI / 2, 0);
+  woodBeak.visible = tongueK > 0;
+  const reach = tongueK * (endU - 0.02);
+  woodTongue.mesh.visible = woodTip.visible = tongueK > 0.01;
+  if (woodTongue.mesh.visible) {
+    const tp = []; for (let i = 0; i < 90; i++) { const u = i / 89; const p = u < 0.15 ? entr.clone().lerp(tunCurve.getPointAt(0), u / 0.15) : tunCurve.getPointAt(reach * (u - 0.15) / 0.85); p.z = 0.0; tp.push(p); }
+    woodTongue.set(tp, V(0, 0, 1), u => 0.012 * (1 - Math.pow(u, 6) * 0.6), u => 0.011 * (1 - Math.pow(u, 6) * 0.6));
+    woodTip.position.copy(tp[89]); const tn = tunCurve.getTangentAt(Math.max(0.001, reach)); woodTip.rotation.set(0, 0, Math.atan2(tn.y, tn.x));
+  }
+}
+const woodKey = new THREE.SpotLight('#ffe2bc', 0, 8, 0.7, 0.6, 1.0); woodKey.position.copy(WOOD).add(V(-2.2, 2.4, 1.2)); woodKey.target.position.copy(WOOD); woodKey.castShadow = true; woodKey.shadow.mapSize.set(1024, 1024); scene.add(woodKey, woodKey.target);
+const woodRim = new THREE.PointLight('#ffb36a', 0, 3, 1.5); woodRim.position.copy(WOOD).add(V(0.3, -0.7, 0.35)); scene.add(woodRim);
+
+// ---------- pecking: rate (pecks per second) per stretch of the timeline; head contact at whole phases ----------
+const PECK = [
+  [L(1, 2.0), L(2, 0), 19],
+  [L(3, 1.6), L(4, 0), 2.6],
+  [L(4, 0.2), L(5, 0), 1.1],
+  [L(5, 0.6), L(6, 0), 0.9],
+  [L(6, 0), L(7, 1.0), 1.6],
+  [L(13, 0), TL.end + 1, 7],
+];
+const strikes = [];
+{ let ph = 0, last = 0; for (let t = 0; t < TL.end + 1; t += 0.001) { const r = PECK.find(p => t >= p[0] && t < p[1]); if (!r) { ph = Math.ceil(ph); continue; } ph += r[2] * 0.001; if (Math.floor(ph) > last) { last = Math.floor(ph); strikes.push(+t.toFixed(3)); } } }
+function peckPhase(t) { const r = PECK.find(p => t >= p[0] && t < p[1]); if (!r) return null; const prev = strikes.filter(s => s <= t).pop() ?? r[0]; return { k: Math.min(1, (t - Math.max(prev, r[0])) * r[2]), rate: r[2] }; }
+// head angle for a phase: 0 at contact, pulled back in between
+const backAng = k => 0.5 - 0.5 * Math.cos(Math.PI * 2 * k);
+function poseBird(t) {
+  let a = 0.12;   // resting: head slightly back from the bark
+  const pp = peckPhase(t);
+  if (pp) a = backAng(pp.k) * (pp.rate > 10 ? 0.32 : 0.5);
+  // the slow-motion impact (line 2): draw back, then one big hit at L(2, 1.0)
+  if (t >= L(2) && t < L(3, 1.6)) { const k = t - L(2); a = k < 1.0 ? lerp(0.12, 0.55, outC(k / 0.7)) * (1 - inOut(ramp(k, 0.75, 1.0))) : 0; if (t >= L(3)) a = lerp(0, 0.12, ramp(t, L(3, 0.2), L(3, 1.0))); }
+  if (t >= L(10) && t < L(10, 1.9)) a = 0.55;
+  BODYP.rotation.x = a * 0.45;
+  HEADP.rotation.x = a * 0.75;
+  return a;
+}
+const lastStrike = t => strikes.filter(s => s <= t).pop() ?? -9;
+let holeR = 0;
+function updateChips(t) {
+  const M = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(); let n = 0;
+  const recent = strikes.filter(s => s <= t && t - s < 1.4).concat(t > L(2, 1.0) && t < L(3) ? [L(2, 1.0)] : []);
+  const slow = (t > L(2) && t < L(3)) ? 0.22 : (t > L(4) && t < L(6)) ? 0.35 : 1;
+  for (const s of recent) {
+    const per = s === L(2, 1.0) ? 26 : 4;
+    for (let j = 0; j < per && n < CHIPS; j++, n++) {
+      const h1 = Math.sin(s * 91.3 + j * 12.9) * 43758.5, r1 = h1 - Math.floor(h1), h2 = Math.sin(s * 47.1 + j * 78.2) * 24634.6, r2 = h2 - Math.floor(h2), h3 = Math.sin(s * 13.7 + j * 3.1) * 9631.3, r3 = h3 - Math.floor(h3);
+      const dt = (t - s) * slow;
+      // chips fly out of the hole, mostly sideways and toward the bird's face
+      const v = V((r1 - 0.5) * 1.6, 0.2 + r2 * 0.9, 0.5 + r3 * 0.9).multiplyScalar(0.9);
+      const p = HOLE.clone().add(v.clone().multiplyScalar(dt)).add(V(0, -2.5 * dt * dt, 0));
+      e.set(r1 * 6 + dt * 20 * r2, r2 * 6 + dt * 14, r3 * 6); q.setFromEuler(e);
+      const sc = 0.5 + r3 * 0.9; M.compose(p, q, V(sc, sc, sc)); chips.setMatrixAt(n, M);
+    }
+  }
+  for (; n < CHIPS; n++) { M.makeScale(0, 0, 0); chips.setMatrixAt(n, M); }
+  chips.instanceMatrix.needsUpdate = true;
+  holeR = Math.min(0.03, strikes.filter(s => s <= t).length * 0.00045);
+  barkU.uHoleR.value = holeR;
+}
+// eye shot: a chip that flies at the eye (and bounces off the shut third eyelid)
+const eyeChip = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.003, 0.012), chipMat); scene.add(eyeChip);
+
+// ---------- camera shots: [t0, t1, fromPos, fromLook, toPos, toLook, fov, opts] ----------
+const W0 = WOOD;
+const UPB = V(0, 0, -1);
+const hc = (x, y, z) => () => HEADP.localToWorld(V(x, y, z));   // camera up = the way the bird faces (beak points up the frame)
+const shots = [
+  [0, L(0, 2.1), br(0.95, 0.22, 1.35), br(0, 0.0, 0.12), br(0.82, 0.16, 1.18), br(0, 0.02, 0.12), 34, { ap: 0.0015 }],
+  [L(0, 2.1), L(1, 0), V(W0.x + 0.75, W0.y - 0.2, W0.z + 1.9), V(W0.x + 0.3, W0.y - 0.6, W0.z), V(W0.x + 0.55, W0.y - 0.45, W0.z + 1.35), V(W0.x + 0.3, W0.y - 0.68, W0.z), 36, { ap: 0.003, wood: true }],
+  [L(1, 0), L(1, 2.0), hc(0.62, 0.1, -0.12), hc(0, 0.05, -0.12), hc(0.55, 0.09, -0.14), hc(0, 0.045, -0.13), 30, { ap: 0.004, up: UPB }],
+  [L(1, 2.0), L(2, 0), br(0.75, 0.48, 0.42), br(0, 0.24, 0.06), br(0.7, 0.44, 0.38), br(0, 0.25, 0.05), 32, { ap: 0.003 }],
+  [L(2, 0), L(3, 0), hr(0.6, 0.1, -0.08), hr(0, 0.05, -0.1), hr(0.52, 0.09, -0.1), hr(0, 0.05, -0.11), 30, { ap: 0.004, up: UPB, shake: L(2, 1.0) }],
+  [L(3, 0), L(4, 0), hc(0.5, 0.1, -0.04), hc(0, 0.06, -0.06), hc(0.44, 0.1, -0.06), hc(0, 0.06, -0.06), 30, { ap: 0.003, xray: true, up: UPB }],
+  [L(4, 0), L(5, 0), hc(0.42, 0.16, -0.26), hc(0.03, 0.06, -0.08), hc(0.38, 0.15, -0.24), hc(0.035, 0.065, -0.07), 32, { ap: 0.006 }],
+  [L(5, 0), L(6, 0), hc(0.3, 0.1, -0.09), hc(EYE[0], EYE[1], EYE[2]), hc(0.25, 0.095, -0.075), hc(EYE[0], EYE[1], EYE[2]), 30, { ap: 0.012, mb: 0.008 }],
+  [L(6, 0), L(7, 0), hc(0.3, 0.14, -0.2), hc(0, 0.055, -0.08), hc(0.26, 0.13, -0.18), hc(0, 0.055, -0.08), 30, { ap: 0.01, mb: 0.008 }],
+  [L(7, 0), L(8, 0), hc(0.27, 0.13, -0.17), hc(0, 0.055, -0.07), hc(0.2, 0.17, -0.2), hc(0, 0.055, -0.07), 30, { ap: 0.01, mb: 0.008 }],
+  [L(8, 0), L(9, 0), V(W0.x - 0.55, W0.y + 0.95, W0.z + 1.4), V(W0.x - 0.55, W0.y + 0.75, W0.z), V(W0.x + 0.55, W0.y - 0.35, W0.z + 1.3), V(W0.x + 0.3, W0.y - 0.62, W0.z), 36, { ap: 0.003, wood: true }],
+  [L(9, 0), L(10, 0), hc(0.85, 0.08, -0.08), hc(0, 0.06, -0.08), hc(0.82, 0.08, -0.2), hc(0, 0.05, -0.2), 32, { ap: 0.002, xray: true, up: UPB }],
+  [L(10, 0), L(10, 1.9), () => tipG.localToWorld(V(0.16, 0.07, -0.04)), () => tipG.localToWorld(V(0, 0, 0.012)), () => tipG.localToWorld(V(0.13, 0.06, -0.02)), () => tipG.localToWorld(V(0, 0, 0.01)), 30, { ap: 0.01, mb: 0.008 }],
+  [L(10, 1.9), L(11, 0), V(W0.x - 0.2, W0.y + 0.5, W0.z + 2.6), V(W0.x - 0.15, W0.y + 0.05, W0.z), V(W0.x - 0.1, W0.y + 0.4, W0.z + 2.8), V(W0.x - 0.15, W0.y + 0.1, W0.z), 36, { ap: 0.002, wood: true }],
+  [L(11, 0), L(12, 0), br(1.6, -0.2, 2.6), br(0, 0.1, 0.1), br(2.4, 1.6, 4.8), br(0, 0.5, 0.0), 38, { ap: 0.0015 }],
+  [L(12, 0), L(12, 2.6), br(0.12, -0.28, 0.2), br(0.045, -0.15, 0.02), br(0.11, -0.27, 0.18), br(0.05, -0.15, 0.02), 32, { ap: 0.006 }],
+  [L(12, 2.6), L(13, 0), br(1.05, -0.12, 0.42), br(0, -0.22, 0.06), br(0.98, -0.08, 0.48), br(0, -0.2, 0.06), 32, { ap: 0.003, tripod: true }],
+  [L(13, 0), TL.end + 1, br(0.5, 0.35, 0.55), br(0, 0.15, 0.08), br(0.9, 0.5, 1.2), br(0, 0.12, 0.1), 32, { ap: 0.003 }],
+];
+const ev = v => typeof v === 'function' ? v() : v.clone();
+function shotAt(t) { for (const sh of shots) if (t >= sh[0] && t < sh[1]) return sh; return shots[shots.length - 1]; }
+function setCamera(t) {
+  const s = shotAt(t), o = s[7] || {};
+  const k = inOut((t - s[0]) / (s[1] - s[0]));
+  camera.up.copy(o.up || V(0, 1, 0));
+  camera.position.lerpVectors(ev(s[2]), ev(s[4]), k);
+  const look = new THREE.Vector3().lerpVectors(ev(s[3]), ev(s[5]), k);
+  if (o.shake && t > o.shake) { const a = Math.exp(-(t - o.shake) * 5) * 0.006; camera.position.add(V(Math.sin(t * 90) * a, Math.cos(t * 77) * a, 0)); }
+  camera.fov = s[6]; camera.updateProjectionMatrix(); camera.lookAt(look);
+  bokeh.uniforms.focus.value = camera.position.distanceTo(look);
+  bokeh.uniforms.aperture.value = o.ap ?? 0.004; bokeh.uniforms.maxblur.value = o.mb ?? 0.005;
+  return o;
+}
+
+// ---------- UI ----------
+const ui = document.getElementById('ui').getContext('2d');
+function proj(v) { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H, p.z < 1]; }
+function outlined(text, x, y, size, fill, stroke = 14, align = 'center') {
+  ui.font = `${size}px Archivo`; ui.textAlign = align; ui.textBaseline = 'middle'; ui.lineJoin = 'round';
+  ui.lineWidth = stroke; ui.strokeStyle = '#000'; ui.strokeText(text, x, y); ui.fillStyle = fill; ui.fillText(text, x, y);
+}
+const KEY = new Set(TL.keywords || []);
+function captions(t) {
+  const ws = TL.words || []; let cur = null;
+  for (const w of ws) if (t >= w.start && t < w.end + 0.08) cur = w;
+  if (!cur) return;
+  const pop = back(ramp(t, cur.start, cur.start + 0.12));
+  const y = H * 0.7, size = cur.big ? 150 : 92;
+  ui.save(); ui.translate(W / 2, y); ui.scale(0.75 + pop * 0.25, 0.75 + pop * 0.25);
+  const parts = cur.text.split(' '); ui.font = `${size}px Archivo`;
+  const widths = parts.map(p => ui.measureText(p + ' ').width); const total = widths.reduce((a, b) => a + b, 0) - ui.measureText(' ').width;
+  const fit = Math.min(1, (W - 90) / (total + size * 0.2)); ui.scale(fit, fit);
+  let x = -total / 2;
+  parts.forEach((p, i) => { const k = KEY.has(p.replace(/[^A-Z0-9-]/g, '')); outlined(p, x, 0, size, k || cur.big ? '#ffd21f' : '#ffffff', size * 0.2, 'left'); x += widths[i]; });
+  ui.restore();
+}
+function numberPop(t, a, b, num, unit, pos) {
+  const k = ramp(t, a, a + 0.25), out = ramp(t, b - 0.25, b); if (k <= 0 || out >= 1) return;
+  let x, y; if (Array.isArray(pos)) [x, y] = pos; else { let vis; [x, y, vis] = proj(pos); if (!vis) return; }
+  x = clamp(x, 200, W - 200); y = clamp(y, 260, H * 0.58);
+  const s = back(k) * (1 - out);
+  ui.save(); ui.translate(x, y); ui.scale(s, s); ui.globalAlpha = clamp(k * 3) * (1 - out);
+  outlined(num, 0, 0, 120, '#ffffff', 20);
+  ui.fillStyle = '#ffffff'; ui.fillRect(-90, 62, 180, 7); ui.strokeStyle = '#000'; ui.lineWidth = 3; ui.strokeRect(-90, 62, 180, 7);
+  outlined(unit, 0, 100, 44, '#ffffff', 10);
+  ui.restore();
+}
+
+// ---------- the frame ----------
+function frame(t) {
+  BU.uTime.value = t; grade.uniforms.uTime.value = t;
+  const o = shotAt(t)[7] || {};
+  // build: x-ray skeleton first, then feathers grow up from the tail
+  const ghostBuild = 1 - ramp(t, 0.9, 1.8);
+  BU.uBuild.value = t < 3 ? ramp(t, 0.5, 2.1) * 1.05 : 1.05;
+  skel.visible = t < 2.2; skull.visible = t < 2.2 || !!o.xray || (t > L(2, 0.9) && t < L(3));
+  brain.visible = skull.visible && t > L(2, 0.9);
+  // beak grows into a chisel on "So you give it a beak"
+  const bk = t < L(1) ? 0.45 : lerp(0.45, 1, outC(ramp(t, L(1, 0.2), L(1, 1.2))));
+  beakMesh.scale.set(1, 1, 1); beakMesh.position.set(0, 0, 0);
+  { const s = bk; beakMesh.scale.z = s; beakMesh.position.z = -0.06 * (1 - s); }
+  // x-ray
+  let ghost = 0; if (o.xray) ghost = win(t, shotAt(t)[0], shotAt(t)[1], 0.3) * 0.92;
+  if (t > L(2, 0.9) && t < L(3)) ghost = 0.92 * ramp(t, L(2, 0.9), L(2, 1.1));
+  BU.uGhost.value = Math.max(ghost, t < 2.2 ? 0.9 * ghostBuild * (t < 0.9 ? ramp(t, 0.1, 0.5) : 1) : 0);
+  BU.uBoneA.value = o.xray && t < L(4) ? 0.25 : 1;
+  bodyMesh.visible = headMesh.visible = true;
+  // brain: big (and hurting) on the impact, shrinks on "make its brain tiny"
+  const shrink = inOut(ramp(t, L(3, 0.7), L(3, 2.0)));
+  brain.scale.setScalar(t < L(3) ? 1.45 : lerp(1.45, 0.85, shrink));
+  brainMat.userData.u.uSide.value = t > L(2, 1.0) && t < L(3, 0.4) ? 0.8 * (0.6 + 0.4 * Math.sin(t * 20)) : 0;
+  // pose
+  const ang = poseBird(t);
+  const zygo = t < L(12, 0.5) ? (t < L(11) && t > 0 ? 1 : 0) : inOut(ramp(t, L(12, 0.5), L(12, 2.0)));
+  setFeet(t < L(11) || t > L(12, 2.0) ? 1 : zygo, 0);
+  tailMat.userData.u.uStiff.value = win(t, L(12, 2.8), L(13, 0), 0.4) * 0.35;
+  // tongue
+  let ext = 0, barbK = 0, wet = 0;
+  if (t > L(9, 1.4) && t < L(10)) ext = 0.55 * inOut(ramp(t, L(9, 1.6), L(9, 3.6)));
+  if (t >= L(10) && t < L(10, 1.9)) { ext = 0.24; barbK = outC(ramp(t, L(10, 0.2), L(10, 0.9))); wet = ramp(t, L(10, 0.8), L(10, 1.4)); }
+  setTongue(ext, o.xray && t > L(9) ? ghost : 0, barbK, wet);
+  horns.forEach(h => h.mesh.material.emissiveIntensity = 0.8 + 0.6 * Math.sin(t * 6));
+  // bristles over the nostrils
+  setBristles(t < L(7, 0.4) ? 0 : outC(ramp(t, L(7, 0.4), L(7, 2.2))));
+  // third eyelid: shuts right before each hit in the eye shots
+  let nict = 0;
+  if (t > L(5, 0.6) && t < L(6)) { const nx = strikes.find(s => s > t - 0.25 && s < t + 0.35); if (nx !== undefined) { const d = t - nx; nict = d < 0 ? outC(ramp(d, -0.25, -0.1)) : 1 - ramp(d, 0.08, 0.3); } }
+  eyeU.uNict.value = nict;
+  // chip flying at the eye
+  eyeChip.visible = (t > L(4, 0.2) && t < L(6));
+  if (eyeChip.visible) {
+    const s0 = strikes.filter(s => s <= t).pop() ?? L(4); const d = (t - s0) * 0.4;
+    const from = HOLE.clone(), to = hr(EYE[0] + 0.006, EYE[1], EYE[2]);
+    const p = from.clone().lerp(to, clamp(d / 0.12));
+    if (d > 0.12) { const b = d - 0.12; p.add(V(0.25 * b, 0.12 * b - 2 * b * b, -0.05 * b)); }
+    eyeChip.position.copy(p); eyeChip.rotation.set(t * 9, t * 6, 0);
+  }
+  // sawdust toward the nostrils, deflected once the bristles grow
+  {
+    const a = dustPts.geometry.attributes.position; const on = t > L(6) && t < L(8);
+    dustPts.visible = on; const deflect = t > L(7, 1.2);
+    const nos = hr(0.012, 0.058, -0.075);
+    for (let i = 0; i < dustN; i++) {
+      const [r1, r2, r3, r4] = dustSeeds[i]; const u = (r1 + t * (0.18 + r2 * 0.15)) % 1;
+      const start = HOLE.clone().add(V((r2 - 0.5) * 0.04, (r3 - 0.5) * 0.03, 0.005));
+      const p = start.clone().lerp(nos, u * 1.05);
+      p.add(V((r3 - 0.5) * 0.012, (r4 - 0.5) * 0.012, (r2 - 0.5) * 0.012).multiplyScalar(Math.sin(u * 3.1)));
+      if (deflect && u > 0.7) p.add(V(0.04 * (u - 0.7), 0.06 * (u - 0.7) * (r4 + 0.3), 0.03 * (u - 0.7)));
+      a.setXYZ(i, p.x, p.y, p.z);
+    }
+    a.needsUpdate = true;
+  }
+  // cutaway set
+  const inWood = !!o.wood; woodG.visible = inWood; woodKey.intensity = inWood ? 7 : 0; woodRim.intensity = inWood ? 0.6 : 0;
+  let pull = 0, tk = 0;
+  if (t > L(10, 1.9) && t < L(11)) { tk = ramp(t, L(10, 2.0), L(10, 3.2)); pull = ramp(t, L(10, 3.4), L(10, 4.6)); tk = pull > 0 ? 1 - pull * 0.95 : tk; }
+  setWood(t, pull * 0.85, tk);
+  // impact flash + rings
+  const imp = t - L(2, 1.0);
+  grade.uniforms.uRed.value = imp > 0 && t < L(3, 0.3) ? 0.9 * Math.exp(-imp * 1.6) : 0;
+  setRings(imp > 0 && t < L(3) ? imp / 0.9 : (t > L(3, 1.6) && t < L(4) ? ((t - lastStrike(t)) / 0.3) : -1));
+  rings.forEach(r => r.material.color.set(t > L(3) ? '#9dffb4' : '#bfe8ff').multiplyScalar(2.5));
+  updateChips(t);
+  // lights: sun follows the action for crisp shadows
+  const tgt = inWood ? WOOD : BIRD.position;
+  sun.target.position.copy(tgt); sun.position.copy(tgt).add(V(4.5, 8, 6));
+  sun.intensity = inWood ? 0 : 3.2; hemi.intensity = inWood ? 0.25 : 0.75;
+  scene.fog = inWood ? null : scene.fog || new THREE.FogExp2(FOGC, 0.055);
+  if (!inWood && !scene.fog) scene.fog = new THREE.FogExp2(FOGC, 0.055);
+  const xr = BU.uGhost.value;
+  scene.background = inWood ? new THREE.Color('#1a120c') : FOGC.clone().lerp(new THREE.Color('#050b14'), xr);
+  if (scene.fog) scene.fog.color.copy(FOGC).lerp(new THREE.Color('#050b14'), xr);
+  barkU.uBarkS.value = 1 - xr * 0.9; leaves.visible = xr < 0.5; shafts.visible = xr < 0.5;
+  sun.intensity *= 1 - xr * 0.6;
+  setCamera(t);
+  composer.render();
+  // --- UI ---
+  ui.clearRect(0, 0, W, H);
+  numberPop(t, L(1, 2.4), L(2, -0.1), '20', 'HITS A SECOND', [W / 2, H * 0.27]);
+  numberPop(t, L(9, 2.4), L(10, -0.1), 'UP TO 3X', 'ITS BILL LENGTH', [W / 2, H * 0.26]);
+  numberPop(t, L(11, 0.6), L(12, -0.1), '12,000', 'PECKS A DAY', [W / 2, H * 0.26]);
+  if (o.tripod) {
+    const k = ramp(t, L(12, 3.0), L(12, 3.6));
+    if (k > 0) {
+      const pts = [br(0.05, -0.135, 0.02), br(-0.05, -0.135, 0.02), br(0, -0.45, 0.0)].map(proj);
+      ui.save(); ui.globalAlpha = k; ui.strokeStyle = '#ffd21f'; ui.lineWidth = 8; ui.setLineDash([22, 14]);
+      ui.beginPath(); ui.moveTo(pts[0][0], pts[0][1]); ui.lineTo(pts[2][0], pts[2][1]); ui.lineTo(pts[1][0], pts[1][1]); ui.stroke();
+      pts.forEach(p => { ui.fillStyle = '#ffd21f'; ui.beginPath(); ui.arc(p[0], p[1], 16 * k, 0, 7); ui.fill(); });
+      ui.restore();
+    }
+  }
+  captions(t);
+  const fadeIn = 1 - ramp(t, 0, 0.25); if (fadeIn > 0) { ui.fillStyle = `rgba(0,0,0,${fadeIn})`; ui.fillRect(0, 0, W, H); }
+  const fadeOut = ramp(t, TL.end - 0.7, TL.end); if (fadeOut > 0) { ui.fillStyle = `rgba(0,0,0,${fadeOut})`; ui.fillRect(0, 0, W, H); }
+}
+window.render = t => { frame(Math.max(0, Math.min(t, window.DURATION))); return true; };
+document.fonts.load('92px Archivo').then(() => { window.render(0); window.ready = true; });
+</script></body></html>

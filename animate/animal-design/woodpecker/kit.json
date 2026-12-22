@@ -1,0 +1,144 @@
+{
+  "animal": "woodpecker",
+  "name": "Woodpecker",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lines": [
+    "You build a bird that eats bugs hiding deep inside trees.",
+    "So you give it a beak like a chisel, hammering up to twenty times a second.",
+    "But a hit that hard would knock you out cold.",
+    "So you make its brain tiny, so small the blows can't hurt it.",
+    "But now wood chips fly straight at its eyes.",
+    "So you give it a see-through third eyelid that snaps shut right before every hit.",
+    "But the sawdust would clog its nose.",
+    "So you cover its nostrils with tiny feathers, like a built-in dust mask.",
+    "But the bugs are hiding deep inside their tunnels.",
+    "So you give it a tongue so long, it wraps around the back of its skull when it's put away.",
+    "And you tip it with barbs and sticky spit, so it spears the grub and pulls it out.",
+    "But it has to cling to a straight-up tree trunk all day.",
+    "So you turn two toes backward, and give it a stiff tail to lean on, like a kickstand.",
+    "You just built a woodpecker."
+  ],
+  "gapBefore": {
+    "2": 0.1,
+    "4": 0.1,
+    "6": 0.1,
+    "8": 0.1,
+    "11": 0.1,
+    "13": 0.35
+  },
+  "endPad": 2.0,
+  "bigWord": "WOODPECKER",
+  "keywords": [
+    "BUGS",
+    "TREES",
+    "CHISEL",
+    "TWENTY",
+    "SECOND",
+    "HIT",
+    "KNOCK",
+    "COLD",
+    "BRAIN",
+    "TINY",
+    "CHIPS",
+    "EYES",
+    "THIRD",
+    "EYELID",
+    "SHUT",
+    "SAWDUST",
+    "CLOG",
+    "NOSE",
+    "NOSTRILS",
+    "FEATHERS",
+    "MASK",
+    "TUNNELS",
+    "TONGUE",
+    "LONG",
+    "SKULL",
+    "BARBS",
+    "STICKY",
+    "SPEARS",
+    "GRUB",
+    "CLING",
+    "TRUNK",
+    "TOES",
+    "BACKWARD",
+    "STIFF",
+    "TAIL",
+    "KICKSTAND",
+    "WOODPECKER"
+  ],
+  "cuts": [
+    [
+      0,
+      2.1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      2.0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      4,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ],
+    [
+      8,
+      0
+    ],
+    [
+      9,
+      0
+    ],
+    [
+      10,
+      0
+    ],
+    [
+      10,
+      1.9
+    ],
+    [
+      11,
+      0
+    ],
+    [
+      12,
+      0
+    ],
+    [
+      12,
+      2.6
+    ],
+    [
+      13,
+      0
+    ]
+  ],
+  "facts": "Pecks up to ~20 times a second and 8,000-12,000 times a day (Missouri Dept. of Conservation). Skull is a stiff hammer, not a shock absorber; small brain size is why it's safe (Van Wassenbergh et al., Current Biology 2022). Nictitating membrane closes just before impact; nostril bristle feathers keep out wood dust; hyoid tongue apparatus wraps around the skull; red-bellied tongues reach up to 3x bill length; barbed, sticky tongue tip; zygodactyl feet and stiff tail as a prop (National Wildlife Federation).",
+  "posted": null,
+  "hold": "Thejas hasn't seen or OK'd the woodpecker yet (2026-12-22). Remove this line to release it."
+}
