@@ -1,12 +1,14 @@
 // Saves plans/hits.json for the Claude writing task: views of our recent YouTube Shorts next to our own normal, the
 // hits (3x normal) and what to make next. Reels younger than 48 hours are left out because their views haven't settled.
 //   npx tsx src/tools/save-hits.ts <out.json>
-// Views come from the YouTube Data API when YT_API_KEY (or GEMINI_API_KEY, if it's an unrestricted key in a project
-// with the YouTube Data API on) works, else from the public watch page.
+// Views come from the YouTube Data API, signed in as the channel (the YT_* keys the Save performance workflow uses).
+// If that fails: an API key (YT_API_KEY or GEMINI_API_KEY), then the public watch page, which YouTube often blocks.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
+import { google } from 'googleapis';
+import { config } from '../config.js';
 import { advice, experiments, rate, type Reel } from '../hits.js';
 
 const out = process.argv[2];
@@ -38,6 +40,23 @@ try {
   }
 } catch (e) { console.warn(`Couldn't read made issues: ${(e as Error).message}`); }
 
+async function viewsFromChannel(ids: string[]): Promise<Map<string, number> | null> {
+  try {
+    const { clientId, clientSecret, refreshToken } = config.youtube();
+    const auth = new google.auth.OAuth2(clientId, clientSecret);
+    auth.setCredentials({ refresh_token: refreshToken });
+    const youtube = google.youtube({ version: 'v3', auth });
+    const views = new Map<string, number>();
+    for (let i = 0; i < ids.length; i += 50) {
+      const res = await youtube.videos.list({ part: ['statistics'], id: ids.slice(i, i + 50), maxResults: 50 });
+      for (const v of res.data.items ?? []) views.set(v.id!, Number(v.statistics?.viewCount ?? 0));
+    }
+    if (ids.length && !views.size) throw new Error('no videos returned');
+    console.log(`Views from the channel's YouTube sign-in (${views.size} of ${ids.length} videos)`);
+    return views;
+  } catch (e) { console.warn(`YouTube sign-in failed: ${(e as Error).message}`); return null; }
+}
+
 async function viewsFromApi(ids: string[]): Promise<Map<string, number> | null> {
   for (const key of [process.env.YT_API_KEY, process.env.GEMINI_API_KEY].filter(Boolean) as string[]) {
     const views = new Map<string, number>();
@@ -65,7 +84,7 @@ async function viewsFromPage(id: string): Promise<number | null> {
 }
 
 const ids = settled.map((h) => ytId(h.youtube!)).filter(Boolean) as string[];
-let views = await viewsFromApi(ids);
+let views = (await viewsFromChannel(ids)) ?? (await viewsFromApi(ids));
 if (!views) {
   views = new Map();
   for (const id of ids) { const v = await viewsFromPage(id); if (v !== null) views.set(id, v); }
