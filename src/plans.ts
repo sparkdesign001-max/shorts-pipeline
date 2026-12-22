@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { STYLES } from './animate/clip.js';
 import { SCENES } from './satisfying.js';
+import { DataRaceSchema, type DataRacePlan } from './datarace.js';
 import { scoreHook, formatScore } from './hookscore.js';
 import { checkTitle, formatTitle, queryTest } from './titlelint.js';
 
@@ -125,12 +126,15 @@ export const AnimalSchema = z.object({
   experiment: z.string().max(60).optional(),
 });
 export type AnimalPlan = z.infer<typeof AnimalSchema>;
-export const AnyPlanSchema = z.union([SatisfyingSchema, AnimalSchema, PlanSchema]);
+export const AnyPlanSchema = z.union([SatisfyingSchema, DataRaceSchema, AnimalSchema, PlanSchema]);
 export const parseAnyPlan = (raw: unknown) => {
-  const k = (raw as { kind?: string })?.kind;
-  return k === 'satisfying' ? SatisfyingSchema.parse(raw) : k === 'animal' ? AnimalSchema.parse(raw) : PlanSchema.parse(raw);
+  const kind = (raw as { kind?: string })?.kind;
+  if (kind === 'satisfying') return SatisfyingSchema.parse(raw);
+  if (kind === 'data-race') return DataRaceSchema.parse(raw);
+  if (kind === 'animal') return AnimalSchema.parse(raw);
+  return PlanSchema.parse(raw);
 };
-export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan | AnimalPlan> {
+export async function loadAnyPlan(file: string): Promise<Plan | SatisfyingPlan | DataRacePlan | AnimalPlan> {
   return parseAnyPlan(JSON.parse(await readFile(file, 'utf8')));
 }
 
@@ -154,6 +158,13 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
         if (kit.hold) throw new Error(`the ${p.animal} kit is on hold: ${kit.hold}`);
         console.log(`OK  ${f}  (animal ${p.animal}, ${(p.lines ?? kit.lines).length} lines)`);
         console.log(`    title ${formatTitle(checkTitle(p.title)).replace(/\n/g, '\n    ')}`);
+        continue;
+      }
+      if (p.kind === 'data-race') {
+        console.log(`OK  ${f}  (data race, ${p.items.length} items, ${p.years[0]}-${p.years.at(-1)}, ${p.lines.length} lines)`);
+        console.log(`    hook ${formatScore(scoreHook(p.lines[0].text))}`);
+        console.log(`    title ${formatTitle(checkTitle(p.title, p.heading)).replace(/\n/g, '\n    ')}`);
+        for (const q of queryTest(p.searchQueries ?? [], p.title, p.description)) console.log(`    query "${q.query}": ${q.missing.length ? `missing ${q.missing.join(', ')} in the title and first line of the description` : 'ok'}`);
         continue;
       }
       console.log(`OK  ${f}  (${p.kind === 'satisfying' ? `satisfying ${p.scene}, ${p.seconds}s` : `${p.style}, ${p.shots.length} shots`})`);

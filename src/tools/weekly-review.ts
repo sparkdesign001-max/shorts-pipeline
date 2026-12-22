@@ -44,6 +44,8 @@ export function hookType(hook: string): string {
 
 export function featuresFromPlan(plan: any, seconds?: number): Features {
   if (!plan || typeof plan !== 'object') return {};
+  // a data race: one spoken line list instead of hook, beats and cta
+  if (plan.kind === 'data-race' && Array.isArray(plan.lines)) plan = { hook: plan.lines[0]?.text, beats: plan.lines.slice(1, -1), cta: plan.lines.at(-1)?.text };
   if (!plan.hook) return { scene: plan.scene }; // a satisfying short: no voice
   const spoken = [plan.hook, ...(plan.beats ?? []).map((b: any) => b.text ?? ''), plan.cta ?? ''].join(' ');
   const shots: any[] = plan.shots ?? [];

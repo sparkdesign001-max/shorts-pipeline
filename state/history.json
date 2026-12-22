@@ -1050,5 +1050,35 @@
     "publishedAt": "2026-12-21T22:11:43.114Z",
     "youtube": "https://youtube.com/shorts/2bPJpI5lQPo",
     "instagram": "https://www.instagram.com/reel/DhOhUQ5uXf6/"
+  },
+  {
+    "id": "2026-12-22-why-bridges-have-metal-teeth-expansion-j",
+    "topic": "Why bridges have metal teeth (expansion joints)",
+    "createdAt": "2026-12-22T01:50:27.114Z",
+    "style": "diorama",
+    "kind": "other",
+    "title": "Why do bridges have metal teeth? #engineering #shorts",
+    "series": "Everyday Mysteries",
+    "hook": "Why do the bridges you drive over have metal teeth?",
+    "hookScore": 44,
+    "titleScore": 98,
+    "seconds": 43.70225,
+    "publishedAt": "2026-12-22T01:50:24.683Z",
+    "youtube": "https://youtube.com/shorts/xMzuE0ORbn4",
+    "instagram": "https://www.instagram.com/reel/DhO6V8jIqDT/"
+  },
+  {
+    "id": "2026-12-22-what-powers-the-world",
+    "topic": "What powers the world: electricity by source, 1985 to 2025",
+    "createdAt": "2026-12-22T02:09:00.000Z",
+    "style": "data-race",
+    "kind": "data-race",
+    "title": "Solar's 40-year climb, in 46 seconds #electricity #shorts",
+    "series": "Data Race",
+    "hook": "Keep your eye on the sun. In 1985, it made almost none of our electricity.",
+    "seconds": 46.05,
+    "publishedAt": "2026-12-22T02:10:09.213Z",
+    "youtube": "https://youtube.com/shorts/puy00n6ohlQ",
+    "instagram": "https://www.instagram.com/reel/DhO8m5DSruK/"
   }
 ]

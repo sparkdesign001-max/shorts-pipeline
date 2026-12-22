@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- Data race: one radar-style shape that changes year by year, with a live number for each item round the edge.
+     Spec: see SKILL.md. window.render(t) draws the frame at t seconds (spec.t0 shifts it, so a reel can be drawn in chunks). -->
+<meta charset="utf-8">
+<style>
+@font-face{font-family:I5;src:url(/fonts/inter-500-normal.woff2)}
+@font-face{font-family:I7;src:url(/fonts/inter-tight-latin-700-normal.woff2)}
+@font-face{font-family:AB;src:url(/fonts/archivo-black-400-normal.woff2)}
+body{margin:0;overflow:hidden}canvas{display:block}
+</style>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const SPEC = /*SPEC*/null;
+const x=document.getElementById('c').getContext('2d'),TAU=Math.PI*2,INK='#12151d';
+const BUILTIN=['coal','gas','hydro','nuclear','oil','wind','solar'];
+const IT=SPEC.items,N=IT.length,YR=SPEC.years,Y0=YR[0],Y1=YR[YR.length-1],T=SPEC.lines,by=Object.fromEntries(IT.map((d,i)=>[d.id,i]));
+const CX=540,CY=700,R=285,RB=358,RX=388;
+const MAX=Math.max(...IT.flatMap(d=>d.values.map(v=>v||0)))*1.012,SQ=SPEC.scale!=='linear';
+const ang=i=>-Math.PI/2+i*TAU/N,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sm=v=>{v=cl(v);return v*v*(3-2*v)};
+const back=v=>{v=cl(v);const k=1.9;return 1+(k+1)*(v-1)**3+k*(v-1)**2};
+// Years against time: each line moves the clock to its own year by the time it has been said.
+const KEY=[[0,Y0]];T.forEach((l,i)=>{const p=KEY[KEY.length-1][1];KEY.push([Math.max(l.start,KEY[KEY.length-1][0]),p]);KEY.push([l.start+(l.end-l.start)*(l.arrive||.9),l.year]);});
+const END=T[T.length-1].end;
+function yr(t){for(let i=1;i<KEY.length;i++)if(t<=KEY[i][0]){const[a,b]=KEY[i-1],[p,q]=KEY[i];return b+(q-b)*(p>a?(t-a)/(p-a):1)}return Y1}
+// light smoothing so the speed changes do not jerk
+function year(t){let q=0,w=0;for(let k=-4;k<=4;k++){const g=5-Math.abs(k);q+=g*yr(Math.max(0,t+k*.05));w+=g}return q/w}
+function tAt(y){if(y<=Y0)return 0;for(let t=0;t<END;t+=.02)if(year(t)>=y-.02)return t;return END}
+function pos(y){let i=0;while(i<YR.length-2&&YR[i+1]<=y)i++;return[i,cl((y-YR[i])/(YR[i+1]-YR[i]))]}
+const at=(A,y)=>{const[i,f]=pos(y),a=A[i],b=A[i+1];if(a==null)return f>=.999?b:null;return b==null?a:a+(b-a)*f};
+const vals=y=>IT.map(d=>at(d.values,y));
+const frac=v=>SQ?Math.sqrt((v||0)/MAX):(v||0)/MAX,rad=v=>R*frac(v);
+// Callouts: at a year (tag.year), or a moment into the line.
+const EV=T.flatMap((l,i)=>(l.tags||[]).map(g=>[g.year!=null?Math.max(tAt(g.year),l.start-.3):l.start+(l.end-l.start)*.4,by[g.item],g.text]));
+const G=T.length-2,ghost=T[G].start>=tAt(Y1)-.5;if(ghost)EV.push([T[G].start+.3,-1,'Dashed line: the shape in '+Y0]);
+EV.sort((a,b)=>a[0]-b[0]);
+window.EVENTS=EV.map(e=>({t:e[0],type:'tag',v:0}));
+function txt(s,X,Y,f,col,al='center'){x.font=f;x.fillStyle=col;x.textAlign=al;x.textBaseline='alphabetic';x.fillText(s,X,Y)}
+// Text that shrinks to fit a width
+function fit(s,X,Y,px,fam,col,max,al='center'){x.font=px+'px '+fam;const w=x.measureText(s).width;txt(s,X,Y,Math.floor(px*Math.min(1,max/w))+'px '+fam,col,al)}
+function rr(X,Y,w,h,r){x.beginPath();x.roundRect(X,Y,w,h,r)}
+function pill(s,X,Y,px,fam,bg,fg,h,r,max,pad){x.font=px+'px '+fam;const w0=x.measureText(s).width,k=Math.min(1,max/w0);x.font=Math.floor(px*k)+'px '+fam;const w=w0*k+pad;rr(X-w/2,Y-h/2,w,h,r);x.fillStyle=bg;x.fill();txt(s,X,Y+px*k*.35,x.font,fg)}
+const ink=h=>{const n=parseInt(h.slice(1),16);return .299*(n>>16)+.587*(n>>8&255)+.114*(n&255)>165?INK:'#fff'};
+function icon(s,t,col){x.fillStyle=x.strokeStyle='#fff';x.lineWidth=4;x.lineCap=x.lineJoin='round';const P=(p)=>{x.beginPath();p.forEach((q,i)=>i?x.lineTo(...q):x.moveTo(...q));x.closePath()};
+if(s=='coal'){P([[-20,8],[-14,-12],[2,-19],[18,-9],[21,9],[8,19],[-11,18]]);x.fill();x.strokeStyle=col;x.lineWidth=3;x.beginPath();x.moveTo(-14,-12);x.lineTo(0,-2);x.lineTo(18,-9);x.moveTo(0,-2);x.lineTo(-3,18);x.stroke()}
+if(s=='gas'){const f=Math.sin(t*9)*2;x.beginPath();x.moveTo(0+f,-25);x.bezierCurveTo(4,-12,18,-6,17,8);x.bezierCurveTo(16,26,-16,26,-17,8);x.bezierCurveTo(-17,-2,-9,-6,-8,-13);x.bezierCurveTo(-2,-10,2,-16,f,-25);x.fill();x.fillStyle=col;x.beginPath();x.moveTo(0,0);x.bezierCurveTo(10,8,8,19,0,19);x.bezierCurveTo(-8,19,-9,9,0,0);x.fill()}
+if(s=='hydro'){x.beginPath();x.moveTo(0,-24);x.bezierCurveTo(8,-10,17,-2,17,8);x.arc(0,8,17,0,Math.PI);x.bezierCurveTo(-17,-2,-8,-10,0,-24);x.fill();x.strokeStyle=col;x.beginPath();x.arc(0,8,9,.3,1.6);x.stroke()}
+if(s=='nuclear'){x.lineWidth=3;for(let i=0;i<3;i++){x.save();x.rotate(i*Math.PI/3+.3);x.beginPath();x.ellipse(0,0,23,9,0,0,TAU);x.stroke();const a=t*3+i*2;x.beginPath();x.arc(23*Math.cos(a),9*Math.sin(a),3.6,0,TAU);x.fill();x.restore()}x.beginPath();x.arc(0,0,5,0,TAU);x.fill()}
+if(s=='oil'){rr(-15,-21,30,42,5);x.fill();x.strokeStyle=col;x.lineWidth=3;x.beginPath();x.moveTo(-15,-8);x.lineTo(15,-8);x.moveTo(-15,8);x.lineTo(15,8);x.stroke()}
+if(s=='wind'){x.beginPath();x.moveTo(0,-5);x.lineTo(0,25);x.stroke();for(let i=0;i<3;i++){x.save();x.translate(0,-5);x.rotate(t*2.4+i*TAU/3);x.beginPath();x.moveTo(-3,0);x.quadraticCurveTo(-5,-10,0,-23);x.quadraticCurveTo(4,-10,3,0);x.fill();x.restore()}x.beginPath();x.arc(0,-5,4,0,TAU);x.fill()}
+if(s=='solar'){x.beginPath();x.arc(0,0,11,0,TAU);x.fill();x.save();x.rotate(t*.5);for(let i=0;i<8;i++){x.rotate(TAU/8);x.beginPath();x.moveTo(0,-17);x.lineTo(0,-23);x.stroke()}x.restore()}
+if(!BUILTIN.includes(s)){x.font='46px "Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif';x.textAlign='center';x.textBaseline='middle';x.fillText(s,0,4)}}
+const D=SPEC.decimals||0;
+const fmt=v=>v==null?'no data':v>0&&v<.95*10**-D?'almost 0':(SPEC.prefix||'')+v.toLocaleString('en-US',{minimumFractionDigits:D,maximumFractionDigits:D})+(SPEC.suffix||'');
+function draw(t){
+const y=year(t),V=vals(y),li=Math.max(0,T.filter(s=>s.start<=t+.12).length-1),lt=t-T[li].start,foc=(l,d)=>(l.focus||[]).includes(d.id);
+const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#f7f9ff');g.addColorStop(1,'#e3eaf7');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+fit(SPEC.heading,540,186,70,'AB',INK,940);
+fit(SPEC.subtitle,540,246,32,'I5','#667085',940);
+x.lineWidth=2;x.strokeStyle='#cbd5e8';
+for(const v of[.1,.25,.5,1]){x.beginPath();IT.forEach((_,i)=>{const r=rad(v*MAX);x[i?'lineTo':'moveTo'](CX+r*Math.cos(ang(i)),CY+r*Math.sin(ang(i)))});x.closePath();x.stroke()}
+IT.forEach((_,i)=>{x.beginPath();x.moveTo(CX,CY);x.lineTo(CX+R*Math.cos(ang(i)),CY+R*Math.sin(ang(i)));x.stroke()});
+const pts=V=>IT.map((s,i)=>{const r=Math.max(5,rad(V[i]));return[CX+r*Math.cos(ang(i)),CY+r*Math.sin(ang(i))]}),P=pts(V);
+const cg=x.createConicGradient(-Math.PI/2,CX,CY);IT.forEach((s,i)=>cg.addColorStop(i/N,s.color));cg.addColorStop(1,IT[0].color);
+const path=P=>{x.beginPath();P.forEach((p,i)=>x[i?'lineTo':'moveTo'](...p));x.closePath()};
+path(P);x.globalAlpha=.42;x.fillStyle=cg;x.fill();x.globalAlpha=1;x.lineWidth=7;x.lineJoin='round';x.strokeStyle=cg;x.stroke();
+const gh=ghost?sm((t-T[G].start+.1)/.6):0;if(gh>0){x.save();x.globalAlpha=gh;path(pts(vals(Y0)));x.setLineDash([12,10]);x.lineWidth=4;x.strokeStyle=INK;x.stroke();x.restore()}
+const rank=IT.map((_,i)=>i).sort((a,b)=>(V[b]??-1)-(V[a]??-1)||a-b);
+IT.forEach((d,i)=>{const a=ang(i),f0=foc(T[li],d)?1:0,fp=(li?foc(T[li-1],d):f0)?1:0,f=fp+(f0-fp)*sm(lt/.35);
+x.fillStyle='#fff';x.beginPath();x.arc(P[i][0],P[i][1],12+4*f,0,TAU);x.fill();x.fillStyle=d.color;x.beginPath();x.arc(P[i][0],P[i][1],8+4*f,0,TAU);x.fill();
+const X=CX+RX*Math.cos(a),Y=CY+RB*Math.sin(a)+(i?0:14),pu=f*(1+.05*Math.sin(t*7));
+if(f>0){x.globalAlpha=.25*f;x.fillStyle=d.color;x.beginPath();x.arc(X,Y,56+8*Math.sin(t*7),0,TAU);x.fill();x.globalAlpha=1}
+x.save();x.translate(X,Y);const k=1+.2*pu;x.scale(k,k);x.fillStyle=d.color;x.beginPath();x.arc(0,0,40,0,TAU);x.fill();icon(d.icon,t,d.color);x.restore();
+const v=fmt(V[i]),nm=d.name+(V[i]==null?'':'  #'+(rank.indexOf(i)+1));x.globalAlpha=.72+.28*f;
+if(!i){fit(nm,X+66,Y-6,32,'I7','#556072',330,'left');fit(v,X+66,Y+34,42,'I7',INK,330,'left')}
+else{const m=2*Math.min(X,1080-X)-24;fit(nm,X,Y+84,32,'I7','#556072',Math.min(m,250));fit(v,X,Y+126,42,'I7',INK,Math.min(m,250))}
+x.globalAlpha=1;
+for(const[et,es]of EV)if(es===i&&t>et&&t<et+.8){const u=(t-et)/.8;x.globalAlpha=1-u;x.lineWidth=8*(1-u)+1;x.strokeStyle=d.color;x.beginPath();x.arc(X,Y,48+80*u,0,TAU);x.stroke();x.globalAlpha=1}});
+// first seconds: a hook that works with the sound off, pointing at the last item (upper left)
+const hk=SPEC.watch?1-sm((t-T[1].start+.2)/.4):0;if(hk>0){const i=N-1,X=CX+RX*Math.cos(ang(i)),Y=CY+RB*Math.sin(ang(i)),b=6*Math.sin(t*6);x.globalAlpha=hk;x.font='40px AB';const w=x.measureText(SPEC.watch).width+52,c=Math.max(60+w/2,X);x.fillStyle=INK;x.beginPath();x.moveTo(X-20,Y-96+b);x.lineTo(X+20,Y-96+b);x.lineTo(X,Y-70+b);x.fill();pill(SPEC.watch,c,Y-129+b,40,'AB',INK,'#ffcf3f',70,35,340,52);x.globalAlpha=1}
+const ei=EV.findIndex((e,i)=>t>=e[0]&&t<Math.min(e[0]+2.6,EV[i+1]?EV[i+1][0]:1e9));if(ei>=0){const e=EV[ei],k=back((t-e[0])/.3),bg=e[1]<0?'#39404f':IT[e[1]].color;x.save();x.translate(540,1212);x.scale(k,k);pill(e[2],0,0,38,'I7',bg,ink(bg),68,34,800,64);x.restore()}
+const W=SPEC.words||[],w=W.find((w,i)=>t>=w[1]&&t<(W[i+1]&&W[i+1][1]-w[2]<.7?W[i+1][1]:w[2]+.3));if(w){const k=.86+.14*back((t-w[1])/.14);x.save();x.translate(540,1314);x.scale(k,k);pill(w[0],0,0,70,'AB',INK,'#fff',104,26,900,64);x.restore()}
+const top=rank[0],d=IT[top];
+x.save();x.translate(0,34);x.save();x.translate(122,1432);x.fillStyle=d.color;x.beginPath();x.arc(0,0,50,0,TAU);x.fill();x.scale(1.25,1.25);icon(d.icon,t,d.color);x.restore();
+fit('No. 1: '+d.name,196,1424,44,'I7',INK,370,'left');
+fit(SPEC.total?Math.round(V[top]/at(SPEC.total,y)*100)+'% '+SPEC.shareLabel:fmt(V[top])+(SPEC.unit?' '+SPEC.unit:''),196,1466,30,'I5','#667085',370,'left');
+txt(String(Math.floor(y+1e-6)),1008,1482,'150px AB',INK,'right');
+const X0=72,X1=1008,xp=q=>X0+(X1-X0)*(q-Y0)/(Y1-Y0),px=xp(y);x.lineCap='butt';x.lineWidth=8;x.strokeStyle='#c5cfe2';x.beginPath();x.moveTo(X0,1540);x.lineTo(X1,1540);x.stroke();x.strokeStyle=INK;x.beginPath();x.moveTo(X0,1540);x.lineTo(px,1540);x.stroke();x.fillStyle='#ffb300';x.beginPath();x.arc(px,1540,14,0,TAU);x.fill();x.lineWidth=4;x.stroke();
+for(let k=0;k<5;k++){const q=Math.round(Y0+(Y1-Y0)*k/4);txt(q,xp(q),1586,'26px I5','#667085',k?k==4?'right':'center':'left')}
+fit('Data: '+SPEC.credit+'.'+(SQ?' Chart uses a square-root scale.':''),540,1634,23,'I5','#7c879b',940);x.restore()}
+window.DURATION=SPEC.duration||END+1.6;
+window.render=t=>draw(t+(SPEC.t0||0));
+Promise.all(['70px AB','40px I7','30px I5'].map(f=>document.fonts.load(f))).then(()=>{try{window.render(0);window.ready=true}catch(e){window.renderError=e.message}},e=>{window.renderError=String(e)});
+</script>
