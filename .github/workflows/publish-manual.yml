@@ -1,0 +1,82 @@
+name: Post an uploaded video
+# Posts a finished video that was made outside the pipeline. Add manual/<id>/video.mp4 and manual/<id>/meta.json
+# (title, description, hashtags, caption, topic) on any branch; the push posts it to YouTube and Instagram.
+on:
+  push:
+    paths: ['manual/*/meta.json']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: post-uploaded-video
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Find the new videos
+        id: ids
+        run: |
+          IDS=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'manual/*/meta.json' | cut -d/ -f2 | tr '\n' ' ')
+          echo "ids=$IDS" >> "$GITHUB_OUTPUT"; echo "Posting: $IDS"
+          for ID in $IDS; do mkdir -p output/$ID && cp manual/$ID/video.mp4 manual/$ID/meta.json output/$ID/; done
+      - name: Post to YouTube and Instagram
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_UPLOAD_MODE: ${{ vars.IG_UPLOAD_MODE || 'auto' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          RC=0
+          for ID in ${{ steps.ids.outputs.ids }}; do npm run publish -- "$ID" youtube,instagram || RC=1; done
+          exit $RC
+      - name: Record what was posted
+        if: always() && steps.ids.outputs.ids != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for ID in ${{ steps.ids.outputs.ids }}; do
+            P="output/$ID/published.json"; M="output/$ID/meta.json"
+            {
+              echo "<!-- short-id: $ID -->"
+              echo "**Uploaded video, posted from \`manual/$ID\`.**"
+              if [ -f "$P" ]; then
+                Y=$(jq -r '.youtube.url // empty' "$P"); I=$(jq -r '.instagram.url // empty' "$P")
+                [ -n "$Y" ] && echo "- YouTube: $Y"
+                [ -n "$I" ] && echo "- Instagram: $I"
+                jq -r '.errors[]? | "- ⚠️ " + .' "$P"
+              else
+                echo "- ⚠️ Posting failed before upload. See the workflow logs."
+              fi
+              echo; echo "### Caption"; echo; jq -r .caption "$M"
+            } > body.md
+            gh api repos/${{ github.repository }}/issues -f title="Posted: $(jq -r .title "$M") #shorts" -F body=@body.md -f 'labels[]=posted'
+          done
+      - name: Save history on main
+        if: always() && steps.ids.outputs.ids != ''
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          cp state/history.json /tmp/new-history.json
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git checkout -q -B hist origin/main
+            node -e '
+              const fs=require("fs"); const a=JSON.parse(fs.readFileSync("state/history.json","utf8")); const b=JSON.parse(fs.readFileSync("/tmp/new-history.json","utf8"));
+              for (const id of process.argv.slice(1)) { const e=b.find(x=>x.id===id); if(!e) continue; const k=a.findIndex(x=>x.id===id); if(k>=0) a[k]={...a[k],...e}; else a.push(e); }
+              fs.writeFileSync("state/history.json", JSON.stringify(a,null,2));' ${{ steps.ids.outputs.ids }}
+            git add state/history.json
+            git commit -qm "Add ${{ steps.ids.outputs.ids }}to history" || exit 0
+            git push -q origin HEAD:main && exit 0
+            sleep $((RANDOM % 10 + 5))
+          done

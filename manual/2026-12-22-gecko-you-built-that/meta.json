@@ -1,0 +1,26 @@
+{
+  "id": "2026-12-22-gecko-you-built-that",
+  "topic": "How a gecko is designed: sticky toes, night vision and a tail that comes off",
+  "title": "How a gecko walks up walls #gecko",
+  "description": "Geckos run up glass and hang from ceilings, and the trick is millions of tiny hairs on their toes that grip the wall molecule by molecule. Then they peel off like tape, clean their own feet, lick their eyes and drop their tails on purpose. Which part surprised you most?",
+  "hashtags": [
+    "#gecko",
+    "#animals",
+    "#nature",
+    "#science",
+    "#howitworks"
+  ],
+  "caption": "Geckos run up glass and hang from ceilings, and the trick is millions of tiny hairs on their toes that grip the wall molecule by molecule. Then they peel off like tape, clean their own feet, lick their eyes and drop their tails on purpose. Which part surprised you most?\n\n#gecko #animals #nature #science #howitworks",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gecko_feet",
+    "https://en.wikipedia.org/wiki/Gecko",
+    "https://asknature.org/strategy/feet-self-clean/",
+    "https://journals.biologists.com/jeb/article/209/2/i/16264/DRIVING-GECKOS-UP-THE-WALL"
+  ],
+  "credits": [
+    "3D animation made in code (three.js); voice: Kokoro (am_michael); music and sound: earshot loop (public-domain recordings)"
+  ],
+  "style": "animal-design",
+  "kind": "manual",
+  "series": "You Built That"
+}
