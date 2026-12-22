@@ -23,8 +23,16 @@ jobs:
       - run: npm ci
       - name: Find the new videos
         id: ids
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          IDS=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'manual/*/meta.json' | cut -d/ -f2 | tr '\n' ' ')
+          IDS=""
+          for ID in $(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'manual/*/meta.json' | cut -d/ -f2); do
+            # never post the same video twice (e.g. when the branch that posted it is merged)
+            if jq -e --arg id "$ID" 'any(.[]; .id == $id and (.youtube or .instagram or .publishedAt))' state/history.json > /dev/null; then echo "Already posted: $ID"; continue; fi
+            if gh api "repos/$GITHUB_REPOSITORY/issues?state=all&per_page=100" --jq '.[].body // ""' | grep -qF "short-id: $ID -->"; then echo "Already posted: $ID"; continue; fi
+            IDS="$IDS $ID"
+          done
           echo "ids=$IDS" >> "$GITHUB_OUTPUT"; echo "Posting: $IDS"
           for ID in $IDS; do mkdir -p output/$ID && cp manual/$ID/video.mp4 manual/$ID/meta.json output/$ID/; done
       - name: Post to YouTube and Instagram
