@@ -58,7 +58,7 @@ Post one comment on the open `weekly-review` issue
   thing already moving", "length 35-45 s". Each with evidence.)
 
 **Try this week**
-- `<short-name>`: what to do differently, in 2 of every 8 reels. (1 or 2 experiments. Pick them from hunches the
+- `<short-name>`: what to do differently, in how many of the week's 21 reels, at least 3. (1 or 2 experiments. Pick them from hunches the
   numbers can't settle yet, or from what's working on other channels in our niches.)
 
 **Render notes** (only if the stills or numbers show a problem in how reels are made, not written)
@@ -82,12 +82,12 @@ Rules for the lessons:
 - Judge every first frame with the sound off: can a scroller tell what's happening and why it's strange?
 - Never change the rules on facts, safety, the audience (plans/WRITING.md section 2) or the sources.
 - **Promote winning experiments.** A daily experiment with a hit, or that beat the rest by ~15 score points over 3+
-  reels, gets a regular slot: say so under **Change** ("make `what-if` 1 of every 8 reels"), and once it has held for
+  reels, gets a regular slot: say so under **Change** ("make `what-if` 2 of the week's 7 how-it-works slots"), and once it has held for
   2 weeks put it in plans/WRITING.md 2a by pull request. That is the one way an off-format kind or style comes back.
   An experiment that lost after 3+ reels: say "drop it" so the writer stops repeating it.
 - A lesson needs a gap of about 15 score points over 3+ reels on each side. Below that, it's a hunch: put it under
   **Try this week**, not **Change**.
-- Keep it short. The writer reads it four times a day.
+- Keep it short. The writer reads it twice a day.
 
 ## 4. Make lasting changes (pull requests only)
 

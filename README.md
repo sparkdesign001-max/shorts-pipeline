@@ -1,11 +1,11 @@
 # Trending Shorts Pipeline
 
-Every 3 hours it posts a 10 to 55 second short to YouTube Shorts and Instagram Reels (8 a day): a mix of "how does it work" explainers (how a dam, a fan or a motor works), trending topics in the US, UK, Canada and Australia, rotating formats, and wordless satisfying/ASMR loops (a ball filling a ring, a bell curve of falling balls, kinetic sand slicing, a domino spiral) with sound made from the animation itself. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
+3 times a day it posts a 10 to 55 second short to YouTube Shorts and Instagram Reels: a mix of "how does it work" explainers (how a dam, a fan or a motor works), trending topics in the US, UK, Canada and Australia, rotating formats, and wordless satisfying/ASMR loops (a ball filling a ring, a bell curve of falling balls, kinetic sand slicing, a domino spiral) with sound made from the animation itself. Each one is voiced, animated in one of five cartoon and graphic styles and posted as soon as it's ready (set `AUTO_PUBLISH=false` to approve each one first). No Google Cloud billing is needed.
 
 ```
 every 6 h   Save today's trends (Google Trends RSS) ─▶ daily-plans branch, plans/trends.json
-every 6 h   Claude writing task: researches and tops up the queue (issues labelled "queued") to 4 scripts, each with one animation spec per shot
-every 3 h   Create daily shorts takes the oldest script:
+2x a day    Claude writing task: researches and tops up the queue (issues labelled "queued") to 4 scripts, each with one animation spec per shot
+3x a day    Create daily shorts takes the oldest script:
               Kokoro voice (free, runs on the GitHub machine)
               ─▶ animate/ templates (stick-figure, graph, minimal-graphics, breakdown, map-route)
                  + word-by-word captions, whip transitions, music and sound effects made in code
@@ -16,11 +16,11 @@ every 3 h   Create daily shorts takes the oldest script:
 
 1. **Save today's trends** stores trending searches from the US, UK, Canada and Australia in `plans/trends.json` on the `daily-plans` branch.
 2. A scheduled Claude task follows [plans/WRITING.md](plans/WRITING.md): it picks the mix, checks the facts on the web and queues each script as an issue labelled `queued`, with the plan as JSON in the body.
-3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry). **Catch up Instagram posts** runs 90 minutes after each create run and retries reels that reached YouTube but not Instagram, up to 4 times each. If Meta refuses the direct upload, the video is parked briefly on an `ig-uploads` prerelease and Instagram fetches it from there (set `IG_UPLOAD_MODE` to `resumable` or `url` to force one way).
+3. **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made` or `failed`). To drop a script before it's made, close its issue; to add your own idea, open an issue in the same format. Each short gets an issue: closed and labelled `posted` with the links, or open and labelled `review` if posting failed (comment `/publish youtube` or `/publish instagram` to retry). **Catch up Instagram posts** runs every 3 hours and retries reels that reached YouTube but not Instagram, up to 4 times each. If Meta refuses the direct upload, the video is parked briefly on an `ig-uploads` prerelease and Instagram fetches it from there (set `IG_UPLOAD_MODE` to `resumable` or `url` to force one way).
 
 Run **Create daily shorts** by hand from the Actions tab to post the next queued short now (`count` makes several). Add explainer ideas to `plans/explainers.md` any time.
 
-Limits to know: YouTube's default API quota is 10,000 units a day, and an upload has cost 1,600 units, which allows about 6 uploads a day; if YouTube refuses with a quota error, the Instagram post still goes out. GitHub's free plan for private repos includes 2,000 Actions minutes a month; 8 shorts a day uses roughly 1,500 to 1,800.
+Limits to know: YouTube's default API quota is 10,000 units a day, and an upload has cost 1,600 units, which allows about 6 uploads a day; if YouTube refuses with a quota error, the Instagram post still goes out. GitHub's free plan for private repos includes 2,000 Actions minutes a month; 3 shorts a day uses roughly 600 to 700.
 
 ## Commands
 

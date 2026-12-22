@@ -1,9 +1,11 @@
 name: Create daily shorts
-# Every 3 hours: takes the oldest script in the queue the Claude writing task fills (open issues labelled
+# 3 times a day: takes the oldest script in the queue the Claude writing task fills (open issues labelled
 # "queued", see plans/WRITING.md), voices it with Kokoro, renders it and posts it right away (AUTO_PUBLISH, on by default).
 on:
   schedule:
-    - cron: '30 */3 * * *' # 12, 3, 6 and 9, AM and PM, India time
+    # Late morning, afternoon and evening on the US East Coast (8:47 PM, 12:47 AM and 4:47 AM India time).
+    # GitHub usually starts these about an hour late.
+    - cron: '17 15,19,23 * * *'
   workflow_dispatch:
     inputs:
       count:

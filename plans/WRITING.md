@@ -1,8 +1,9 @@
 # Writing the shorts (for the scheduled Claude writing task)
 
-A scheduled Claude session runs every 6 hours and keeps a queue of ready-to-make scripts filled. Every 3 hours the
+A scheduled Claude session runs twice a day and keeps a queue of ready-to-make scripts filled. 3 times a day the
 **Create daily shorts** workflow takes the oldest script from the queue, voices it (Kokoro), renders it and posts it
-to YouTube Shorts and Instagram Reels straight away. That's 8 shorts a day. Nobody reviews them first, so get the
+to YouTube Shorts and Instagram Reels straight away. That's 3 shorts a day, so put the
+time into making each one better: a stronger first second, a clearer 3D scene. Nobody reviews them first, so get the
 facts right.
 
 ## 1. Get your bearings
@@ -15,7 +16,7 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    or close it.
 2. What's been done: `state/history.json` on main (`git pull` first) and the titles of issues labelled `queued`, `made`
    or `failed` (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=all&per_page=100" --jq '.[].title'`).
-   Never repeat a topic from the last 100 shorts, and look at the `kind`, `series` and `style` of the last 8 to vary them.
+   Never repeat a topic from the last 100 shorts, and look at the `kind`, `series` and `style` of the last 9 to vary them.
 3. Trending searches in the US, UK, Canada and Australia, refreshed every 6 hours (each trend lists its countries in
    `geos`; ones trending in several countries come first):
    `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/trends.json?ref=daily-plans" --jq .content | base64 -d`.
@@ -25,8 +26,8 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
 5. How the posted shorts are doing (views, % of each short viewed, subscribers gained, by kind, style, series and hook
    score), refreshed daily by the **Save performance** workflow:
    `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/performance.md?ref=daily-plans" --jq .content | base64 -d`
-   (the full numbers per short are in `performance.json` next to it). Follow its **Takeaways for the writer**: give a
-   kind, style or series that clearly wins one more slot in today's mix and one that clearly loses one fewer, and write
+   (the full numbers per short are in `performance.json` next to it). Follow its **Takeaways for the writer**: let the
+   series and kinds of idea that clearly win take more of the how-it-works slots and ones that clearly lose fewer, and write
    new topics in the spirit of the top 5 (never the same topic). Shorts under 2 days old haven't settled yet, so don't
    judge them. Keep the mix and rules in 2a; the takeaways tilt the mix, they don't replace it.
    If the file is missing or lists missing data, carry on without it.
@@ -43,7 +44,7 @@ Work in the shorts-pipeline repo (main). You don't commit or push anything: the 
    `gh api "repos/sparkdesign001-max/shorts-pipeline/contents/plans/hits.json?ref=daily-plans" --jq .content | base64 -d`.
    It rates each recent reel against our own normal (the median views of our last 20), not against big channels.
    Follow its `advice`:
-   - **After a hit** (3x normal or more and 100+ views, in the last 10 reels): at least 2 of the scripts you add copy its recipe: same
+   - **After a hit** (3x normal or more and 100+ views, in the last 10 reels): the next 2 how-it-works slots (2a) copy its recipe: same
      kind, series and style, the same kind of idea and the same hook type and first-frame idea, with a new topic.
      Hits come in streaks, so don't jump to something new right after one.
    - **10 reels with no hit:** change the idea (a different kind of everyday thing, a different hook type), not the
@@ -70,38 +71,42 @@ glowing flows show what travels, and one-word captions pop in a black pill. That
 reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0). So pick topics that become a little
 3D world, and write them in diorama.
 
-Across any 8 shorts in a row (a day), aim for roughly:
-- **4 explainers** (`"kind": "explainer"`, series "How It Works"), all diorama: how a physical everyday thing works: a
-  dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
-  `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
-  a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
-- **1 everyday mystery** (`"kind": "other"`, series "Everyday Mysteries"), diorama: a "why does...?" about a thing
-  people use, answered by its mechanism (why frozen pipes burst, why car batteries die in the cold, why cars hydroplane).
-- **1 trend, told as "how it works"** (`"kind": "trend"`, series "Explained in 60 Seconds"): only when a story people
-  are searching right now has a machine or physical process at its heart, and the script explains that mechanism
-  (how the rocket that launched today lands itself, how the new bridge holds up, how the storm gets its strength).
-  Diorama, staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
-  elections, religion and anything about a private person. If no trend fits, write another explainer instead.
+Every 3 shorts in a row (a day) are one of each:
 
-- **1 data race** (`"kind": "data-race"`, series "Data Race", see 4d): one chart that changes shape year by year.
-  Thejas asked for one every day. Count back 7 shorts from the end of the line: the queued issues first, then
-  the newest entries of `state/history.json`. If none of those 7 is a `data-race`, the next script you add is one
-  (so it lands about a day after the last one). Never two in the same 8.
-- **1 experiment a day** (see 2b): a new style or a new kind of content, so we find out what else works.
+1. **A how-it-works reel**, always diorama. Rotate through these, so any 4 in a row are about 2 explainers, 1 mystery
+   and 1 trend:
+   - **Explainer** (`"kind": "explainer"`, series "How It Works"): how a physical everyday thing works: a
+     dam, a ceiling fan, an electric motor, a fridge, a lock, a jet engine, a canal lock, a toilet tank. From
+     `plans/explainers.md`, or fresh ideas of the same kind. One clear mechanism, explained so a 12-year-old gets it, with
+     a satisfying "oh, that's how" moment the 3D world can show (the piston rises, the water spills out, the bulb lights).
+   - **Everyday mystery** (`"kind": "other"`, series "Everyday Mysteries"): a "why does...?" about a thing
+     people use, answered by its mechanism (why frozen pipes burst, why car batteries die in the cold, why cars hydroplane).
+   - **Trend, told as "how it works"** (`"kind": "trend"`, series "Explained in 60 Seconds"): only when a story people
+     are searching right now has a machine or physical process at its heart, and the script explains that mechanism
+     (how the rocket that launched today lands itself, how the new bridge holds up, how the storm gets its strength).
+     Staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
+     elections, religion and anything about a private person. If no trend fits, write another explainer instead. A
+     trend can wait more than a day in the queue, so pick one that will still matter then.
+2. **A data race** (`"kind": "data-race"`, series "Data Race", see 4d): one chart that changes shape year by year.
+   Thejas asked for one every day.
+3. **An experiment** (see 2b): a new style or a new kind of content, so we find out what else works.
 
-Outside the daily experiment and the data race, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
-shorts: they're off-format.
+**Which one is next?** For each script you add, look at the 2 shorts just before it in line: the queued issues first,
+newest to oldest, then the newest entries of `state/history.json`. If neither is a data race, add a data race. Otherwise,
+if neither has an `experiment` tag, add an experiment. Otherwise add a how-it-works reel. (`history.json` doesn't show the
+`experiment` tag; read it from the plan in the `made` issue.)
 
-So 6 of every 8 shorts are normally diorama, one is the data race, and the other styles (graph, line-*, stick-figure, minimal-graphics,
-breakdown, paper-map, space-scale) are fallbacks for the odd topic that has nothing physical to show, at most 1 a day. Inside a diorama short,
-a single shot in another style is fine only where the 3D world truly can't show that line.
+Outside the experiment and the data race, no satisfying loops, numbered lists, money, sports-rules or stick-figure "what if"
+shorts: they're off-format. The other styles (graph, line-*, stick-figure, minimal-graphics, breakdown, paper-map,
+space-scale) belong in the experiment slot. Inside a diorama short, a single shot in another style is fine only where the
+3D world truly can't show that line.
 
 ## 2b. The daily experiment
 
 Thejas wants one reel a day that tries something new, so we can see how it performs and make more of it if it works.
-- **Once a day.** Before writing one, check the `experiment` field of the queued issues and of the last 8 made ones
-  (`gh api "repos/sparkdesign001-max/shorts-pipeline/issues?labels=made&state=all&per_page=8"`, plan in the body). If
-  none of the last 8 made or currently queued shorts is an experiment, the next script you add is the experiment.
+- **Once a day**: 1 of every 3 shorts, placed by the "Which one is next?" rule in 2a.
+- **Keep about half of them in diorama** (a new kind of content or a new look inside the 3D world), so most of the
+  channel still has the look Thejas wants.
 - **What to try**: something our core reels don't do, one change at a time so the result means something. Either a
   new style (cinematic, paper-map, space-scale, breakdown, stick-figure, graph, a satisfying loop, or a new look made
   inside diorama, like a night-only world or a single long camera move) or a new kind of content (a "what if", a
@@ -114,8 +119,8 @@ Thejas wants one reel a day that tries something new, so we can see how it perfo
   won. Any idea you're testing needs at least 2 or 3 reels before it's judged, so give each one 2 or 3 tries across
   the week before moving on.
 - **If it works, make more**: `plans/hits.json` lists every experiment's reels and views against our normal. When an
-  experiment has a hit (3x normal, 100+ views) or its reels average 2x normal over 3+ reels, use it in 2 of the next
-  8 reels (keep tagging them), and the weekly review decides whether it becomes a regular slot.
+  experiment has a hit (3x normal, 100+ views) or its reels average 2x normal over 3+ reels, give it the
+  next 3 experiment slots (keep tagging them), and the weekly review decides whether it becomes a regular slot.
 - Facts, safety and audience rules still apply in full.
 
 YouTube demonetizes repetitive, template-like uploads, so with one main style the variety has to come from inside it:
@@ -333,5 +338,5 @@ topic isn't in `state/history.json` yet.
    ```
 3. Run `npx tsx src/tools/queue.ts check` once more: every new one should be OK.
 
-Every 3 hours **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made`
+3 times a day **Create daily shorts** makes the oldest queued script, posts it, and closes its issue (labelled `made`
 or `failed`).
