@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T08:39:28.607Z",
+  "fetchedAt": "2026-12-22T14:35:00.670Z",
   "geos": [
     "US",
     "GB",
@@ -8,812 +8,675 @@
   ],
   "trends": [
     {
-      "title": "snap",
-      "traffic": 5100,
+      "title": "winter storm",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Lions 27-24 Vikings (Dec 20, 2026) Game Recap",
-          "url": "https://www.espn.com/nfl/recap/_/gameId/401873138",
-          "source": "ESPN"
+          "title": "Major damage across island and around 19,000 still without power after N.L. winter storm",
+          "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/major-damage-across-island-and-around-19-000-still-without-power-after-n-l-winter-storm-9.7471313",
+          "source": "CBC"
         },
         {
-          "title": "Lions S Andre Cisco: No sob stories because of missing players, coaches believe in all of us",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-s-andre-cisco-no-sob-stories-because-of-missing-players-coaches-believe-in-all-of-us",
-          "source": "NBC Sports"
+          "title": "UPADTE: Homes Evacuated, Multiple Road Closures Island-Wide in Fierce Winter Storm",
+          "url": "https://vocm.com/2026/12/21/multiple-road-closures-island-wide/",
+          "source": "VOCM"
         },
         {
-          "title": "Yep, It Happened Again",
-          "url": "https://sports.yahoo.com/nfl/articles/yep-happened-again-160552830.html",
-          "source": "Yahoo Sports"
+          "title": "Heavy winds bring down power lines, forcing road closures in metro area",
+          "url": "https://ntv.ca/news/heavy-winds-bring-down-power-lines-forcing-road-closures-in-metro-area/",
+          "source": "NTV News"
         }
       ],
       "geos": [
-        "US",
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "coal tariffs",
-      "traffic": 2000,
+      "title": "woolworths billion dollar cyber loss",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
-          "url": "https://www.reuters.com/world/us/trump-imposes-100-tariff-us-anthracite-coal-imports-2026-12-21/",
+          "title": "Australia's Albanese vows to protect supply chains amid wave of cyberattacks",
+          "url": "https://www.reuters.com/world/asia-pacific/australias-albanese-vows-protect-supply-chains-amid-wave-cyberattacks-2026-12-22/",
           "source": "Reuters"
         },
         {
-          "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds",
-          "url": "https://www.straitstimes.com/world/united-states/trump-announces-100-tariff-on-us-anthracite-coal-imports-on-national-security-grounds",
-          "source": "The Straits Times"
-        },
-        {
-          "title": "Trump Tariffs: Three Key Dates at Year-End – Which Stocks Are Affected by the Tariff Calendar?",
-          "url": "https://aktiencheck.de/en/artikel/trump-zoelle-stichtage-jahreswechsel-stahl-kohle-autos",
-          "source": "AktienCheck.de"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "nfl playoff picture",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
-          "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-          "source": "CBS Sports"
-        },
-        {
-          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "AFC No. 1 Seed Scenarios: Where Bills Stand vs. Broncos, What Happens If They Lose Friday?",
-          "url": "https://www.si.com/nfl/bills/onsi/seeding-afc-no-1-scenarios-where-bills-stand-vs-broncos-what-happens-if-they-lose-friday",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "when is the winter solstice 2026",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
-          "url": "https://apnews.com/article/winter-solstice-stonehenge-shortest-day-37ffa13088c1abb050daa265940c1022",
-          "source": "AP News"
-        },
-        {
-          "title": "The shortest day of the year is here: What to know about the 2026 winter solstice",
-          "url": "https://www.foxweather.com/earth-space/shortest-day-year-what-know-2026-winter-solstice",
-          "source": "FOX Weather"
-        },
-        {
-          "title": "When is the 2026 winter solstice, and what does it mean?",
-          "url": "https://www.bbc.com/weather/articles/cqx2xegw9n0no",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "grand theft auto vi snow",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "'GTA 6' has snow, but there's a catch",
-          "url": "https://mashable.com/entertainment/gta-6-snow-will-it-happen",
-          "source": "Mashable"
-        },
-        {
-          "title": "Where to Find GTA 6's Christmas House and Is There Snow in GTA 6?",
-          "url": "https://www.techloy.com/gta-6-christmas-house-location-snow/",
-          "source": "Techloy"
-        },
-        {
-          "title": "Snow in Leonida: Dataminers Find Evidence of Holiday Weather in GTA 6",
-          "url": "https://tech.yahoo.com/gaming/articles/snow-leonida-dataminers-evidence-holiday-183100348.html",
-          "source": "Yahoo Tech"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "ren vs six",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Sydney Sixers v Melbourne Renegades: match preview",
-          "url": "https://www.cricket.com.au/news/4626749/sydney-sixers-melbourne-renegades-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
-          "source": "cricket.com.au"
-        },
-        {
-          "title": "BBL LIVE: Ageless Pom returns with Sixers out to bounce back against winless Renegades",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/big-bash-league-sydney-sixers-vs-melbourne-renegades-scg-live-scores-updates-selected-teams/351225eqx3761151bztngfvi4",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "SQUAD: Melbourne Renegades name squad for clash against Sydney Sixers",
-          "url": "https://www.melbournerenegades.com.au/news/4626701/copy-melbourne-renegades-name-14-player-squad-headed-to-chennai",
-          "source": "Melbourne Renegades"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "palau",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Paradise six hours from Aus has no crowds",
-          "url": "https://www.news.com.au/travel/travel-stories/never-heard-of-palau-littleknown-paradise-only-6-hour-flight-from-australia/news-story/2bfa91371eb936eb167006b137abe2ae",
-          "source": "News.com.au"
-        },
-        {
-          "title": "'This island destination went viral this year. I went to see if it lives up to the hype.'",
-          "url": "https://www.mamamia.com.au/palau-travel-guide/",
-          "source": "Mamamia"
-        },
-        {
-          "title": "Palau leader praises Takaichi on Taiwan as Tokyo offers Pacific island nation military aid",
-          "url": "https://www.japantimes.co.jp/news/2026/12/22/japan/politics/palau-president-interview/",
-          "source": "The Japan Times"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jacinda ardern",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "‘A bone to pick’: Jacinda Ardern challenges Robert Irwin over pavlova",
-          "url": "https://www.nzherald.co.nz/entertainment/robert-irwin-considers-conceding-pavlova-origins-after-dame-jacinda-arderns-challenge/WWPPVPBLWNBE3PLVXK6O2SHGRM/",
-          "source": "NZ Herald"
-        },
-        {
-          "title": "Dame Jacinda Ardern offers Robert Irwin a sweet deal in age-old pavlova debate",
-          "url": "https://www.1news.co.nz/2026/12/22/dame-jacinda-ardern-offers-robert-irwin-a-sweet-deal-in-age-old-pavlova-debate/",
-          "source": "1News"
-        },
-        {
-          "title": "Robert Irwin and Dame Jacinda Ardern's pavlova debate",
-          "url": "https://www.nzherald.co.nz/nz/robert-irwin-and-dame-jacinda-arderns-pavlova-debate/XOFPXJPHXJVWNII6Q6KVVS7FV4/",
-          "source": "NZ Herald"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "deadpool",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "SCOOP: Gerry Duggan & Scott Koblish On Deadpool's Days Of Future Pest",
-          "url": "https://bleedingcool.com/comics/scoop-gerry-duggan-scott-koblish-on-deadpools-days-of-future-pest/",
-          "source": "Bleeding Cool News"
-        },
-        {
-          "title": "Deadpool invades ‘Days of Future Past’ in new Marvel one-shot this March",
-          "url": "https://aiptcomics.com/2026/12/21/deadpool-invades-days-of-future-past/",
-          "source": "AIPT"
-        },
-        {
-          "title": "‘Deadpool: Days of Future Pest’ Reunites Gerry Duggan and Scott Koblish",
-          "url": "https://www.marvel.com/articles/comics/deadpool-days-of-future-pest-gerry-duggan-scott-koblish-april-pools-day-2027",
-          "source": "Marvel.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "stan lee",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Avengers: Doomsday Sneaks In A Subtle Stan Lee Easter Egg",
-          "url": "https://www.slashfilm.com/2349707/avengers-doomsday-stan-lee-easter-egg-explained/",
-          "source": "SlashFilm"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Hides Touching Tribute to Late Stan Lee in Mysterious 12:28 Code",
-          "url": "https://www.jubileecast.com/articles/42044/20261219/avengers-doomsday-hides-touching-tribute-to-late-stan-lee-in-mysterious-12-28-code.htm",
-          "source": "JubileeCast"
-        },
-        {
-          "title": "Stan Lee couldn’t appear in a cameo for Avengers: Doomsday, fans think the film still managed to include h",
-          "url": "https://m.economictimes.com/entertainment/hollywood/stan-lee-couldnt-appear-in-a-cameo-for-avengers-doomsday-fans-think-the-film-still-managed-to-include-him-heres-how-marvel-hid-a-tiny-tribute-to-the-comic-legend/articleshow/136920663.cms",
-          "source": "The Economic Times"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "hayley atwell",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Hayley Atwell on the Fun and Fury of Shakespeare and Being Sillier Than Tom Hiddleston in Much Ado About Nothing",
-          "url": "https://houston.broadway.com/buzz/hayley-atwell-on-the-fun-and-fury-of-shakespeare-and-being-sillier-than-tom-hiddleston-in-much-ado-about-nothing/",
-          "source": "Broadway at the Hobby Center"
-        },
-        {
-          "title": "Tom Hiddleston and Hayley Atwell Share Marvel Easter Egg in Much Ado About Nothing",
-          "url": "https://www.aol.com/articles/tom-hiddleston-hayley-atwell-share-230146000.html",
-          "source": "AOL.com"
-        },
-        {
-          "title": "Hayley Atwell on Confetti, Loki Fans and Making Hiddleston Laugh",
-          "url": "https://www.broadwayworld.com/bwwtv/article/Hayley-Atwell-on-Confetti-Loki-Fans-and-Making-Hiddleston-Laugh-20261218",
-          "source": "BroadwayWorld"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "rio ngumoha",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "European giants’ Rio Ngumoha transfer hopes revealed and bid could come in January",
-          "url": "https://talksport.com/football/4778435/rio-ngumoha-bayern-munich-transfer-january-liverpool/",
-          "source": "talkSPORT"
-        },
-        {
-          "title": "Football gossip: Ngumoha, Woltemade, Diallo, Stones, Zirkzee, Livramento",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm366new5y0jo",
-          "source": "BBC"
-        },
-        {
-          "title": "Liverpool reach decision on selling Rio Ngumoha to Bayern Munich with bid readied",
-          "url": "https://www.teamtalk.com/liverpool/reach-decision-selling-rio-ngumoha-bayern-munich-prep-january-bid",
-          "source": "TEAMtalk"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "radio",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Chris Kamara returns to Santa Radio on Christmas Eve",
-          "url": "https://radiotoday.co.uk/2026/12/chris-kamara-santa-radio-christmas-eve-2026/",
-          "source": "RadioToday – UK"
-        },
-        {
-          "title": "With our first radio show at Christmas, we are being listened to, not spoken about",
-          "url": "https://www.bbc.co.uk/news/articles/cx2189wr4r4o",
-          "source": "BBC"
-        },
-        {
-          "title": "Pakistan seeks digital radio plan within two weeks",
-          "url": "https://radiotoday.co.uk/2026/12/pakistan-seeks-digital-radio-plan-within-two-weeks/",
-          "source": "RadioToday – UK"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "christian horner",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "F1 presenter identifies \"one person\" who could restore success at Ferrari",
-          "url": "https://www.motorsport.com/f1/news/f1-presenter-identifies-one-person-who-could-restore-success-at-ferrari/10884284/",
-          "source": "Motorsport.com"
-        },
-        {
-          "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
-          "url": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
-          "source": "Crash.net"
-        },
-        {
-          "title": "Ferrari legend backs Horner to replace Vasseur on one crucial condition",
-          "url": "https://www.gpblog.com/en/news/horner-tipped-to-take-charge-at-ferrari-under-one-crucial-condition",
-          "source": "GPblog"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "sony",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Sony Scuttles Takeover of Lens-Maker Tamron in Volatile Market",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/sony-scuttles-takeover-of-lens-maker-tamron-in-volatile-market",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Sony Withdraws Proposal to Acquire Tamron (Updated)",
-          "url": "https://petapixel.com/2026/12/21/sony-withdraws-proposal-to-acquire-tamron-report/",
-          "source": "PetaPixel"
-        },
-        {
-          "title": "Sony pulls bid for Japanese lens maker Tamron",
-          "url": "https://www.reuters.com/world/asia-pacific/sony-pulls-bid-japanese-lens-maker-tamron-nikkei-reports-2026-12-21/",
-          "source": "Reuters"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "bushfire watch and act",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "WA Fire Weather Warning",
-          "url": "https://ewn.com.au/alerts/alert.aspx?alerturl=wa-fire-weather-warning-2026-12-21-104800-741571",
-          "source": "Early Warning Network"
-        },
-        {
-          "title": "Nowergup bushfire watch and act – prepare to leave",
-          "url": "https://www.yanchepnewsonline.com.au/nowergup-bushfire-watch-and-act-prepare-to-leave/",
-          "source": "Yanchep News Online"
-        },
-        {
-          "title": "Bushfire threatens lives in Cheynes Beach",
-          "url": "https://www.thenewdaily.com.au/news/state/wa/2026/12/19/bushfire-threatens-lives-in-cheynes-beach",
-          "source": "The New Daily"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "josh brown",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "men's rugby world cup",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "All Blacks: Jordie Barrett snubbed as best player as self-inflicted wounds hurt Dave Rennie",
-          "url": "https://www.planetrugby.com/news/all-blacks-jordie-barrett-snubbed-as-best-player-as-self-inflicted-wounds-hurt-dave-rennie",
-          "source": "Planet Rugby"
-        },
-        {
-          "title": "Has Dave Rennie improved the All Blacks? What the numbers reveal",
-          "url": "https://www.nzherald.co.nz/sport/rugby/all-blacks/all-blacks-2026-season-breaking-down-the-key-numbers-from-dave-rennies-first-season/premium/ZI7K4IPZJZG35GAYWRBCMOS3IU/",
-          "source": "NZ Herald"
-        },
-        {
-          "title": "The big questions facing the All Blacks ahead of the World Cup in Australia",
-          "url": "https://www.stuff.co.nz/sport/361072742/big-questions-facing-all-blacks-ahead-world-cup-australia",
-          "source": "Stuff"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "is today the longest day of the year",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Peak darkness arrives with the winter solstice on Monday, but it only gets brighter from there",
-          "url": "https://apnews.com/article/winter-solstice-stonehenge-shortest-day-37ffa13088c1abb050daa265940c1022",
-          "source": "AP News"
-        },
-        {
-          "title": "The shortest day of the year is here: What to know about the 2026 winter solstice",
-          "url": "https://www.foxweather.com/earth-space/shortest-day-year-what-know-2026-winter-solstice",
-          "source": "FOX Weather"
-        },
-        {
-          "title": "The winter solstice will be followed by a supermoon over Philly for the longest nights of the year",
-          "url": "https://www.inquirer.com/science/winter-solstice-2026-date-time-philadelphia-moon-20261220.html",
-          "source": "Inquirer.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "beazley medal",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "WA’s brightest Year 12 stars crowned Beazley Medal winners",
-          "url": "https://thewest.com.au/news/education/zavie-cheng-from-perth-modern-and-kai-stanbridge-from-melville-senior-high-school-awarded-beazley-medal-c-23309130",
-          "source": "The West Australian"
-        },
-        {
-          "title": "Beazley Medal 2026: Aspiring dentist, drone pilot awarded WA’s top year 12 honours",
-          "url": "https://www.theage.com.au/national/western-australia/aspiring-dentist-drone-pilot-awarded-wa-s-top-year-12-honours-20261222-p61oa1.html",
-          "source": "The Age"
-        },
-        {
-          "title": "Beazley Medal 2026: Aspiring dentist, drone pilot awarded WA’s top year 12 honours",
-          "url": "https://www.smh.com.au/national/western-australia/aspiring-dentist-drone-pilot-awarded-wa-s-top-year-12-honours-20261222-p61oa1.html",
-          "source": "SMH.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "taika waititi",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-          "source": "Variety"
-        },
-        {
-          "title": "Taika Waititi wins role directing Hollywood adaptation of bestselling books",
-          "url": "https://www.nzherald.co.nz/entertainment/taika-waititi-to-direct-dungeon-crawler-carl-film-adaptation/KEV3YUYC7VCWZHBAJIX6H5N63U/",
-          "source": "NZ Herald"
-        },
-        {
-          "title": "Prepare To Learn Who Princess Donut Is Because Dungeon Crawler Carl Is Getting A Movie",
-          "url": "https://kotaku.com/prepare-to-learn-who-princess-donut-is-because-dungeon-crawler-carl-is-getting-a-movie-2001011761",
-          "source": "Kotaku"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "paul atreides",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
-          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-          "source": "Ars Technica"
-        },
-        {
-          "title": "The Major Differences Between Dune: Part Three and Its Book, Dune Messiah",
-          "url": "https://www.vanityfair.com/story/dune-part-three-book-vs-movie",
-          "source": "Vanity Fair"
-        },
-        {
-          "title": "Guest Column | You’re all watching the wrong ‘Dune’",
-          "url": "https://www.washingtonpost.com/style/2026/12/21/david-lynch-dune-is-one-we-should-all-be-watching/",
-          "source": "The Washington Post"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "latveria",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Avengers: Doomsday: The True Identities Of The Latverian Witches, Explained",
-          "url": "https://www.slashfilm.com/2351492/latverian-witches-identities-avengers-doomsday-explained/",
-          "source": "SlashFilm"
-        },
-        {
-          "title": "Who Played Avengers: Doomsday's 3 Latverian Witches Finally Revealed",
-          "url": "https://www.imdb.com/news/ni66160542/",
-          "source": "IMDb"
-        },
-        {
-          "title": "Who’s behind Avengers: Doomsday’s witch masks? Hollywood Handle names the trio",
-          "url": "https://digg.com/entertainment/il7hpvrt",
-          "source": "Digg"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "justicia",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
-          "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
-          "source": "El Mundo"
-        },
-        {
-          "title": "El Gobierno de Sánchez indulta al ex fiscal general y tensa el traspaso de poder en España",
-          "url": "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a",
-          "source": "France 24"
-        },
-        {
-          "title": "Feijóo podrá tumbar el indulto a García Ortiz si el exnovio de Ayuso demora su recurso",
-          "url": "https://theobjective.com/espana/tribunales/2026-12-22/feijoo-indulto-garcia-ortiz-ayuso/",
-          "source": "The Objective"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "salma hayek",
-      "traffic": 100,
-      "news": [],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "rockefeller center",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "A Kentucky Couple Took the Wrong Train on the Way to His Secret Rockefeller Center Proposal. Her Parents Hid Near the Tree to Surprise Her",
-          "url": "https://www.newsbreak.com/crafting-your-home-355087212/5083871954385-a-kentucky-couple-took-the-wrong-train-on-the-way-to-his-secret-rockefeller-center-proposal-her-parents-hid-near-the-tree-to-surprise-her",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Meghan Trainor's update with husband and children leaves fans questioning their family name",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/meghan-trainors-husband-children-leaves-110207399.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Meghan Trainor’s Sweet Mom-Son Moment Steals the Show in Christmas Photo",
-          "url": "https://www.momtastic.com/celebrities/829704-meghan-trainor-christmas-family-photo-son-mom-bonding-nyc/",
-          "source": "Momtastic"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "burnley transfer embargo efl",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Burnley: Championship club under EFL transfer embargo for filing accounts late",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do",
-          "source": "BBC"
-        },
-        {
-          "title": "Burnley placed under transfer embargo by EFL after late filing of accounts",
-          "url": "https://www.nytimes.com/athletic/7881387/2026/12/21/burnley-transfer-embargo-efl/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Preston North End relegation rivals Burnley placed under transfer embargo",
-          "url": "https://www.lep.co.uk/sport/football/preston-north-end/burnley-transfer-embargo-news-pne-9520746",
-          "source": "Lancashire Evening Post"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "togo",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Le Togo partage son expérience avec le Rwanda",
-          "url": "https://www.republicoftogo.com/toutes-les-rubriques/cooperation/le-togo-partage-son-experience-avec-le-rwanda",
-          "source": "République Togolaise"
-        },
-        {
-          "title": "Région Maritime : plus d’un milliard pour 2027",
-          "url": "https://www.journaldutogo.com/conseil-regional-maritime-budget-2027-togo/",
-          "source": "Journal du Togo"
-        },
-        {
-          "title": "Zio : le conseil régional maritime adopte son budget primitif 2027 a 1 107 309 480 f cfa",
-          "url": "https://atop.tg/zio-le-conseil-regional-maritime-adopte-son-budget-primitif-2027-a-1-107-309-480-f-cfa/",
-          "source": "Agence Togolaise de Presse"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "ben affleck",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Ben Affleck: I Was Told to 'Take All the AI' Out of 'Animals'",
-          "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
-          "source": "Variety"
-        },
-        {
-          "title": "Ben Affleck Says Netflix Made Him Put AI Back Into ‘Animals' Two Weeks Before Release",
-          "url": "https://www.worldofreel.com/blog/2026/12/21/os4jun5rzn5yjpp9t0l9f7calazwqj",
-          "source": "World of Reel"
-        },
-        {
-          "title": "Ben Affleck’s Netflix Movie AI Controversy Has a $587 Million Twist",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/ben-affleck-netflix-movie-ai-233920280.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "apple",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-          "source": "The Hacker News"
-        },
-        {
-          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-          "url": "https://www.theglobeandmail.com/investing/markets/stocks/AAPL/pressreleases/9386997/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
-          "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-          "source": "MacRumors"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "florence pugh",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Florence Pugh made ‘Pughsday’ happen. Her 2 movies gave her the biggest domestic opening weekend of any actor.",
-          "url": "https://www.yahoo.com/entertainment/celebrity/article/florence-pugh-made-pughsday-happen-her-2-movies-gave-her-the-biggest-domestic-opening-weekend-of-any-actor-170942421.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Dethroning Tom Holland: How 'Avengers: Doomsday' and 'Dune: Part Three' Gave Florence Pugh a $443M Record",
-          "url": "https://www.ibtimes.co.uk/florence-pugh-avengers-dune-box-office-record-1840148",
-          "source": "International Business Times UK"
-        },
-        {
-          "title": "‘Fighting With My Family’ Star Florence Pugh Breaks Box Office Record, WWE Raw Preview, More | Fight Size",
-          "url": "https://www.fightful.com/wrestling/fighting-with-my-family-star-florence-pugh-breaks-box-office-record-wwe-raw-preview-more-fight-size/",
-          "source": "Fightful"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "b",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-          "url": "https://www.bbc.com/news/articles/crlyy43184q7o",
-          "source": "BBC"
-        },
-        {
-          "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-          "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
+          "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+          "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
           "source": "NPR"
         },
         {
-          "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-          "url": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-          "source": "The New York Times"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "mariah carey net worth",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Nick Cannon’s huge net worth, broken down by the salary he got for each TV show",
-          "url": "https://thetab.com/2026/12/18/nick-cannons-huge-net-worth-broken-down-by-the-salary-he-got-for-each-tv-show",
-          "source": "The Tab"
-        },
-        {
-          "title": "Nick Cannon’s New Netflix Show Goes Inside His Life Raising 12 Kids With 6 Women",
-          "url": "https://www.biography.com/actors/a74745398/nick-cannon-biography",
-          "source": "Biography: Historical and Celebrity Profiles"
-        },
-        {
-          "title": "Mariah Carey Leads Net Worth Ranking of Nick Cannons Co-Parents",
-          "url": "https://demokratis.co.id/en/nick-cannon-co-parent-net-worth-ranking",
-          "source": "Demokratis.co.id"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "leevi meriläinen",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Leevi Meriläinen torjui Vancouverin kannattajille jouluisen lohdutuslahjan | Urheilu",
-          "url": "https://www.hameensanomat.fi/urheilu/10063871",
-          "source": "Hämeen Sanomat"
-        },
-        {
-          "title": "Leevi Meriläinen häikäisi NHL:ssä – Nollapeli kariutui karusti",
-          "url": "https://www.iltalehti.fi/nhl/a/ac5a3202-21c6-4bda-8e2e-aafa5bd5bb98",
-          "source": "Iltalehti"
-        },
-        {
-          "title": "NHL:ssä yllätysvoitto: Vancouver Canucks kaatoi Utah Mammothin",
-          "url": "https://www.jatkoaika.com/Uutiset/NHLss%C3%A4-yll%C3%A4tysvoitto-Vancouver-Canucks-kaatoi-Utah-Mammothin/189787",
-          "source": "Jatkoaika"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "publicly traded company",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "United Capital Funding Establishes Up to $3MM Factoring Facility for Publicly Traded Biomedical Company",
-          "url": "https://www.abfjournal.com/united-capital-funding-establishes-up-to-3mm-factoring-facility-for-publicly-traded-biomedical-company/",
-          "source": "ABF Journal"
-        },
-        {
-          "title": "Staff Report on Small Business Capital Formation—Exempt Offerings & Smaller Public Companies",
-          "url": "https://www.jdsupra.com/legalnews/staff-report-on-small-business-capital-9694426/",
-          "source": "JD Supra"
-        },
-        {
-          "title": "NY State Comptroller Proposes Shareholder Proposal Legislation (That Would Cover Most Larger Public Companies)",
-          "url": "https://www.jdsupra.com/legalnews/ny-state-comptroller-proposes-2354611/",
-          "source": "JD Supra"
+          "title": "Woolworths Lost Revenue Seen Soaring Past A$1 Billion After Hack",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/woolworths-lost-revenue-seen-soaring-past-a-1-billion-after-hack",
+          "source": "Bloomberg.com"
         }
       ],
       "geos": [
         "AU"
+      ]
+    },
+    {
+      "title": "sl vs ind",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Vaibhav Sooryavanshi makes home T20I debut as India bowl first",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-1st-t20i-vaibhav-sooryavanshi-makes-home-t20i-debut-as-india-bowl-first-1568047",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE: First T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Not just Vaibhav; there are 11 players in Team India: Shreyas Iyer",
+          "url": "http://www.cricbuzz.com/cricket-videos/225694/not-just-vaibhav-there-are-11-players-in-team-india-shreyas-iyer",
+          "source": "Cricbuzz"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "southampton middlesbrough fine",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Southampton FC and Middlesbrough FC update",
+          "url": "https://www.thefa.com/news/2026/dec/22/southampton-and-middlesbrough-update-221226",
+          "source": "TheFA.com"
+        },
+        {
+          "title": "Saints receive FA fine after incident in victory over Middlesbrough",
+          "url": "https://uk.sports.yahoo.com/news/saints-receive-fa-fine-incident-125107003.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Southampton fined £80,000 over ‘Spygate’ taunts in heated Middlesbrough clash",
+          "url": "https://www.belfasttelegraph.co.uk/sport/football/southampton-fined-80000-over-spygate-taunts-in-heated-middlesbrough-clash/a/166636386.html",
+          "source": "Belfast Telegraph"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "avengers doomsday post credits scene",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Avengers: Doomsday is ditching the InfinityVision post-credit sting paywall following fan backlash",
+          "url": "https://www.empireonline.com/movies/news/avengers-doomsday-pulls-post-credit-sting-u-turn-no-longer-infinityvision-exclusive/",
+          "source": "Empire"
+        },
+        {
+          "title": "‘Doomsday’ Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens",
+          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/",
+          "source": "Deadline"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "roblox",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "FTC suing Roblox for misleading parents on child safety",
+          "url": "https://www.nbcnews.com/tech/tech-news/ftc-suing-roblox-misleading-parents-child-safety-rcna615876",
+          "source": "NBC News"
+        },
+        {
+          "title": "Roblox safety features show cracks as wave of parents say gaming platform is dangerous: \"A predator's buffet\"",
+          "url": "https://www.cbsnews.com/news/roblox-safety-features-age-verification-lawsuits/",
+          "source": "CBS News"
+        },
+        {
+          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://www.bbc.com/news/articles/c6zxxg4n80wvo",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "india vs south africa",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Shafali Verma and Richa Ghosh Sum Up Commanding Cape Town Win",
+          "url": "https://www.bcci.tv/videos/s-shafali-verma-and-richa-ghosh-sum-up-commanding-cape-town-win-q1kc7o",
+          "source": "BCCI"
+        },
+        {
+          "title": "Match Predictions: India Women Tour of South Africa 2026 - 3rd ODI Match - South Africa Women vs India Women - December 22nd",
+          "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-3rd-odi-match-south-africa-women-vs-india-women-december-22nd/114924.htm",
+          "source": "Cricket World"
+        },
+        {
+          "title": "Satghare, Harmanpreet power India to series win in Cape Town",
+          "url": "https://www.cricbuzz.com/cricket-news/141367/satghare-harmanpreet-power-india-to-series-win-in-cape-town-cricbuzzcom",
+          "source": "Cricbuzz"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "steve smith mitchell marsh psl",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Multan Sultans retain Smith for USD 700,000 per season",
+          "url": "https://www.cricinfo.com/story/psl-2027-multan-sultans-retain-steve-smith-for-usd-700-000-per-season-1568040",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "Steve Smith agrees three-year PSL deal with Multan Sultans",
+          "url": "https://www.cricbuzz.com/cricket-news/141404/steve-smith-agrees-three-year-psl-deal-with-multan-sultans",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Smith joins Marsh with mega Pakistan deal as stunning spending spree continues",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/steve-smith-signs-with-multan-sultans-in-pakistan-super-league-45-million-three-years/vqbdi0g941b9174p1go7ao8k2",
+          "source": "Fox Sports"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "dementia jab",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Why a very early Alzheimer's jab trial is showing promise",
+          "url": "https://www.bbc.com/news/articles/crjww3pj4pzyo",
+          "source": "BBC"
+        },
+        {
+          "title": "Dementia jab offers major hope for cure",
+          "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Scientists hail ‘major step forward’ with jab that could halt dementia",
+          "url": "https://www.the-independent.com/news/uk/home-news/alzheimers-dementia-jab-aro-mapt-uk-symptoms-b3106785.html",
+          "source": "The Independent"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "bo bragason",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
+          "url": "https://www.imdb.com/news/ni66161924/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
+          "url": "https://www.tvinsider.com/swooon/1326260/in-the-olympic-village-movie-cast-release-date-plot-nick-robinson-updates/",
+          "source": "TV Insider"
+        },
+        {
+          "title": "All About Nick Robinson’s ‘In the Olympic Village’ Rom-Com",
+          "url": "https://www.newsbreak.com/tv-insider-332879323/5081650318665-all-about-nick-robinson-s-in-the-olympic-village-rom-com",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "harry hamlin",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Married Nearly 30 Years, This Passionate Couple Are Proof Opposites Attract",
+          "url": "https://www.thelist.com/2344905/married-nearly-30-years-passionate-couple-proof-opposites-attracted/",
+          "source": "The List"
+        },
+        {
+          "title": "Lisa Rinna and Harry Hamlin’s Secret to a ‘Wonderful Life’",
+          "url": "https://www.nytimes.com/2026/12/02/theater/harry-hamlin-lisa-rinna-a-wonderful-life-broadway.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Lisa Rinna and Harry Hamlin Share Secrets of Their Love Story (Exclusive)",
+          "url": "https://people.com/lisa-rinna-and-harry-hamlin-share-secrets-of-their-love-story-exclusive-12357692",
+          "source": "People.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "wes ball",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+          "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+          "source": "Nintendo"
+        },
+        {
+          "title": "'Legend of Zelda' Trailer: First Footage of Video Game Adaptation",
+          "url": "https://gizmodo.com/the-first-legend-of-zelda-trailer-is-finally-here-2000745752",
+          "source": "Gizmodo"
+        },
+        {
+          "title": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+          "url": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+          "source": "The Verge"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "harry potter series fan reactions",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
+          "url": "https://www.theguardian.com/books/2026/dec/22/harry-potter-show-jk-rowling-controversy-fans",
+          "source": "The Guardian"
+        },
+        {
+          "title": "JK Rowling and the world’s most pathetic protest",
+          "url": "https://www.thetimes.com/comment/columnists/article/jk-rowling-pathetic-protest-harry-potter-602gtxd9r",
+          "source": "The Times"
+        },
+        {
+          "title": "Photos: Stars Arrive At ‘Harry Potter’ TV Series Red Carpet Premiere",
+          "url": "https://www.forbes.com/sites/timlammers/2026/12/16/photos-stars-arrive-at-harry-potter-tv-series-red-carpet-premiere/",
+          "source": "Forbes"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "cold front",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Dallas Weather: Storms and strong cold front to bring holiday chill",
+          "url": "https://www.fox4news.com/weather/dallas-weather-storms-strong-cold-front-bring-holiday-chill",
+          "source": "FOX 4 News Dallas-Fort Worth"
+        },
+        {
+          "title": "Severe storms possible Tuesday as cold front arrives in North Texas. Here's when",
+          "url": "https://www.dallasnews.com/news/weather/article/north-texas-see-hail-damaging-winds-tuesday-see-22592165.php",
+          "source": "Dallas News"
+        },
+        {
+          "title": "DFW Weather: Storm system could bring showers, storms Tuesday ahead of strong cold front",
+          "url": "https://www.wfaa.com/article/weather/forecast/dfw-forecast-north-texas-weather-during-week-christmas-all-over-place-here-what-expect/287-2b696d54-a987-45c5-b08e-66e3850f659a",
+          "source": "WFAA"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "len blavatnik",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Len Blavatnik Buys Out Brian Roberts’s Stake in Versant",
+          "url": "https://www.hollywoodreporter.com/business/business-news/len-blavatnik-versant-1236782155/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Brian Roberts sells stake in Versant",
+          "url": "https://www.cnbc.com/video/2026/12/22/brian-roberts-sells-stake-in-versant.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
+          "url": "https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452/",
+          "source": "Deadline"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "lsu quarterback situation next season",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Lane Kiffin Reportedly Sent Newly Hired OC on Private Plane to Address LSU’s QB Situation for Next Season",
+          "url": "https://sports.yahoo.com/college-football/articles/lane-kiffin-reportedly-sent-newly-020610682.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Inside the Search: Where LSU's defensive coordinator search stands — and other staff openings to monitor",
+          "url": "https://247sports.com/college/tennessee/article/lsu-tigers-football-lane-kiffin-coaching-search-jeremy-pruitt-dj-durkin-defensive-coordinator-blake-baker-294736738/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Two Truths and a Lie: Change is coming with Kiffin’s staff",
+          "url": "https://www.louisianasports.net/2026/12/20/two-truths-and-a-lie-2/sec-sports/",
+          "source": "LouisianaSports.Net"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "tabby stoecker after strictly victory",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Strictly Come Dancing crowns its latest winner after John Nellis, Tabby Stoecker and Delta Goodrem perform in finale",
+          "url": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo",
+          "source": "BBC"
+        },
+        {
+          "title": "Tabby Stoecker reveals exciting next move just days after Strictly win",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/tabby-stoecker-strictly-come-dancing-tour-2027-b3107032.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Strictly Come Dancing: winners crowned in high-scoring final – as it happened",
+          "url": "https://www.theguardian.com/tv-and-radio/live/2026/dec/19/strictly-come-dancing-the-final-live?page=with%3Ablock-6b26ed7a8f08de29718a08dd",
+          "source": "The Guardian"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "m66",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "LIVE: Motorway SHUT both ways in police incident",
+          "url": "https://www.manchestereveningnews.co.uk/news/greater-manchester-news/m66-traffic-live-motorway-shut-35090587",
+          "source": "Manchester Evening News"
+        },
+        {
+          "title": "Live updates as M66 closed in both directions due to police incident",
+          "url": "https://www.burytimes.co.uk/news/26839264.live-updates-m66-closed-police-directions/",
+          "source": "The Bury Times"
+        },
+        {
+          "title": "Traffic LIVE as all traffic held on M66 following 'police incident'",
+          "url": "https://www.lancs.live/news/lancashire-news/traffic-live-traffic-held-m66-35090538",
+          "source": "Lancs Live"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "paul st-pierre plamondon",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Plaques d’immatriculation | Paul St-Pierre Plamondon veut changer la devise pour « Maîtres chez nous »",
+          "url": "https://www.lapresse.ca/actualites/2026-12-22/plaques-d-immatriculation/paul-st-pierre-plamondon-veut-changer-la-devise-pour-maitres-chez-nous.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "PSPP souhaite voir «Maîtres chez nous» sur les plaques d'immatriculation",
+          "url": "https://www.lavoixdelest.ca/affaires/2026/12/22/pspp-souhaite-voir-maitres-chez-nous-sur-les-plaques-d-immatriculation-453EZ3ZJLJF5LO7BSA42KP5XH4/",
+          "source": "La Voix de l'Est"
+        },
+        {
+          "title": "Parcours universitaire d’Anne Nguyen | Le supplice de la goutte",
+          "url": "https://www.lapresse.ca/actualites/chroniques/2026-12-18/parcours-universitaire-d-anne-nguyen/le-supplice-de-la-goutte.php",
+          "source": "La Presse"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "missile",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
+          "url": "https://apnews.com/article/ukraine-russia-war-fp-7-ballistic-missile-6780ecf6eed37dc81bbe8c2d88cee46b",
+          "source": "AP News"
+        },
+        {
+          "title": "Zelenskyy: Ukrainian FP-7 ballistic missile successfully strikes Russian military site – video",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/22/8068858/",
+          "source": "Українська правда"
+        },
+        {
+          "title": "Russia Confirms Using S-400 Air Defences to Shoot Down Missiles From Ukraine’s Soviet S-200 Systems",
+          "url": "https://militarywatchmagazine.com/article/russia-using-s400-shoot-missiles-ukraine-s200",
+          "source": "Military Watch Magazine"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "boxing day sales",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Amazon Boxing Day sale: 40 best deals to shop in Canada — save up to 79% on Apple, Dyson, DeWalt and more",
+          "url": "https://ca.style.yahoo.com/amazon-boxing-day-sale-40-best-deals-to-shop-in-canada--save-up-to-79-on-apple-dyson-dewalt-and-more-171154440.html",
+          "source": "Yahoo Lifestyle Canada"
+        },
+        {
+          "title": "Amazon Boxing Day deals 2026: Best early sales to shop now",
+          "url": "https://globalnews.ca/the-curator/12185761/amazon-boxing-day-deals-2026/",
+          "source": "Global News"
+        },
+        {
+          "title": "Boxing Day 2026: 9 shopping tips to help you spot a real deal in Barrie",
+          "url": "https://barrie360.com/boxing-day-deals/",
+          "source": "Barrie 360"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "funding",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "US Funding Market Pros See Year-End Pressures Lifting Repo Costs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-funding-market-pros-see-year-end-pressures-lifting-repo-costs",
+          "source": "Bloomberg.com"
+        },
+        {
+          "title": "Year-end funding jitters? Why repo is better built today",
+          "url": "https://www.housingwire.com/articles/repo-year-end-funding/",
+          "source": "HousingWire"
+        },
+        {
+          "title": "LETTER: The federal debt ceiling is an obsolete artifact | Letters | Opinion",
+          "url": "https://www.reviewjournal.com/opinion/letters/letter-the-federal-debt-ceiling-is-an-obsolete-artifact-3929018/",
+          "source": "Las Vegas Review-Journal"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "olympic medal",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How an Olympic snowboarder winning medals for Russia helped spawn a college sports overhaul",
+          "url": "https://apnews.com/article/congress-college-sports-vic-wild-756e7627b4e791a1622ced44eb44cc14",
+          "source": "AP News"
+        },
+        {
+          "title": "Olympic snowboarder helps span college sports overhaul",
+          "url": "https://thefacts.com/olympic-snowboarder-helps-span-college-sports-overhaul/article_189fa44c-1edf-403a-9ae7-d6ec7d99dbb1.html",
+          "source": "The Facts"
+        },
+        {
+          "title": "How an Olympic snowboarder winning medals for Russia helped spawn a college sports overhaul",
+          "url": "https://www.jhnewsandguide.com/jackson_hole_daily/sports/how-an-olympic-snowboarder-winning-medals-for-russia-helped-spawn-a-college-sports-overhaul/article_987355f7-e0e1-54c9-8462-74292028b64d.html",
+          "source": "Jackson Hole News&Guide"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "piero ausilio",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "‘Conversations Are Taking Place’ - David Ornstein Shares Behind-The-Scenes Update Out of Man Utd",
+          "url": "https://www.givemesport.com/david-ornstein-share-behind-the-scenes-man-utd-update/",
+          "source": "GiveMeSport"
+        },
+        {
+          "title": "Tottenham now on brink of 'closing deal' for Man Utd target as real reason for choosing Spurs revealed",
+          "url": "https://www.football365.com/news/tottenham-on-brink-closing-deal-man-utd-target-real-reason-choosing-spurs",
+          "source": "Football365"
+        },
+        {
+          "title": "Man United sporting director 'favourite' named by top source",
+          "url": "https://www.footballinsider247.com/manchester-united/finance/man-united-sporting-director-favourite-named-by-top-source",
+          "source": "Football Insider"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "scots taxi driver lottery win",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "East Lothian taxi driver becomes millionaire after playing Lotto for 30 years",
+          "url": "https://www.eastlothiancourier.com/news/26838369.east-lothian-taxi-driver-wins-1m-30-years-lotto/",
+          "source": "East Lothian Courier"
+        },
+        {
+          "title": "Lucky Scots taxi driver & wife scoop £1million lottery win before Christmas",
+          "url": "https://www.thescottishsun.co.uk/money/17231423/scots-taxi-driver-wife-win-lotto-fry-up/",
+          "source": "The Scottish Sun"
+        },
+        {
+          "title": "Scottish taxi driver and wife scoop £1m lottery jackpot in Christmas miracle",
+          "url": "https://www.dailyrecord.co.uk/news/scottish-news/scots-taxi-driver-wife-scoop-38002362",
+          "source": "Daily Record"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "zelda movie",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
+          "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/",
+          "source": "Nintendo"
+        },
+        {
+          "title": "'The Legend of Zelda' Officially Makes History With First Trailer for Live-Action Adaptation",
+          "url": "https://movieweb.com/the-legend-of-zelda-trailer/",
+          "source": "MovieWeb"
+        },
+        {
+          "title": "Watch: The Legend Of Zelda Movie Direct - Live!",
+          "url": "https://www.nintendolife.com/news/2026/12/watch-the-legend-of-zelda-movie-direct-live",
+          "source": "Nintendo Life"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "stokes",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Ben Stokes: Kolkata Knight Riders name ex-England international as captain",
+          "url": "https://www.bbc.com/sport/cricket/articles/c6p99rexd8kvo",
+          "source": "BBC"
+        },
+        {
+          "title": "Ben Stokes named KKR captain ahead of IPL 2027",
+          "url": "https://www.cricbuzz.com/cricket-news/141398/ben-stokes-named-kkr-captain-ahead-of-ipl-2027",
+          "source": "Cricbuzz"
+        },
+        {
+          "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
+          "source": "Al Jazeera"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "manuel rocha",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+          "url": "https://apnews.com/article/miami-cuba-espionage-spying-state-department-666b19eddc030b37dfd6340548b527d5",
+          "source": "AP News"
+        },
+        {
+          "title": "Former US ambassador who spied for Cuba for decades to lose American citizenship",
+          "url": "https://www.foxnews.com/us/former-us-ambassador-who-spied-cuba-decades-lose-american-citizenship",
+          "source": "Fox News"
+        },
+        {
+          "title": "Convicted Cuban Spy Agrees to Denaturalization of U.S. Citizenship",
+          "url": "https://floridianpress.com/2026/12/convicted-cuban-spy-agrees-to-denaturalization-of-u-s-citizenship/",
+          "source": "Floridian Press"
+        }
+      ],
+      "geos": [
+        "CA"
       ]
     }
   ]
