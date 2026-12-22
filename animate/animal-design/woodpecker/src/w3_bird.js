@@ -66,7 +66,7 @@ function birdMat(kind, extra = {}) {
     c = mix(c, red * (0.85 + 0.3 * fv), rd);
     // feather structure: lit body, darker overlaps, soft fluffy edge
     c *= 0.86 + 0.1 * F.x + 0.24 * fv;
-    c = mix(c, c * 0.85, F.y * 0.2);
+
     c *= 0.94 + 0.08 * (F.z - 0.5);
     bh = F.x * 0.7 + F.z * 0.15 * aa + fv * 0.4; bs = ${kind === 'body' ? '0.0009' : '0.0005'};
     rough = mix(0.42, 0.65, max(m, rd));
