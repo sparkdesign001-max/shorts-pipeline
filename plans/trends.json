@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T20:25:17.820Z",
+  "fetchedAt": "2026-12-22T02:36:18.325Z",
   "geos": [
     "US",
     "GB",
@@ -8,434 +8,73 @@
   ],
   "trends": [
     {
-      "title": "chelsea vs aston villa",
-      "traffic": 7000,
+      "title": "pacers vs lakers",
+      "traffic": 20500,
       "news": [
         {
-          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt",
-          "source": "BBC"
+          "title": "Lakers vs. Pacers Preview: Keeping the momentum going",
+          "url": "https://www.silverscreenandroll.com/lakers-game-previews/130447/lakers-vs-pacers-discussion-injury-report-how-to-watch-tv-stream-start-time-luka-doncic",
+          "source": "Silver Screen and Roll"
         },
         {
-          "title": "Confirmed Chelsea line up vs Aston Villa | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-aston-villa-dec-26",
-          "source": "Chelsea Football Club"
+          "title": "Indiana Pacers vs Los Angeles Lakers Prediction, Pick, NBA Odds -- Monday, December 21",
+          "url": "https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-lakers-prediction-pick-odds-nba-monday-december-21",
+          "source": "Action Network"
         },
         {
-          "title": "Chelsea vs Aston Villa LIVE! Premier League match updates, news, score and how to watch and stream",
-          "url": "https://www.skysports.com/football/live-blog/13610662/chelsea-vs-aston-villa-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-          "source": "Sky Sports"
-        }
-      ],
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "title": "famalicão vs porto",
-      "traffic": 1500,
-      "news": [
-        {
-          "title": "Farioli quer manter maioria do plantel do FC Porto no mercado de janeiro",
-          "url": "https://www.correiodamanhacanada.com/farioli-quer-manter-maioria-do-plantel-do-fc-porto-no-mercado-de-janeiro/",
-          "source": "Correio da Manhã Canadá"
-        },
-        {
-          "title": "Em direto/ Famalicão-FC Porto. Dragão quer passar Natal na liderança isolada do Campeonato",
-          "url": "https://observador.pt/liveblogs/famalicao-fc-porto-dragao-quer-passar-natal-na-lideranca-isolada-do-campeonato/",
-          "source": "Observador"
-        },
-        {
-          "title": "Notícias - O onze portista em Famalicão",
-          "url": "https://www.fcporto.pt/pt/noticias/20261221-pt-o-onze-portista-em-famalicao",
-          "source": "FC Porto"
+          "title": "Pacers vs Lakers Prediction, Picks & Best Bet for Tonight’s NBA Game",
+          "url": "https://www.covers.com/nba/pacers-vs-lakers-prediction-picks-dec-21-2026",
+          "source": "Covers.com"
         }
       ],
       "geos": [
         "US",
-        "GB"
-      ]
-    },
-    {
-      "title": "opus 5.6",
-      "traffic": 1200,
-      "news": [
-        {
-          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Anthropic"
-        },
-        {
-          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-          "source": "Interconnects AI"
-        },
-        {
-          "title": "Anthropic debuts new models with controversial restrictions on AI research",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-          "source": "The Verge"
-        }
-      ],
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "title": "australian cricket",
-      "traffic": 20000,
-      "news": [
-        {
-          "title": "New Zealand's Adelaide Test triumph just reward for indomitable spirit",
-          "url": "https://www.abc.net.au/news/2026-12-21/australia-new-zealand-second-test-day-five-analysis/107525532",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Cricket: What the cricket world is saying after Black Caps’ thrilling test win",
-          "url": "https://www.rnz.co.nz/news/sport/3309257/cricket-what-the-cricket-world-is-saying-after-black-caps-thrilling-test-win",
-          "source": "RNZ"
-        },
-        {
-          "title": "In a losing side, one Australian stood Head and shoulders above: Second Test player ratings",
-          "url": "https://www.smh.com.au/sport/cricket/in-a-losing-side-one-australian-stood-head-and-shoulders-above-second-test-player-ratings-20261221-p61nzj.html",
-          "source": "SMH.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "open ai wedding",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "OpenAI shuts down experiment after agents stage wedding and create 'daughter'",
-          "url": "https://www.abc.net.au/news/2026-12-22/open-ai-model-builds-virtual-wedding/107526134",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
-          "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
-          "source": "The Guardian"
-        },
-        {
-          "title": "OpenAI says it paused use of model after it began training ‘daughter’",
-          "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter",
-          "source": "Al Jazeera"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "bryce underwood",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Michigan Football QB Bryce Underwood to enter the transfer portal",
-          "url": "https://sports.yahoo.com/college-football/articles/michigan-football-qb-bryce-underwood-200722126.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Will QB Bryce Underwood stay at Michigan? Jake Dickert offers first clues",
-          "url": "https://www.mlive.com/wolverines/football/2026/12/will-qb-bryce-underwood-stay-at-michigan-jake-dickert-offers-first-clues.html",
-          "source": "MLive.com"
-        },
-        {
-          "title": "Predicting what happens with Michigan QBs Bryce Underwood and Tommy Carr",
-          "url": "https://gbmwolverine.com/predicting-what-happens-with-michigan-qbs-bryce-underwood-and-tommy-carr",
-          "source": "GBMWolverine"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "spcx",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
-          "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985",
-          "source": "AP News"
-        },
-        {
-          "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-          "url": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-          "source": "NASA (.gov)"
-        },
-        {
-          "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
-          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
-          "source": "Space"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "melbourne heatwave",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Fire bans in place as scorching temperatures hit south-east Australia",
-          "url": "https://www.abc.net.au/news/2026-12-22/national-weather-wrap-high-fire-danger-south-east-heatwave/107525070",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Weather updates: Multiple cities in scorching in pre-Christmas heatwave",
-          "url": "https://www.nine.com.au/australia-news/australia-heatwave-forecast-warning-before-christmas-20261221-p61nv3.html",
-          "source": "Nine.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "country music",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Country music and deer hunting collide as singer HARDY lands a monster buck this season",
-          "url": "https://www.foxnews.com/outkick-culture/country-music-deer-hunting-collide-singer-hardy-lands-monster-buck-season",
-          "source": "Fox News"
-        },
-        {
-          "title": "Country Star Bags a Massive 180-Inch Buck in Texas, and You Won’t Believe What a Hunt Like That Costs",
-          "url": "https://www.wideopencountry.com/country-star-bags-a-massive-180-inch-buck-in-texas-and-you-wont-believe-what-a-hunt-like-that-costs/",
-          "source": "Wide Open Country"
-        },
-        {
-          "title": "HARDY Bags 180-Inch Monster Buck During South Texas Hunt",
-          "url": "https://www.whiskeyriff.com/2026/12/18/hardy-bags-180-inch-monster-buck-during-south-texas-hunt/",
-          "source": "Whiskey Riff"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "spacex stock price",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100",
-          "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-          "url": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak",
-          "source": "Bloomberg.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "garnacho",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Xabi Alonso will not offer Alejandro Garnacho a way back from Aston Villa",
-          "url": "https://www.theguardian.com/football/2026/dec/20/xabi-alonso-will-not-offer-alejandro-garnacho-a-way-back-from-aston-villa",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Chelsea, Villa and the sad case of Alejandro Garnacho - The Athletic",
-          "url": "https://www.nytimes.com/athletic/7870150/2026/12/21/alejandro-garnacho-villa-chelsea-transfer/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Garnacho career in limbo as Chelsea boss Alonso makes January transfer decision",
-          "url": "https://www.thesun.co.uk/sport/41464998/alejandro-garnachos-career-in-limbo/",
-          "source": "The Sun"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "the other bennet sister season 2",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "The Other Bennet Sister: Becoming Mrs Hayward review – forget Pride and Prejudice … this is belting TV",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/the-other-bennet-sister-becoming-mrs-hayward-review-forget-pride-and-prejudice-this-is-belting-tv",
-          "source": "The Guardian"
-        },
-        {
-          "title": "The Other Bennet Sister review — this Austen spin-off is still a witty joy",
-          "url": "https://www.thetimes.com/culture/tv-radio/article/the-other-bennet-sister-review-q5wl6lf9q",
-          "source": "The Times"
-        },
-        {
-          "title": "How The Other Bennet Sister's festive 3-parter is a relatable new chapter for the beloved BBC drama",
-          "url": "https://www.digitalspy.com/tv/a74759869/other-bennet-sister-christmas-3-part-special-review/",
-          "source": "Digital Spy"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "al-ittihad club vs al shabab fc standings",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Al Ittihad vs Al Shabab: Saudi Pro League stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cx054m0yzzj5t",
-          "source": "BBC"
-        },
-        {
-          "title": "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Goal Market Selections: Accumulator Tips for December 21st, 2026",
-          "url": "https://www.telecomasia.net/sports-betting/tips/accumulator/accumulator-tip-for-21-december-2026/",
-          "source": "Telecom Asia Sport"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "athletic vs betis",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Athletic y Betis arrancan con cuatro cambios hoy en San Mamés",
-          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261221/1004265759/aaaa.html",
-          "source": "Mundo Deportivo"
-        },
-        {
-          "title": "Uriarte: \"Terzic es una persona normal, algo que ya es complicado entre los entrenadores\"",
-          "url": "https://www.marca.com/futbol/athletic/2026/12/21/uriarte-terzic-persona-normal-complicado-entrenadores.html",
-          "source": "MARCA"
-        },
-        {
-          "title": "Alineaciones de Athletic Bilbao y Betis por la LaLiga: formaciones probables",
-          "url": "https://bolavip.com/laliga/alineaciones-de-athletic-bilbao-y-betis-por-la-laliga-formaciones-probables",
-          "source": "Bolavip"
-        }
-      ],
-      "geos": [
         "CA"
       ]
     },
     {
-      "title": "alysson",
-      "traffic": 500,
+      "title": "spider-man: brand new day",
+      "traffic": 300,
       "news": [
         {
-          "title": "Coventry City 0-6 Aston Villa: Nicolas Jackson scores hat-trick in big Premier League win",
-          "url": "https://www.bbc.com/sport/football/live/cm3eg275z7gkt",
-          "source": "BBC"
+          "title": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’",
+          "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
+          "source": "Variety"
         },
         {
-          "title": "Mateta sinks Manchester United and Villa hit Coventry for six | Football Weekly – video",
-          "url": "https://www.theguardian.com/football/video/2026/dec/14/mateta-downs-united-villa-knock-coventry-and-arsenal-blitz-bournemouth-football-weekly-video",
-          "source": "The Guardian"
+          "title": "Tom Holland says test screenings nearly led to 'horrendous' Spider-Man: Brand New Day cut",
+          "url": "https://www.polygon.com/spider-man-brand-new-day-test-screenings-tom-holland/",
+          "source": "Polygon.com"
         },
         {
-          "title": "Arsenal lift the mood at the Emirates as Aston Villa finally flex their muscles - Premier League hits and misses",
-          "url": "https://www.skysports.com/football/news/13623414/arsenal-lift-the-mood-at-the-emirates-as-aston-villa-finally-flex-their-muscles-premier-league-hits-and-misses",
-          "source": "Sky Sports"
+          "title": "‘Spider-Man’ star reveals ‘horrendous’ edits happened after first test screening",
+          "url": "https://ew.com/tom-holland-spider-man-brand-new-day-horrendous-edits-test-screening-12404126",
+          "source": "Entertainment Weekly"
         }
       ],
       "geos": [
-        "US"
+        "GB",
+        "AU"
       ]
     },
     {
-      "title": "mls draft",
-      "traffic": 500,
+      "title": "andy reid",
+      "traffic": 2000,
       "news": [
         {
-          "title": "2027 MLS SuperDraft eligible players",
-          "url": "https://www.mlssoccer.com/news/2027-mls-superdraft-eligible-players",
-          "source": "MLSsoccer.com"
+          "title": "Andy Reid Bursts Into Chili’s Asking If Anyone Found Chiefs Playbook In Bathroom",
+          "url": "https://theonion.com/andy-reid-bursts-into-chilis-asking-if-anyone-found-chiefs-playbook-in-bathroom/",
+          "source": "The Onion"
         },
         {
-          "title": "Why the MLS SuperDraft still matters in a changing American soccer landscape",
-          "url": "https://www.nytimes.com/athletic/7878565/2026/12/21/mls-superdraft-college-soccer-player-development/",
-          "source": "The New York Times"
-        },
-        {
-          "title": "2027 Major League Soccer Mock Draft",
-          "url": "https://www.topdrawersoccer.com/college-soccer-articles/2027-major-league-soccer-mock-draft_aid56791",
-          "source": "Top Drawer Soccer"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "drew allar",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Steelers WR sees bright future for Drew Allar",
-          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/179770/steelers-wr-sees-bright-future-for-drew-allar",
-          "source": "Behind the Steel Curtain"
-        },
-        {
-          "title": "Steelers QB Drew Allar Has Come a Long Way, And Everyone Sees It",
-          "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-drew-allar-come-long-way-everyone-sees",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "First Call: Drew Allar draws praise from Mike McCarthy; Penguins need quick rebound after ugly shot total",
-          "url": "https://triblive.com/sports/first-call-drew-allar-draws-praise-from-mike-mccarthy-penguins-need-quick-bounce-back-after-ugly-shot-total/",
-          "source": "TribLIVE.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "gj kinne",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ole Miss Coach Hiring Could Bring Transfer QB, Too",
-          "url": "https://sports.yahoo.com/college-football/articles/ole-miss-coach-hiring-could-192713467.html",
+          "title": "Andy Reid Aims to Join Bill Belichick, Don Shula in Exclusive Club With Win vs. Patriots",
+          "url": "https://sports.yahoo.com/nfl/articles/andy-reid-aims-join-bill-225611686.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "What Pete Golding said about Ole Miss' QB portal search, Deuce Knight's status for 2027",
-          "url": "https://www.clarionledger.com/story/sports/college/ole-miss/2026/12/21/ole-miss-football-quarterback-2027-transfer-portal-deuce-knight/93199886007/",
-          "source": "The Clarion-Ledger"
-        },
-        {
-          "title": "Ole Miss Set to Hire HC Behind Nation’s No. 2 Offense",
-          "url": "https://heavy.com/sports/college-football/ole-miss-mississippi-rebels/ole-miss-gj-kinne-offensive-coordinator/",
-          "source": "Heavy.com"
+          "title": "Andy Reid will join Bill Belichick & Don Shula in NFL coaching lore with ‘MNF’ win vs Patriots",
+          "url": "https://www.thebiglead.com/chiefs-coach-andy-reid-chasing-nfl-history-vs-patriots-mnf-week-15/",
+          "source": "The Big Lead"
         }
       ],
       "geos": [
@@ -443,95 +82,47 @@
       ]
     },
     {
-      "title": "danny welbeck",
-      "traffic": 500,
+      "title": "steve smith",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
-          "url": "https://www.espn.co.uk/football/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
+          "title": "Green in the headlights: Run out brings ruin as Australia face a 40-year low",
+          "url": "https://www.smh.com.au/sport/cricket/green-in-the-headlights-run-out-brings-ruin-as-australia-face-a-40-year-low-20261221-p61nyy.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Shock Steve Smith sandpaper decision made",
+          "url": "https://www.news.com.au/sport/cricket/steve-smith-sandpapergate-rule-stuns-after-shock-new-zealand-defeat/news-story/3edf9e628aeb80da065739b42c42d108",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Historic and humiliating loss to little brother confirms fall from grace",
+          "url": "https://www.theaustralian.com.au/sport/cricket/historic-and-humiliating-loss-to-little-brother-confirms-our-fall-from-grace/news-story/8a34c58403a87c3619b088084065a6d1",
+          "source": "The Australian"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "hurricanes vs golden knights",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "NHL Tonight: Canes-Knights Cup Final rematch highlights five-game Monday schedule",
+          "url": "https://www.espn.com/nhl/story/_/id/50836914/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
           "source": "ESPN"
         },
         {
-          "title": "Danny Welbeck: Alonso says “he will give it” as Emegha is out",
-          "url": "https://readchelsea.com/2026/12/20/alonso-backs-welbeck-to-deliver-as-emegha-injury-thins-chelseas-attack-for/",
-          "source": "Read Chelsea"
+          "title": "Projected Lineup: December 21 at Vegas",
+          "url": "https://www.nhl.com/hurricanes/news/projected-lineup-december-21-at-vegas",
+          "source": "NHL.com"
         },
         {
-          "title": "Chelsea Fans Slam Ace Who Was ‘Utterly Useless’ vs Man City - They Want Him Gone",
-          "url": "https://www.givemesport.com/chelsea-fans-slam-welbeck-utterly-useless-manchester-city/",
-          "source": "GiveMeSport"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "alexandre carrier",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "A new development emerges regarding Alexandre Carrier future with the Montreal Canadiens",
-          "url": "https://www.markerzone.com/news/index.php?no=630582",
-          "source": "Markerzone.com"
-        },
-        {
-          "title": "Alexandre Carrier: Accepting a discount “to save money for this summer”",
-          "url": "https://dose.ca/2026/12/21/alexandre-carrier-accepting-a-discount-to-save-money-for-this-summer/",
-          "source": "Dose.ca"
-        },
-        {
-          "title": "The end could be near for this Canadiens player if he doesn't follow Mike Matheson's lead, according to D'Amico",
-          "url": "https://www.montrealhockeyfanatics.com/nhl-team/montreal-canadiens/the-end-could-be-near-for-this-canadiens-player-if-he-doesn-t-follow-mike-matheson-s-lead-according-to-d-amico",
-          "source": "Montreal Hockey Fanatics"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "brisbane weather",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Weather report for Brisbane North",
-          "url": "https://www.couriermail.com.au/questnews/north/hyperlocal/heres-what-you-can-expect-with-todays-brisbane-north-weather/news-story/24c974ed5a7696a30f980d7097f55408",
-          "source": "The Courier Mail"
-        },
-        {
-          "title": "Weather report for Redlands Coast",
-          "url": "https://www.couriermail.com.au/questnews/redlands/hyperlocal/heres-what-you-can-expect-with-todays-redlands-coast-weather/news-story/09a429f0bc84e73f1c9469018d8a9e8d",
-          "source": "The Courier Mail"
-        },
-        {
-          "title": "Weather report for Brisbane Southwest",
-          "url": "https://www.couriermail.com.au/questnews/southwest/hyperlocal/heres-what-you-can-expect-with-todays-brisbane-southwest-weather/news-story/61a22b67b2ab4ce0f755e953364fe69e",
-          "source": "The Courier Mail"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "trump accounts.gov",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Elon Musk is giving kids SpaceX shares. Here's how to get them.",
-          "url": "https://finance.yahoo.com/personal-finance/investing/article/elon-musk-is-giving-kids-spacex-shares-heres-how-to-get-them-154331134.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "What to know about Trump Accounts — and their $1,000 gift",
-          "url": "https://www.npr.org/2026/12/20/nx-s1-6082814/what-to-know-about-trump-accounts-and-its-1-000-gift",
-          "source": "NPR"
-        },
-        {
-          "title": "President Trump on Trump Investment Accounts for Kids",
-          "url": "https://www.c-span.org/event/white-house-event/president-trump-on-trump-investment-accounts-for-kids/450619",
-          "source": "C-SPAN"
+          "title": "Hurricanes @ Golden Knights: Preview and Game Thread",
+          "url": "https://www.canescountry.com/2010-11-carolina-hurricanes-open-game-threads/54916/hurricanes-golden-knights-preview-and-game-thread",
+          "source": "Canes Country"
         }
       ],
       "geos": [
@@ -539,311 +130,743 @@
       ]
     },
     {
-      "title": "toddler",
-      "traffic": 200,
+      "title": "hmrc data breach",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Insurance Refused To Pay for a Toddler’s $335,000 Heart Surgery",
-          "url": "https://kffhealthnews.org/health-care-costs/insurance-child-surgery-nh-vermont-massachusetts-bill-of-the-month-december-2026/",
-          "source": "KFF Health News"
+          "title": "HMRC ‘covered up’ hack of 8.5 million taxpayers’ details",
+          "url": "https://www.telegraph.co.uk/money/tax/news/hmrc-covered-up-hack-8-million-taxpayers-details/",
+          "source": "The Telegraph"
         },
         {
-          "title": "If You're Planning On Traveling With A Toddler And You're Nervous, These 19 Target Products Are For You",
-          "url": "https://www.buzzfeed.com/kathleensheaporter/target-travel-toddler-december-2026-an",
-          "source": "BuzzFeed"
+          "title": "HMRC hackers stole data of 8.5m people after failure to fix flaw",
+          "url": "https://www.thetimes.com/uk/crime/article/hmrc-hackers-data-cyber-attack-jhqwznmk0",
+          "source": "The Times"
         },
         {
-          "title": "Dad Scans Toddler Daughter at Walmart Checkout in Her New Outfit in Funny Video",
-          "url": "https://people.com/dad-scans-toddler-daughter-at-walmart-checkout-after-she-needs-emergency-outfit-change-12402718",
+          "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+          "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+          "source": "The Record from Recorded Future News"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "chiefs vs patriots",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "New England Patriots vs Kansas City Chiefs predictions, odds and 11-2 Bet Builder tip",
+          "url": "https://www.racingpost.com/sport/nfl-tips/new-england-patriots-vs-kansas-city-chiefs-betting-tips-bet-builder-predictions-aPc3P1b7b6dA/",
+          "source": "Racing Post"
+        },
+        {
+          "title": "3 stats show Patrick Mahomes’ dominance on ‘Monday Night Football’",
+          "url": "https://sports.yahoo.com/nfl/articles/three-stats-show-patrick-mahomes-173255744.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Best betting promos and sportsbooks for NFL prop bets [December 21, 2026]",
+          "url": "https://talksport.com/betting/us-betting/4779521/nfl-prop-bets-december-21-2026/",
+          "source": "talkSPORT"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "taylor swift",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Taylor Swift Cheers for Husband Travis Kelce as Chiefs Take on Patriots in Primetime",
+          "url": "https://people.com/taylor-swift-cheers-husband-travis-kelce-as-chiefs-play-patriots-12368713",
           "source": "People.com"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "the pitt season 3 trailer",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "‘The Pitt’ Season Three Trailer: Noah Wyle’s Dr. Robby Talks “Learning Some Lessons” in “Strange,” Emotional Return",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-pitt-season-3-trailer-noah-wyle-nice-learning-lessons-1236781354/",
-          "source": "The Hollywood Reporter"
         },
         {
-          "title": "‘The Pitt’ Season 3 Cast Shakeup: Who’s Returning, Who’s Exiting, & the Star Whose Screen Time Was Cut",
-          "url": "https://www.justjared.com/2026/12/20/the-pitt-season-3-cast-returning-exiting-reduced-role/3/",
-          "source": "Just Jared"
+          "title": "The Significance Of Taylor Swift’s Appearance At Travis Kelce’s Chiefs vs. Patriots Game",
+          "url": "https://www.sheknows.com/entertainment/articles/1235105863/taylor-swift-chiefs-vs-patriots-2026/",
+          "source": "SheKnows"
         },
         {
-          "title": "'The Pitt' Will Put Its Doctors to the Test in Season 3",
-          "url": "https://time.com/article/2026/12/17/the-pitt-season-3-interview/",
-          "source": "Time Magazine"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "sri lanka national cricket team",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "IND vs SL 2026/27, IND vs SL 1st T20I Match Preview - India and Sri Lanka meet in Rajkot mismatch",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-1st-t20i-1529238/match-preview",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "India vs Sri Lanka T20 cricket series: Schedule, time, teams, livestreaming",
-          "url": "https://www.aljazeera.com/sports/2026/12/21/india-sri-lanka-cricket-t20-series-schedule-time-teams-livestreaming",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "India reach Rajkot ahead of first T20I against Sri Lanka on December 22",
-          "url": "https://www.tribuneindia.com/news/sports/india-reach-rajkot-ahead-of-first-t20i-against-sri-lanka-on-december-22/",
-          "source": "The Tribune"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "boston college hockey",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Boston College Statement Regarding Men’s Hockey, December 21, 2026",
-          "url": "https://bceagles.com/news/2026/12/21/mens-hockey-boston-college-statement-regarding-mens-hockey-december-21-2026",
-          "source": "Boston College Athletics"
-        },
-        {
-          "title": "Boston College suspends men's hockey team after hazing investigation",
-          "url": "https://www.sportsnet.ca/juniors/article/boston-college-suspends-mens-hockey-team-after-hazing-investigation/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Boston College suspends men’s hockey after hazing investigation, cancels Stonehill game",
-          "url": "https://www.bcinterruption.com/boston-college-hockey/53150/boston-college-suspends-mens-hockey-after-hazing-investigation-cancels-stonehill-game",
-          "source": "BC Interruption"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "goliath",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "'Landman' Is Good, But Billy Bob Thornton's 4-Part Hit Just Landed on Netflix",
-          "url": "https://movieweb.com/goliath-stream-netflix-december-2026/",
-          "source": "MovieWeb"
-        },
-        {
-          "title": "‘Landman’ Star’s Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix",
-          "url": "https://collider.com/billy-bob-thornton-lincoln-lawyer-replacement-goliath-streaming-netflix-december-2026/",
-          "source": "Collider"
-        },
-        {
-          "title": "Prime Video’s ‘Goliath’ Starring Billy Bob Thornton Makes Surprise Drop on Netflix",
-          "url": "https://www.whats-on-netflix.com/news/prime-videos-goliath-starring-billy-bob-thornton-makes-surprise-drop-on-netflix/",
-          "source": "What's on Netflix"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "sam rockwell",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Sam Rockwell’s Oscar Contender Officially Removed From Nearly 2,000 Theaters",
-          "url": "https://collider.com/sam-rockwell-wild-horse-nine-removed-from-2000-theaters-box-office/",
-          "source": "Collider"
-        },
-        {
-          "title": "Removed From 1,800 Theaters, Sam Rockwell’s Spy Thriller Officially Hits Major Box Office Milestone",
-          "url": "https://www.imdb.com/news/ni66160442/?ref_=ttnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "Sam Rockwell’s New Spy Thriller Officially Loses 500 Theaters",
-          "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/sam-rockwell-spy-thriller-officially-113012603.html",
+          "title": "Taylor Swift and Travis Kelce Spotted Together for First Time Since Pregnancy Rumors",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-travis-kelce-spotted-185200482.html",
           "source": "Yahoo"
         }
       ],
       "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "fifa council",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-          "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Exclusive | Infantino Pledged $75 Million at Trump’s Board of Peace—and Left FIFA in the Dark",
-          "url": "https://www.wsj.com/sports/soccer/infantino-trump-board-of-peace-fifa-dfd974d4",
-          "source": "WSJ"
-        },
-        {
-          "title": "Infantino bypassed FIFA leadership to sign an agreement on rebuilding Gaza — what do Trump and the “Board of Peace” have to do with it?",
-          "url": "https://unn.ua/en/news/infantino-bypassed-fifa-leadership-to-sign-an-agreement-on-rebuilding-gaza-what-do-trump-and-the-board-of-peace-have-to-do-with-it",
-          "source": "Українські Національні Новини (УНН)"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "jim cramer",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-          "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Cramer's 'Goldilocks' Market: No Room for Costco, Apple, Nvidia or Micron as Investors Demand Fair-Priced Stories",
-          "url": "https://finance.biggo.com/news/c6f3c799-e395-439d-a59b-d44827bdc1e3",
-          "source": "BigGo Finance"
-        },
-        {
-          "title": "Jim Cramer puts a fresh spin on Wall Street’s stock selection",
-          "url": "https://www.thestreet.com/investing/stocks/jim-cramer-puts-a-fresh-spin-on-wall-streets-stock-selection",
-          "source": "TheStreet"
-        }
-      ],
-      "geos": [
         "CA"
       ]
     },
     {
-      "title": "structure fire",
-      "traffic": 100,
+      "title": "jacob elordi",
+      "traffic": 500,
       "news": [
         {
-          "title": "Fire crews quickly extinguish Petrolia house fire",
-          "url": "https://sarnianewstoday.ca/sarnia/news/2026/12/20/fire-crews-quickly-extinguish-petrolia-house-fire",
-          "source": "Sarnia News Today"
-        },
-        {
-          "title": "Candle sparks house fire in Petrolia",
-          "url": "https://www.theobserver.ca/news/candle-sparks-house-fire-in-petrolia/",
-          "source": "Sarnia Observer"
-        },
-        {
-          "title": "Family safe after fire in Petrolia",
-          "url": "https://petrolialambtonindependent.ca/2026/12/21/family-safe-after-fire-in-petrolia/",
-          "source": "Petrolia Lambton Independent"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "bindi irwin",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Bindi Irwin Takes 5-Year-Old Daughter Grace on Her ‘First African Adventure’: ‘I’ll Treasure These Memories Forever’",
-          "url": "https://people.com/bindi-irwin-takes-daughter-grace-first-african-adventure-12390570",
+          "title": "Kendall Jenner and Jacob Elordi Holiday in Aspen, Plus Kate Hudson, Elizabeth Hurley, Billy Ray Cyrus and More",
+          "url": "https://people.com/star-tracks-sunday-december-20-2026-new-celebrity-photos-updated-daily-12397656",
           "source": "People.com"
         },
         {
-          "title": "Bindi Irwin takes daughter Grace, 5, to Disneyland Paris in three-generation photo",
-          "url": "https://pagesix.com/2026/12/21/parents/bindi-irwin-takes-daughter-grace-5-to-disneyland-paris-in-three-generation-photo/",
+          "title": "Exclusive | How Jacob Elordi and Kendall Jenner really spent their low-key weekend in Aspen",
+          "url": "https://pagesix.com/2026/12/21/celebrity-news/how-jacob-elordi-and-kendall-jenner-really-spent-their-low-key-weekend-in-aspen/",
           "source": "Page Six"
         },
         {
-          "title": "Bindi Irwin Takes Daughter Grace, 5, to Disneyland Paris With Uncle Robert Irwin: ‘Wonderful Day’",
-          "url": "https://www.usmagazine.com/celebrity-news/news/bindi-irwin-takes-daughter-to-disneyland-paris-with-robert/",
-          "source": "Us Weekly"
+          "title": "Not a Fur Coat and Knee-High Boots—It's Cooler to Wear Kendall Jenner's Anti-Trend Aspen Outfit",
+          "url": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits",
+          "source": "Who What Wear"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "gold coast weather",
-      "traffic": 100,
+      "title": "xavier worthy",
+      "traffic": 500,
       "news": [
         {
-          "title": "Here's what you can expect with today's Gold Coast weather",
-          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/1c9d74168b2efbbd2fe021d80134cdbb",
-          "source": "Gold Coast Bulletin"
+          "title": "Xavier Gipson or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-xavier-gipson-xavier-worthy",
+          "source": "RotoBaller"
         },
         {
-          "title": "Weather report for Gold Coast",
-          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/947f945be41b02eb232fb8e7bf5056f7",
-          "source": "Gold Coast Bulletin"
+          "title": "Bauer Sharp or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-bauer-sharp-xavier-worthy",
+          "source": "RotoBaller"
         },
         {
-          "title": "Weather report for Gold Coast",
-          "url": "https://www.goldcoastbulletin.com.au/news/gold-coast/hyperlocal/heres-what-you-can-expect-with-todays-gold-coast-weather/news-story/d6a66660cc7a2560b744407a62170d45",
-          "source": "Gold Coast Bulletin"
+          "title": "Jacob Saylors or Xavier Worthy: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jacob-saylors-xavier-worthy",
+          "source": "RotoBaller"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "trabzonspor vs kocaelispor",
-      "traffic": 100,
+      "title": "kamden lopati",
+      "traffic": 500,
       "news": [
         {
-          "title": "Trabzonspor'a Kocaelispor çelmesi: Trabzonspor 0-1 Kocaelispor",
-          "url": "https://www.cumhuriyet.com.tr/spor/trabzonspor-a-kocaelispor-celmesi-trabzonspor-0-1-kocaelispor-2566931",
-          "source": "Cumhuriyet"
+          "title": "Michigan QB signee Kamden Lopati released from scholarship papers, flips to Utah",
+          "url": "https://www.on3.com/rivals/news/michigan-qb-signee-kamden-lopati-released-from-scholarship-papers-flips-to-utah/",
+          "source": "On3"
         },
         {
-          "title": "Trabzonspor’da seri sonu. Sahasında Kocaelispor’a kaybetti, 2.’liği de Beşiktaş’a kaptırdı",
-          "url": "https://www.ntv.com.tr/sporskor/super-ligde-2026nin-son-maci-trabzonspor-kocaelispor-1756602",
-          "source": "NTV Haber"
+          "title": "4-star QB Kamden Lopati released from Michigan signing, flips to Utah",
+          "url": "https://www.maizenbrew.com/football/132105/michigan-football-recruiting-kamden-lopati-devon-dampier-utah-utes",
+          "source": "Maize n Brew"
         },
         {
-          "title": "Trabzonspor’da Muçi şoku",
-          "url": "https://www.trtspor.com.tr/haber/futbol/trabzonsporda-muci-soku-34632234",
-          "source": "TRTSpor"
+          "title": "Michigan football loses four-star QB signee Kamden Lopati to Utah",
+          "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/recruiting/2026/12/21/michigan-football-recruiting-four-star-qb-kamden-lopati-flips-to-utah/93341549007/",
+          "source": "Wolverines Wire"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "vanessa kirby",
-      "traffic": 100,
+      "title": "tim allen",
+      "traffic": 500,
       "news": [
         {
-          "title": "Avengers: Doomsday Fans Absolutely Love What Movie’s Sue Storm Twist Means for Secret Wars",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-fans-absolutely-love-221020152.html",
+          "title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival",
+          "url": "https://www.tvline.com/2346960/tim-allen-one-demand-fox-revival-last-man-standing/",
+          "source": "TVLine"
+        },
+        {
+          "title": "Tim Allen Had One Demand For Last Man Standing's Fox Revival",
+          "url": "https://www.imdb.com/news/ni66161176/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "Why Tim Allen wanted the original cast back for ‘Last Man Standing’ Fox revival",
+          "url": "https://m.economictimes.com/world/us/why-tim-allen-wanted-the-original-cast-back-for-last-man-standing-fox-revival/articleshow/136891261.cms",
+          "source": "The Economic Times"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "brittany bell nick cannon",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Why Didn’t Brittany Bell Appear on ‘Raising the Cannons’? Nick Cannon Explains Her Absence from Netflix Reality Show",
+          "url": "https://www.imdb.com/news/ni66160081/?ref_=nwc_art_perm",
+          "source": "IMDb"
+        },
+        {
+          "title": "Nick Cannon Says the Only Mom Who Kept Her Kids Off His Netflix Show Came Up With the Idea",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nick-cannon-says-only-mom-221550362.html",
           "source": "Yahoo"
         },
         {
-          "title": "Invisible Woman’s MALICE Persona Explained, All Fantastic Four Comic Lore",
-          "url": "https://screenrant.com/fantastic-four-invisible-woman-malice-lore-explained/",
-          "source": "ScreenRant"
+          "title": "Why Aren’t Nick Cannon and Brittany Bell’s Kids Golden, Powerful and Rise Shown in His New Reality Series?",
+          "url": "https://people.com/why-arent-nick-cannons-kids-golden-powerful-rise-shown-new-reality-series-12392308",
+          "source": "People.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "lakers vs pacers",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Prediction and betting odds for Lakers vs. Pacers",
+          "url": "https://www.vcstar.com/story/sports/nba/lakers/2026/12/21/lakers-pacers-odds-picks-predictions-nba/93330386007/",
+          "source": "Ventura County Star"
         },
         {
-          "title": "Vanessa Kirby reveals how tough it was filming Avengers: Doomsday",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16383875/overheating-Vanessa-Kirby-tough-filming-Avengers.html",
+          "title": "TST Best Bets: December 21, 2026",
+          "url": "https://www.thesportingtribune.com/2026/12/21/tst-best-bets-december-21",
+          "source": "The Sporting Tribune"
+        },
+        {
+          "title": "Memphis Grizzlies at Los Angeles Lakers (Austin Reaves Bobblehead Giveaway)",
+          "url": "https://www.westsidecurrent.com/local-events/?_evDiscoveryPath=/event/1570448s-memphis-grizzlies-at-los-angeles-lakers-austin-reaves-bobblehead-giveaway-",
+          "source": "westsidecurrent.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "corey kiner",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Corey Kiner or Nick Singleton: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-corey-kiner-nick-singleton",
+          "source": "RotoBaller"
+        },
+        {
+          "title": "Corey Kiner or Tommy DeVito: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-corey-kiner-tommy-devito",
+          "source": "RotoBaller"
+        },
+        {
+          "title": "Corey Kiner or Mark Redman: Who Should I Start in Week 15? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=halfppr-corey-kiner-mark-redman",
+          "source": "RotoBaller"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "ramadan 2027",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Ramadan to fall entirely within winter season beginning Monday",
+          "url": "https://saudigazette.com.sa/article/667088/saudi-arabia/ramadan-to-fall-entirely-within-winter-season-beginning-monday",
+          "source": "Saudi Gazette"
+        },
+        {
+          "title": "UAE Ramadan 2027: Shorter fasting hours, cooler days as month moves deeper into winter",
+          "url": "https://www.khaleejtimes.com/ramadan/uae-ramadan-2027-shorter-fasting-hours-deeper-winter",
+          "source": "Khaleej Times"
+        },
+        {
+          "title": "Ramadan likely to begin on 9 February, Eid on 11 March: Sehri and iftar schedules announced",
+          "url": "https://en.prothomalo.com/bangladesh/134qyzz16q",
+          "source": "Prothom Alo English"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "timberwolves vs suns",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Phoenix Suns vs Minnesota Timberwolves Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/phoenix-suns-vs-minnesota-timberwolves-prediction-odds-6020006/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Jordan Goodwin News: Not listed on injury report",
+          "url": "https://www.rotowire.com/basketball/headlines/jordan-goodwin-news-not-listed-on-injury-report-544870",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Dillon Brooks (knee) remains out vs. Minnesota",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-21/dillon-brooks-knee-remains-out-vs-minnesota",
+          "source": "NBC Sports"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "spurs vs bucks",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
+          "url": "https://www.espn.com/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday",
+          "source": "ESPN"
+        },
+        {
+          "title": "Bucks vs Spurs LIVE, Score Updates, Stats and NBA Play-by-Play (63-64)",
+          "url": "https://www.vavel.com/en-us/nba/2026/12/21/1284785-bucks-vs-spurs-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html",
+          "source": "VAVEL.com"
+        },
+        {
+          "title": "Wemby, Vassell, Jaquez & Herro's status for Bucks-Spurs: Injuries, Odds, How to Watch & Starters",
+          "url": "https://www.si.com/nba/bucks/onsi/wemby-vassell-jaquez-herro-s-status-for-bucks-spurs-injuries-odds-how-to-watch-starters-01maddfdteeq",
+          "source": "Sports Illustrated"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "chiefs",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Taylor Swift and Travis Kelce Spotted Together for First Time Since Pregnancy Rumors",
+          "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-spotted-together-first-time-since-pregnancy-rumors",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Taylor Swift Was Just Spotted at the Chiefs vs Patriots Game!",
+          "url": "https://www.cosmopolitan.com/entertainment/celebs/a74759745/taylor-swift-chiefs-patriots-game/",
+          "source": "Cosmopolitan"
+        },
+        {
+          "title": "Taylor Swift's Oscar dream could finally give Travis Kelce his red carpet moment",
+          "url": "https://www.marca.com/en/nfl/kansas-city-chiefs/2026/12/21/taylor-swift-s-oscar-dream-could-finally-give-travis-kelce-his-red-carpet-moment.html",
+          "source": "MARCA"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "amanda bynes",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Amanda Bynes Appears to Inhale From Nitrous Canister on L.A. Curb Months After Record Deal",
+          "url": "https://www.complex.com/pop-culture/a/jadegomez510/amanda-bynes-nitrous-oxide-canister-los-angeles",
+          "source": "Complex"
+        },
+        {
+          "title": "Amanda Bynes Seemingly Spotted with Nitrous Oxide Canister on L.A. Sidewalk",
+          "url": "https://www.tmz.com/2026/12/21/amanda-bynes-seen-with-nitrous-oxide-canister/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Amanda Bynes Appears with Nitrous Oxide Canister in Los Angeles",
+          "url": "https://demokratis.co.id/en/bynes-nitrous-oxide-los-angeles",
+          "source": "Demokratis.co.id"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "heat vs bulls",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Chicago Bulls vs Miami Heat Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-miami-heat-prediction-odds-6020005/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "BULLS PREGAME: Can Norman Powell & the Bulls take BOTH games from Giannis & the Heat? | CHGO Bulls",
+          "url": "https://bvmsports.com/2026/12/21/bulls-pregame-can-norman-powell-the-bulls-take-both-games-from-giannis-the-heat-chgo-bulls/",
+          "source": "BVM Sports"
+        },
+        {
+          "title": "In Miami, Bulls get double dose of Giannis Antetokounmpo, Bam Adebayo",
+          "url": "https://www.joxfm.com/2026/12/21/in-miami-bulls-get-double-dose-of-giannis-antetokounmpo-bam-adebayo/",
+          "source": "WJOX-FM"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "michael bolton",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Michael Bolton Shares Rare New Photo with Friend David Foster at Home as They Celebrate Holiday Season",
+          "url": "https://people.com/michael-bolton-shares-rare-new-photo-with-david-foster-at-home-12403896",
+          "source": "People.com"
+        },
+        {
+          "title": "'Frail' Michael Bolton's heartbreaking decline amid cancer battle",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16374667/michael-bolton-frail-friends-cancer.html",
           "source": "Daily Mail"
+        },
+        {
+          "title": "Michael Bolton's Friends Reportedly Struggle To Visit Singer as Insider Claims He Is 'Extremely Frail'",
+          "url": "https://www.ibtimes.co.uk/michael-bolton-health-condition-reports-frailty-1840122",
+          "source": "International Business Times UK"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "is taylor swift pregnant",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Travis Kelce, Taylor Swift Step Out Together After ‘Pregnancy’ Comment",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/travis-kelce-taylor-swift-step-005850992.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "'She's absolutely pregnant and expect it to be announced in January': Rob Shuter cites two sources on Taylor Swift, Travis Kelce pregnancy",
+          "url": "https://thecomeback.com/yahoo/shes-absolutely-pregnant-and-expect-it-to-be-announced-in-january-rob-shuter-cites-two-sources-on-taylor-swift-travis-kelce-pregnancy.html",
+          "source": "thecomeback.com"
+        },
+        {
+          "title": "Taylor Swift reportedly reveals 'baby plan' to close pals in surprising confession",
+          "url": "https://www.geo.tv/latest/695824-taylor-swift-reportedly-reveals-baby-plan-to-close-pals-in-surprising-confession",
+          "source": "Geo News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "alexander volkanovski",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "‘He’s old, bro’: UFC rival takes cheeky swipe at Volk as Paddy reveals wild retirement plan",
+          "url": "https://www.foxsports.com.au/en-AU/news/mma/ufc-jean-silva-alexander-volkanovski-callout-paddy-pimblett-retirement-plans/1gg7j0ghhcsmi1d094mc02gzlg",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "UFC Champion Alexander Volkanovski Gets Harsh Ultimatum for UFC Future",
+          "url": "https://www.si.com/fannation/mma/news/ufc-champion-alexander-volkanovski-gets-harsh-ultimatum-ufc-future",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Jean Silva: Alexander Volkanovski needs to fight me or retire",
+          "url": "https://www.mmamania.com/ufc-news/493405/jean-silva-alexander-volkanovski-needs-to-fight-me-or-retire",
+          "source": "MMA Mania"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "bryce cotton",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "‘Soft as cotton balls’: NBL champion takes aim at 36ers stars; Roth’s heartfelt plea",
+          "url": "https://www.foxsports.com.au/en-AU/news/basketball/soft-as-cotton-balls-nbl-champion-takes-aim-at-36ers-stars-roths-heartfelt-plea/yjnkljac89nf14h20hffk3dko",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "'Gossipy fires': Cotton hits back over coach sacking",
+          "url": "https://www.espn.com.au/nbl/story/_/id/50831948/gossipy-fires-bryce-cotton-hits-back-coach-sacking",
+          "source": "ESPN"
+        },
+        {
+          "title": "New coach to seize opportunity",
+          "url": "https://www.nbl.com.au/news/new-adelaide-coach-marko-marinovic-to-seize-opportunity",
+          "source": "NBL Australia"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "samuel alito",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Slotkin bill would give presidents a Supreme Court nomination every 2 years, set 18-year term limits",
+          "url": "https://www.cbsnews.com/detroit/news/slotkin-introduces-legislation-add-term-age-limits-supreme-court-justices/",
+          "source": "CBS News"
+        },
+        {
+          "title": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
+          "url": "https://www.slotkin.senate.gov/2026/12/21/slotkin-introduces-legislation-to-reform-supreme-court-adding-term-limits-and-age-limits/",
+          "source": "U.S. Senate (.gov)"
+        },
+        {
+          "title": "Supreme Court Bill Puts Clarence Thomas, Samuel Alito’s Tenure in Spotlight",
+          "url": "https://www.newsweek.com/supreme-court-bill-clarence-thomas-samuel-alitos-tenure-spotlight-12848232",
+          "source": "Newsweek"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "kansas city",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Caught on video: Search is on for a driver responsible for crashing into the front of a home",
+          "url": "https://www.kmbc.com/article/kansas-city-car-crash-front-yard/74746007",
+          "source": "KMBC"
+        },
+        {
+          "title": "Doorbell footage captures SUV flying off the road into house",
+          "url": "https://www.foxnews.com/video/6409997403112",
+          "source": "Fox News"
+        },
+        {
+          "title": "Car Plows Into Family’s Home, Driver Tries to Flip Vehicle Over Before Fleeing",
+          "url": "https://www.yahoo.com/news/articles/car-plows-family-home-driver-210016092.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "cbs news",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "More staffers departing as Stephen Miller puts his mark on White House",
+          "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/",
+          "source": "CBS News"
+        },
+        {
+          "title": "The Most Feared Woman in Washington",
+          "url": "https://www.theatlantic.com/politics/2026/12/katie-miller-powerful-republican-woman/689864/",
+          "source": "The Atlantic"
+        },
+        {
+          "title": "Stephen Miller confronts West Wing staff exodus after midterms",
+          "url": "https://www.washingtonpost.com/politics/2026/12/13/white-house-has-seen-significant-turnover-staff-since-midterms/",
+          "source": "The Washington Post"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jimmy snuggerud",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Jimmy Snuggerud Took Major Gamble by Delaying Blues Career",
+          "url": "https://sports.yahoo.com/nhl/articles/jimmy-snuggerud-took-major-gamble-022328633.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Jimmy Snuggerud's sophomore surge couldn't have come at a better time",
+          "url": "https://bleedinblue.com/jimmy-snuggerud-s-sophomore-surge-couldn-t-have-come-at-a-better-time-01ma55rn9km2",
+          "source": "Bleedin' Blue"
+        },
+        {
+          "title": "Jimmy Snuggerud Interview: Blues Star On Minnesota, Goals",
+          "url": "https://rg.org/news/hockey/jimmy-snuggerud-on-the-extra-college-year-that-built-a-blues-star",
+          "source": "RG.org"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "tommy devito agent",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Patriots Reportedly Send Message to Tommy DeVito, Agent: 'Tone It Down'",
+          "url": "https://ca.sports.yahoo.com/news/patriots-reportedly-send-message-tommy-201619398.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "\"No warning to Mike Vrabel for b**ging Dianna Russini?\": Giants reporter takes shot at Patriots HC amid Tommy DeVito situation",
+          "url": "https://www.sportskeeda.com/nfl/news-mike-vrabel-dianna-russini-giants-reporter-takes-shot-patriots-hc-amid-tomm-devito-situation",
+          "source": "Sportskeeda"
+        },
+        {
+          "title": "Tommy DeVito’s agent, @Sean Stellato, shares a special message he received from an NFL GM recognizing how much heart he puts into his work 👏 #nfl #tommydevito #patriots @Claudette Montana",
+          "url": "https://www.newsbreak.com/sports-illustrated-510056/5084111138759-tommy-devito-s-agent-sean-stellato-shares-a-special-message-he-received-from-an-nfl-gm-recognizing-how-much-heart-he-puts-into-his-work-nfl-tommydevito-patriots-claudette-montana",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "канада",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Работники четырех крупнейших аэропортов Канады выйдут на акции протеста против приватизации",
+          "url": "https://news.knopka.ca/read/32832",
+          "source": "Knopka.ca"
+        },
+        {
+          "title": "Канада передает крупнейшие аэропорты в частную собственность",
+          "url": "https://vancouverok.com/news/kanada-peredaet-krupnejshie-aeroporty-v-chastnuyu-sobstvennost/",
+          "source": "Ванкуверок"
+        },
+        {
+          "title": "Акции в аэропортах Канады против приватизации 21 декабря",
+          "url": "https://nashvancouver.com/privatizatsiya-aeroportov-kanady-aktsii-protesta/",
+          "source": "Наш Ванкувер"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "eli raridon",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Patriots vs. Chiefs score, live updates: Kenneth Walker III becomes first 1K rusher in Patrick Mahomes era in Week 15 'Monday Night Football' showdown",
+          "url": "https://sports.yahoo.com/nfl/live/patriots-chiefs-score-live-updates-highlights-stats-week-15-monday-night-football-234943185.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Patriots vs. Chiefs odds, picks, player props: Expert's NFL Week 15 best bets for Monday Night Football battle",
+          "url": "https://www.cbssports.com/betting/news/patriots-vs-chiefs-odds-picks-player-props-experts-nfl-week-15-best-bets-for-monday-night-football-battle/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "A Drake Maye-Patrick Mahomes showdown would’ve really hit the spot, plus players to watch and a prediction",
+          "url": "https://www.boston.com/sports/new-england-patriots/2026/12/21/patrick-mahomes-patriots-chiefs-odds-prediction/",
+          "source": "Boston.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "britney spears",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762/",
+          "source": "The Hollywood Reporter"
+        },
+        {
+          "title": "Britney writes, deletes lengthy Justin post",
+          "url": "https://www.couriermail.com.au/entertainment/celebrity-life/britney-spears-posts-then-deletes-lengthy-justin-timberlake-statement/news-story/13c8b5b877e14fa1fcefa80dcf969419",
+          "source": "The Courier Mail"
+        },
+        {
+          "title": "Britney Spears Defends Justin Timberlake’s Account of Her Abortion in His Docuseries",
+          "url": "https://www.eonline.com/news/1438999/britney-spears-defends-justin-timberlake-docuseries-abortion",
+          "source": "E! News"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "aston martin aramco formula one team",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Andy Cowell departs as Aston Martin confirm new addition",
+          "url": "https://www.formula1.com/en/latest/article/andy-cowell-departs-aston-martin-as-team-confirm-new-senior-addition.2T31IZYK1F9xIe4HeBTJ8l",
+          "source": "Formula 1"
+        },
+        {
+          "title": "Aston Martin announces key leadership changes to F1 team",
+          "url": "https://speedcafe.com/f1-news-2026-aston-martin-andy-cowell-exit-departure-david-george-signing-honda-job-comments-reaction/",
+          "source": "Speedcafe.com"
+        },
+        {
+          "title": "Another Aston Martin F1 reshuffle as ex-CEO Cowell leaves",
+          "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/",
+          "source": "The Race"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "kansas city chiefs",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Chiefs Add Super Bowl Champion to Roster Hours Ahead of Patriots Matchup",
+          "url": "https://heavy.com/sports/nfl/kansas-city-chiefs/ljarius-sneed-darco-perkins-mcallister-activated/",
+          "source": "Heavy.com"
+        },
+        {
+          "title": "John FitzPatrick: Cut loose by Kansas City",
+          "url": "https://www.cbssports.com/fantasy/football/news/john-fitzpatrick-cut-loose-by-kansas-city/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Chiefs activate CB L’Jarius Sneed off injured reserve",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-activate-cb-ljarius-sneed-off-injured-reserve",
+          "source": "NBC Sports"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "meghan markle cotswolds life video",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Meghan Markle Shows Off Sprawling U.K. Property While Playing With This Family Member in Sweet Video",
+          "url": "https://www.instyle.com/meghan-markle-sprawling-backyard-playing-family-member-sweet-video-12403844",
+          "source": "InStyle"
+        },
+        {
+          "title": "Meghan Markle shares another glimpse of her and Harry's Cotswolds home",
+          "url": "https://www.dailymail.com/news/royals/article-16386593/Meghan-Markle-glimpse-Cotswolds-home-Pula.html",
+          "source": "Daily Mail"
+        },
+        {
+          "title": "Meghan Markle chases after family’s pet dog in wholesome Instagram video",
+          "url": "https://www.the-independent.com/news/uk/home-news/meghan-markle-instagram-dog-as-ever-b3106742.html",
+          "source": "The Independent"
         }
       ],
       "geos": [
