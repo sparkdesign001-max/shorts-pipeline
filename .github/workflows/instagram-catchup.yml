@@ -59,8 +59,8 @@ jobs:
             if [ "$OK" = 1 ] && [ -n "$URL" ]; then
               printf '%s\nInstagram caught up: %s\n' "$MARK" "$URL" > c.md
               gh api "repos/$R/issues/$N/comments" -F body=@c.md > /dev/null
-              # Only close when YouTube also went out (its link is in the issue body).
-              if echo "$BODY" | grep -q 'youtube.com/shorts'; then gh api -X PATCH "repos/$R/issues/$N" -f state=closed > /dev/null; fi
+              # Only close when YouTube also went out (its link is in the issue body or a catch-up comment).
+              if printf '%s\n%s' "$BODY" "$COMMENTS" | grep -q 'youtube.com/shorts'; then gh api -X PATCH "repos/$R/issues/$N" -f state=closed > /dev/null; fi
             else
               ERR=$(jq -r '.errors | join("; ")' "output/$ID/published.json" 2>/dev/null || echo "see the workflow log")
               printf '%s\nInstagram catch-up try %s of %s failed: %s\n' "$MARK" "$((TRIES+1))" "$MAX_TRIES" "$ERR" > c.md
