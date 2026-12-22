@@ -1,0 +1,58 @@
+name: Retry an uploaded video on YouTube
+# For a manual/<id> video that reached Instagram but not YouTube (such as when the daily upload cap was hit).
+# Push manual/<id>/retry-youtube.txt (any changed text) to post it to YouTube only. It stops if history on main
+# already has a YouTube link for that video, so it can't post twice.
+on:
+  push:
+    paths: ['manual/*/retry-youtube.txt']
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: post-uploaded-video
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Post to YouTube only
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          RC=0
+          for ID in $(git diff --name-only HEAD~1 HEAD -- 'manual/*/retry-youtube.txt' | cut -d/ -f2); do
+            git fetch -q origin main && git show origin/main:state/history.json > state/history.json
+            if [ -n "$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .youtube // empty' state/history.json)" ]; then echo "$ID is already on YouTube"; continue; fi
+            IG=$(jq -r --arg id "$ID" '.[] | select(.id==$id) | .instagram // empty' state/history.json)
+            mkdir -p "output/$ID" && cp "manual/$ID/video.mp4" "manual/$ID/meta.json" "output/$ID/"
+            jq -n --arg u "$IG" '{instagram: {url: $u}}' > "output/$ID/published.json"
+            npm run publish -- "$ID" youtube || RC=1
+            P="output/$ID/published.json"; Y=$(jq -r '.youtube.url // empty' "$P")
+            if [ -n "$Y" ]; then MSG="YouTube retry worked: $Y"; else MSG="YouTube retry failed: $(jq -r '.errors | join("; ")' "$P")"; fi
+            N=$(gh api "repos/$REPO/issues?labels=posted&state=all&per_page=100" -q ".[] | select(.body | contains(\"short-id: $ID \")) | .number" | head -1)
+            [ -z "$N" ] || gh api "repos/$REPO/issues/$N/comments" -f body="$MSG" || true
+            [ -n "$Y" ] || continue
+            SAVED=0
+            for i in 1 2 3 4 5; do
+              rm -rf /tmp/main && git worktree prune && git fetch -q origin main && git worktree add -q --detach /tmp/main origin/main
+              jq --arg id "$ID" --arg y "$Y" 'map(if .id==$id then .youtube=$y else . end)' /tmp/main/state/history.json > /tmp/h.json && cp /tmp/h.json /tmp/main/state/history.json
+              if git -C /tmp/main commit -qam "Add YouTube link for $ID" && git -C /tmp/main push -q origin HEAD:main; then SAVED=1; break; fi
+              sleep $((RANDOM % 10 + 5))
+            done
+            [ "$SAVED" = 1 ] || RC=1
+          done
+          exit $RC
