@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T21:29:45.209Z",
+  "fetchedAt": "2026-12-23T01:30:32.730Z",
   "rule": "normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less",
   "normal": 5.5,
   "advice": "No hit in the last 10 reels. Change the idea (a new kind of topic or hook inside \"How It Works\"), not the posting time or length.",
@@ -30,20 +30,6 @@
       "title": "Your vacuum doesn't actually suck #shorts",
       "hook": "Your vacuum doesn't suck up dirt. The air in your room shoves it in.",
       "ratio": 98.55,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-17-why-a-kick-from-the-30-yard-line-is-a-47",
-      "topic": "Why a kick from the 30-yard line is a 47-yard field goal",
-      "url": "https://youtube.com/shorts/gfX48ZcauM0",
-      "publishedAt": "2026-12-17T07:39:59.892Z",
-      "views": 1009,
-      "kind": "other",
-      "series": "Sports Rules Explained",
-      "style": "diorama",
-      "title": "Ball on the 30, so why a 47-yard field goal? #shorts",
-      "hook": "You see the ball on the 30, so why is this a 47-yard field goal?",
-      "ratio": 183.45,
       "verdict": "hit"
     },
     {
@@ -86,62 +72,36 @@
       "hook": "Your washer's drum hits 80 miles an hour, and that's what gets the water out.",
       "ratio": 25.64,
       "verdict": "hit"
-    },
-    {
-      "id": "2026-12-16-why-the-nba-shot-clock-is-24-seconds-the",
-      "topic": "Why the NBA shot clock is 24 seconds (the 19-18 game)",
-      "url": "https://youtube.com/shorts/MEHbmxZ7zes",
-      "publishedAt": "2026-12-16T07:44:07.383Z",
-      "views": 1138,
-      "kind": "other",
-      "series": "Sports Rules Explained",
-      "style": "diorama",
-      "title": "Why is the NBA shot clock 24 seconds? #shorts",
-      "hook": "Why does the NBA give you exactly 24 seconds to shoot?",
-      "ratio": 206.91,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-16-galton-board-builds-a-bell-curve-pastel",
-      "topic": "Galton board builds a bell curve (pastel)",
-      "url": "https://youtube.com/shorts/lfCgnzd1bJM",
-      "publishedAt": "2026-12-16T04:10:53.334Z",
-      "views": 1015,
-      "kind": "satisfying",
-      "style": "satisfying-galton",
-      "title": "Every ball takes a random path #satisfying #shorts",
-      "ratio": 184.55,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-16-how-an-escalator-works-and-why-the-steps",
-      "topic": "How an escalator works (and why the steps go flat at the top)",
-      "url": "https://youtube.com/shorts/cbZ_hnRmhlQ",
-      "publishedAt": "2026-12-16T01:48:33.916Z",
-      "views": 1017,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "Why escalator steps go flat at the top #shorts",
-      "hook": "Why do the stairs under your feet go flat at the top of an escalator?",
-      "ratio": 184.91,
-      "verdict": "hit"
     }
   ],
   "experiments": [],
   "reels": [
     {
+      "id": "2026-12-20-why-frozen-pipes-burst-where-there-is-no",
+      "topic": "Why frozen pipes burst where there is no ice",
+      "url": "https://youtube.com/shorts/76p36OVknj0",
+      "publishedAt": "2026-12-20T22:13:52.941Z",
+      "views": 4,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why frozen pipes burst where there's no ice #shorts",
+      "hook": "When your pipes freeze, the burst happens where there's no ice. Here's why.",
+      "ratio": 0.73,
+      "verdict": "normal"
+    },
+    {
       "id": "2026-12-20-how-a-dishwasher-cleans-with-just-a-few-",
       "topic": "How a dishwasher cleans with just a few gallons of water",
       "url": "https://youtube.com/shorts/9dERuTXgaDY",
       "publishedAt": "2026-12-20T19:26:44.537Z",
-      "views": 10,
+      "views": 11,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "How does a dishwasher clean with 3 gallons? #shorts",
       "hook": "Your dishwasher never fills up. So how do 3 gallons clean every plate?",
-      "ratio": 1.82,
+      "ratio": 2,
       "verdict": "normal"
     },
     {
@@ -515,20 +475,6 @@
       "verdict": "normal"
     },
     {
-      "id": "2026-12-17-why-a-kick-from-the-30-yard-line-is-a-47",
-      "topic": "Why a kick from the 30-yard line is a 47-yard field goal",
-      "url": "https://youtube.com/shorts/gfX48ZcauM0",
-      "publishedAt": "2026-12-17T07:39:59.892Z",
-      "views": 1009,
-      "kind": "other",
-      "series": "Sports Rules Explained",
-      "style": "diorama",
-      "title": "Ball on the 30, so why a 47-yard field goal? #shorts",
-      "hook": "You see the ball on the 30, so why is this a 47-yard field goal?",
-      "ratio": 183.45,
-      "verdict": "hit"
-    },
-    {
       "id": "2026-12-17-how-a-pop-up-toaster-knows-when-to-pop",
       "topic": "How a pop-up toaster knows when to pop",
       "url": "https://youtube.com/shorts/zDR4Xa6syA4",
@@ -623,60 +569,6 @@
       "title": "How a tiny jack lifts a whole car #shorts",
       "hook": "You push with 34 pounds. How does this jack lift a 3,300-pound car?",
       "ratio": 2.55,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-16-why-the-nba-shot-clock-is-24-seconds-the",
-      "topic": "Why the NBA shot clock is 24 seconds (the 19-18 game)",
-      "url": "https://youtube.com/shorts/MEHbmxZ7zes",
-      "publishedAt": "2026-12-16T07:44:07.383Z",
-      "views": 1138,
-      "kind": "other",
-      "series": "Sports Rules Explained",
-      "style": "diorama",
-      "title": "Why is the NBA shot clock 24 seconds? #shorts",
-      "hook": "Why does the NBA give you exactly 24 seconds to shoot?",
-      "ratio": 206.91,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-16-galton-board-builds-a-bell-curve-pastel",
-      "topic": "Galton board builds a bell curve (pastel)",
-      "url": "https://youtube.com/shorts/lfCgnzd1bJM",
-      "publishedAt": "2026-12-16T04:10:53.334Z",
-      "views": 1015,
-      "kind": "satisfying",
-      "style": "satisfying-galton",
-      "title": "Every ball takes a random path #satisfying #shorts",
-      "ratio": 184.55,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-16-how-an-escalator-works-and-why-the-steps",
-      "topic": "How an escalator works (and why the steps go flat at the top)",
-      "url": "https://youtube.com/shorts/cbZ_hnRmhlQ",
-      "publishedAt": "2026-12-16T01:48:33.916Z",
-      "views": 1017,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "Why escalator steps go flat at the top #shorts",
-      "hook": "Why do the stairs under your feet go flat at the top of an escalator?",
-      "ratio": 184.91,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-15-what-counts-as-a-white-christmas-us-vs-u",
-      "topic": "What counts as a white Christmas (US vs UK) and your odds",
-      "url": "https://youtube.com/shorts/oaGgClWOgjA",
-      "publishedAt": "2026-12-15T22:51:09.578Z",
-      "views": 7,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "What actually counts as a white Christmas? #shorts",
-      "hook": "In Britain, one snowflake gives you a white Christmas. In the US, you need 1 inch.",
-      "ratio": 1.27,
       "verdict": "normal"
     }
   ]
