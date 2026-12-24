@@ -14,13 +14,14 @@ concurrency: freefield-test
 env:
   FREEFIELD_COMMIT: 5d5545fa9cf3d77eaf7403250b759245873f2b04
   FREEFIELD_GPU: L40S       # 48 GB, about $2 an hour
-  GPU_MINUTES: 40           # Modal stops the GPU after this, so one run can't cost more than about $2
+  GPU_MINUTES: 20           # Modal stops the GPU after this (about $0.80 with its memory), to fit the $1 no-card credit
 
 jobs:
   clip:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
+      RUN_ID: gh-${{ github.run_id }}-${{ github.run_attempt }}
       MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
       MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
     steps:
@@ -42,9 +43,14 @@ jobs:
           # The lab needs a secret with this name; these models are open, so it holds no Hugging Face token.
           modal secret list --json | grep -q '"huggingface"' || modal secret create huggingface FREEFIELD_NO_TOKEN=1
           cd "$RUNNER_TEMP/freefield"
-          modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "gh-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --no-publish
+          modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "$RUN_ID" --no-publish
           cat lab/results/*/results.jsonl
           jq -se 'length > 0 and all(.[]; .status == "ok")' lab/results/*/results.jsonl
+      - name: Rescue finished shots if the run was cut off
+        if: failure()
+        run: |
+          cd "$RUNNER_TEMP/freefield" 2>/dev/null || exit 0
+          ls lab/results/*/results.jsonl 2>/dev/null || modal run lab/lab_modal.py --pull "$RUN_ID" --no-publish || true
       - uses: actions/upload-artifact@v4
         if: always()
         with:
