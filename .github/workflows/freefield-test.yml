@@ -1,0 +1,53 @@
+name: Freefield test clip
+# One-off trial: makes the shots in experiments/freefield/cases.json with Freefield (open AI video models) on a rented
+# Modal GPU and saves them as an artifact. It never posts anything. It runs only when that file changes on the trial branch.
+on:
+  push:
+    branches: [claude/project-thread-j8vsl5]
+    paths: [experiments/freefield/cases.json]
+
+permissions:
+  contents: read
+
+concurrency: freefield-test
+
+env:
+  FREEFIELD_COMMIT: 5d5545fa9cf3d77eaf7403250b759245873f2b04
+  FREEFIELD_GPU: L40S       # 48 GB, about $2 an hour
+  GPU_MINUTES: 40           # Modal stops the GPU after this, so one run can't cost more than about $2
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+    steps:
+      - name: Check the Modal keys are saved
+        run: |
+          [ -n "$MODAL_TOKEN_ID" ] && [ -n "$MODAL_TOKEN_SECRET" ] || { echo "::error::Add MODAL_TOKEN_ID and MODAL_TOKEN_SECRET to the repository secrets first"; exit 1; }
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -q modal==1.7.1
+      - name: Get Freefield and cap its GPU time
+        run: |
+          git init -q "$RUNNER_TEMP/freefield" && cd "$RUNNER_TEMP/freefield"
+          git fetch -q --depth 1 https://github.com/neuregex/freefield "$FREEFIELD_COMMIT" && git checkout -q FETCH_HEAD
+          sed -i "s/timeout=8 \* 3600)/timeout=$GPU_MINUTES * 60, max_containers=1)/" lab/lab_modal.py
+          grep -q "timeout=$GPU_MINUTES \* 60, max_containers=1" lab/lab_modal.py
+      - name: Make the clip
+        run: |
+          # The lab needs a secret with this name; these models are open, so it holds no Hugging Face token.
+          modal secret list --json | grep -q '"huggingface"' || modal secret create huggingface FREEFIELD_NO_TOKEN=1
+          cd "$RUNNER_TEMP/freefield"
+          modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "gh-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" --no-publish
+          cat lab/results/*/results.jsonl
+          jq -se 'length > 0 and all(.[]; .status == "ok")' lab/results/*/results.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: freefield-clip
+          path: ${{ runner.temp }}/freefield/lab/results/
+          if-no-files-found: ignore
