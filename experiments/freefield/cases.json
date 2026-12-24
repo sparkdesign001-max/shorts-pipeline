@@ -1,11 +1,11 @@
 {
- "_about": "Gecko reel, step 2: animate the four good stills and redo the foot, hairs and strength pictures. All Apache-2.0 models.",
+ "_about": "Gecko reel, step 3: the foot, hairs and strength shots. All Apache-2.0 models.",
  "cases": [
   {
-   "id": "c2-11",
+   "id": "c4-11",
    "app": "z-image",
    "values": {
-    "prompt": "Extreme close-up of one single reptile foot seen from below through clear glass, only the foot and wrist in frame, filling the picture, five toes fanned out, wide flattened toe tips with rows of fine horizontal ridges like fingerprint lines, pale pink skin, bright backlight, blurred dark background, photorealistic, natural colors, no text",
+    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -13,10 +13,10 @@
    }
   },
   {
-   "id": "c2-22",
+   "id": "c4-22",
    "app": "z-image",
    "values": {
-    "prompt": "Extreme close-up of one single reptile foot seen from below through clear glass, only the foot and wrist in frame, filling the picture, five toes fanned out, wide flattened toe tips with rows of fine horizontal ridges like fingerprint lines, pale pink skin, bright backlight, blurred dark background, photorealistic, natural colors, no text",
+    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -24,10 +24,10 @@
    }
   },
   {
-   "id": "c2-33",
+   "id": "c4-33",
    "app": "z-image",
    "values": {
-    "prompt": "Extreme close-up of one single reptile foot seen from below through clear glass, only the foot and wrist in frame, filling the picture, five toes fanned out, wide flattened toe tips with rows of fine horizontal ridges like fingerprint lines, pale pink skin, bright backlight, blurred dark background, photorealistic, natural colors, no text",
+    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -35,10 +35,10 @@
    }
   },
   {
-   "id": "c2-44",
+   "id": "c4-44",
    "app": "z-image",
    "values": {
-    "prompt": "Extreme close-up of one single reptile foot seen from below through clear glass, only the foot and wrist in frame, filling the picture, five toes fanned out, wide flattened toe tips with rows of fine horizontal ridges like fingerprint lines, pale pink skin, bright backlight, blurred dark background, photorealistic, natural colors, no text",
+    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -46,10 +46,10 @@
    }
   },
   {
-   "id": "c3-11",
+   "id": "c5-11",
    "app": "z-image",
    "values": {
-    "prompt": "Macro photograph of the tip of a gecko toe pressed on glass, seen from underneath, filling the whole frame, a wide oval pad made of about fifteen neat curved overlapping pale ridges, tiny claw at the end, blurred dark background, 5x macro lens, photorealistic, natural colors, no text",
+    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -57,10 +57,10 @@
    }
   },
   {
-   "id": "c3-22",
+   "id": "c5-22",
    "app": "z-image",
    "values": {
-    "prompt": "Macro photograph of the tip of a gecko toe pressed on glass, seen from underneath, filling the whole frame, a wide oval pad made of about fifteen neat curved overlapping pale ridges, tiny claw at the end, blurred dark background, 5x macro lens, photorealistic, natural colors, no text",
+    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -68,10 +68,10 @@
    }
   },
   {
-   "id": "c3-33",
+   "id": "c5-33",
    "app": "z-image",
    "values": {
-    "prompt": "Macro photograph of the tip of a gecko toe pressed on glass, seen from underneath, filling the whole frame, a wide oval pad made of about fifteen neat curved overlapping pale ridges, tiny claw at the end, blurred dark background, 5x macro lens, photorealistic, natural colors, no text",
+    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -79,14 +79,80 @@
    }
   },
   {
-   "id": "c3-44",
+   "id": "c5-44",
    "app": "z-image",
    "values": {
-    "prompt": "Macro photograph of the tip of a gecko toe pressed on glass, seen from underneath, filling the whole frame, a wide oval pad made of about fifteen neat curved overlapping pale ridges, tiny claw at the end, blurred dark background, 5x macro lens, photorealistic, natural colors, no text",
+    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
     "seed": 44
+   }
+  },
+  {
+   "id": "f-peel-11",
+   "app": "z-image",
+   "values": {
+    "prompt": "Macro side view of a single gecko foot stepping on a glass surface, the toes curling upward off the glass from the tips, ridged pale toe pads visible, blue-grey skin with orange spots, plain dark blurred background, soft rim light, 100mm macro lens, photorealistic, natural colors, anatomically correct, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "clip-c",
+   "app": "camera-moves",
+   "values": {
+    "image": "@case:f-peel-11",
+    "prompt": "Macro footage of a gecko's foot gripping clear glass, the toes flex and spread wide and press down firmly, realistic wildlife macro footage",
+    "camera": "Zoom In",
+    "speed": 0.7,
+    "width": 480,
+    "height": 832,
+    "frames": 81,
+    "seed": 42
+   }
+  },
+  {
+   "id": "clip-c-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:clip-c",
+    "seed": 42
+   }
+  },
+  {
+   "id": "d-hairs-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "Scanning electron microscope style image of a dense forest of thousands of tiny curved hairs, each hair splitting into many finer branches with flat triangular tips at the end, golden and teal colorized, extreme depth, shallow focus, photorealistic, natural colors, anatomically correct, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "clip-d1",
+   "app": "camera-moves",
+   "values": {
+    "image": "@case:d-hairs-22",
+    "prompt": "Camera glides through a dense forest of tiny golden hairs under an electron microscope, the hairs sway gently, realistic scientific footage",
+    "camera": "Zoom In",
+    "speed": 0.7,
+    "width": 480,
+    "height": 832,
+    "frames": 81,
+    "seed": 42
+   }
+  },
+  {
+   "id": "clip-d1-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:clip-d1",
+    "seed": 42
    }
   },
   {
@@ -101,58 +167,25 @@
    }
   },
   {
-   "id": "d2-22",
-   "app": "z-image",
+   "id": "clip-d2",
+   "app": "camera-moves",
    "values": {
-    "prompt": "Scanning electron microscope photo of gecko foot hairs, dense rows of curved bristles, the end of every bristle fraying like a paintbrush into dozens of finer branches with tiny flat tips, golden colorized on dark teal, close-up, shallow focus, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
+    "image": "@case:d2-11",
+    "prompt": "Electron microscope view of golden bristles whose ends fray into fine brushes, the brushes flex and spread open, camera pushes in slowly, realistic scientific footage",
+    "camera": "Zoom In",
+    "speed": 0.7,
+    "width": 480,
+    "height": 832,
+    "frames": 81,
+    "seed": 42
    }
   },
   {
-   "id": "d2-33",
-   "app": "z-image",
+   "id": "clip-d2-2x",
+   "app": "upscale-video",
    "values": {
-    "prompt": "Scanning electron microscope photo of gecko foot hairs, dense rows of curved bristles, the end of every bristle fraying like a paintbrush into dozens of finer branches with tiny flat tips, golden colorized on dark teal, close-up, shallow focus, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 33
-   }
-  },
-  {
-   "id": "d2-44",
-   "app": "z-image",
-   "values": {
-    "prompt": "Scanning electron microscope photo of gecko foot hairs, dense rows of curved bristles, the end of every bristle fraying like a paintbrush into dozens of finer branches with tiny flat tips, golden colorized on dark teal, close-up, shallow focus, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 44
-   }
-  },
-  {
-   "id": "e2-11",
-   "app": "z-image",
-   "values": {
-    "prompt": "Full body photo of an adult man in a grey t-shirt and jeans hanging by one raised hand from the underside of a thick glass ceiling, his palm flat on the glass, feet dangling in the air, plain dark teal studio background, soft light, side view, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 11
-   }
-  },
-  {
-   "id": "e2-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "Full body photo of an adult man in a grey t-shirt and jeans hanging by one raised hand from the underside of a thick glass ceiling, his palm flat on the glass, feet dangling in the air, plain dark teal studio background, soft light, side view, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
+    "clip": "@case:clip-d2",
+    "seed": 42
    }
   },
   {
@@ -167,77 +200,11 @@
    }
   },
   {
-   "id": "e2-44",
-   "app": "z-image",
-   "values": {
-    "prompt": "Full body photo of an adult man in a grey t-shirt and jeans hanging by one raised hand from the underside of a thick glass ceiling, his palm flat on the glass, feet dangling in the air, plain dark teal studio background, soft light, side view, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 44
-   }
-  },
-  {
-   "id": "e3-11",
-   "app": "z-image",
-   "values": {
-    "prompt": "Wildlife photo of a small tokay gecko walking upside down on the underside of a glass shelf, head to the left, tail to the right, side view, all four feet on the glass above it, belly facing up toward the glass, back facing down, plain dark teal blurred background, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 11
-   }
-  },
-  {
-   "id": "e3-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "Wildlife photo of a small tokay gecko walking upside down on the underside of a glass shelf, head to the left, tail to the right, side view, all four feet on the glass above it, belly facing up toward the glass, back facing down, plain dark teal blurred background, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
-   }
-  },
-  {
-   "id": "e3-33",
-   "app": "z-image",
-   "values": {
-    "prompt": "Wildlife photo of a small tokay gecko walking upside down on the underside of a glass shelf, head to the left, tail to the right, side view, all four feet on the glass above it, belly facing up toward the glass, back facing down, plain dark teal blurred background, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 33
-   }
-  },
-  {
-   "id": "e3-44",
-   "app": "z-image",
-   "values": {
-    "prompt": "Wildlife photo of a small tokay gecko walking upside down on the underside of a glass shelf, head to the left, tail to the right, side view, all four feet on the glass above it, belly facing up toward the glass, back facing down, plain dark teal blurred background, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 44
-   }
-  },
-  {
-   "id": "a-window-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "Wildlife photo of a tokay gecko climbing straight up a clean dry window pane at night, seen from behind and above, whole body visible, blue-grey skin with small orange spots, four feet with wide flat toes spread on the glass, long tail, warm lamp light, dark blurred garden outside, photorealistic, natural colors, anatomically correct, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
-   }
-  },
-  {
-   "id": "clip-a",
+   "id": "clip-e",
    "app": "camera-moves",
    "values": {
-    "image": "@case:a-window-22",
-    "prompt": "A tokay gecko climbs straight up a window pane at night, lifting and placing one foot after another, body swaying side to side, tail swinging, realistic wildlife footage",
+    "image": "@case:e2-33",
+    "prompt": "A man hangs by one hand from a glass ceiling, his legs and body swing gently in the air, his palm stays stuck to the glass, realistic footage",
     "camera": "Static",
     "speed": 1.0,
     "width": 480,
@@ -247,109 +214,10 @@
    }
   },
   {
-   "id": "clip-a-2x",
+   "id": "clip-e-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:clip-a",
-    "seed": 42
-   }
-  },
-  {
-   "id": "b-face-44",
-   "app": "z-image",
-   "values": {
-    "prompt": "Extreme close-up side profile portrait of a tokay gecko's head, one large golden-green eye with a vertical slit pupil, blue-grey bumpy skin with orange spots, mouth closed, sharp focus on the eye, dark blurred background, 100mm macro lens, photorealistic, natural colors, anatomically correct, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 44
-   }
-  },
-  {
-   "id": "clip-b",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:b-face-44",
-    "prompt": "Extreme close-up of a tokay gecko, it slowly turns its head toward the camera, its throat pulses as it breathes, light glints in its eye, realistic wildlife macro footage",
-    "camera": "Zoom In",
-    "speed": 0.4,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-b-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-b",
-    "seed": 42
-   }
-  },
-  {
-   "id": "f-peel-33",
-   "app": "z-image",
-   "values": {
-    "prompt": "Macro side view of a single gecko foot stepping on a glass surface, the toes curling upward off the glass from the tips, ridged pale toe pads visible, blue-grey skin with orange spots, plain dark blurred background, soft rim light, 100mm macro lens, photorealistic, natural colors, anatomically correct, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 33
-   }
-  },
-  {
-   "id": "clip-f",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:f-peel-33",
-    "prompt": "A tokay gecko on glass lifts its front foot off the glass, the toes curl up and peel away, then it steps forward and presses the foot down again, realistic wildlife macro footage",
-    "camera": "Static",
-    "speed": 1.0,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-f-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-f",
-    "seed": 42
-   }
-  },
-  {
-   "id": "g-ceiling-44",
-   "app": "z-image",
-   "values": {
-    "prompt": "Low angle wildlife photo looking up at a tokay gecko clinging upside down to a white ceiling next to a glowing round lamp, a small moth flying near the lamp, blue-grey skin with orange spots, warm light, night, photorealistic, natural colors, anatomically correct, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 44
-   }
-  },
-  {
-   "id": "clip-g",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:g-ceiling-44",
-    "prompt": "A tokay gecko crawls across the ceiling beside a glowing lamp while a moth flutters around the light, its tail swings, realistic wildlife footage",
-    "camera": "Zoom In",
-    "speed": 0.4,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-g-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-g",
+    "clip": "@case:clip-e",
     "seed": 42
    }
   }
