@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T08:41:24.456Z",
+  "fetchedAt": "2026-12-24T14:34:30.731Z",
   "geos": [
     "US",
     "GB",
@@ -8,97 +8,147 @@
   ],
   "trends": [
     {
-      "title": "bet365",
-      "traffic": 2000,
+      "title": "ind vs sl",
+      "traffic": 40000,
       "news": [
         {
-          "title": "bet365 Casino - Up To 500 Free Spins + Promo Code",
-          "url": "https://www.horseracing.net/online-casinos/bet365-casino",
-          "source": "HorseRacing.net"
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+          "source": "Cricinfo"
         },
         {
-          "title": "bet365 Casino bonus code: Win real money casino bonuses with these holiday slots",
-          "url": "https://www.sportsline.com/casinos/bet365-casino-bonus-code-win-real-money-casino-bonuses-with-these-holiday-slots/",
-          "source": "SportsLine"
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+          "source": "Al Jazeera"
         },
         {
-          "title": "bet365 Michigan bonus code: What happens once you clear the wagering terms",
-          "url": "https://www.mlive.com/online-casinos/2026/12/bet365-michigan-bonus-code-what-happens-once-you-clear-the-wagering-terms.html",
-          "source": "MLive.com"
+          "title": "India vs Sri Lanka Live Score, 2nd T20I: Tilak Varma, Ishan Kishan steady India after three early blows",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-2nd-t20i-2026-match-today-scorecard-abhishek-sharma-barabati-stadium-weather-forecast-live-streaming/liveblog/137012978.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "sylvester stallone",
+      "traffic": 1200,
+      "news": [
+        {
+          "title": "Sylvester Stallone Opens Up About His First Kiss as Wife Jennifer Flavin Jokes About Who the Woman May Be",
+          "url": "https://people.com/sylvester-stallone-opens-up-about-his-first-kiss-12393381",
+          "source": "People.com"
+        },
+        {
+          "title": "Sylvester Stallone Shares His First Kiss Story While Playing a Fun Quiz with His Wife",
+          "url": "https://www.aol.com/articles/sylvester-stallone-shares-first-kiss-165314000.html",
+          "source": "AOL.com"
+        },
+        {
+          "title": "Trump's Photo Showing Large Bandage on Hand Sparks Fresh Health Concerns: 'What Exactly Are We Covering Up?'",
+          "url": "https://www.ibtimes.co.uk/trump-hand-dressing-renews-health-speculation-1840760",
+          "source": "International Business Times UK"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "title": "superintelligence",
+      "traffic": 400,
+      "news": [
+        {
+          "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence",
+          "url": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
+          "source": "The Washington Post"
+        },
+        {
+          "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing",
+          "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
+          "source": "The Next Web"
+        },
+        {
+          "title": "SEC pressed Anthropic to comply with Trump’s order renami...",
+          "url": "https://www.lsbr.uk/news/sec-pressed-anthropic-to-comply-with-trump-s-order-renaming-ai-to-super-intelligence",
+          "source": "London School of Business and Research (LSBR)"
         }
       ],
       "geos": [
         "GB",
+        "CA"
+      ]
+    },
+    {
+      "title": "india vs sri lanka t20",
+      "traffic": 300,
+      "news": [
+        {
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+          "source": "Al Jazeera"
+        },
+        {
+          "title": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily",
+          "url": "https://www.winnipegfreepress.com/uncategorized/2026/12/22/patels-4-26-takes-spotlight-from-sooryavanshi-as-india-wins-1st-t20-from-sri-lanka-easily",
+          "source": "Winnipeg Free Press"
+        }
+      ],
+      "geos": [
         "CA",
         "AU"
       ]
     },
     {
-      "title": "prince harry uk residency change",
+      "title": "hobart hurricanes vs melbourne renegades standings",
       "traffic": 10000,
       "news": [
         {
-          "title": "Prince Harry officially changes country of residence to England",
-          "url": "https://www.independent.co.uk/news/uk/home-news/harry-meghan-markle-uk-residence-move-us-address-b3107959.html",
-          "source": "The Independent"
+          "title": "'Don't get three ducks in a row': Insane curse comes true in Gades star's worst nightmare",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl-16-melbourne-renegades-vs-hobart-hurricanes-match-report-live-scores-start-details/1pcn15al7rhfz1mjkrdgdkcyck",
+          "source": "Fox Sports"
         },
         {
-          "title": "Prince Harry hints at permanent move to UK with official address switch",
-          "url": "https://www.telegraph.co.uk/royal-family/2026/12/23/prince-harry-hints-permanent-move-to-uk/",
-          "source": "The Telegraph"
+          "title": "Chook and Rooster guide 'Gades to victory over 'Canes",
+          "url": "https://www.cricket.com.au/news/4627898/match-report-melbourne-renegades-shai-hope-hobart-hurricanes-matt-hennig-bbl-16-big-bash-league",
+          "source": "cricket.com.au"
         },
         {
-          "title": "Meghan Markle and Prince Harry ‘tensions’ over forever home - ‘difficulties developing’",
-          "url": "https://www.express.co.uk/news/royal/2276696/meghan-markle-prince-harry-tensions-develop",
-          "source": "Daily Express"
+          "title": "SQUAD: Melbourne Renegades name squad for Christmas Eve match",
+          "url": "https://www.melbournerenegades.com.au/news/4627442/melbourne-renegades-name-squad-for-christmas-eve-match",
+          "source": "Melbourne Renegades"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "finnish air force",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-          "source": "BBC"
-        },
-        {
-          "title": "Finland shoots down suspected drone that crossed from Russia",
-          "url": "https://www.thetimes.com/world/europe/article/finland-suspected-drone-russia-pqr90g8g3",
-          "source": "The Times"
-        },
-        {
-          "title": "Finland shoots down uncrewed object flying in its airspace",
-          "url": "https://www.politico.eu/article/finland-shoots-down-suspected-drone-flying-in-its-airspace/",
-          "source": "POLITICO.eu"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "banks cyber attacks",
+      "title": "amanda bynes nitrous oxide canister",
       "traffic": 2000,
       "news": [
         {
-          "title": "Some bank branches running out of cash after Ottawa’s cyberattack warning",
-          "url": "https://globalnews.ca/news/12203704/canada-bank-cash-shortages-emergency-adviceberattack-warning/",
-          "source": "Global News"
+          "title": "Amanda Bynes speaks out after pics of her with apparent gas canister",
+          "url": "https://www.dailymail.com/tvshowbiz/article-16389485/amanda-bynes-nitrous-gas-canister-bruises.html",
+          "source": "Daily Mail"
         },
         {
-          "title": "Opinion: The ho-ho-ho horrors of the holidays with AI",
-          "url": "https://www.theglobeandmail.com/opinion/article-horrors-holidays-ai-apocalypse-christmas-preppers-withdrawing-cash/",
-          "source": "The Globe and Mail"
+          "title": "Amanda Bynes Denies Inhaling Nitrous Oxide, Says She Was Drinking Diet Coke",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/amanda-bynes-denies-inhaling-nitrous-124020896.html",
+          "source": "Yahoo"
         },
         {
-          "title": "Increasing cyberattacks and AI-assisted fraud prompt calls for uniform rules for reimbursing victims",
-          "url": "https://www.tbnewswatch.com/the-trillium/increasing-cyberattacks-and-ai-assisted-fraud-prompt-calls-for-uniform-rules-for-reimbursing-victims-13160108",
-          "source": "Thunder Bay News - TBNewsWatch.com"
+          "title": "Amanda Bynes speaks out amid photos of actress with canister",
+          "url": "https://ew.com/amanda-bynes-speaks-out-amid-photos-with-canister-12410375",
+          "source": "Entertainment Weekly"
         }
       ],
       "geos": [
@@ -106,167 +156,311 @@
       ]
     },
     {
-      "title": "ikea data breach",
+      "title": "india vs sri lanka",
       "traffic": 2000,
       "news": [
         {
-          "title": "Ikea Canada alerts customers after data breach exposes personal information",
-          "url": "https://www.ctvnews.ca/sci-tech/article/ikea-canada-warns-customers-of-data-breach-involving-product-reviews/",
-          "source": "CTV News"
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+          "source": "Cricinfo"
         },
         {
-          "title": "IKEA customer data copied in data breach, company says",
-          "url": "https://www.insauga.com/ikea-customer-data-copied-in-data-breach-company-says/",
-          "source": "insauga.com"
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+          "source": "Al Jazeera"
         },
         {
-          "title": "IKEA customers' data exposed in 'breach' at third-party provider",
-          "url": "https://ca.news.yahoo.com/ikea-customers-data-exposed-breach-173142180.html",
-          "source": "Yahoo News Canada"
+          "title": "India vs Sri Lanka Live Score, 2nd T20I: Tilak Varma, Ishan Kishan steady India after three early blows",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka-live-score-ind-vs-sl-2nd-t20i-2026-match-today-scorecard-abhishek-sharma-barabati-stadium-weather-forecast-live-streaming/liveblog/137012978.cms",
+          "source": "The Times of India"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "white",
+      "title": "powerball numbers",
       "traffic": 1000,
       "news": [
         {
-          "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-          "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o",
-          "source": "BBC"
+          "title": "Powerball winning numbers, results for Wednesday, Dec. 23, 2026",
+          "url": "https://www.freep.com/story/news/lottery/2026/12/23/powerball-numbers-wednesday-december-23-2026-results/92979127007/",
+          "source": "Detroit Free Press"
         },
         {
-          "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
-          "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/",
-          "source": "The Hill"
+          "title": "Powerball winning numbers for Dec. 23, 2026: Did anyone win the jackpot?",
+          "url": "https://www.democratandchronicle.com/story/news/2026/12/24/powerball-winning-numbers-dec-23-2026/93370247007/",
+          "source": "Democrat and Chronicle"
         },
         {
-          "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-          "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
+          "title": "Powerball numbers for Dec. 23 drawing. Did anyone win last night?",
+          "url": "https://www.cincinnati.com/story/news/lottery/2026/12/24/did-anyone-win-powerball-last-night-dec-23-drawing-numbers-results/93370284007/",
+          "source": "Cincinnati Enquirer"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Full scorecard: India inns",
+          "url": "https://m.rediff.com/match/score/10861241",
+          "source": "Rediff.com"
+        },
+        {
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international",
+          "source": "Al Jazeera"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "horacio beamonte",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Muere el actor Horacio Beamonte, recordado por ‘La Rosa de Guadalupe’",
+          "url": "https://www.azcentral.com/story/entretenimiento/2026/12/24/muere-actor-horacio-beamonte-de-la-rosa-de-guadalupe/93370894007/",
+          "source": "azcentral.com and The Arizona Republic"
+        },
+        {
+          "title": "Muere Horacio Beamonte a los 49 años, actor de \"Narcos\"",
+          "url": "https://www.laprensa.hn/espectaculos/muere-horacio-beamonte-a-los-49-anos-PB33012692",
+          "source": "www.laprensa.hn"
+        },
+        {
+          "title": "¿De qué murió Horacio Beamonte? El actor solicitó la ortotanasia a los 49 años",
+          "url": "https://www.sdpnoticias.com/espectaculos/famosos/de-que-murio-horacio-beamonte-el-actor-solicito-la-ortotanasia-a-los-49-anos/",
+          "source": "sdpnoticias"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "ageing",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Where in the world are people ageing the healthiest?",
+          "url": "https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest",
+          "source": "Euronews.com"
+        },
+        {
+          "title": "Global health gaps in aging populations continue to widen",
+          "url": "https://www.news-medical.net/news/20261223/Global-health-gaps-in-aging-populations-continue-to-widen.aspx",
+          "source": "News-Medical"
+        },
+        {
+          "title": "Study: Life expectancy is rising, but with chronic illness",
+          "url": "https://www.mojkraj.hr/en/life/study-life-expectancy-is-rising-but-with-chronic-illness",
+          "source": "www.mojkraj.hr"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "mortgage rates",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
+          "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk",
+          "source": "CNN"
+        },
+        {
+          "title": "RAW: FILE: SOME FACE MORTGAGE PAYMENT JUMP IN 2027",
+          "url": "https://www.local3news.com/regional-national/raw-file-some-face-mortgage-payment-jump-in-2027/video_f3d05bfb-7c3f-5ea8-ad3e-58f552d8f8be.html",
+          "source": "Local 3 News"
+        },
+        {
+          "title": "235,000 homeowners face a £3,700 mortgage hit after Christmas",
+          "url": "https://www.birminghammail.co.uk/news/cost-of-living/235000homeowners-face-3700-mortgage-hit-35070496",
+          "source": "Birmingham Live"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "surf adaptado",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años",
+          "url": "https://www.lanacion.com.ar/deportes/murio-georgina-melatini-atleta-paraolimpica-de-surf-adaptado-tenia-27-anos-nid24122026/",
+          "source": "La Nación"
+        },
+        {
+          "title": "Dolor en el deporte argentino: murió a los 27 años Georgina Melatini, referente del surf adaptado",
+          "url": "https://www.clarin.com/deportes/dolor-deporte-argentino-murio-27-anos-georgina-melatini-referente-surf-adaptado_0_ZDBmV3nG2m.html",
+          "source": "Clarin.com"
+        },
+        {
+          "title": "Dolor en el deporte: murió una reconocida surfista de Mar Chiquita",
+          "url": "https://ahoramardelplata.com.ar/1/dolor-en-el-deporte-murio-una-reconocida-surfista-de-mar-chiquita",
+          "source": "AHORA Mar del Plata"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "gen x",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Gen X moms 'quiet-quitting' Christmas",
+          "url": "https://www.foxnews.com/video/6410091573112",
+          "source": "Fox News"
+        },
+        {
+          "title": "Gen X Is Holding Christmas Together. No One Seems To Have Noticed",
+          "url": "https://www.newsweek.com/gen-x-is-holding-christmas-together-no-one-seems-to-have-noticed-12815441",
+          "source": "Newsweek"
+        },
+        {
+          "title": "Watch Texas mom of three Tess Smith shares why she is 'quiet quitting' Christmas - Fox & Friends First",
+          "url": "https://www.fox.com/watch/clip/fmc-6pgan1d81x2g4ck9/texas-mom-of-three-tess-smith-shares-why-she-is-quiet-quitting-christmas",
+          "source": "FOX One"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "oklahoma sooners football",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Source -- UTSA hiring ex-Oklahoma offensive coordinator Ben Arbuckle",
+          "url": "https://www.espn.com/college-football/story/_/id/50867361/utsa-hiring-ex-oklahoma-oc-ben-arbuckle",
+          "source": "ESPN"
+        },
+        {
+          "title": "Former Oklahoma OC Ben Arbuckle Lands Job With Group of Six Program",
+          "url": "https://www.si.com/college/oklahoma/football/former-oklahoma-oc-ben-arbuckle-lands-job-with-group-of-six-program-01mahwjpkn9g",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Former Oklahoma offensive coordinator Ben Arbuckle to land at UTSA, per report",
+          "url": "https://www.footballscoop.com/2026/12/23/former-oklahoma-offensive-coordinator-ben-arbuckle-land-at-utsa",
+          "source": "FootballScoop.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "t-mobile 2026 recap news",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "T-Mobile would like to thank T-Mobile for being so great throughout 2026",
+          "url": "https://www.phonearena.com/news/t-mobile-would-like-to-thank-t-mobile-for-being-so-great-in-2026_id185770",
+          "source": "PhoneArena"
+        },
+        {
+          "title": "T-Mobile’s 2026 Recap: 10 Moments, 32M T-Life Users",
+          "url": "https://shattered.io/t-mobile-2026-recap-10-ways-woke-up-america-32-million-t-life-users-dec-24/",
+          "source": "shattered.io"
+        },
+        {
+          "title": "In 2026, AT&T and Verizon did what T-Mobile customers expected",
+          "url": "https://www.phonearena.com/news/at-t-t-mobile-verizon-2026_id185732",
+          "source": "PhoneArena"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "the argus",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+          "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+          "source": "The Kyiv Independent"
+        },
+        {
+          "title": "Russian Offensive Campaign Assessment, December 23, 2026",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-23-2026/",
+          "source": "Institute for the Study of War"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "childcare",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Why experts say Trump’s plan to pay stay-at-home parents is a 'zero-sum game'",
+          "url": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
+          "source": "PBS"
+        },
+        {
+          "title": "Trump wants to pay married stay-at-home parents. The average subsidy is $8,280 per child",
+          "url": "https://fortune.com/2026/12/23/trump-pay-stay-at-home-parents-childcare-subsidy-hhs/",
+          "source": "Fortune"
+        },
+        {
+          "title": "Video Economist breaks down Trump's $8,000 stay-at-home parent subsidy plan",
+          "url": "https://abcnews.com/video/139157354/",
           "source": "ABC News - Breaking News, Latest News and Videos"
         }
       ],
       "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "mcg boxing day test forecast",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
-          "url": "https://www.cricinfo.com/story/trying-to-replicate-2024-mcg-curator-hopes-for-five-day-thriller-after-two-day-disaster-1567979",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Why millimetres of grass are worth millions of dollars to the Boxing Day test",
-          "url": "https://www.stuff.co.nz/sport/361073942/why-millimetres-grass-are-worth-millions-dollars-boxing-day-test",
-          "source": "Stuff"
-        },
-        {
-          "title": "Drone tech and ball tracking: MCG curator goes to great lengths to avoid another short Boxing Day Test",
-          "url": "https://www.theguardian.com/sport/2026/dec/22/mcg-curator-melbourne-cricket-ground-pitch-grass-boxing-day-test",
-          "source": "The Guardian"
-        }
-      ],
-      "geos": [
         "AU"
       ]
     },
     {
-      "title": "friday",
-      "traffic": 200,
+      "title": "chelsea stance mudryk tottenham january",
+      "traffic": 100,
       "news": [
         {
-          "title": "NFL Christmas week games: Ranking the 4 weekday games by what's on the line",
-          "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-week-games-ranking-the-4-weekday-games-by-whats-on-the-line-074236128.html",
-          "source": "Yahoo Sports"
+          "title": "Chelsea send Tottenham clear message on recalling Mykhailo Mudryk in January",
+          "url": "https://www.spurs-web.com/spurs-news/chelsea-send-tottenham-clear-message-on-recalling-mykhailo-mudryk-in-january/",
+          "source": "Spurs Web"
         },
         {
-          "title": "NFL Christmas slate: Two must-know storylines for each holiday game",
-          "url": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
-          "source": "NFL.com"
+          "title": "Roberto De Zerbi hints at Spurs cutting short Mykhailo Mudryk’s deal",
+          "url": "https://www.telegraph.co.uk/football/2026/12/18/de-zerbi-i-do-not-know-if-mudryk-will-stay-this-season/",
+          "source": "The Telegraph"
         },
         {
-          "title": "NFL Expansion of Christmas Eve Schedule Eyed by NFL EVP",
-          "url": "https://bleacherreport.com/articles/25548449-nfl-expansion-christmas-eve-schedule-eyed-nfl-evp",
-          "source": "Bleacher Report"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "remodeling",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
-          "url": "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Ben Murphy Explains Key Factors Behind Remodeling Timelines",
-          "url": "https://cwibc.co.id/en/home-remodeling-timeline-factors",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Ben Murphy Explains Key Factors That Shape Remodeling Timelines",
-          "url": "https://peradaban.id/en/ben-murphy-remodeling-timeline",
-          "source": "Peradaban.id"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "isabel may",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Isabel May on Her Hollywood Rise, Finding a Mentor in Jennifer Lopez and Embracing Her Inner Underdog (Exclusive)",
-          "url": "https://people.com/isabel-may-on-her-hollywood-rise-and-mentor-jennifer-lopez-exclusive-12382890",
-          "source": "People.com"
-        },
-        {
-          "title": "Isabel May Reveals How Jennifer Lopez Became a Mentor to Her After Filming ‘The Last Mrs. Parrish’ Movie",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/isabel-may-reveals-jennifer-lopez-003051414.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Isabel May, the actress who narrated Yellowstone and now inherits Scream",
-          "url": "https://www.martincid.com/people/isabel-may/",
-          "source": "Martin Cid Magazine"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "big bash league",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Big Bash Tips Matches 12 and 13: An opener to short and one to back to go big",
-          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-12-and-13-an-opener-to-short-and-one-to-back-on-boxing-day-221226-194.html",
-          "source": "Betfair"
-        },
-        {
-          "title": "Big Bash League 2026-27 LIVE: Melbourne Renegades vs Hobart Hurricanes - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/cvlyj63r4098t",
-          "source": "BBC"
-        },
-        {
-          "title": "Stand named ‘The Fizz Bay’ as Mustafiz set for BBL debut",
-          "url": "https://www.daily-sun.com/sports/916446/stand-named-the-fizz-bay-as-mustafiz-set-for-bbl-debut",
-          "source": "Daily Sun"
+          "title": "De Zerbi preparing a shock surprise for Omar Marmoush's team-mate",
+          "url": "https://www.goal.com/en/news/de-zerbi-preparing-a-shock-surprise-for-omar-marmoush-s-team-mate/bltd2f48706161468cb",
+          "source": "Goal.com"
         }
       ],
       "geos": [
@@ -274,42 +468,23 @@
       ]
     },
     {
-      "title": "bet 365",
-      "traffic": 200,
+      "title": "stoke city f.c.",
+      "traffic": 100,
       "news": [
         {
-          "title": "bet365 Bonus Code: Get $200 Bonus for UTSA vs. Air Force Prediction",
-          "url": "https://www.actionnetwork.com/news/bet365-bonus-code-get-200-bonus-for-utsa-vs-air-force-prediction",
-          "source": "Action Network"
+          "title": "Middlesbrough plotting double raid on MLS club as stunning free transfer opportunity emerges",
+          "url": "https://www.teamtalk.com/middlesbrough/liel-abada-middlesbrough-ex-celtic-star-charlotte-double-deal-idan-toklomati",
+          "source": "TEAMtalk"
         },
         {
-          "title": "ProphetX Promo Code ALCOM: Trade $40, get $40 to trade College Football Playoff games today",
-          "url": "https://www.al.com/betting/2026/12/prophetx-promo-code-alcom-trade-40-get-40-to-trade-college-football-playoff-games-today.html",
-          "source": "AL.com"
-        },
-        {
-          "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Iowa vs Tennessee",
-          "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-when-betting-iowa-vs-tennessee",
-          "source": "Fox News"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "colombian defender linked scottish club",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Scottish club 'make formal enquiry' for highly-rated Colombian defender who was star man in nation's strongest backline",
-          "url": "https://www.thescottishsun.co.uk/sport/17236634/scottish-club-enquire-transfer-colombian-defender/",
+          "title": "Ex-Celtic ace Liel Abada says thanks to Charlotte FC ahead of imminent UK return",
+          "url": "https://www.thescottishsun.co.uk/sport/17238381/liel-abada-thanks-charlotte-confirms-exit/",
           "source": "The Scottish Sun"
         },
         {
-          "title": "Transfer mystery as SPFL club makes 'formal enquiry' for highly-rated star",
-          "url": "https://www.glasgowtimes.co.uk/sport/26844475.scottish-premiership-club-makes-mystery-transfer-enquiry/",
-          "source": "Glasgow Times"
+          "title": "Middlesbrough, Stoke City and Birmingham City target in talks to join MLS side",
+          "url": "https://the72.co.uk/2026/12/24/middlesbrough-stoke-city-birmingham-city-target-liel-abada-to-join-atlanta-united-charlotte/",
+          "source": "The72"
         }
       ],
       "geos": [
@@ -317,95 +492,47 @@
       ]
     },
     {
-      "title": "one in a krillion",
-      "traffic": 200,
+      "title": "kyle sinckler",
+      "traffic": 100,
       "news": [
         {
-          "title": "'Krillion' answers today: 'One in a Krillion' questions, answers for Dec. 23, 2026",
-          "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-23-2026",
-          "source": "Mashable"
-        },
-        {
-          "title": "Why Krillion is the new Wordle",
-          "url": "https://www.theglobeandmail.com/life/article-why-krillion-is-the-new-wordle/",
-          "source": "The Globe and Mail"
-        },
-        {
-          "title": "Krillion takes over Staples",
-          "url": "https://www.inklingsnews.com/b/2026/12/20/krillion-takes-over-staples/",
-          "source": "Inklings News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "harry potter tv series",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Step Inside the Enchanting Harry Potter Series Set: From Active Railways to Hogwarts Rooms You Haven’t Seen Before (Exclusive)",
-          "url": "https://people.com/harry-potter-hbo-series-set-visit-exclusive-12279077",
-          "source": "People.com"
-        },
-        {
-          "title": "HBO’s ‘Harry Potter’ TV Series is a High-Stakes Streaming Gamble",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "HBO’s ‘Harry Potter’ Has an Age Problem",
-          "url": "https://www.newsweek.com/entertainment/hbos-harry-potter-has-an-age-problem-12835369",
-          "source": "Newsweek"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "luka doncic",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Lakers' Luka Doncic exits vs. Nuggets with quad contusion",
-          "url": "https://www.sportsnet.ca/nba/article/lakers-luka-doncic-exits-vs-nuggets-with-thigh-contusion/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Luka Dončić (quad contusion) leaves game vs. Nuggets",
-          "url": "https://www.nba.com/news/luka-doncic-quad-contusion-nuggets",
-          "source": "NBA.com"
-        },
-        {
-          "title": "Luka Dončić exits with quad injury as Lakers take worst loss of season to Nuggets",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "emily in paris",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Greece gets ready for its ‘Emily in Paris’ moment",
-          "url": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
-          "source": "CNN"
-        },
-        {
-          "title": "Lily Collins hints Emily in Paris could return after final series",
-          "url": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
+          "title": "Saracens sign England and Lions prop Sinckler",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqvggxk33k30o",
           "source": "BBC"
         },
         {
-          "title": "Emily in Paris final season review – watching this is an absolute chore",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/emily-in-paris-review-netflix",
-          "source": "The Guardian"
+          "title": "Kyle Sinckler signs for Saracens to become eligible for England World Cup selection",
+          "url": "https://www.telegraph.co.uk/rugby-union/2026/12/24/kyle-sinckler-saracens-england-eligible-world-cup-borthwick/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Saracens sign 68-cap England star in boost to Steve Borthwick",
+          "url": "https://www.ruck.co.uk/england-rugby-news/saracens-sign-68-cap-england-star-in-boost-to-steve-borthwick",
+          "source": "Ruck.co.uk"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "موت",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "\"دوران سنديون\".. مصيدة للموت على الطريق الزراعي بالقليوبية| صور",
+          "url": "https://daralmaref.com/News/2622852.aspx",
+          "source": "بوابة دار المعارف"
+        },
+        {
+          "title": "مصرع شخص وإصابة اثنين في تصادم أتوبيس وسيارة نقل على الطريق الزراعي بالقليوبية",
+          "url": "https://www.cairo24.com/2549885",
+          "source": "القاهرة 24"
+        },
+        {
+          "title": "مصرع شخص وإصابة 2 آخرين في انقلاب أتوبيس بطريق مصر الإسكندرية الزراعي",
+          "url": "https://www.elbalad.news/7221702",
+          "source": "صدى البلد"
         }
       ],
       "geos": [
@@ -413,383 +540,167 @@
       ]
     },
     {
-      "title": "wendys",
-      "traffic": 200,
+      "title": "meta glasses",
+      "traffic": 100,
       "news": [
         {
-          "title": "Meritage Hospitality Group to sell 215 Wendy’s restaurants for $90M",
-          "url": "https://www.restaurantdive.com/news/meritage-hospitality-group-sale-215-wendys-restaurants-90-million/886499/",
-          "source": "Restaurant Dive"
-        },
-        {
-          "title": "Bankrupt burger franchisee closes 93 locations, then sells 215",
-          "url": "https://finance.yahoo.com/small-business/articles/bankrupt-burger-franchisee-closes-93-020300248.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Wendy's places winning $53M bid for 163 franchised restaurants - Columbus Business First",
-          "url": "https://www.bizjournals.com/columbus/news/2026/12/22/wendys-franchised-restaurants-acquisition.html",
-          "source": "The Business Journals"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "love actually cast",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Do you cringe at 'Love Actually'? Roll your eyes at 'The Family Stone'? Why you can't quit these holiday hate-watches.",
-          "url": "https://www.yahoo.com/entertainment/movies/article/do-you-cringe-at-love-actually-roll-your-eyes-at-the-family-stone-why-you-cant-quit-these-holiday-hate-watches-120000952.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "'Beautiful' Christmas film airing on ITV tonight is 'simply genius'",
-          "url": "https://www.mirror.co.uk/film/beautiful-christmas-film-airing-itv-38009427",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Love Actually tonight on TFX: Richard Curtis’s London love stories",
-          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/304172-love-actually-tonight-on-tfx-richard-curtis-s-london-love-stories",
-          "source": "Sortir à Paris"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "junction oval",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Overs Comparison - SA Women vs IND Women 3rd ODI 2026/27 - Cricket Insights",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-3rd-odi-1543895/match-overs-comparison",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "Big Bash League 2026-27 LIVE: Melbourne Stars vs Brisbane Heat - cricket score & commentary",
-          "url": "https://www.bbc.com/sport/cricket/live/c6pqrvejwxnwt",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
           "source": "BBC"
         },
         {
-          "title": "Sydney Sixers vs Melbourne Renegades | Prediction Markets",
-          "url": "https://www.coinbase.com/predictions/event/KXT20MATCH-26DEC220315MRSS?marketTicker=KXT20MATCH-26DEC220315MRSS-SS-KALSHI",
-          "source": "Coinbase"
+          "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+          "source": "CNBC"
+        },
+        {
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands, citing privacy concerns",
+          "url": "https://apnews.com/article/netherlands-meta-glasses-ban-18dbbeb3bfd5f4401945d70ae9c43b5f",
+          "source": "AP News"
         }
       ],
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "macaulay culkin",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Macaulay Culkin reveals why he hosted ‘Saturday Night Live’ at 11 without cue cards",
-          "url": "https://ew.com/macaulay-culkin-recalls-hosting-snl-at-11-without-cue-cards-12411401",
-          "source": "Entertainment Weekly"
-        },
-        {
-          "title": "‘Home Alone’ Star Macaulay Culkin Reveals He Had to Memorize Every ‘SNL’ Line at Just 11 Because of His Estranged Father",
-          "url": "https://www.jubileecast.com/articles/42206/20261223/home-alone-star-macaulay-culkin-reveals-he-had-to-memorize-every-snl-line-at-just-11-because-of-his-estranged-father.htm",
-          "source": "JubileeCast"
-        },
-        {
-          "title": "Macaulay Culkin reveals hosting SNL at 11 with no cue cards",
-          "url": "https://www.geo.tv/latest/696335-macaulay-culkin-reveals-hosting-snl-at-11-with-no-cue-cards",
-          "source": "Geo News"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "blade",
+      "title": "boxing day 2026",
       "traffic": 100,
       "news": [
         {
-          "title": "‘Your Mother Your Mother Your Mother’ director reveals how Mahershala Ali channels Clint Eastwood, teases never-made ‘Blade’ movie",
-          "url": "https://www.goldderby.com/film/2026/your-mother-marhershala-ali-blade-clint-eastwood-director-interview/",
-          "source": "Gold Derby"
+          "title": "Christmas Day and Boxing Day 2026: What's open and closed on P.E.I.?",
+          "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-open-closed-christmas-boxing-day-2026-9.7468495",
+          "source": "CBC"
         },
         {
-          "title": "Blade Partners with Tropic Ocean Airways Launching Commuter Flights Between Miami and Palm Beach",
-          "url": "https://www.jobyaviation.com/news/blade-partners-with-tropic-ocean-airways-launching-commuter-flights-between-miami-and-palm-beach",
-          "source": "Joby Aviation"
-        },
-        {
-          "title": "Blade launches by-the-seat Teterboro–Aspen flights with Aero using GIV-SP aircraft",
-          "url": "https://avi-go.com/news/articles/1c559290316346d68b02c4038c6b6030",
-          "source": "Avi-Go"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ubisoft",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Visa and Ubisoft expand strategic partnership, bringing fresh gaming experiences and rewards to Asia Pacific",
-          "url": "https://www.prnewswire.com/apac/news-releases/visa-and-ubisoft-expand-strategic-partnership-bringing-fresh-gaming-experiences-and-rewards-to-asia-pacific-302971585.html",
-          "source": "PR Newswire"
-        },
-        {
-          "title": "Citigroup maintains Darden Restaurants at Buy, raises price target to $280 from $273",
-          "url": "https://www.tradingview.com/news/tradingview:9654f3b22fb07:0-citigroup-maintains-darden-restaurants-at-buy-raises-price-target-to-280-from-273/",
-          "source": "TradingView"
-        },
-        {
-          "title": "V Maintained Buy by Truist Securities, PT Raised to $482",
-          "url": "https://www.gurufocus.com/news/9264582/v-maintained-buy-by-truist-securities-pt-raised-to-482",
-          "source": "GuruFocus"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "nicki minaj",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The Number Ones: Nicki Minaj’s “Super Freaky Girl”",
-          "url": "https://stereogum.com/2534832/the-number-ones-nicki-minajs-super-freaky-girl/columns/the-number-ones",
-          "source": "Stereogum"
-        },
-        {
-          "title": "Alex Bruesewitz to join Trump administration as communications adviser",
-          "url": "https://www.politico.com/news/2026/12/21/alex-bruesewitz-to-join-trump-administration-as-communications-adviser-01222631",
-          "source": "Politico"
-        },
-        {
-          "title": "The latest addition to the White House team helped spearhead the Springfield, Ohio, smear",
-          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/bruesewitz-white-house-communications-trump-vance-springfield",
-          "source": "MS NOW"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "elsa pataky",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Elsa Pataky Keeps Christmas Dress Code in Australian Home",
-          "url": "https://cwibc.co.id/en/elsa-pataky-australian-christmas-traditions",
+          "title": "P.E.I. Businesses and Services Set Holiday Closures for 2026",
+          "url": "https://cwibc.co.id/en/pei-christmas-boxing-day-closures",
           "source": "cwibc.co.id"
         },
         {
-          "title": "Chris Hemsworth shares glimpse into 'lunatic' kids' rural Australia life",
-          "url": "https://www.hellomagazine.com/us/942592/chris-hemsworth-sons-daredevils/",
-          "source": "HELLO!"
+          "title": "Toronto events, transit and road closures: Dec. 24-27",
+          "url": "https://toronto.citynews.ca/2026/12/23/toronto-events-transit-road-closures-dec-24-27/",
+          "source": "CityNews Toronto"
         }
       ],
       "geos": [
-        "US"
+        "CA"
       ]
     },
     {
-      "title": "highgrove",
+      "title": "ajax",
       "traffic": 100,
       "news": [
         {
-          "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
-          "url": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
-          "source": "BBC"
+          "title": "'Napoli spot beoogde opvolger van Noa Lang, vraagprijs van 25 miljoen euro'",
+          "url": "https://www.voetbalprimeur.nl/nieuws/2173669/napoli-ziet-in-nicolo-cambiaghi-de-beoogde-opvolger-van-noa-lang.html",
+          "source": "VoetbalPrimeur"
         },
         {
-          "title": "Details of King Charles's Christmas broadcast revealed - as he offers rare glimpse into his private home",
-          "url": "https://news.sky.com/story/details-of-king-charless-christmas-broadcast-revealed-as-he-offers-rare-glimpse-into-his-private-home-13627115",
-          "source": "Sky News"
+          "title": "Ronald de Boer raadt Ajax dure transfer af: ‘Hij is een hoofdpijndossier’",
+          "url": "https://www.fcupdate.nl/voetbalnieuws/2026/12/ronald-de-boer-raadt-ajax-transfer-af",
+          "source": "FCUpdate.nl"
         },
         {
-          "title": "King Charles brings intimate feel to first Christmas message filmed at Highgrove",
-          "url": "https://www.thetimes.com/uk/royal-family/article/king-charles-christmas-highgrove-jtmmm083l",
-          "source": "The Times"
+          "title": "Ajax-move Noa Lang afgeraden: 'Niet mijn voetballer''",
+          "url": "https://www.psvinside.nl/nieuws/ajax-move-noa-lang-afgeraden-dat-vind-ik-gewoon-zo",
+          "source": "PSV Inside"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "trafford centre",
+      "title": "toronto district school board",
       "traffic": 100,
       "news": [
         {
-          "title": "Ashby's TGJones now closed",
-          "url": "https://ashby.nub.news/news/local-news/ashbys-tgjones-now-closed-319136",
-          "source": "Ashby Nub News"
+          "title": "‘Closing by stealth’: Is the TDSB planning to shutter special-ed schools?",
+          "url": "https://www.torontotoday.ca/local/education/closing-by-stealth-is-the-tdsb-planning-shutter-special-ed-schools-13157731",
+          "source": "TorontoToday.ca"
         },
         {
-          "title": "TG Jones confirms closure of sixth Kent store at shopping centre",
-          "url": "https://www.kentonline.co.uk/thanet/news/tg-jones-confirms-closure-of-sixth-kent-store-at-shopping-ce-348654/",
-          "source": "Kent Online"
+          "title": "Did the Ministry of Education influence an external audit to justify its TDSB takeover?",
+          "url": "https://torontolife.com/city/did-the-province-shape-an-audit-tdsb-takeover/",
+          "source": "Toronto Life"
         },
         {
-          "title": "Upset as Nottingham city centre's last Post Office closes",
-          "url": "https://www.bbc.co.uk/news/articles/cwm22n038p00o",
-          "source": "BBC"
+          "title": "‘They had their marching orders’: FOI raises questions about independence of investigation that led to school board takeover",
+          "url": "https://www.guelphtoday.com/the-trillium/they-had-their-marching-orders-foi-raises-questions-about-independence-of-investigation-that-led-to-school-board-takeover-13149449",
+          "source": "Guelph News"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "dallas cowboys",
+      "title": "victoria secret",
       "traffic": 100,
       "news": [
         {
-          "title": "#COWBOYS ARE 'THE COWARDS OF THE COUNTY'_ #DallasCowboys Fish Report LIVE!",
-          "url": "https://ca.sports.yahoo.com/video/cowboys-cowards-county-dallascowboys-fish-160319858.html",
+          "title": "UPDATE: Women involved in large fight at Hamilton Place Mall banned from property",
+          "url": "https://www.local3news.com/local-news/update-women-involved-in-large-fight-at-hamilton-place-mall-banned-from-property/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html",
+          "source": "Local 3 News"
+        },
+        {
+          "title": "Viral mall brawl in Chattanooga results in lifetime bans from property",
+          "url": "https://www.wsmv.com/2026/12/23/viral-mall-brawl-chattanooga-results-lifetime-bans-property/",
+          "source": "WSMV"
+        },
+        {
+          "title": "Chattanooga Police respond to fight involving multiple women at Hamilton Place Tuesday",
+          "url": "https://newschannel9.com/news/local/chattanooga-police-respond-to-fight-involving-multiple-women-at-hamilton-place",
+          "source": "WTVC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "الطقس غدًا",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "الأرصاد تكشف حالة الطقس في رأس السنة ودرجات الحرارة المتوقعة",
+          "url": "https://www.almasryalyoum.com/news/details/4447228",
+          "source": "المصري اليوم"
+        },
+        {
+          "title": "الأرصاد: انخفاض الحرارة 4 درجات الأسبوع المقبل",
+          "url": "https://www.elbalad.news/7229525",
+          "source": "صدى البلد"
+        },
+        {
+          "title": "«الأرصاد»: انخفاض طفيف وتدريجي في درجات الحرارة يومي الجمعة والسبت",
+          "url": "https://www.nogoumfm.net/2026/12/%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D8%B7%D9%81%D9%8A%D9%81-%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%AC%D9%8A-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7-2/",
+          "source": "نجوم إف إم"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "denise richards",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Former Bond Girl Denise Richards Turns Heads in Black Lingerie Photos",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/former-bond-girl-denise-richards-131910864.html",
           "source": "Yahoo"
         },
         {
-          "title": "Bruce Arians is being linked to 1 NFL head coaching job",
-          "url": "https://larrybrownsports.com/football/bruce-arians-linked-1-job-cowboys/783505",
-          "source": "Larry Brown Sports"
+          "title": "Denise Richards Wants Bedroom Buddy Amid Aaron Phypers Divorce",
+          "url": "https://www.aol.com/articles/denise-richards-wants-bedroom-buddy-155120000.html",
+          "source": "AOL.com"
         },
         {
-          "title": "Buccaneers' Todd Bowles: Bruce Arians, Jerry Jones would 'get along great' in Dallas",
-          "url": "https://www.dallasnews.com/sports/cowboys/article/bruce-arians-todd-bowles-cowboys-jerry-jones-nfl-22596082.php",
-          "source": "Dallas News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "demar derozan",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "DeMar DeRozan gets his Christmas wish in NBA Year 18",
-          "url": "https://andscape.com/features/demar-derozan-nuggets-christmas-day-warriors-nba-scoring-list/",
-          "source": "Andscape"
-        },
-        {
-          "title": "DeMar DeRozan Prepares for First NBA Christmas Game With Denver",
-          "url": "https://peradaban.id/en/derozan-first-christmas-game-denver",
-          "source": "Peradaban.id"
-        },
-        {
-          "title": "DeMar DeRozan Ends Christmas Game Drought With Nuggets",
-          "url": "https://www.limapagi.id/en/derozan-christmas-debut-nuggets",
-          "source": "Limapagi"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "christmas movies on netflix",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Every Christmas Movie Worth Watching on Netflix Right Now",
-          "url": "https://www.elle.com/culture/movies-tv/g74710372/best-christmas-movies-on-netflix-2026/",
-          "source": "ELLE"
-        },
-        {
-          "title": "The 10 Most Popular Christmas Movies to Stream in 2026, Ranked (& Where to Watch Them)",
-          "url": "https://www.imdb.com/news/ni66163297/?ref_=nwc_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "Unwrap the Top 10 Most Popular Netflix Holiday Movies",
-          "url": "https://www.netflix.com/tudum/articles/most-popular-netflix-holiday-movies",
-          "source": "Netflix"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "santa claus",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Yes, Virginia: A timeless lesson in hope, trust and wonder",
-          "url": "https://www.idahopress.com/news/local/yes-virginia-a-timeless-lesson-in-hope-trust-and-wonder/article_5e2d06b9-71c7-4fe3-99ee-d814370eba73.html",
-          "source": "Idaho Press"
-        },
-        {
-          "title": "Is there a Santa Claus?",
-          "url": "https://theeagle.news/2026/12/23/is-there-a-santa-claus/",
-          "source": "The Wahkiakum County Eagle"
-        },
-        {
-          "title": "A story of Christmas in a little girl’s letter",
-          "url": "https://www.clevelandbanner.com/opinion/a-story-of-christmas-in-a-little-girl-s-letter/article_1f6b8cae-8d46-5dad-9b76-611e96b2b620.html",
-          "source": "Cleveland Daily Banner"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "au.news.yahoo.com",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
-          "source": "The Guardian"
-        },
-        {
-          "title": "‘Doors are open to new gas’ as Victorian government scraps controversial ban",
-          "url": "https://www.news24.com.au/politics/australian-politics/doors-are-open-to-new-gas-as-victorian-government-scraps-controversial-ban/news-story/c869e0004b25e5df384fb09feca6acc5",
-          "source": "News24"
-        },
-        {
-          "title": "Aussies warned against installing 'unsafe' household appliance as Premier Jess Wilson lifts ban",
-          "url": "https://au.news.yahoo.com/aussies-warned-against-installing-unsafe-household-appliance-as-premier-jess-wilson-lifts-ban-014932056.html",
-          "source": "Yahoo News Australia"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "reindeer",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph",
-          "url": "https://www.nbcconnecticut.com/holidays/peta-norad-to-santa-sleigh-electric-upgrade-retire-rudolph/3807333/",
-          "source": "NBC Connecticut"
-        },
-        {
-          "title": "Santa Claus dings PETA's push to replace his reindeer with electric sleigh",
-          "url": "https://www.foxnews.com/video/6410112634112",
-          "source": "Fox News"
-        },
-        {
-          "title": "PETA wants NORAD’s Santa Tracker to ditch the reindeer and use brand new sled",
-          "url": "https://www.the-independent.com/life-style/norad-santa-tracker-peta-santa-sled-b3105909.html",
-          "source": "The Independent"
+          "title": "Denise Richards, 55, shares new shoot photos following candid dating update",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/denise-richards-55-shares-shoot-012105909.html",
+          "source": "Yahoo"
         }
       ],
       "geos": [
