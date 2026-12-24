@@ -1,5 +1,5 @@
 {
-  "_about": "Trial 1. One realistic 5 s vertical shot for comparison with the 3D reels. Every model used is Apache-2.0 (Z-Image Turbo, Wan 2.2 Fun Camera, SeedVR2), so the clip can go in a monetized reel.",
+  "_about": "Trial 2. One realistic 5 s vertical shot for comparison with the 3D reels. Every model used is Apache-2.0 (Z-Image Turbo, Wan 2.2 Fun Camera, SeedVR2), so the clip can go in a monetized reel.",
   "cases": [
     {"id": "gecko-still", "app": "z-image",
      "values": {"prompt": "Extreme close-up wildlife macro photo of a green gecko clinging to a wet window pane at night, seen from just below, one front foot spread wide on the glass with every toe pad ridge visible, large golden eye with a slit pupil, tiny water droplets on the glass, soft warm porch light, dark blurred garden behind, 100mm macro lens, photorealistic, no text", "width": 768, "height": 1280, "seed": 42}},
