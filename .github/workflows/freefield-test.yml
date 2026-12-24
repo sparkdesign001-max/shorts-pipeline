@@ -14,7 +14,8 @@ concurrency: freefield-test
 env:
   FREEFIELD_COMMIT: 5d5545fa9cf3d77eaf7403250b759245873f2b04
   FREEFIELD_GPU: L40S       # 48 GB, about $2 an hour
-  GPU_MINUTES: 40           # Modal stops the GPU after this, so one run costs about $2 at most
+  GPU_MINUTES: 40           # Modal stops each GPU after this
+  SHARDS: 1                 # GPUs working side by side (3 at most)
 
 jobs:
   clip:
@@ -36,14 +37,14 @@ jobs:
         run: |
           git init -q "$RUNNER_TEMP/freefield" && cd "$RUNNER_TEMP/freefield"
           git fetch -q --depth 1 https://github.com/neuregex/freefield "$FREEFIELD_COMMIT" && git checkout -q FETCH_HEAD
-          sed -i "s/timeout=8 \* 3600)/timeout=$GPU_MINUTES * 60, max_containers=1)/" lab/lab_modal.py
-          grep -q "timeout=$GPU_MINUTES \* 60, max_containers=1" lab/lab_modal.py
+          sed -i "s/timeout=8 \* 3600)/timeout=$GPU_MINUTES * 60, max_containers=3)/" lab/lab_modal.py
+          grep -q "timeout=$GPU_MINUTES \* 60, max_containers=3" lab/lab_modal.py
       - name: Make the clip
         run: |
           # The lab needs a secret with this name; these models are open, so it holds no Hugging Face token.
           modal secret list --json | grep -q '"huggingface"' || modal secret create huggingface FREEFIELD_NO_TOKEN=1
           cd "$RUNNER_TEMP/freefield"
-          modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "$RUN_ID" --no-publish
+          modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "$RUN_ID" --shards "$SHARDS" --no-publish
           cat lab/results/*/results.jsonl
           jq -se 'length > 0 and all(.[]; .status == "ok")' lab/results/*/results.jsonl
       - name: Rescue finished shots if the run was cut off
