@@ -14,7 +14,7 @@ concurrency: freefield-test
 env:
   FREEFIELD_COMMIT: 5d5545fa9cf3d77eaf7403250b759245873f2b04
   FREEFIELD_GPU: L40S       # 48 GB, about $2 an hour
-  GPU_MINUTES: 20           # Modal stops the GPU after this (about $0.80 with its memory), to fit the $1 no-card credit
+  GPU_MINUTES: 40           # Modal stops the GPU after this, so one run costs about $2 at most
 
 jobs:
   clip:
