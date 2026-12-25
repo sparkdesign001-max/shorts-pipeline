@@ -37,7 +37,8 @@ jobs:
         run: |
           git init -q "$RUNNER_TEMP/freefield" && cd "$RUNNER_TEMP/freefield"
           git fetch -q --depth 1 https://github.com/neuregex/freefield "$FREEFIELD_COMMIT" && git checkout -q FETCH_HEAD
-          cp -r "$GITHUB_WORKSPACE"/experiments/freefield/apps/* apps/   # our own app: plain Wan 2.2 image-to-video
+          cp -r "$GITHUB_WORKSPACE"/experiments/freefield/apps/* apps/   # our own apps: Wan 2.2 and Qwen edit
+          cp "$GITHUB_WORKSPACE"/experiments/freefield/assets/* lab/assets/ 2>/dev/null || true
           sed -i "s/timeout=8 \* 3600)/timeout=$GPU_MINUTES * 60, max_containers=3)/" lab/lab_modal.py
           grep -q "timeout=$GPU_MINUTES \* 60, max_containers=3" lab/lab_modal.py
       - name: Make the clip
@@ -45,6 +46,13 @@ jobs:
           # The lab needs a secret with this name; these models are open, so it holds no Hugging Face token.
           modal secret list --json | grep -q '"huggingface"' || modal secret create huggingface FREEFIELD_NO_TOKEN=1
           cd "$RUNNER_TEMP/freefield"
+          # "fetch" in cases.json: files from earlier runs, still on the Modal volume, used as inputs again
+          jq -r '.fetch // {} | to_entries[] | "\(.key) \(.value)"' "$GITHUB_WORKSPACE/experiments/freefield/cases.json" | while read -r name src; do
+            for s in "" -s1 -s2 -s3; do
+              modal volume get --force freefield-lab "/${src%%/*}$s/${src#*/}" "lab/assets/$name" 2>/dev/null && [ -s "lab/assets/$name" ] && break
+            done
+            [ -s "lab/assets/$name" ] || { echo "::error::could not find $src"; exit 1; }
+          done
           modal run lab/lab_modal.py --cases "$GITHUB_WORKSPACE/experiments/freefield/cases.json" --run-id "$RUN_ID" --shards "$SHARDS" --no-publish
           cat lab/results/*/results.jsonl
           jq -se 'length > 0 and all(.[]; .status == "ok")' lab/results/*/results.jsonl

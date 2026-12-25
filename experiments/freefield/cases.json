@@ -1,228 +1,329 @@
 {
- "_about": "Cheetah reel, step 3: the other five shots. All Apache-2.0 models.",
+ "_about": "Skinless cheetah reel, step 1: starting pictures and a test of the skin coming off.",
+ "fetch": {
+  "a.png": "gh-51713477847-1/a-hero-44/z-image_00001_.png",
+  "b.png": "gh-51713477847-1/b-side-33/z-image_00001_.png",
+  "c.png": "gh-51716592515-1/c-air-22/z-image_00001_.png",
+  "e.png": "gh-51716592515-1/e-front-22/z-image_00001_.png",
+  "b.mp4": "gh-51713477847-1/clip-b/wan-i2v_00001_.mp4",
+  "a.mp4": "gh-51713477847-1/clip-a/wan-i2v_00001_.mp4"
+ },
  "cases": [
   {
-   "id": "c-air-22",
-   "app": "z-image",
+   "id": "ma-1",
+   "app": "qwen-edit",
    "values": {
-    "prompt": "Side view of a cheetah in mid-gallop with all four feet off the ground, legs gathered under its arched back, small dust cloud below it, blurred savanna behind, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
+    "image": "asset:a.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 1
    }
   },
   {
-   "id": "clip-c",
-   "app": "wan-i2v",
-   "overrides": [
-    {
-     "node": "99",
-     "field": "text",
-     "value": "\u8272\u8c03\u8273\u4e3d\uff0c\u8fc7\u66dd\uff0c\u9759\u6001\uff0c\u7ec6\u8282\u6a21\u7cca\u4e0d\u6e05\uff0c\u5b57\u5e55\uff0c\u98ce\u683c\uff0c\u4f5c\u54c1\uff0c\u753b\u4f5c\uff0c\u753b\u9762\uff0c\u9759\u6b62\uff0c\u6574\u4f53\u53d1\u7070\uff0c\u6700\u5dee\u8d28\u91cf\uff0c\u4f4e\u8d28\u91cf\uff0cJPEG\u538b\u7f29\u6b8b\u7559\uff0c\u4e11\u964b\u7684\uff0c\u6b8b\u7f3a\u7684\uff0c\u591a\u4f59\u7684\u624b\u6307\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u624b\u90e8\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u8138\u90e8\uff0c\u7578\u5f62\u7684\uff0c\u6bc1\u5bb9\u7684\uff0c\u5f62\u6001\u7578\u5f62\u7684\u80a2\u4f53\uff0c\u624b\u6307\u878d\u5408\uff0c\u9759\u6b62\u4e0d\u52a8\u7684\u753b\u9762\uff0c\u6742\u4e71\u7684\u80cc\u666f\uff0c\u4e09\u6761\u817f\uff0c\u80cc\u666f\u4eba\u5f88\u591a\uff0c\u5012\u7740\u8d70\uff0c\u6162\u52a8\u4f5c\uff0c\u6162\u955c\u5934"
-    }
-   ],
+   "id": "ma-2",
+   "app": "qwen-edit",
    "values": {
-    "image": "@case:c-air-22",
-    "prompt": "Real-time speed, many quick strides, not slow motion. Side tracking shot of a cheetah galloping at full speed from right to left, all four paws leaving the ground with each bound, body stretching long in the air, dust kicked up, the background rushes past, the camera tracks alongside keeping the whole animal in frame, real wildlife documentary footage, fast motion",
+    "image": "asset:a.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "mb-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:b.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "mb-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:b.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "mc-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:c.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "mc-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:c.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "me-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:e.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "me-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:e.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue on the head, neck, back, legs and tail. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, grass background and light.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "fib-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Scanning microscope view of skeletal muscle fibers, long parallel cylinders running diagonally, fine regular dark and light stripes across every fiber, deep red and pink, thin capillaries between them, dramatic side light, scientific macro photography, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "fib-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Scanning microscope view of skeletal muscle fibers, long parallel cylinders running diagonally, fine regular dark and light stripes across every fiber, deep red and pink, thin capillaries between them, dramatic side light, scientific macro photography, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "fib-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Scanning microscope view of skeletal muscle fibers, long parallel cylinders running diagonally, fine regular dark and light stripes across every fiber, deep red and pink, thin capillaries between them, dramatic side light, scientific macro photography, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "claw-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Extreme close-up at ground level of one cheetah front paw striking dry dirt, spotted fur, four toes with short blunt dark claws pushed out and digging into the soil, dust and small clods flying, blurred savanna behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "claw-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Extreme close-up at ground level of one cheetah front paw striking dry dirt, spotted fur, four toes with short blunt dark claws pushed out and digging into the soil, dust and small clods flying, blurred savanna behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "claw-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Extreme close-up at ground level of one cheetah front paw striking dry dirt, spotted fur, four toes with short blunt dark claws pushed out and digging into the soil, dust and small clods flying, blurred savanna behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "ear-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Glowing translucent inner ear labyrinth floating inside a dark bone cavity, three thin looped semicircular canals at right angles to each other joined to a small snail-shaped cochlea, clear fluid inside the loops, amber light, medical illustration render, macro, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "ear-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Glowing translucent inner ear labyrinth floating inside a dark bone cavity, three thin looped semicircular canals at right angles to each other joined to a small snail-shaped cochlea, clear fluid inside the loops, amber light, medical illustration render, macro, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "ear-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Glowing translucent inner ear labyrinth floating inside a dark bone cavity, three thin looped semicircular canals at right angles to each other joined to a small snail-shaped cochlea, clear fluid inside the loops, amber light, medical illustration render, macro, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "skull-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Cheetah skull cut exactly in half lengthwise, side view facing left, the cut face shows a large hollow nasal passage filled with thin scroll shaped bones, the brain cavity behind it, short canine tooth roots in the upper jaw, museum specimen, dark background, studio light, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "skull-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Cheetah skull cut exactly in half lengthwise, side view facing left, the cut face shows a large hollow nasal passage filled with thin scroll shaped bones, the brain cavity behind it, short canine tooth roots in the upper jaw, museum specimen, dark background, studio light, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "skull-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Cheetah skull cut exactly in half lengthwise, side view facing left, the cut face shows a large hollow nasal passage filled with thin scroll shaped bones, the brain cavity behind it, short canine tooth roots in the upper jaw, museum specimen, dark background, studio light, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "prof-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up side profile of a cheetah's head while running, facing left, mouth slightly open, blurred golden savanna rushing behind, wildlife telephoto photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "prof-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up side profile of a cheetah's head while running, facing left, mouth slightly open, blurred golden savanna rushing behind, wildlife telephoto photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "prof-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up side profile of a cheetah's head while running, facing left, mouth slightly open, blurred golden savanna rushing behind, wildlife telephoto photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "teeth-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up of a cheetah with its mouth wide open showing its teeth, short canines, pink tongue, front three-quarter view, golden savanna blurred behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "teeth-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up of a cheetah with its mouth wide open showing its teeth, short canines, pink tongue, front three-quarter view, golden savanna blurred behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "teeth-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close-up of a cheetah with its mouth wide open showing its teeth, short canines, pink tongue, front three-quarter view, golden savanna blurred behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "lion-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "A huge male lion walks out of tall golden grass toward the camera on the right, in the left foreground a slim cheetah crouches and backs away from it looking at the lion, savanna at golden hour, wildlife photography, both animals whole in frame, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "lion-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "A huge male lion walks out of tall golden grass toward the camera on the right, in the left foreground a slim cheetah crouches and backs away from it looking at the lion, savanna at golden hour, wildlife photography, both animals whole in frame, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "lion-3",
+   "app": "z-image",
+   "values": {
+    "prompt": "A huge male lion walks out of tall golden grass toward the camera on the right, in the left foreground a slim cheetah crouches and backs away from it looking at the lion, savanna at golden hour, wildlife photography, both animals whole in frame, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
+   }
+  },
+  {
+   "id": "ctl-b",
+   "app": "wan-control",
+   "preset": "fast",
+   "values": {
+    "image": "@case:mb-1",
+    "clip": "asset:b.mp4",
+    "prompt": "Side tracking shot of a skinless cheetah anatomy model galloping at full speed from left to right through dry golden grass, its whole body is bare deep red striated muscle with white tendons, muscles tensing and sliding with every stride, photorealistic, natural daylight",
     "width": 576,
     "height": 1024,
     "frames": 81,
     "seed": 42
-   }
-  },
-  {
-   "id": "clip-c-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-c",
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-c-smooth",
-   "app": "smooth",
-   "values": {
-    "clip": "@case:clip-c-2x",
-    "factor": 2
-   }
-  },
-  {
-   "id": "d-paws-33",
-   "app": "z-image",
-   "values": {
-    "prompt": "Ground level view of a cheetah running past the camera on dry dirt, paws kicking up clods of earth and dust, claws visible, body above filling the upper frame, warm backlight, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 33
-   }
-  },
-  {
-   "id": "clip-d",
-   "app": "wan-i2v",
-   "overrides": [
-    {
-     "node": "99",
-     "field": "text",
-     "value": "\u8272\u8c03\u8273\u4e3d\uff0c\u8fc7\u66dd\uff0c\u9759\u6001\uff0c\u7ec6\u8282\u6a21\u7cca\u4e0d\u6e05\uff0c\u5b57\u5e55\uff0c\u98ce\u683c\uff0c\u4f5c\u54c1\uff0c\u753b\u4f5c\uff0c\u753b\u9762\uff0c\u9759\u6b62\uff0c\u6574\u4f53\u53d1\u7070\uff0c\u6700\u5dee\u8d28\u91cf\uff0c\u4f4e\u8d28\u91cf\uff0cJPEG\u538b\u7f29\u6b8b\u7559\uff0c\u4e11\u964b\u7684\uff0c\u6b8b\u7f3a\u7684\uff0c\u591a\u4f59\u7684\u624b\u6307\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u624b\u90e8\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u8138\u90e8\uff0c\u7578\u5f62\u7684\uff0c\u6bc1\u5bb9\u7684\uff0c\u5f62\u6001\u7578\u5f62\u7684\u80a2\u4f53\uff0c\u624b\u6307\u878d\u5408\uff0c\u9759\u6b62\u4e0d\u52a8\u7684\u753b\u9762\uff0c\u6742\u4e71\u7684\u80cc\u666f\uff0c\u4e09\u6761\u817f\uff0c\u80cc\u666f\u4eba\u5f88\u591a\uff0c\u5012\u7740\u8d70\uff0c\u6162\u52a8\u4f5c\uff0c\u6162\u955c\u5934"
-    }
-   ],
-   "values": {
-    "image": "@case:d-paws-33",
-    "prompt": "Real-time speed, many quick strides, not slow motion. Ground level shot, a cheetah gallops toward the camera over dry dirt, its paws dig in and throw up clods of earth and dust, then it runs past the camera, real wildlife documentary footage, fast motion",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-d-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-d",
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-d-smooth",
-   "app": "smooth",
-   "values": {
-    "clip": "@case:clip-d-2x",
-    "factor": 2
-   }
-  },
-  {
-   "id": "e-front-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "A cheetah running straight at the camera, head low and steady, eyes locked forward, mouth slightly open, front paws in stride, dust behind, tall grass on both sides, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
-   }
-  },
-  {
-   "id": "clip-e",
-   "app": "wan-i2v",
-   "overrides": [
-    {
-     "node": "99",
-     "field": "text",
-     "value": "\u8272\u8c03\u8273\u4e3d\uff0c\u8fc7\u66dd\uff0c\u9759\u6001\uff0c\u7ec6\u8282\u6a21\u7cca\u4e0d\u6e05\uff0c\u5b57\u5e55\uff0c\u98ce\u683c\uff0c\u4f5c\u54c1\uff0c\u753b\u4f5c\uff0c\u753b\u9762\uff0c\u9759\u6b62\uff0c\u6574\u4f53\u53d1\u7070\uff0c\u6700\u5dee\u8d28\u91cf\uff0c\u4f4e\u8d28\u91cf\uff0cJPEG\u538b\u7f29\u6b8b\u7559\uff0c\u4e11\u964b\u7684\uff0c\u6b8b\u7f3a\u7684\uff0c\u591a\u4f59\u7684\u624b\u6307\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u624b\u90e8\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u8138\u90e8\uff0c\u7578\u5f62\u7684\uff0c\u6bc1\u5bb9\u7684\uff0c\u5f62\u6001\u7578\u5f62\u7684\u80a2\u4f53\uff0c\u624b\u6307\u878d\u5408\uff0c\u9759\u6b62\u4e0d\u52a8\u7684\u753b\u9762\uff0c\u6742\u4e71\u7684\u80cc\u666f\uff0c\u4e09\u6761\u817f\uff0c\u80cc\u666f\u4eba\u5f88\u591a\uff0c\u5012\u7740\u8d70\uff0c\u6162\u52a8\u4f5c\uff0c\u6162\u955c\u5934"
-    }
-   ],
-   "values": {
-    "image": "@case:e-front-22",
-    "prompt": "Real-time speed, many quick strides, not slow motion. A cheetah runs straight at the camera at full speed, its head stays steady while its shoulders and legs pump, mouth open breathing, the camera moves backward in front of it, real wildlife documentary footage, fast motion",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-e-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-e",
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-e-smooth",
-   "app": "smooth",
-   "values": {
-    "clip": "@case:clip-e-2x",
-    "factor": 2
-   }
-  },
-  {
-   "id": "g-chase-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "High wide view of a cheetah chasing a Thomson's gazelle across an open dusty plain, both running fast, long shadows, trails of dust, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
-   }
-  },
-  {
-   "id": "clip-g",
-   "app": "wan-i2v",
-   "overrides": [
-    {
-     "node": "99",
-     "field": "text",
-     "value": "\u8272\u8c03\u8273\u4e3d\uff0c\u8fc7\u66dd\uff0c\u9759\u6001\uff0c\u7ec6\u8282\u6a21\u7cca\u4e0d\u6e05\uff0c\u5b57\u5e55\uff0c\u98ce\u683c\uff0c\u4f5c\u54c1\uff0c\u753b\u4f5c\uff0c\u753b\u9762\uff0c\u9759\u6b62\uff0c\u6574\u4f53\u53d1\u7070\uff0c\u6700\u5dee\u8d28\u91cf\uff0c\u4f4e\u8d28\u91cf\uff0cJPEG\u538b\u7f29\u6b8b\u7559\uff0c\u4e11\u964b\u7684\uff0c\u6b8b\u7f3a\u7684\uff0c\u591a\u4f59\u7684\u624b\u6307\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u624b\u90e8\uff0c\u753b\u5f97\u4e0d\u597d\u7684\u8138\u90e8\uff0c\u7578\u5f62\u7684\uff0c\u6bc1\u5bb9\u7684\uff0c\u5f62\u6001\u7578\u5f62\u7684\u80a2\u4f53\uff0c\u624b\u6307\u878d\u5408\uff0c\u9759\u6b62\u4e0d\u52a8\u7684\u753b\u9762\uff0c\u6742\u4e71\u7684\u80cc\u666f\uff0c\u4e09\u6761\u817f\uff0c\u80cc\u666f\u4eba\u5f88\u591a\uff0c\u5012\u7740\u8d70\uff0c\u6162\u52a8\u4f5c\uff0c\u6162\u955c\u5934"
-    }
-   ],
-   "values": {
-    "image": "@case:g-chase-22",
-    "prompt": "Real-time speed, many quick strides, not slow motion. A cheetah chases a gazelle across a dusty plain at full speed, both animals galloping and gaining ground from left to right, dust trailing, the camera pans with them, real wildlife documentary footage, fast motion",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-g-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-g",
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-g-smooth",
-   "app": "smooth",
-   "values": {
-    "clip": "@case:clip-g-2x",
-    "factor": 2
-   }
-  },
-  {
-   "id": "h-rest-22",
-   "app": "z-image",
-   "values": {
-    "prompt": "A tired cheetah standing in golden grass, mouth open, panting, chest heaving, sunset light, acacia tree in the background, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 22
-   }
-  },
-  {
-   "id": "clip-h",
-   "app": "wan-i2v",
-   "overrides": [],
-   "values": {
-    "image": "@case:h-rest-22",
-    "prompt": "A tired cheetah pants heavily with its mouth open, its sides heaving, then it turns and walks slowly away through the golden grass, tail swaying, camera still, real wildlife documentary footage",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-h-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-h",
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-h-smooth",
-   "app": "smooth",
-   "values": {
-    "clip": "@case:clip-h-2x",
-    "factor": 2
    }
   }
  ]

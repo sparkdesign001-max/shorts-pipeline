@@ -1,0 +1,105 @@
+{
+ "$schema": "../../schema/app.schema.json",
+ "id": "qwen-edit",
+ "name": "Edit by instruction",
+ "section": "image",
+ "pack": "image-qwen-edit-2511",
+ "status": "ready",
+ "summary": "Qwen-Image-Edit 2511: changes a picture as told and keeps the rest.",
+ "workflow": "workflow.api.json",
+ "source": {
+  "template": "image_qwen_image_edit_2509_relight.json",
+  "comfyui": "0.42.0",
+  "notes": "Relight template with the 2511 model, no Relight LoRA, free prompt."
+ },
+ "inputs": [
+  {
+   "id": "image",
+   "type": "image",
+   "label": "Photo",
+   "required": true,
+   "limits": {
+    "max_mb": 20
+   },
+   "bind": [
+    {
+     "node": "11",
+     "field": "image"
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "type": "textarea",
+   "label": "What to change",
+   "required": true,
+   "bind": [
+    {
+     "node": "10:111",
+     "field": "prompt"
+    }
+   ]
+  },
+  {
+   "id": "seed",
+   "type": "seed",
+   "label": "Seed",
+   "default": -1,
+   "help": "-1 picks a random seed",
+   "bind": [
+    {
+     "node": "10:3",
+     "field": "seed"
+    }
+   ]
+  }
+ ],
+ "outputs": [
+  {
+   "node": "12",
+   "type": "image",
+   "label": "Relit photo"
+  }
+ ],
+ "models": [
+  {
+   "repo": "Comfy-Org/Qwen-Image-Edit_ComfyUI",
+   "file": "split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors",
+   "dir": "diffusion_models",
+   "gb": 20.43,
+   "phase": "denoise",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+   "file": "split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+   "dir": "text_encoders",
+   "gb": 9.38,
+   "phase": "encode",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+   "file": "split_files/vae/qwen_image_vae.safetensors",
+   "dir": "vae",
+   "gb": 0.25,
+   "phase": "decode",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "lightx2v/Qwen-Image-Edit-2511-Lightning",
+   "file": "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+   "dir": "loras",
+   "gb": 0.85,
+   "phase": "denoise",
+   "license": "Apache-2.0"
+  }
+ ],
+ "credits": [
+  "Qwen-Image-Edit-2509 by Alibaba Qwen (Apache-2.0)",
+  "Relight LoRA by dx8152 (Apache-2.0)",
+  "Lightning LoRA by lightx2v",
+  "Workflow: ComfyUI official template"
+ ],
+ "presets": []
+}
