@@ -1,17 +1,17 @@
 {
  "_about": "Skinless cheetah reel, step 2: anatomy pictures and the first muscle clips.",
  "fetch": {
-  "prof-1.png": "gh-51858111325-1/prof-1/z-image_00001_.png",
-  "teeth-1.png": "gh-51858111325-1/teeth-1/z-image_00001_.png",
-  "lion-1.png": "gh-51858111325-1/lion-1/z-image_00001_.png",
-  "claw-1.png": "gh-51858111325-1/claw-1/z-image_00001_.png",
+  "prof-1.png": "gh-51858111325-1/prof-1/z-image_00005_.png",
+  "teeth-1.png": "gh-51858111325-1/teeth-1/z-image_00006_.png",
+  "lion-1.png": "gh-51858111325-1/lion-1/z-image_00007_.png",
+  "claw-1.png": "gh-51858111325-1/claw-1/z-image_00002_.png",
   "ma-2.png": "gh-51858111325-1/ma-2/qwen-edit_00001_.png",
-  "mc-2.png": "gh-51858111325-1/mc-2/qwen-edit_00001_.png",
-  "g.png": "gh-51716592515-1/g-chase-22/z-image_00001_.png",
+  "mc-2.png": "gh-51858111325-1/mc-2/qwen-edit_00002_.png",
+  "g.png": "gh-51716592515-1/g-chase-22/z-image_00002_.png",
   "ctl-b.mp4": "gh-51858111325-1/ctl-b/wan-control_00001_.mp4",
   "b.mp4": "gh-51713477847-1/clip-b/wan-i2v_00001_.mp4",
   "a.mp4": "gh-51713477847-1/clip-a/wan-i2v_00001_.mp4",
-  "g.mp4": "gh-51716592515-1/clip-g/wan-i2v_00001_.mp4"
+  "g.mp4": "gh-51716592515-1/clip-g/wan-i2v_00002_.mp4"
  },
  "cases": [
   {
