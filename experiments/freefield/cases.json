@@ -1,11 +1,11 @@
 {
- "_about": "Gecko reel, step 3: the foot, hairs and strength shots. All Apache-2.0 models.",
+ "_about": "Cheetah reel, step 1: four starting pictures per shot. All Apache-2.0 models.",
  "cases": [
   {
-   "id": "c4-11",
+   "id": "a-hero-11",
    "app": "z-image",
    "values": {
-    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
+    "prompt": "A cheetah sprinting at full speed diagonally toward the camera across the African savanna, body stretched, dust flying behind it, warm sunrise light, low camera, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -13,10 +13,10 @@
    }
   },
   {
-   "id": "c4-22",
+   "id": "a-hero-22",
    "app": "z-image",
    "values": {
-    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
+    "prompt": "A cheetah sprinting at full speed diagonally toward the camera across the African savanna, body stretched, dust flying behind it, warm sunrise light, low camera, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -24,10 +24,10 @@
    }
   },
   {
-   "id": "c4-33",
+   "id": "a-hero-33",
    "app": "z-image",
    "values": {
-    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
+    "prompt": "A cheetah sprinting at full speed diagonally toward the camera across the African savanna, body stretched, dust flying behind it, warm sunrise light, low camera, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -35,10 +35,10 @@
    }
   },
   {
-   "id": "c4-44",
+   "id": "a-hero-44",
    "app": "z-image",
    "values": {
-    "prompt": "A gecko seen from below through a glass table, its pale belly and the undersides of its four feet pressed on the glass, each toe a wide flat pad with fine white stripes, looking straight up at it, close-up on one front foot, bright soft light, photorealistic, natural colors, no text",
+    "prompt": "A cheetah sprinting at full speed diagonally toward the camera across the African savanna, body stretched, dust flying behind it, warm sunrise light, low camera, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -46,10 +46,10 @@
    }
   },
   {
-   "id": "c5-11",
+   "id": "b-side-11",
    "app": "z-image",
    "values": {
-    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
+    "prompt": "Side view of a cheetah galloping from left to right, body fully stretched out, front legs reaching forward and back legs pushing behind, long tail streaming, tall sky above, dry golden plain, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -57,10 +57,10 @@
    }
   },
   {
-   "id": "c5-22",
+   "id": "b-side-22",
    "app": "z-image",
    "values": {
-    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
+    "prompt": "Side view of a cheetah galloping from left to right, body fully stretched out, front legs reaching forward and back legs pushing behind, long tail streaming, tall sky above, dry golden plain, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -68,10 +68,10 @@
    }
   },
   {
-   "id": "c5-33",
+   "id": "b-side-33",
    "app": "z-image",
    "values": {
-    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
+    "prompt": "Side view of a cheetah galloping from left to right, body fully stretched out, front legs reaching forward and back legs pushing behind, long tail streaming, tall sky above, dry golden plain, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -79,10 +79,10 @@
    }
   },
   {
-   "id": "c5-44",
+   "id": "b-side-44",
    "app": "z-image",
    "values": {
-    "prompt": "Science magazine macro photo: gecko toe pads up close, five broad flattened paddle-shaped toes with rows of thin white lamellae stripes across each pad, pressed against glass, pale grey skin, black background, photorealistic, natural colors, no text",
+    "prompt": "Side view of a cheetah galloping from left to right, body fully stretched out, front legs reaching forward and back legs pushing behind, long tail streaming, tall sky above, dry golden plain, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -90,10 +90,10 @@
    }
   },
   {
-   "id": "f-peel-11",
+   "id": "c-air-11",
    "app": "z-image",
    "values": {
-    "prompt": "Macro side view of a single gecko foot stepping on a glass surface, the toes curling upward off the glass from the tips, ridged pale toe pads visible, blue-grey skin with orange spots, plain dark blurred background, soft rim light, 100mm macro lens, photorealistic, natural colors, anatomically correct, no text",
+    "prompt": "Side view of a cheetah in mid-gallop with all four feet off the ground, legs gathered under its arched back, small dust cloud below it, blurred savanna behind, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -101,32 +101,10 @@
    }
   },
   {
-   "id": "clip-c",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:f-peel-11",
-    "prompt": "Macro footage of a gecko's foot gripping clear glass, the toes flex and spread wide and press down firmly, realistic wildlife macro footage",
-    "camera": "Zoom In",
-    "speed": 0.7,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-c-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-c",
-    "seed": 42
-   }
-  },
-  {
-   "id": "d-hairs-22",
+   "id": "c-air-22",
    "app": "z-image",
    "values": {
-    "prompt": "Scanning electron microscope style image of a dense forest of thousands of tiny curved hairs, each hair splitting into many finer branches with flat triangular tips at the end, golden and teal colorized, extreme depth, shallow focus, photorealistic, natural colors, anatomically correct, no text",
+    "prompt": "Side view of a cheetah in mid-gallop with all four feet off the ground, legs gathered under its arched back, small dust cloud below it, blurred savanna behind, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -134,65 +112,10 @@
    }
   },
   {
-   "id": "clip-d1",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:d-hairs-22",
-    "prompt": "Camera glides through a dense forest of tiny golden hairs under an electron microscope, the hairs sway gently, realistic scientific footage",
-    "camera": "Zoom In",
-    "speed": 0.7,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-d1-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-d1",
-    "seed": 42
-   }
-  },
-  {
-   "id": "d2-11",
+   "id": "c-air-33",
    "app": "z-image",
    "values": {
-    "prompt": "Scanning electron microscope photo of gecko foot hairs, dense rows of curved bristles, the end of every bristle fraying like a paintbrush into dozens of finer branches with tiny flat tips, golden colorized on dark teal, close-up, shallow focus, photorealistic, natural colors, no text",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 11
-   }
-  },
-  {
-   "id": "clip-d2",
-   "app": "camera-moves",
-   "values": {
-    "image": "@case:d2-11",
-    "prompt": "Electron microscope view of golden bristles whose ends fray into fine brushes, the brushes flex and spread open, camera pushes in slowly, realistic scientific footage",
-    "camera": "Zoom In",
-    "speed": 0.7,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
-   }
-  },
-  {
-   "id": "clip-d2-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:clip-d2",
-    "seed": 42
-   }
-  },
-  {
-   "id": "e2-33",
-   "app": "z-image",
-   "values": {
-    "prompt": "Full body photo of an adult man in a grey t-shirt and jeans hanging by one raised hand from the underside of a thick glass ceiling, his palm flat on the glass, feet dangling in the air, plain dark teal studio background, soft light, side view, photorealistic, natural colors, no text",
+    "prompt": "Side view of a cheetah in mid-gallop with all four feet off the ground, legs gathered under its arched back, small dust cloud below it, blurred savanna behind, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
     "width": 768,
     "height": 1280,
     "steps": 10,
@@ -200,25 +123,234 @@
    }
   },
   {
-   "id": "clip-e",
-   "app": "camera-moves",
+   "id": "c-air-44",
+   "app": "z-image",
    "values": {
-    "image": "@case:e2-33",
-    "prompt": "A man hangs by one hand from a glass ceiling, his legs and body swing gently in the air, his palm stays stuck to the glass, realistic footage",
-    "camera": "Static",
-    "speed": 1.0,
-    "width": 480,
-    "height": 832,
-    "frames": 81,
-    "seed": 42
+    "prompt": "Side view of a cheetah in mid-gallop with all four feet off the ground, legs gathered under its arched back, small dust cloud below it, blurred savanna behind, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
    }
   },
   {
-   "id": "clip-e-2x",
-   "app": "upscale-video",
+   "id": "d-paws-11",
+   "app": "z-image",
    "values": {
-    "clip": "@case:clip-e",
-    "seed": 42
+    "prompt": "Ground level view of a cheetah running past the camera on dry dirt, paws kicking up clods of earth and dust, claws visible, body above filling the upper frame, warm backlight, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "d-paws-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "Ground level view of a cheetah running past the camera on dry dirt, paws kicking up clods of earth and dust, claws visible, body above filling the upper frame, warm backlight, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "d-paws-33",
+   "app": "z-image",
+   "values": {
+    "prompt": "Ground level view of a cheetah running past the camera on dry dirt, paws kicking up clods of earth and dust, claws visible, body above filling the upper frame, warm backlight, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 33
+   }
+  },
+  {
+   "id": "d-paws-44",
+   "app": "z-image",
+   "values": {
+    "prompt": "Ground level view of a cheetah running past the camera on dry dirt, paws kicking up clods of earth and dust, claws visible, body above filling the upper frame, warm backlight, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
+   }
+  },
+  {
+   "id": "e-front-11",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah running straight at the camera, head low and steady, eyes locked forward, mouth slightly open, front paws in stride, dust behind, tall grass on both sides, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "e-front-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah running straight at the camera, head low and steady, eyes locked forward, mouth slightly open, front paws in stride, dust behind, tall grass on both sides, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "e-front-33",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah running straight at the camera, head low and steady, eyes locked forward, mouth slightly open, front paws in stride, dust behind, tall grass on both sides, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 33
+   }
+  },
+  {
+   "id": "e-front-44",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah running straight at the camera, head low and steady, eyes locked forward, mouth slightly open, front paws in stride, dust behind, tall grass on both sides, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
+   }
+  },
+  {
+   "id": "f-turn-11",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah making a sharp high speed turn on dry ground, leaning hard into the turn, long tail swung out to the opposite side for balance, dust spraying, a gazelle running away ahead of it, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "f-turn-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah making a sharp high speed turn on dry ground, leaning hard into the turn, long tail swung out to the opposite side for balance, dust spraying, a gazelle running away ahead of it, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "f-turn-33",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah making a sharp high speed turn on dry ground, leaning hard into the turn, long tail swung out to the opposite side for balance, dust spraying, a gazelle running away ahead of it, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 33
+   }
+  },
+  {
+   "id": "f-turn-44",
+   "app": "z-image",
+   "values": {
+    "prompt": "A cheetah making a sharp high speed turn on dry ground, leaning hard into the turn, long tail swung out to the opposite side for balance, dust spraying, a gazelle running away ahead of it, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
+   }
+  },
+  {
+   "id": "g-chase-11",
+   "app": "z-image",
+   "values": {
+    "prompt": "High wide view of a cheetah chasing a Thomson's gazelle across an open dusty plain, both running fast, long shadows, trails of dust, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "g-chase-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "High wide view of a cheetah chasing a Thomson's gazelle across an open dusty plain, both running fast, long shadows, trails of dust, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "g-chase-33",
+   "app": "z-image",
+   "values": {
+    "prompt": "High wide view of a cheetah chasing a Thomson's gazelle across an open dusty plain, both running fast, long shadows, trails of dust, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 33
+   }
+  },
+  {
+   "id": "g-chase-44",
+   "app": "z-image",
+   "values": {
+    "prompt": "High wide view of a cheetah chasing a Thomson's gazelle across an open dusty plain, both running fast, long shadows, trails of dust, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
+   }
+  },
+  {
+   "id": "h-rest-11",
+   "app": "z-image",
+   "values": {
+    "prompt": "A tired cheetah standing in golden grass, mouth open, panting, chest heaving, sunset light, acacia tree in the background, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 11
+   }
+  },
+  {
+   "id": "h-rest-22",
+   "app": "z-image",
+   "values": {
+    "prompt": "A tired cheetah standing in golden grass, mouth open, panting, chest heaving, sunset light, acacia tree in the background, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 22
+   }
+  },
+  {
+   "id": "h-rest-33",
+   "app": "z-image",
+   "values": {
+    "prompt": "A tired cheetah standing in golden grass, mouth open, panting, chest heaving, sunset light, acacia tree in the background, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 33
+   }
+  },
+  {
+   "id": "h-rest-44",
+   "app": "z-image",
+   "values": {
+    "prompt": "A tired cheetah standing in golden grass, mouth open, panting, chest heaving, sunset light, acacia tree in the background, wildlife photography, golden savanna grass, natural colors, sharp focus, anatomically correct cheetah with four legs and one long tail, whole body in frame, photorealistic, no text",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 44
    }
   }
  ]

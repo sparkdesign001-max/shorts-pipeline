@@ -1,0 +1,220 @@
+{
+ "id": "wan-i2v",
+ "name": "Wan image to video",
+ "section": "video",
+ "pack": "video-wan-i2v",
+ "status": "ready",
+ "summary": "Wan 2.2 image-to-video 14B: more movement than Camera Moves, no fixed camera path.",
+ "workflow": "workflow.api.json",
+ "source": {
+  "template": "video_wan2_2_14B_fun_camera.json",
+  "comfyui": "0.42.0",
+  "notes": "The template's bypassed 4-step Lightning LoRAs are re-added at strength 0 (a no-op); the fast preset switches them on with the template's own 4-step settings."
+ },
+ "inputs": [
+  {
+   "id": "image",
+   "type": "image",
+   "label": "Start image",
+   "required": true,
+   "limits": {
+    "max_mb": 20
+   },
+   "bind": [
+    {
+     "node": "97",
+     "field": "image"
+    }
+   ]
+  },
+  {
+   "id": "prompt",
+   "type": "textarea",
+   "label": "What happens in the shot",
+   "required": true,
+   "default": "A quiet harbor at dawn, fishing boats rocking gently, gulls flying over the water, soft golden light",
+   "bind": [
+    {
+     "node": "107",
+     "field": "text"
+    }
+   ]
+  },
+  {
+   "id": "width",
+   "type": "slider",
+   "label": "Width",
+   "min": 480,
+   "max": 1280,
+   "step": 16,
+   "default": 576,
+   "bind": [
+    {
+     "node": "98",
+     "field": "width"
+    }
+   ]
+  },
+  {
+   "id": "height",
+   "type": "slider",
+   "label": "Height",
+   "min": 480,
+   "max": 1280,
+   "step": 16,
+   "default": 1024,
+   "bind": [
+    {
+     "node": "98",
+     "field": "height"
+    }
+   ]
+  },
+  {
+   "id": "frames",
+   "type": "select",
+   "label": "Length",
+   "default": 81,
+   "options": [
+    {
+     "value": 49,
+     "label": "3 s"
+    },
+    {
+     "value": 81,
+     "label": "5 s"
+    }
+   ],
+   "bind": [
+    {
+     "node": "98",
+     "field": "length"
+    }
+   ]
+  },
+  {
+   "id": "seed",
+   "type": "seed",
+   "label": "Seed",
+   "default": -1,
+   "help": "-1 picks a random seed",
+   "bind": [
+    {
+     "node": "102",
+     "field": "noise_seed"
+    }
+   ]
+  }
+ ],
+ "presets": [
+  {
+   "id": "fast",
+   "label": "Fast: 4 steps with the Lightning LoRAs (less motion, about 5x quicker)",
+   "sets": [
+    {
+     "node": "ff_lora_high",
+     "field": "strength_model",
+     "value": 1.0
+    },
+    {
+     "node": "ff_lora_low",
+     "field": "strength_model",
+     "value": 1.0
+    },
+    {
+     "node": "102",
+     "field": "steps",
+     "value": 4
+    },
+    {
+     "node": "102",
+     "field": "cfg",
+     "value": 1.0
+    },
+    {
+     "node": "102",
+     "field": "end_at_step",
+     "value": 2
+    },
+    {
+     "node": "103",
+     "field": "steps",
+     "value": 4
+    },
+    {
+     "node": "103",
+     "field": "cfg",
+     "value": 1.0
+    },
+    {
+     "node": "103",
+     "field": "start_at_step",
+     "value": 2
+    }
+   ]
+  }
+ ],
+ "outputs": [
+  {
+   "node": "106",
+   "type": "video",
+   "label": "Video"
+  }
+ ],
+ "models": [
+  {
+   "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+   "file": "split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+   "dir": "diffusion_models",
+   "gb": 15.3,
+   "phase": "denoise",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+   "file": "split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+   "dir": "diffusion_models",
+   "gb": 15.3,
+   "phase": "denoise2",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Wan_2.1_ComfyUI_repackaged",
+   "file": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+   "dir": "text_encoders",
+   "gb": 6.74,
+   "phase": "encode",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+   "file": "split_files/vae/wan_2.1_vae.safetensors",
+   "dir": "vae",
+   "gb": 0.25,
+   "phase": "decode",
+   "license": "Apache-2.0"
+  },
+  {
+   "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+   "file": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+   "dir": "loras",
+   "gb": 1.23,
+   "phase": "denoise",
+   "license": "Apache-2.0",
+   "optional": true
+  },
+  {
+   "repo": "Comfy-Org/Wan_2.2_ComfyUI_Repackaged",
+   "file": "split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+   "dir": "loras",
+   "gb": 1.23,
+   "phase": "denoise2",
+   "license": "Apache-2.0",
+   "optional": true
+  }
+ ],
+ "credits": [
+  "Wan 2.2 by Alibaba (Apache-2.0)",
+  "Workflow adapted from Freefield camera-moves (MIT)"
+ ]
+}
