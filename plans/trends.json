@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T08:39:05.161Z",
+  "fetchedAt": "2026-12-25T14:33:54.889Z",
   "geos": [
     "US",
     "GB",
@@ -8,143 +8,97 @@
   ],
   "trends": [
     {
-      "title": "canada banks",
+      "title": "vladimir putin",
+      "traffic": 400,
+      "news": [
+        {
+          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618",
+          "source": "The Moscow Times"
+        },
+        {
+          "title": "Russia is drafting 25,000 more citizens than in 2026",
+          "url": "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881",
+          "source": "Breakingthenews.net"
+        },
+        {
+          "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027",
+          "source": "Meduza"
+        }
+      ],
+      "geos": [
+        "US",
+        "CA"
+      ]
+    },
+    {
+      "title": "when is boxing day",
+      "traffic": 300,
+      "news": [
+        {
+          "title": "Why is Boxing Day called Boxing Day? The meaning of the name and origins of the holiday explained",
+          "url": "https://www.thesun.co.uk/news/41501617/boxing-day-name-meaning-origins-explained/",
+          "source": "The Sun"
+        },
+        {
+          "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Why are December 26 sporting fixtures called boxing day games?",
+          "url": "https://sportstar.thehindu.com/other-sports/boxing-day-matches-definition-history-story-sporting-fixtures-december-26/article71856150.ece",
+          "source": "Sportstar"
+        }
+      ],
+      "geos": [
+        "GB",
+        "AU"
+      ]
+    },
+    {
+      "title": "musician",
       "traffic": 5000,
       "news": [
         {
-          "title": "Why some Canadian banks have run low on cash this week",
-          "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
-          "source": "CBC"
+          "title": "Glen Hansard's legacy commemorated in annual Christmas busk",
+          "url": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+          "source": "BBC"
         },
         {
-          "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
-          "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
-          "source": "Global News"
+          "title": "'Dig deep' - musicians on Christmas busk without Hansard",
+          "url": "https://www.rte.ie/news/ireland/2026/1224/1603961-christmas-eve-busk/",
+          "source": "RTE.ie"
         },
         {
-          "title": "Emergency Management Minister urges the public to prepare for disruptions",
-          "url": "https://www.theglobeandmail.com/canada/article-emergency-management-minister-urges-public-prepare-disruptions/",
-          "source": "The Globe and Mail"
+          "title": "A Sort of Christmas Homecoming",
+          "url": "https://www.u2.com/blogs/news/a-sort-of-christmas-homecoming",
+          "source": "U2.com"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "bowl game",
+      "title": "christmas snowfall in australia",
       "traffic": 2000,
       "news": [
         {
-          "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says | OutKick",
-          "url": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says",
-          "source": "Fox News"
+          "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+          "url": "https://www.bbc.com/news/videos/cm799zrlxxx2o",
+          "source": "BBC"
         },
         {
-          "title": "CFP Expansion Raises Questions About the Future of Conferences",
-          "url": "https://frontofficesports.com/article/cfp-expansion-raises-questions-about-the-future-of-conferences/",
-          "source": "Front Office Sports"
+          "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+          "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+          "source": "The Guardian"
         },
         {
-          "title": "The 24-Team Playoff Will Change Who Gets to Dream",
-          "url": "https://www.theringer.com/2026/12/18/college-football/college-football-playoff-24-teams-who-gets-to-dream",
-          "source": "The Ringer"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "nintendo",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
-          "source": "Nintendo Life"
-        },
-        {
-          "title": "Nintendo announces acquisition of software company PUX Corporation",
-          "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation",
-          "source": "Instant Gaming News"
-        },
-        {
-          "title": "Nintendo to take majority of PUX with ¥210mn purchase from Morpho",
-          "url": "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn",
-          "source": "Tokyo Brief"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "roblox",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "FTC sues Roblox over child safety and predator risks",
-          "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/ftc-sues-roblox",
-          "source": "Bitdefender"
-        },
-        {
-          "title": "Roblox Will Pay $75 Million To Settle Lawsuit By Texas AG Ken Paxton",
-          "url": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-          "source": "Engadget"
-        },
-        {
-          "title": "Feds, 2 states sue Roblox and accuse the popular game of deceiving parents that it is safe for kids",
-          "url": "https://ca.finance.yahoo.com/news/feds-2-states-sue-roblox-194938038.html",
-          "source": "Yahoo! Finance Canada"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "apple tv shows cancelled",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
-          "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-          "source": "Deadline"
-        },
-        {
-          "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
-          "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
-          "source": "TVLine"
-        },
-        {
-          "title": "Apple TV’s Cult Classic Sci-Fi Masterpiece Officially Cancelled After 2 Seasons",
-          "url": "https://collider.com/apple-tv-dark-matter-season-3-cancelled/",
-          "source": "Collider"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "grocery stores open on christmas day",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more",
-          "url": "https://www.fastcompany.com/91662675/are-stores-open-on-christmas-eve-2026-holiday-hours-for-walmart-costco-target-whole-foods-and-more",
-          "source": "Fast Company"
-        },
-        {
-          "title": "Christmas Day in South Florida 2026: What's open and closed",
-          "url": "https://www.nbcmiami.com/news/local/christmas-day-in-south-florida-2026-whats-open-and-closed/3903406/",
-          "source": "NBC 6 South Florida"
-        },
-        {
-          "title": "What grocery stores are open on Christmas 2026? Aldi hours, Kroger hours, Sam’s Club hours",
-          "url": "https://www.cleveland.com/news/2026/12/what-grocery-stores-are-open-on-christmas-2026-aldi-hours-kroger-hours-sams-club-hours.html",
-          "source": "Cleveland.com"
+          "title": "Dreams of a white Christmas as snow blankets parts of NSW",
+          "url": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         }
       ],
       "geos": [
@@ -152,71 +106,23 @@
       ]
     },
     {
-      "title": "chatgpt",
+      "title": "fox news politics",
       "traffic": 1000,
       "news": [
         {
-          "title": "Intel Macs About to Lose ChatGPT Support; Intel Stock (NASDAQ:INTC) Slips",
-          "url": "https://www.tipranks.com/news/intel-macs-about-to-lose-chatgpt-support-intel-stock-nasdaqintc-slips",
-          "source": "TipRanks"
+          "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+          "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+          "source": "Fox News"
         },
         {
-          "title": "ChatGPT & Codex for Intel-based Macs will no longer be supported",
-          "url": "https://appleinsider.com/articles/26/12/23/chatgpt-codex-for-intel-based-macs-will-no-longer-be-supported",
-          "source": "AppleInsider"
+          "title": "As DEA Judge Rejects Rescheduling Recreational Marijuana, Trump's Comments Raise Questions About Whether He Just Wants Medical Reform",
+          "url": "https://www.marijuanamoment.net/as-dea-judge-rejects-rescheduling-recreational-marijuana-trumps-comments-raise-questions-about-whether-he-just-wants-medical-reform/",
+          "source": "Marijuana Moment"
         },
         {
-          "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
-          "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
-          "source": "9to5Mac"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "frank ocean",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas",
-          "url": "https://www.imdb.com/news/ni66163426/?ref_=nwc_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "Frank Ocean’s Christmas movie clue reportedly leads to the wrong debut",
-          "url": "https://digg.com/entertainment/c331w38m",
-          "source": "Digg"
-        },
-        {
-          "title": "Fans Theorised a Secret Frank Ocean Film Was Dropping on Christmas Day — A24 Says the Mystery Listing Was Never His at All",
-          "url": "https://www.mcgoo.com.au/fans-theorised-a-secret-frank-ocean-film-was-dropping-on-christmas-day-a24-says-the-mystery-listing-was-never-his-at-all/",
-          "source": "www.mcgoo.com.au"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "meta glasses",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
-          "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl",
-          "source": "CNN"
-        },
-        {
-          "title": "Dutch court orders immediate ban on sale of Meta glasses in the Netherlands over privacy concerns",
-          "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns",
-          "source": "PBS"
-        },
-        {
-          "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
-          "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95",
-          "source": "WSJ"
+          "title": "Cannabis Stocks Crater. Innovative Industrial Properties, Their Landlord, Already Lost 18% of Its Contracted Rent",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cannabis-stocks-crater-innovative-industrial-034608277.html",
+          "source": "Yahoo Finance"
         }
       ],
       "geos": [
@@ -224,22 +130,70 @@
       ]
     },
     {
-      "title": "lakers vs 76ers",
+      "title": "pitcher",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Tomoyuki Sugano Signs With NPB’s Yomiuri Giants",
+          "url": "https://www.mlbtraderumors.com/2026/12/tomoyuki-sugano-signs-with-npbs-yomiuri-giants.html",
+          "source": "MLB Trade Rumors"
+        },
+        {
+          "title": "Vladimir Guerrero Jr. doubles for Licey",
+          "url": "https://www.nbcsports.com/fantasy/baseball/player-news/2026-12-23/vladimir-guerrero-jr-doubles-for-licey",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Former Orioles, Rockies pitcher signs in Japan as free agent",
+          "url": "https://www.newsbreak.com/the-big-lead-289607885/5088369005081-former-orioles-rockies-pitcher-signs-in-japan-as-free-agent",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "boxing day sale deals",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "The best Boxing Day sales to shop in 2026",
+          "url": "https://www.smh.com.au/lifestyle/life-and-relationships/the-best-boxing-day-sales-to-shop-in-2026-20261225-p61kzp.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "‘As a shopping expert this is what I recommend everyone buy this Boxing Day’",
+          "url": "https://www.nine.com.au/shopping/deals/boxing-day-sales-2026-what-to-buy-according-to-a-shopping-expert-list-20261222-p61o18.html",
+          "source": "Nine.com.au"
+        },
+        {
+          "title": "Everything we're actually buying in the Boxing Day sales (because yes, they've started already!).",
+          "url": "https://www.mamamia.com.au/best-boxing-day-sales-2026-australia/",
+          "source": "Mamamia"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "nfl playoff standings week 16",
       "traffic": 500,
       "news": [
         {
-          "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
-          "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-          "source": "ESPN"
+          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season",
+          "source": "NFL.com"
         },
         {
-          "title": "Luka Dončić (quad contusion) leaves game vs. Nuggets",
-          "url": "https://www.nba.com/news/luka-doncic-quad-contusion-nuggets",
-          "source": "NBA.com"
+          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+          "source": "NBC Sports"
         },
         {
-          "title": "Luka Dončić exits with quad injury as Lakers take worst loss of season to Nuggets",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/luka-doncic-exits-with-quad-injury-as-lakers-take-worst-loss-of-season-to-nuggets-053249763.html",
+          "title": "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html",
           "source": "Yahoo Sports"
         }
       ],
@@ -248,47 +202,47 @@
       ]
     },
     {
-      "title": "jorge ortiz de pinedo",
+      "title": "bbc schedule",
       "traffic": 500,
       "news": [
         {
-          "title": "Jorge Ortiz de Pinedo y su esposa llevan “una semana hospitalizados”: ¿cuál es su estado?",
-          "url": "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado",
-          "source": "Univision"
+          "title": "What is it like to play sport on Christmas Day?",
+          "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
+          "source": "BBC"
         },
         {
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y su esposa",
-          "url": "https://www.reforma.com/hospitalizan-a-jorge-ortiz-de-pinedo-y-su-esposa/ar3338547",
-          "source": "Reforma"
-        },
-        {
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez",
-          "url": "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/",
-          "source": "López-Dóriga Digital"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "holiday food hardship after bills",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Republicans’ SNAP cuts are forcing families to cut back on Christmas",
-          "url": "https://www.ms.now/opinion/trump-snap-benefits-food-insecurity-in-the-us-christmas-2026",
-          "source": "MS NOW"
-        },
-        {
-          "title": "Video: Without SNAP, a Family Skips Meals This Holiday Season",
-          "url": "https://www.nytimes.com/video/us/100000011343792/snap-benefits-loss-families-holidays.html",
+          "title": "How the (NFL) Grinch stole the NBA’s Christmas - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7887047/2026/12/25/nfl-christmas-nba-tv-ratings-grinch/",
           "source": "The New York Times"
         },
         {
-          "title": "The New York Times. . As families across the U.S. face a lengthy holiday break, one mom in Arizona is finding ways to stretch food for her three children, including skipping meals, after losing SNAP benefits earlier this year.",
-          "url": "https://www.facebook.com/nytimes/videos/as-families-across-the-us-face-a-lengthy-holiday-break-one-mom-in-arizona-is-fin/2426121961535107/",
-          "source": "Facebook"
+          "title": "NBA and NFL pack Christmas Day with eight-game feast",
+          "url": "https://www.reuters.com/sports/nba-nfl-pack-christmas-day-with-eight-game-feast-2026-12-24/",
+          "source": "Reuters"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "toronto blue jays",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Ponce gets first shot at Blue Jays rotation spot but faces uncertainty",
+          "url": "https://biz.chosun.com/en/en-sports/2026/12/18/PRQ7FRKTWFAURMOT373CXX3CSA/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "Toronto Blue Jays: Here How Projection Models Anticipate Team's Starting Rotation Performing",
+          "url": "https://roundtable.io/sports/mlb/bluejays/news/toronto-blue-jays-here-how-projection-models-anticipate-teams-starting-rotation-performing",
+          "source": "roundtable.io"
+        },
+        {
+          "title": "Blue Jays’ Rotation Depth May Not Be Nearly as Strong as It Appears",
+          "url": "https://www.si.com/mlb/bluejays/onsi/blue-jays-rotation-depth-may-not-be-nearly-strong-appears",
+          "source": "Sports Illustrated"
         }
       ],
       "geos": [
@@ -296,47 +250,23 @@
       ]
     },
     {
-      "title": "finnish air force shot down drone",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Watch 9News Latest Stories - Season 2026 - Finland shoots down suspected drone entering airspace from Russia",
-          "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy1a9xxe001a0goft5kqoi4s",
-          "source": "9Now"
-        },
-        {
-          "title": "Chaos as ‘unidentified’ craft shot down",
-          "url": "https://www.news.com.au/technology/innovation/military/finland-scrambles-fighter-jets-to-blast-unidentified-object-out-of-the-sky-amid-fears-of-shadow-war/news-story/72f7950ca96321a608c9aeb5c990be72",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-          "url": "https://www.bbc.com/news/articles/cw200m0pekdro",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "emma watson",
+      "title": "jalen brunson",
       "traffic": 200,
       "news": [
         {
-          "title": "Emma Watson graduates from Oxford University on Christmas",
-          "url": "https://www.oxfordmail.co.uk/news/26847301.emma-watson-graduates-oxford-university-christmas/",
-          "source": "Oxford Mail"
+          "title": "What Happened When Jalen Brunson Met Quinta Brunson",
+          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
+          "source": "The Hollywood Reporter"
         },
         {
-          "title": "Emma Watson completes Oxford creative writing master's degree",
-          "url": "https://dosyahaber.com/post/emma-watson-completes-oxford-creative-writing-master-s-degree-17537384624331",
-          "source": "Dosya Haber"
+          "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
+          "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/",
+          "source": "ADWEEK"
         },
         {
-          "title": "See Daniel Radcliffe, Emma Watson and More Harry Potter Stars Then & Now",
-          "url": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more",
-          "source": "E! News"
+          "title": "Stephen A.: Knicks spent too much time celebrating instead of preparing",
+          "url": "https://www.espn.com/video/clip/_/id/50858756",
+          "source": "ESPN"
         }
       ],
       "geos": [
@@ -344,23 +274,261 @@
       ]
     },
     {
-      "title": "celine dion",
+      "title": "john stamos wife",
       "traffic": 200,
       "news": [
         {
-          "title": "At Celine, Fort Point gets a neighborhood bistro with Canadian flair",
-          "url": "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/",
-          "source": "The Boston Globe"
-        },
-        {
-          "title": "Jack Black Details Rocking Out with Céline Dion at Metallica’s Sphere Residency: ‘She Was Headbanging So Hard’",
-          "url": "https://people.com/jack-black-details-rocking-out-with-celine-dion-at-metallica-sphere-residency-12410097",
+          "title": "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip",
+          "url": "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454",
           "source": "People.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "eviction",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+          "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/25/detroit-adds-restrictions-to-get-free-legal-help-during-an-eviction/93351527007/",
+          "source": "Detroit Free Press"
         },
         {
-          "title": "Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place",
-          "url": "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/",
-          "source": "EntertainmentNow"
+          "title": "🏠 Rights? Whose rights?",
+          "url": "https://outliermedia.org/newsletter/rights-whose-rights/",
+          "source": "Outlier Media"
+        },
+        {
+          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+          "url": "https://outliermedia.org/detroit-eviction-help-lawyers-right-to-counsel/",
+          "source": "Outlier Media"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "china",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "source": "BBC"
+        },
+        {
+          "title": "Tensions rise as China threatens retaliation over Trump’s AI chip bill",
+          "url": "https://www.independent.co.uk/bulletin/news/trump-china-ai-chips-export-b3108408.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+          "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+          "source": "The Guardian"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "george clooney",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "George Clooney and Wife Amal Face ‘Stress,’ Marriage ‘Strain’ Amid Her Latest Career Move",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-clooney-wife-amal-face-140019084.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Are George and Amal Clooney facing issues with their marriage? Here's what we know",
+          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/are-george-and-amal-clooney-facing-issues-with-their-marriage-heres-what-we-know/articleshow/137031368.cms",
+          "source": "The Times of India"
+        },
+        {
+          "title": "George Clooney's heist film returns to theaters for its 25th anniversary ahead of a long-awaited franchise sequel",
+          "url": "https://3dvf.com/en/25-years-ago-this-month-this-george-clooney-film-opened-in-us-theaters-and-now-returns-ahead-of-a-se/",
+          "source": "3DVF"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "landlord",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Sheikh Mohammed issues new laws governing Dubai rental disputes, landlord-tenant relations",
+          "url": "https://gulfnews.com/uae/government/sheikh-mohammed-issues-new-laws-governing-dubai-rental-disputes-landlord-tenant-relations-1.500795995",
+          "source": "Gulf News"
+        },
+        {
+          "title": "Landlords must give tenants three-month eviction notice under new Dubai law",
+          "url": "https://www.arabianbusiness.com/business/landlords-must-give-tenants-three-month-eviction-notice-under-new-dubai-law",
+          "source": "Arabian Business"
+        },
+        {
+          "title": "Dubai mandates lease registration, shifts rental disputes to judges under new laws",
+          "url": "https://www.khaleejtimes.com/uae/dubai-rental-laws-registered-leases-3-month-eviction-notices",
+          "source": "Khaleej Times"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "ps5",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+          "url": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+          "source": "Nintendo Life"
+        },
+        {
+          "title": "Famitsu Sales: 12/14/26 – 12/20/26",
+          "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26",
+          "source": "Gematsu"
+        },
+        {
+          "title": "Famitsu sales (12/14/26 – 12/20/26) – big sales for Nintendo Switch 2",
+          "url": "https://nintendoeverything.com/famitsu-sales-12-14-26-12-20-26-big-sales-for-nintendo-switch-2/",
+          "source": "Nintendo Everything"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "mlb",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "A holiday gift idea for every MLB team: Breakout seasons, better health, new ownership and more",
+          "url": "https://www.cbssports.com/mlb/news/mlb-christmas-wish-list-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Ranking 10 Christmas Gifts for MLB Stars, Teams and Fans, From Realistic to Miraculous",
+          "url": "https://www.si.com/mlb/christmas-gifts-for-mlb-stars-teams-fans-from-realistic-to-miraculous",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "A Pittsburgh Pirates Christmas Carol: The ghosts of Pirates past, present and future",
+          "url": "https://rumbunter.com/a-pittsburgh-pirates-christmas-carol-the-ghosts-of-pirates-past-present-and-future-01macws1sck2",
+          "source": "Rum Bunter"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "cybersécurité",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "En décembre, Cloudfare enregistre une hausse de 3000% des appels liés aux cyberattaques IA",
+          "url": "https://www.tvanouvelles.ca/2026/12/23/en-decembre-cloudfare-enregistre-une-hausse-de-3000-des-appels-lies-aux-cyberattaques-ia",
+          "source": "TVA Nouvelles"
+        },
+        {
+          "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+          "source": "Le Monde.fr"
+        },
+        {
+          "title": "\"Nous sommes à l'approche d'une pandémie\": bousculée par l’IA, affaiblie par une lourde dette technologique, la cybersécurité à bout de souffle",
+          "url": "https://www.bfmtv.com/tech/cybersecurite/nous-sommes-a-l-approche-d-une-pandemie-bousculee-par-l-ia-affaiblie-par-une-lourde-dette-technologique-la-cybersecurite-a-bout-de-souffle_AN-202612250145.html",
+          "source": "BFM"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "missile",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Finland says it shot down a Russian cruise missile that violated its airspace",
+          "url": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl",
+          "source": "CNN"
+        },
+        {
+          "title": "Finland says object shot down by air force 'highly likely' Russian missile",
+          "url": "https://www.lemonde.fr/en/international/article/2026/12/25/finland-says-downed-object-highly-likely-russian-missile_6812731_4.html",
+          "source": "Le Monde.fr"
+        },
+        {
+          "title": "Finnish fighter jets shoot down suspected drone or missile in country’s airspace",
+          "url": "https://apnews.com/article/finland-drone-shot-down-603278f644684531da03dd1a8e61dfe6",
+          "source": "AP News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "h&m",
+      "traffic": 200,
+      "news": [],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "wildfires christchurch",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Christchurch and Selwyn under local state of emergency, as fires still uncontrolled",
+          "url": "https://www.rnz.co.nz/news/emergencies/3351371/christchurch-and-selwyn-under-local-state-of-emergency-as-fires-still-uncontrolled",
+          "source": "RNZ"
+        },
+        {
+          "title": "Minister blasts evacuees breaching wildfire cordons, warns of tragedy",
+          "url": "https://www.nzherald.co.nz/nz/selwyn-state-of-emergency-declared-as-west-melton-wildfire-prompts-evacuations/VMZ6P3GFEFGSXIDKFVUOVPXAHQ/",
+          "source": "NZ Herald"
+        },
+        {
+          "title": "'Like the apocalypse': Canterbury blaze grows to 2900ha",
+          "url": "https://www.1news.co.nz/2026/12/25/like-the-apocalypse-canterbury-blaze-grows-to-2900ha/",
+          "source": "1News"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "what breakfast restaurants are open on christmas day",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Chattanooga restaurants open on Christmas and Christmas Eve",
+          "url": "https://www.local3news.com/local-news/chattanooga-restaurants-open-on-christmas-and-christmas-eve/article_c0ca4f3a-dcb6-4aa8-b0ec-acc4d1454d7f.html",
+          "source": "Local 3 News"
+        },
+        {
+          "title": "Holiday Roundup: Christmas And New Year’s Eve Dinners In Chattanooga",
+          "url": "https://www.chattanoogapulse.com/food-drink/dining-out/holiday-roundup-christmas-and-new-years-eve-dinners-in-chat/",
+          "source": "Chattanooga Pulse"
+        },
+        {
+          "title": "These stores and restaurants will be open on Christmas Day 2026",
+          "url": "https://www.wusa9.com/article/news/nation-world/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15",
+          "source": "WUSA9"
         }
       ],
       "geos": [
@@ -369,22 +537,46 @@
     },
     {
       "title": "nocturne episode 10",
-      "traffic": 200,
+      "traffic": 100,
       "news": [
+        {
+          "title": "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
+          "url": "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/",
+          "source": "Decider"
+        },
         {
           "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
           "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
           "source": "A.V. Club"
         },
         {
-          "title": "Stephen Graham breaks down ‘Nocturne’ finale, shares if he’d return for Season 2",
-          "url": "https://decider.com/2026/12/23/nocturne-finale-recap-stephen-graham-nocturne-season-2/",
-          "source": "Decider"
+          "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
+          "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/",
+          "source": "IndieWire"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "marvel lego",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Free LEGO Marvel magazine minifigure honours a fallen Avenger *spoilers*",
+          "url": "https://www.brickfanatics.com/lego-marvel-magazine-minifigure-honours-avenger",
+          "source": "Brick Fanatics"
         },
         {
-          "title": "‘Nocturne’ Renewed For Season 2 At Apple TV",
-          "url": "https://deadline.com/2026/12/nocturne-renewed-season-2-apple-tv-1237252707/",
-          "source": "Deadline"
+          "title": "Spoilers: This is the LEGO Marvel Epic Battle set we need on shelves next",
+          "url": "https://www.brickfanatics.com/spoilers-lego-marvel-epic-battle-set-we-need-next",
+          "source": "Brick Fanatics"
+        },
+        {
+          "title": "One of 'Avengers: Doomsday's Best Crossover Battles Gets Epic Fan-Made LEGO Build",
+          "url": "https://movieweb.com/avengers-doomsday-spider-man-x-men-battle-fan-made-lego-build/",
+          "source": "MovieWeb"
         }
       ],
       "geos": [
@@ -392,23 +584,23 @@
       ]
     },
     {
-      "title": "gta vi",
-      "traffic": 200,
+      "title": "bbc radio 1",
+      "traffic": 100,
       "news": [
         {
-          "title": "All Unreleased GTA VI Vehicles List Revealed",
-          "url": "https://rockstarintel.com/all-unreleased-gta-vi-vehicles-list-revealed/",
-          "source": "RockstarINTEL"
+          "title": "Going Home with Vick, Katie and Jamie on Radio 1",
+          "url": "https://www.bbc.co.uk/programmes/articles/1F1Z36WNCtDWMZqJTb1QTFm/jan-slam-2027-amazing-prizes-to-be-won-throughout-january",
+          "source": "BBC"
         },
         {
-          "title": "GTA 6 Leak Reveals Hundreds of Cut Vehicles",
-          "url": "https://tech.yahoo.com/gaming/articles/gta-6-leak-reveals-hundreds-174149098.html",
-          "source": "Yahoo Tech"
+          "title": "Is Top of the Pops on the BBC this Christmas 2026?",
+          "url": "https://www.radiotimes.com/tv/entertainment/top-of-the-pops-christmas-2026/",
+          "source": "Radio Times"
         },
         {
-          "title": "GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed",
-          "url": "https://www.ign.com/videos/gta-6-10-incredible-gameplay-moments-you-mightve-missed",
-          "source": "IGN"
+          "title": "BBC Schedules Top of the Pops Year Review for December 31",
+          "url": "https://cwibc.co.id/en/bbc-top-pops-year-review-2026",
+          "source": "cwibc.co.id"
         }
       ],
       "geos": [
@@ -416,47 +608,71 @@
       ]
     },
     {
-      "title": "epic games december 24 freebie",
-      "traffic": 200,
+      "title": "boxing day sales 2026",
+      "traffic": 100,
       "news": [
         {
-          "title": "10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit",
-          "url": "https://www.notebookcheck.net/10th-Epic-Games-Store-mystery-free-game-for-Christmas-Day-2026-may-be-an-AAA-hit.1488076.0.html",
-          "source": "Notebookcheck"
-        },
-        {
-          "title": "Epic Games Store reveals its free games — every day for the rest of 2026",
-          "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-          "source": "Polygon.com"
-        },
-        {
-          "title": "Rogue-lite claw machine deckbuilder ‘Dungeon Clawler’ is free on the Epic Games Store",
-          "url": "https://www.kitguru.net/desktop-pc/mustafa-mahmoud/rogue-lite-claw-machine-deckbuilder-dungeon-clawler-is-free-on-the-epic-games-store/",
-          "source": "KitGuru"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "one in a krillion",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "'Krillion' answers today: 'One in a Krillion' questions, answers for Dec. 24, 2026",
-          "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-24-2026",
+          "title": "Best VPN deal: Proton VPN Plus is 70% off",
+          "url": "https://mashable.com/tech/dec-21-proton-vpn-plus-two-year-plan-deal",
           "source": "Mashable"
         },
         {
-          "title": "Gen Z is puzzlemaxxing. Why young people are turning to online puzzles",
-          "url": "https://www.centraloregondaily.com/news/consumer/gen-z-is-puzzlemaxxing-why-young-people-are-turning-to-online-puzzles/article_5a8ff72e-7581-521c-b10c-50c18b7856c3.html",
-          "source": "Central Oregon Daily"
+          "title": "Proton VPN Boxing Day sale 2026: grab 70% off VPN Plus for just $2.99 a month",
+          "url": "https://cybernews.com/vpn-news/proton-vpn-boxing-day-sale-2026-grab-70-off-vpn-plus-for-just-2-99-a-month/",
+          "source": "Cybernews"
         },
         {
-          "title": "Why Krillion is the new Wordle",
-          "url": "https://www.theglobeandmail.com/life/article-why-krillion-is-the-new-wordle/",
-          "source": "The Globe and Mail"
+          "title": "Proton VPN Plus has you covered with 70% off a 2-year plan — save $168 this Christmas",
+          "url": "https://tech.yahoo.com/vpn/deals/articles/proton-vpn-plus-covered-70-100000587.html",
+          "source": "Yahoo Tech"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "is wetherspoons open on christmas day",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Wetherspoons opening hours for the 650 pubs serving booze TODAY",
+          "url": "https://www.thesun.co.uk/money/41205494/wetherspoons-pub-opening-hours/",
+          "source": "The Sun"
+        },
+        {
+          "title": "Wetherspoons opening hours for 40 Scots pubs serving booze today",
+          "url": "https://www.thescottishsun.co.uk/money/17242523/wetherspoons-opening-hours-scots-pubs/",
+          "source": "The Scottish Sun"
+        },
+        {
+          "title": "The seven North Staffordshire JD Wetherspoon pubs open on Christmas Day 2026",
+          "url": "https://www.stokesentinel.co.uk/whats-on/food-drink/seven-north-staffordshire-jd-wetherspoon-11292535",
+          "source": "The Sentinel"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "nba schedule",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
+          "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+          "source": "ESPN"
+        },
+        {
+          "title": "Stars, title-contenders filling the NBA's Christmas slate of games this year",
+          "url": "https://www.cbc.ca/sports/basketball/nba/nba-christmas-day-games-lineup-2026-9.7474355",
+          "source": "CBC"
+        },
+        {
+          "title": "10 numbers to know for NBA on Christmas Day 2026",
+          "url": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
+          "source": "NBA.com"
         }
       ],
       "geos": [
@@ -464,95 +680,47 @@
       ]
     },
     {
-      "title": "christmas tree",
-      "traffic": 200,
+      "title": "iraq",
+      "traffic": 100,
       "news": [
         {
-          "title": "Attacks hit Gaza and Saudi Arabia, Beirut Christmas tree replaced, and other Mideast news",
-          "url": "https://montreal.citynews.ca/2026/12/24/attacks-hit-gaza-and-saudi-arabia-beirut-christmas-tree-replaced-and-other-mideast-news/",
-          "source": "CityNews Montreal"
-        },
-        {
-          "title": "Workers rebuild large Christmas tree in Beirut torched during protests by Hezbollah supporters",
-          "url": "https://ca.news.yahoo.com/workers-rebuild-large-christmas-tree-150955387.html",
-          "source": "Yahoo News Canada"
-        },
-        {
-          "title": "Issa: Burning the Christmas tree will never diminish the spirit of Christmas",
-          "url": "https://www.naharnet.com/stories/en/324642-issa-burning-the-christmas-tree-will-never-diminish-the-spirit-of-christmas",
-          "source": "Naharnet"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "christmas countdown",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Christmas Countdown 24: Cult of Sacrifice extract",
-          "url": "https://www.warhammer-community.com/en-gb/articles/frio6btl/christmas-countdown-24-cult-of-sacrifice-extract/",
-          "source": "Warhammer Community"
-        },
-        {
-          "title": "Warhammer Community Reveals Cult of Sacrifice Novel Extract",
-          "url": "https://cwibc.co.id/en/cult-sacrifice-novel-extract",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Warhammer Community Reveals Cult of Sacrifice Novel Extract",
-          "url": "https://www.limapagi.id/en/warhammer-cult-sacrifice-extract",
-          "source": "Limapagi"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "lily collins",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Au revoir, Emily in Paris – the frothy fantasy so comforting it left me in the foetal position",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/24/au-revoir-emily-in-paris-ending-comfort-tv",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Four stars for a show with no plot: Emily in Paris goes out on a high",
-          "url": "https://www.smh.com.au/culture/tv-and-radio/emily-in-paris-season-six-review-ending-final-episode-fantasy-20261224-p61oao.html",
-          "source": "SMH.com.au"
-        },
-        {
-          "title": "Greece gets ready for its ‘Emily in Paris’ moment",
-          "url": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
-          "source": "CNN"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "shane warne",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Wolfe Brothers to play Shane Warne tribute at MCG Boxing Day Test",
-          "url": "https://pulsetasmania.com.au/news/wolfe-brothers-to-play-shane-warne-tribute-at-mcg-boxing-day-test/",
-          "source": "Pulse Tasmania"
-        },
-        {
-          "title": "Boxing Day Test to honour Shane Warne with tributes and free health checks",
-          "url": "https://www.theindiansun.com.au/2026/12/24/boxing-day-test-to-honour-shane-warne-with-tributes-and-free-health-checks/",
-          "source": "The Indian Sun"
-        },
-        {
-          "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
+          "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+          "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
           "source": "Al Jazeera"
+        },
+        {
+          "title": "Iraq says tanker attacks have caused more than $700 million in damage",
+          "url": "https://www.arabnews.com/middle-east/iraq-says-tanker-attacks-have-caused-more-than-700-million-in-damage-3017719",
+          "source": "Arab News"
+        },
+        {
+          "title": "Drone strike disrupts oil pumping in southern Iraq",
+          "url": "https://www.euronews.com/2026/12/20/drone-strike-halts-oil-pumping-in-basra-as-irgc-reports-tanker-blasts-in-the-strait-of-hor",
+          "source": "Euronews.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "seed",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Bills-Broncos score predictions: Why our experts like Buffalo to close in on No. 1 seed - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7881139/2026/12/25/bills-broncos-stakeaways-result-score/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Bills vs Broncos Prediction, Pick, Odds for NFL Christmas",
+          "url": "https://sports.yahoo.com/betting/articles/bills-vs-broncos-prediction-pick-130039457.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Capaccio: Bills at Broncos: Sal's keys, notes and stats",
+          "url": "https://www.audacy.com/wgr550/sports/bills/capaccio-bills-at-broncos-sal-s-keys-notes-and-stats",
+          "source": "Audacy"
         }
       ],
       "geos": [
@@ -560,205 +728,23 @@
       ]
     },
     {
-      "title": "shakira",
+      "title": "sunday",
       "traffic": 100,
       "news": [
         {
-          "title": "El concierto de Shakira en cifras",
-          "url": "https://www.elnuevodia.com/negocios/turismo/notas/el-concierto-de-shakira-en-cifras/",
-          "source": "El Nuevo Día"
+          "title": "UK and Ireland Christmas Outlook",
+          "url": "https://www.surfline.com/surf-news/uk-and-ireland-christmas-outlook/2zLsMWR1YUIGthiTOWuDQg",
+          "source": "Surfline"
         },
         {
-          "title": "Compañía de Turismo formaliza petición de $28 millones para Discover Puerto Rico",
-          "url": "https://www.puertorico.com/es/news/tourism-department-formalizes-28-million-request-for-discover-puerto-rico",
-          "source": "PuertoRico.com"
+          "title": "FIRST ALERT: Christmas is cold, then rain chances return Sunday",
+          "url": "https://www.wistv.com/2026/12/25/first-alert-christmas-is-cold-then-rain-chances-return-sunday/",
+          "source": "WIS News 10"
         },
         {
-          "title": "Catalogan como acto de traición cancelación de donativo de $500 mil del DMO al concierto de Shakira",
-          "url": "https://foronoticioso.com/catalogan-como-acto-de-traicion-cancelacion-de-donativo-de-500-mil-del-dmo-al-concierto-de-shakira/",
-          "source": "Foro Noticioso Puerto Rico"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "prison break",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "‘Prison Break’ returns in first look at ‘much darker’ new Hulu series ‘Black Creek’ (exclusive)",
-          "url": "https://ew.com/prison-break-reboot-black-creek-first-look-exclusive-photos-12265923",
-          "source": "Entertainment Weekly"
-        },
-        {
-          "title": "Hulu’s Very Dark ‘Prison Break’ Reboot Debuts First Official Images",
-          "url": "https://collider.com/prison-break-reboot-first-look-images-black-creek-2027/",
-          "source": "Collider"
-        },
-        {
-          "title": "Prison Break Is Finally Moving On From Michael Scofield After 22 Years",
-          "url": "https://screenrant.com/prison-break-reboot-return-end-of-era/",
-          "source": "ScreenRant"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "is gmb live on christmas day",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Susanna Reid's return to Good Morning Britain confirmed after announcing 'break'",
-          "url": "https://www.dailystar.co.uk/tv/susanna-reids-return-good-morning-38010256",
-          "source": "Daily Star"
-        },
-        {
-          "title": "Good Morning Britain's Charlotte Hawkins confirms break as she says 'I'm off'",
-          "url": "https://www.walesonline.co.uk/lifestyle/tv/good-morning-britains-charlotte-hawkins-35089826",
-          "source": "Wales Online"
-        },
-        {
-          "title": "Susanna Reid flooded with support as she announces break from Good Morning Britain",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2274654/good-morning-britain-susanna-reid-break",
-          "source": "Daily Express"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "justin bieber",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "See Justin Bieber and Future Wife Hailey Meet for the First Time on TODAY in 2009",
-          "url": "https://www.today.com/popculture/justin-bieber-meeting-hailey-baldwin-today-show-backstage-rcna613403",
-          "source": "TODAY.com"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "ukrainian ground drone operated abroad",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "A Ukraine first: Ukraine ground drone is controlled from the UK for the first time",
-          "url": "https://www.forcesnews.com/ukraine/ukraine-first-ukraine-ground-drone-controlled-uk-first-time",
-          "source": "Forces News"
-        },
-        {
-          "title": "Ukrainian soldier returns to service after losing his limbs, using his chin to operate ground robots",
-          "url": "https://dou.ua/lenta/news/ukrainian-soldier-heads-the-ugv-from-britain/?hl=en",
-          "source": "Спільнота програмістів"
-        },
-        {
-          "title": "Judge by day, drone hunter by night",
-          "url": "https://www.telegraph.co.uk/world-news/ukraine-civilian-drone-hunters-kyiv-mriya-russia/",
-          "source": "The Telegraph"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "hawkstone farmers choir",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Clarkson's choir and a 'personal' touch: What to expect from King's Christmas message",
-          "url": "https://www.itv.com/watch/news/clarksons-choir-and-a-personal-touch-what-to-expect-from-kings-christmas-message/tsghq5v",
-          "source": "ITVX"
-        },
-        {
-          "title": "Norfolk farmer in Jeremy Clarkson's choir to feature in King's Christmas speech",
-          "url": "https://www.edp24.co.uk/news/26847280.norfolk-farmer-jeremy-clarkson-choir-joins-kings-speech/",
-          "source": "EDP24"
-        },
-        {
-          "title": "GB News halted for King Charles update as he extends 'olive branch' after 'brutal year'",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2276933/gb-news-halts-king-charles-update",
-          "source": "Daily Express"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "man city ffp appeal update",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Man City's Nico O'Reilly agrees contract extension as appeal verdict looms in case against Premier League",
-          "url": "https://www.skysports.com/football/news/13627042/man-citys-nico-oreilly-agrees-contract-extension-as-appeal-verdict-looms-in-case-against-premier-league",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Manchester City appeal against guilty verdict on breaching Premier League financial rules concludes",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
-          "source": "BBC"
-        },
-        {
-          "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-          "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-          "source": "The Guardian"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "new harry potter cast",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "When Harry Potter filming cast a spell on our shops",
-          "url": "https://www.bbc.co.uk/news/articles/crwy4kdd317qo",
-          "source": "BBC"
-        },
-        {
-          "title": "Is Paapa Essiedu leaving HBO's Harry Potter series after Season 1? Viral post sparks confusion amid backlash over Snape casting",
-          "url": "https://m.dailyhunt.in/news/india/english/indiatimes-epaper-indtimes/is+paapa+essiedu+leaving+hbos+harry+potter+series+after+season+1+viral+post+sparks+confusion+amid+backlash+over+snape+casting-newsid-n737696113",
-          "source": "Dailyhunt"
-        },
-        {
-          "title": "'Harry Potter' Cast Salaries Revealed Amid Speculation Around Paapa Essiedu's Exit After Season 1",
-          "url": "https://www.bollywoodshaadis.com/articles/harry-potter-cast-salaries-revealed-paapa-essiedu-exit-after-season-1-87996",
-          "source": "BollywoodShaadis"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "sydney kings",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Kings vs Hawks Prediction & Tips: NBL27 Round 14",
-          "url": "https://www.beforeyoubet.com.au/kings-vs-hawks-prediction-tips-nbl27-round-14",
-          "source": "Before You Bet"
-        },
-        {
-          "title": "ROUND 14 PREVIEW – KINGS VS HAWKS",
-          "url": "https://www.sydneykings.com/news/round-14-preview---kings-vs-hawks",
-          "source": "Sydney Kings"
-        },
-        {
-          "title": "Sydney Kings vs Illawarra Hawks NBL27 Round 14 Tips",
-          "url": "https://www.bets.com.au/basketball/nbl/sydney-kings-vs-illawarra-hawks-nbl-27-round-14-tips-20261222-0008/",
-          "source": "Bets.com.au"
+          "title": "Vanessa's Forecast: Windy to Start Off Christmas Week",
+          "url": "https://www.ktnv.com/weather/vanessas-forecast-windy-to-start-off-christmas-week",
+          "source": "KTNV Las Vegas"
         }
       ],
       "geos": [
@@ -766,95 +752,47 @@
       ]
     },
     {
-      "title": "the debut",
+      "title": "claudia schiffer",
       "traffic": 100,
       "news": [
         {
-          "title": "Julianne Moore’s ‘worst acting’ will win an Oscar",
-          "url": "https://www.news.com.au/entertainment/movies/movie-reviews/why-julianne-moores-worst-acting-will-win-her-an-oscar/news-story/a9752ceefcce8a9ff961711e8794d613",
-          "source": "News.com.au"
+          "title": "Claudia Schiffer's Daughter Clementine Has Grown Up To Be Stunning Like Her Model Mom",
+          "url": "https://www.nickiswift.com/2341112/claudia-schiffer-daughter-clementine-vaughn-stunning-like-model-mom/",
+          "source": "Nicki Swift"
         },
         {
-          "title": "Like a never-ending stress dream with Mulholland Drive vibes",
-          "url": "https://www.canberratimes.com.au/story/9410124/the-debut-review-jesse-eisenbergs-offbeat-theatre-comedy/",
-          "source": "The Canberra Times"
-        },
-        {
-          "title": "Jesse Eisenberg On His Career And 'The Debut' -- The Actor's Side",
-          "url": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
-          "source": "Deadline"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "kings speech 2026",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Why the King's Christmas message is coming from Highgrove this year",
-          "url": "https://www.bbc.com/news/articles/c3x22ller1dno",
-          "source": "BBC"
-        },
-        {
-          "title": "King Charles Stars in New Photo from Private Home Before Key Christmas Speech",
-          "url": "https://people.com/king-charles-stars-new-photo-private-home-christmas-speech-12410665",
-          "source": "People.com"
-        },
-        {
-          "title": "Details of King Charles's Christmas broadcast revealed - as he offers rare glimpse into his private home",
-          "url": "https://news.sky.com/story/details-of-king-charless-christmas-broadcast-revealed-as-he-offers-rare-glimpse-into-his-private-home-13627115",
-          "source": "Sky News"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "hbomax",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "‘Once Upon A Time In A Cinema’ Lands At HBO Max For UK & Ireland",
-          "url": "https://deadline.com/2026/12/hbo-max-david-gleeson-once-upon-a-time-in-a-cinema-uk-ire-1237258060/",
-          "source": "Deadline"
-        },
-        {
-          "title": "HBO Max Secures UK and Ireland Rights for Irish Comedy-Drama ‘Once Upon a Time in a Cinema’",
-          "url": "https://www.imdb.com/news/ni66166312/?ref_=ttnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "HBO Max Secures UK and Ireland Rights for Irish Comedy-Drama ‘Once Upon a Time in a Cinema’",
-          "url": "https://thechenabtimes.com/2026/12/24/hbo-max-secures-uk-and-ireland-rights-for-irish-comedy-drama-once-upon-a-time-in-a-cinema/",
-          "source": "The Chenab Times"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "queen mary of denmark",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "See the Danish Royal Family’s 2026 Christmas Card",
-          "url": "https://www.townandcountrymag.com/society/tradition/a74790271/danish-royal-family-2026-christmas-card-photo/",
-          "source": "Town & Country Magazine"
-        },
-        {
-          "title": "Queen Mary and King Frederik reunite with Queen Margrethe at royal retreat",
-          "url": "https://www.hellomagazine.com/royalty/942864/danish-royals-reunite-queen-margrethe-christmas/",
+          "title": "Claudia Schiffer makes rare public appearance with lookalike daughter Cosima at soccer game",
+          "url": "https://www.hellomagazine.com/us/942527/claudia-schiffer-rare-public-appearance-with-lookalike-daughter-cosima-16/",
           "source": "HELLO!"
         },
         {
-          "title": "Queen Mary's look of pride at grown-up son Christian melts hearts in intimate palace photos",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-marys-look-pride-grown-113641965.html",
-          "source": "Yahoo"
+          "title": "Claudia Schiffer, 56, and Lookalike Daughter Cosima, 16, Have a Rare Mother-Daughter Outing",
+          "url": "https://www.instyle.com/claudia-schiffer-daughter-cosima-outing-12402745",
+          "source": "InStyle"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "nike shoes",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The Nike Wemby 1 Totality Releases Fall 2027",
+          "url": "https://sneakernews.com/2026/12/22/nike-victor-wembanyama-signature-shoe-wemby-1-totality-fall-2027/",
+          "source": "Sneaker News"
+        },
+        {
+          "title": "Nike Wemby 1 Totality, Victor Wembanyama’s First Signature Shoe, Releases Fall 2027",
+          "url": "https://justfreshkicks.com/nike-wemby-1-totality-jf7680-001/",
+          "source": "JustFreshKicks"
+        },
+        {
+          "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+          "url": "https://www.espn.com.au/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+          "source": "ESPN"
         }
       ],
       "geos": [
