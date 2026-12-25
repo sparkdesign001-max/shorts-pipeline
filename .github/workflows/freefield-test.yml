@@ -46,6 +46,9 @@ jobs:
           # The lab needs a secret with this name; these models are open, so it holds no Hugging Face token.
           modal secret list --json | grep -q '"huggingface"' || modal secret create huggingface FREEFIELD_NO_TOKEN=1
           cd "$RUNNER_TEMP/freefield"
+          # "pull" in cases.json: only copy an earlier run back, no GPU
+          OLD=$(jq -r '.pull // empty' "$GITHUB_WORKSPACE/experiments/freefield/cases.json")
+          if [ -n "$OLD" ]; then modal run lab/lab_modal.py --pull "$OLD" --no-publish; exit; fi
           # "fetch" in cases.json: files from earlier runs, still on the Modal volume, used as inputs again
           jq -r '.fetch // {} | to_entries[] | "\(.key) \(.value)"' "$GITHUB_WORKSPACE/experiments/freefield/cases.json" | while read -r name src; do
             for s in "" -s1 -s2 -s3; do
