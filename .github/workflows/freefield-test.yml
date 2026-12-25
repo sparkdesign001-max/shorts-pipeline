@@ -15,7 +15,7 @@ env:
   FREEFIELD_COMMIT: 5d5545fa9cf3d77eaf7403250b759245873f2b04
   FREEFIELD_GPU: L40S       # 48 GB, about $2 an hour
   GPU_MINUTES: 40           # Modal stops each GPU after this
-  SHARDS: 1                 # GPUs working side by side (3 at most)
+  SHARDS: 3                 # GPUs working side by side (3 at most)
 
 jobs:
   clip:
