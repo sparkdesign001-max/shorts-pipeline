@@ -1,187 +1,134 @@
 {
- "_about": "Skinless cheetah reel, step 7: chase, theft and lungs clips, smaller fang.",
- "fetch": {
-  "chz.png": "gh-51873637377-1/chz-3/z-image_00001_.png",
-  "thz.png": "gh-51873637377-1/thz-2/z-image_00003_.png",
-  "b.mp4": "gh-51713477847-1/clip-b/wan-i2v_00001_.mp4"
- },
+ "_about": "Skinless cheetah reel, step 8: blunt claws, a wider chase and the throat hold.",
+ "fetch": {},
  "cases": [
   {
-   "id": "rn-1",
+   "id": "pawb-1",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:rootn.png",
-    "prompt": "Make the long upper fang of this skull shorter, a small thick pointed cat tooth that ends well above the lower jaw, and give the lower jaw its own separate small upright fang in front of it with a clear gap between the two. Sharp photorealistic bone detail. Keep the pink nasal folds, the eye socket, the other teeth, the glass outline and every position exactly the same.",
+    "image": "asset:pawg.png",
+    "prompt": "Turn the four rough claws into real short thick blunt claws with smooth rounded worn ends, like a dog's claws, resting on the dry soil. Natural dirt around them. Keep the bones, tendons, muscles, pose, camera and light exactly the same.",
     "seed": 1
    }
   },
   {
-   "id": "rn-2",
+   "id": "pawb-2",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:rootn.png",
-    "prompt": "Make the long upper fang of this skull shorter, a small thick pointed cat tooth that ends well above the lower jaw, and give the lower jaw its own separate small upright fang in front of it with a clear gap between the two. Sharp photorealistic bone detail. Keep the pink nasal folds, the eye socket, the other teeth, the glass outline and every position exactly the same.",
+    "image": "asset:pawg.png",
+    "prompt": "Turn the four rough claws into real short thick blunt claws with smooth rounded worn ends, like a dog's claws, resting on the dry soil. Natural dirt around them. Keep the bones, tendons, muscles, pose, camera and light exactly the same.",
     "seed": 2
    }
   },
   {
-   "id": "rn-3",
+   "id": "pawb-3",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:rootn.png",
-    "prompt": "Make the long upper fang of this skull shorter, a small thick pointed cat tooth that ends well above the lower jaw, and give the lower jaw its own separate small upright fang in front of it with a clear gap between the two. Sharp photorealistic bone detail. Keep the pink nasal folds, the eye socket, the other teeth, the glass outline and every position exactly the same.",
+    "image": "asset:pawg.png",
+    "prompt": "Turn the four rough claws into real short thick blunt claws with smooth rounded worn ends, like a dog's claws, resting on the dry soil. Natural dirt around them. Keep the bones, tendons, muscles, pose, camera and light exactly the same.",
     "seed": 3
    }
   },
   {
-   "id": "rn-4",
+   "id": "pawb-4",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:rootn.png",
-    "prompt": "Make the long upper fang of this skull shorter, a small thick pointed cat tooth that ends well above the lower jaw, and give the lower jaw its own separate small upright fang in front of it with a clear gap between the two. Sharp photorealistic bone detail. Keep the pink nasal folds, the eye socket, the other teeth, the glass outline and every position exactly the same.",
+    "image": "asset:pawg.png",
+    "prompt": "Turn the four rough claws into real short thick blunt claws with smooth rounded worn ends, like a dog's claws, resting on the dry soil. Natural dirt around them. Keep the bones, tendons, muscles, pose, camera and light exactly the same.",
     "seed": 4
    }
   },
   {
-   "id": "chm-1",
+   "id": "chw-1",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:chz.png",
-    "prompt": "Remove all the fur and skin of the cheetah only, so its whole body shows the muscles underneath like a museum anatomy model: deep red striated muscles and white tendons. Its eyes are fixed on the gazelle. The gazelle stays a normal furry gazelle. Clean and dry, no blood, photorealistic. Keep both animals in exactly the same pose, size and position, same background and light.",
+    "image": "asset:chw.png",
+    "prompt": "Extend this photo naturally: fill the smeared stripes on the right side, the top and the bottom with the same dry dusty plain, distant tree line and pale sky so it looks like one real wide photograph. Keep the skinless cheetah and the gazelle exactly the same size, pose and position.",
     "seed": 1
    }
   },
   {
-   "id": "chm-2",
+   "id": "chw-2",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:chz.png",
-    "prompt": "Remove all the fur and skin of the cheetah only, so its whole body shows the muscles underneath like a museum anatomy model: deep red striated muscles and white tendons. Its eyes are fixed on the gazelle. The gazelle stays a normal furry gazelle. Clean and dry, no blood, photorealistic. Keep both animals in exactly the same pose, size and position, same background and light.",
+    "image": "asset:chw.png",
+    "prompt": "Extend this photo naturally: fill the smeared stripes on the right side, the top and the bottom with the same dry dusty plain, distant tree line and pale sky so it looks like one real wide photograph. Keep the skinless cheetah and the gazelle exactly the same size, pose and position.",
     "seed": 2
    }
   },
   {
-   "id": "thm-1",
+   "id": "chw-3",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:thz.png",
-    "prompt": "The gazelle now lies flat on its side on the ground, head down in the grass, eyes closed, still. The lion's front paw rests next to it. No blood. Keep the lion, the cheetah, the background and the light exactly the same.",
+    "image": "asset:chw.png",
+    "prompt": "Extend this photo naturally: fill the smeared stripes on the right side, the top and the bottom with the same dry dusty plain, distant tree line and pale sky so it looks like one real wide photograph. Keep the skinless cheetah and the gazelle exactly the same size, pose and position.",
+    "seed": 3
+   }
+  },
+  {
+   "id": "thr-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
     "seed": 1
    }
   },
   {
-   "id": "thm-2",
-   "app": "qwen-edit",
+   "id": "thr-2",
+   "app": "z-image",
    "values": {
-    "image": "asset:thz.png",
-    "prompt": "The gazelle now lies flat on its side on the ground, head down in the grass, eyes closed, still. The lion's front paw rests next to it. No blood. Keep the lion, the cheetah, the background and the light exactly the same.",
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
     "seed": 2
    }
   },
   {
-   "id": "chase1",
-   "app": "wan-i2v",
+   "id": "thr-3",
+   "app": "z-image",
    "values": {
-    "image": "@case:chm-1",
-    "prompt": "Side tracking shot, a skinless cheetah anatomy model of deep red muscle and white tendons chases a gazelle at full sprint to the right, the gazelle gallops ahead and swerves, the cheetah stretches and folds right behind it with its head level and eyes locked on the gazelle, dust flies, the camera tracks alongside, dry plain rushes past, photorealistic",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 41
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "chase1-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:chase1",
-    "seed": 42
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 3
    }
   },
   {
-   "id": "chase2",
-   "app": "wan-i2v",
+   "id": "thr-4",
+   "app": "z-image",
    "values": {
-    "image": "@case:chm-2",
-    "prompt": "Side tracking shot, a skinless cheetah anatomy model of deep red muscle and white tendons chases a gazelle at full sprint to the right, the gazelle gallops ahead and swerves, the cheetah stretches and folds right behind it with its head level and eyes locked on the gazelle, dust flies, the camera tracks alongside, dry plain rushes past, photorealistic",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "chase2-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:chase2",
-    "seed": 42
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 4
    }
   },
   {
-   "id": "theft",
-   "app": "wan-i2v",
+   "id": "thr-5",
+   "app": "z-image",
    "values": {
-    "image": "@case:thm-1",
-    "prompt": "The cheetah walks towards the camera and away from the lion, head low, glancing back over its shoulder once, the big male lion stands still behind over the lying gazelle and watches it leave, tall golden grass sways, the gazelle does not move, photorealistic, golden evening light",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "theft-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:theft",
-    "seed": 42
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 5
    }
   },
   {
-   "id": "theft2",
-   "app": "wan-i2v",
+   "id": "thr-6",
+   "app": "z-image",
    "values": {
-    "image": "@case:thm-2",
-    "prompt": "The cheetah walks towards the camera and away, head low, the big male lion stands guard over the motionless gazelle and roars, tall golden grass sways, photorealistic, golden evening light",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 7
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "theft2-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:theft2",
-    "seed": 42
-   }
-  },
-  {
-   "id": "ctl-l",
-   "app": "wan-control",
-   "values": {
-    "image": "asset:lungs.png",
-    "prompt": "Side tracking shot of a skinless cheetah anatomy model galloping at full speed from left to right through dry golden grass, its chest is clear as glass and two glowing blue lungs inside swell and shrink fast with every stride, bare deep red striated muscle on the legs and neck, photorealistic medical animation",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42,
-    "clip": "asset:b.mp4"
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "ctl-l-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:ctl-l",
-    "seed": 42
+    "prompt": "Close side view of a cheetah lying in golden grass holding a gazelle by the throat with its jaws, the gazelle lies still on its side with eyes closed, calm, clean, no blood, wildlife photo, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 6
    }
   }
  ]
