@@ -1,21 +1,36 @@
 {
-  "fetchedAt": "2026-12-25T01:29:14.588Z",
+  "fetchedAt": "2026-12-26T01:26:51.868Z",
   "rule": "normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less",
-  "normal": 115.5,
-  "advice": "\"How a fire sprinkler works (the glass bulb trigger)\" got 8.49x our normal views. Make the next scripts like it: same kind (explainer), series (How It Works), style (diorama), the same kind of idea and hook, with a new topic.",
+  "normal": 165,
+  "advice": "\"How a fire sprinkler works (the glass bulb trigger)\" got 5.95x our normal views. Make the next scripts like it: same kind (explainer), series (How It Works), style (diorama), the same kind of idea and hook, with a new topic.",
   "hits": [
+    {
+      "id": "2026-12-23-why-onions-make-you-cry-and-the-knife-tr",
+      "topic": "Why onions make you cry (and the knife trick that helps)",
+      "url": "https://youtube.com/shorts/39NpxEaQLKI",
+      "publishedAt": "2026-12-23T16:04:31.788Z",
+      "views": 836,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why do onions make you cry? #science #shorts",
+      "hook": "Why does an onion make you cry when it never touches your eyes?",
+      "experiment": "stick-figure",
+      "ratio": 5.07,
+      "verdict": "hit"
+    },
     {
       "id": "2026-12-22-how-a-seat-belt-locks-when-you-yank-it-t",
       "topic": "How a seat belt locks when you yank it (the retractor)",
       "url": "https://youtube.com/shorts/sMbYsgJyjxk",
       "publishedAt": "2026-12-22T19:41:05.669Z",
-      "views": 516,
+      "views": 515,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "How does a seat belt lock? #howitworks #shorts",
       "hook": "Why does your seat belt lock the second you yank it?",
-      "ratio": 4.47,
+      "ratio": 3.12,
       "verdict": "hit"
     },
     {
@@ -23,13 +38,13 @@
       "topic": "Why manhole covers are round (and can't fall in)",
       "url": "https://youtube.com/shorts/eKxBCVXCsYM",
       "publishedAt": "2026-12-22T16:31:17.061Z",
-      "views": 952,
+      "views": 953,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why are manhole covers round? #engineering #shorts",
       "hook": "Why are the manhole covers under your feet almost always round?",
-      "ratio": 8.24,
+      "ratio": 5.78,
       "verdict": "hit"
     },
     {
@@ -43,7 +58,7 @@
       "style": "diorama",
       "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
       "hook": "Why doesn't one fire set off every sprinkler in your building?",
-      "ratio": 8.49,
+      "ratio": 5.95,
       "verdict": "hit"
     },
     {
@@ -57,7 +72,7 @@
       "style": "diorama",
       "title": "Why are soda can bottoms curved? #science #shorts",
       "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
-      "ratio": 6.73,
+      "ratio": 4.71,
       "verdict": "hit"
     },
     {
@@ -71,7 +86,7 @@
       "style": "diorama",
       "title": "Why airplane windows have 3 panes #aviation #shorts",
       "hook": "Why does your airplane window have 3 panes, and a tiny hole in the middle one?",
-      "ratio": 4.97,
+      "ratio": 3.48,
       "verdict": "hit"
     },
     {
@@ -84,34 +99,56 @@
       "series": "Oddly Satisfying",
       "style": "satisfying-slice",
       "title": "The last slice is the best one #satisfying #shorts",
-      "ratio": 7.67,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-21-how-an-electric-motor-spins-magnets-coil",
-      "topic": "How an electric motor spins (magnets, coil and commutator)",
-      "url": "https://youtube.com/shorts/XxWy7gYHOo0",
-      "publishedAt": "2026-12-21T02:04:14.168Z",
-      "views": 494,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How does an electric motor actually spin? #shorts",
-      "hook": "Your fan, your blender and your car's windows all spin with this trick.",
-      "ratio": 4.28,
+      "ratio": 5.37,
       "verdict": "hit"
     }
   ],
   "experiments": [
     {
+      "name": "stick-figure",
+      "reels": 1,
+      "hits": 1,
+      "avgRatio": 5.07,
+      "verdict": "winning"
+    },
+    {
       "name": "myth-busted",
       "reels": 1,
       "hits": 0,
-      "avgRatio": 0.12,
+      "avgRatio": 0.08,
       "verdict": "too early"
     }
   ],
   "reels": [
+    {
+      "id": "2026-12-23-how-traffic-lights-detect-your-car-the-w",
+      "topic": "How traffic lights detect your car (the wire loop in the road)",
+      "url": "https://youtube.com/shorts/ZciXz5WGiIY",
+      "publishedAt": "2026-12-24T00:03:09.435Z",
+      "views": 205,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "How do traffic lights detect cars? #howitworks #shorts",
+      "hook": "How does a red light know your car is waiting at 2 a.m.?",
+      "ratio": 1.24,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-23-why-onions-make-you-cry-and-the-knife-tr",
+      "topic": "Why onions make you cry (and the knife trick that helps)",
+      "url": "https://youtube.com/shorts/39NpxEaQLKI",
+      "publishedAt": "2026-12-23T16:04:31.788Z",
+      "views": 836,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why do onions make you cry? #science #shorts",
+      "hook": "Why does an onion make you cry when it never touches your eyes?",
+      "experiment": "stick-figure",
+      "ratio": 5.07,
+      "verdict": "hit"
+    },
     {
       "id": "2026-12-22-nuclear-power-by-country-1970-to-2025",
       "topic": "Nuclear power by country, 1970 to 2025",
@@ -121,7 +158,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "How Japan went from nuclear giant to zero #nuclear #shorts",
-      "ratio": 0.02,
+      "ratio": 0.01,
       "verdict": "flop"
     },
     {
@@ -129,13 +166,13 @@
       "topic": "How a seat belt locks when you yank it (the retractor)",
       "url": "https://youtube.com/shorts/sMbYsgJyjxk",
       "publishedAt": "2026-12-22T19:41:05.669Z",
-      "views": 516,
+      "views": 515,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "How does a seat belt lock? #howitworks #shorts",
       "hook": "Why does your seat belt lock the second you yank it?",
-      "ratio": 4.47,
+      "ratio": 3.12,
       "verdict": "hit"
     },
     {
@@ -143,13 +180,13 @@
       "topic": "Why manhole covers are round (and can't fall in)",
       "url": "https://youtube.com/shorts/eKxBCVXCsYM",
       "publishedAt": "2026-12-22T16:31:17.061Z",
-      "views": 952,
+      "views": 953,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why are manhole covers round? #engineering #shorts",
       "hook": "Why are the manhole covers under your feet almost always round?",
-      "ratio": 8.24,
+      "ratio": 5.78,
       "verdict": "hit"
     },
     {
@@ -163,7 +200,7 @@
       "style": "diorama",
       "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
       "hook": "Why doesn't one fire set off every sprinkler in your building?",
-      "ratio": 8.49,
+      "ratio": 5.95,
       "verdict": "hit"
     },
     {
@@ -177,7 +214,7 @@
       "style": "diorama",
       "title": "What causes a heatwave? Melbourne at 41°C #science #shorts",
       "hook": "How does a city by the sea hit 106°F right before Christmas?",
-      "ratio": 0.49,
+      "ratio": 0.35,
       "verdict": "normal"
     },
     {
@@ -191,7 +228,7 @@
       "style": "diorama",
       "title": "Why do clocks go tick tock? #howitworks #shorts",
       "hook": "Why does your clock go tick, then tock?",
-      "ratio": 1.76,
+      "ratio": 1.23,
       "verdict": "normal"
     },
     {
@@ -205,7 +242,7 @@
       "style": "diorama",
       "title": "How does a gas pump know when to stop? #howitworks #shorts",
       "hook": "The pump can't see inside your tank. So how does it know when to stop?",
-      "ratio": 1.46,
+      "ratio": 1.02,
       "verdict": "normal"
     },
     {
@@ -213,8 +250,8 @@
       "topic": "Inside a woodpecker's head: how it hammers trees",
       "url": "https://youtube.com/shorts/Dbr_1sNkyYA",
       "publishedAt": "2026-12-22T06:16:12.045Z",
-      "views": 3,
-      "ratio": 0.03,
+      "views": 9,
+      "ratio": 0.05,
       "verdict": "flop"
     },
     {
@@ -222,10 +259,10 @@
       "topic": "What powers the world: electricity by source, 1985 to 2025",
       "url": "https://youtube.com/shorts/puy00n6ohlQ",
       "publishedAt": "2026-12-22T02:10:09.213Z",
-      "views": 6,
+      "views": 7,
       "kind": "data-race",
       "style": "data-race",
-      "ratio": 0.05,
+      "ratio": 0.04,
       "verdict": "flop"
     },
     {
@@ -239,7 +276,7 @@
       "style": "diorama",
       "title": "Why do bridges have metal teeth? #engineering #shorts",
       "hook": "Why do the bridges you drive over have metal teeth?",
-      "ratio": 1.39,
+      "ratio": 0.98,
       "verdict": "normal"
     },
     {
@@ -253,7 +290,7 @@
       "style": "diorama",
       "title": "Why are soda can bottoms curved? #science #shorts",
       "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
-      "ratio": 6.73,
+      "ratio": 4.71,
       "verdict": "hit"
     },
     {
@@ -268,7 +305,7 @@
       "title": "Why lightning hits the same place twice #science #shorts",
       "hook": "You've heard lightning never strikes the same place twice. Try 8 times in 24 minutes.",
       "experiment": "myth-busted",
-      "ratio": 0.12,
+      "ratio": 0.08,
       "verdict": "flop"
     },
     {
@@ -282,7 +319,7 @@
       "style": "diorama",
       "title": "Why airplane windows have 3 panes #aviation #shorts",
       "hook": "Why does your airplane window have 3 panes, and a tiny hole in the middle one?",
-      "ratio": 4.97,
+      "ratio": 3.48,
       "verdict": "hit"
     },
     {
@@ -290,28 +327,28 @@
       "topic": "Why car batteries die on cold mornings",
       "url": "https://youtube.com/shorts/39IVwdd1Ubo",
       "publishedAt": "2026-12-21T13:38:51.489Z",
-      "views": 39,
+      "views": 40,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why does your car battery die when it's cold? #shorts",
       "hook": "Your car battery loses about 60% of its strength at 0°F. Here's why.",
-      "ratio": 0.34,
-      "verdict": "normal"
+      "ratio": 0.24,
+      "verdict": "flop"
     },
     {
       "id": "2026-12-21-how-a-transformer-turns-7-200-volts-into",
       "topic": "How a transformer turns 7,200 volts into 120 (the gray can on the pole)",
       "url": "https://youtube.com/shorts/X4oPn2T8COM",
       "publishedAt": "2026-12-21T10:30:16.017Z",
-      "views": 50,
+      "views": 51,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "What does the gray can on a power pole do? #shorts",
       "hook": "Before that can on your pole: 7,200 volts. After it: 120 at your outlet.",
-      "ratio": 0.43,
-      "verdict": "normal"
+      "ratio": 0.31,
+      "verdict": "flop"
     },
     {
       "id": "2026-12-21-kinetic-sand-sliced-layer-by-layer-sunse",
@@ -323,7 +360,7 @@
       "series": "Oddly Satisfying",
       "style": "satisfying-slice",
       "title": "The last slice is the best one #satisfying #shorts",
-      "ratio": 7.67,
+      "ratio": 5.37,
       "verdict": "hit"
     },
     {
@@ -332,7 +369,7 @@
       "url": "https://youtube.com/shorts/1Y2SetiXl5o",
       "publishedAt": "2026-12-21T07:25:09.458Z",
       "views": 8,
-      "ratio": 0.07,
+      "ratio": 0.05,
       "verdict": "flop"
     },
     {
@@ -346,7 +383,7 @@
       "style": "diorama",
       "title": "How one volcano can chill Earth for centuries #shorts",
       "hook": "You think a volcano cools Earth for a year. Try centuries.",
-      "ratio": 0.61,
+      "ratio": 0.42,
       "verdict": "normal"
     },
     {
@@ -360,8 +397,8 @@
       "style": "diorama",
       "title": "How does an electric motor actually spin? #shorts",
       "hook": "Your fan, your blender and your car's windows all spin with this trick.",
-      "ratio": 4.28,
-      "verdict": "hit"
+      "ratio": 2.99,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-20-why-frozen-pipes-burst-where-there-is-no",
@@ -374,7 +411,7 @@
       "style": "diorama",
       "title": "Why frozen pipes burst where there's no ice #shorts",
       "hook": "When your pipes freeze, the burst happens where there's no ice. Here's why.",
-      "ratio": 0.03,
+      "ratio": 0.02,
       "verdict": "flop"
     },
     {
@@ -388,7 +425,7 @@
       "style": "diorama",
       "title": "How does a dishwasher clean with 3 gallons? #shorts",
       "hook": "Your dishwasher never fills up. So how do 3 gallons clean every plate?",
-      "ratio": 0.11,
+      "ratio": 0.08,
       "verdict": "flop"
     },
     {
@@ -396,13 +433,13 @@
       "topic": "Forces near Japan helped tear Baja California from Mexico (new study)",
       "url": "https://youtube.com/shorts/RsuX1NQ0KwU",
       "publishedAt": "2026-12-20T16:08:12.950Z",
-      "views": 7,
+      "views": 8,
       "kind": "trend",
       "series": "Explained in 60 Seconds",
       "style": "diorama",
       "title": "Japan helped rip Baja California off Mexico? #shorts",
       "hook": "Look at Baja on your map. Something 5,600 miles away helped tear it off Mexico.",
-      "ratio": 0.06,
+      "ratio": 0.05,
       "verdict": "flop"
     },
     {
@@ -422,14 +459,14 @@
       "topic": "How a chimney pulls smoke out of your house (the stack effect)",
       "url": "https://youtube.com/shorts/S15hkq5uDu0",
       "publishedAt": "2026-12-20T10:07:37.072Z",
-      "views": 46,
+      "views": 51,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "Why does fireplace smoke go UP the chimney? #shorts",
       "hook": "Why does your fireplace smoke go up the chimney instead of filling your living room?",
-      "ratio": 0.4,
-      "verdict": "normal"
+      "ratio": 0.31,
+      "verdict": "flop"
     },
     {
       "id": "2026-12-20-why-cars-hydroplane-on-wet-roads-and-wha",
@@ -442,7 +479,7 @@
       "style": "diorama",
       "title": "Why does your car float on a wet road? #shorts",
       "hook": "Why does your car float on a wet road? Your tires lost a fight with the water.",
-      "ratio": 0.02,
+      "ratio": 0.01,
       "verdict": "flop"
     },
     {
@@ -470,7 +507,7 @@
       "style": "diorama",
       "title": "How does an espresso machine work? #shorts",
       "hook": "Your espresso gets 4 times more pressure than your car tires. Here's why.",
-      "ratio": 0.05,
+      "ratio": 0.04,
       "verdict": "flop"
     },
     {
@@ -497,7 +534,7 @@
       "style": "diorama",
       "title": "Why only 41 screens can show Dune 3 on film #shorts",
       "hook": "Only 41 screens on Earth can show you Dune: Part Three on real film.",
-      "ratio": 0.02,
+      "ratio": 0.01,
       "verdict": "flop"
     },
     {
@@ -511,7 +548,7 @@
       "style": "diorama",
       "title": "What is the lub-dub sound your heart makes? #shorts",
       "hook": "Your heart beats 100,000 times a day. That thump you hear isn't the muscle.",
-      "ratio": 0.16,
+      "ratio": 0.12,
       "verdict": "flop"
     },
     {
@@ -551,7 +588,7 @@
       "kind": "satisfying",
       "style": "satisfying-slice",
       "title": "The crunch on the last slice #satisfying #shorts",
-      "ratio": 0.23,
+      "ratio": 0.16,
       "verdict": "flop"
     },
     {
@@ -565,7 +602,7 @@
       "style": "diorama",
       "title": "How does a solar panel make electricity? #shorts",
       "hook": "How does a sheet of glass on your roof turn sunlight into 400 watts?",
-      "ratio": 0.12,
+      "ratio": 0.08,
       "verdict": "flop"
     },
     {
@@ -579,7 +616,7 @@
       "style": "diorama",
       "title": "How does a smoke alarm know there is smoke? #shorts",
       "hook": "Why does your smoke alarm have a light aimed at nothing?",
-      "ratio": 0.7,
+      "ratio": 0.49,
       "verdict": "normal"
     },
     {
@@ -593,7 +630,7 @@
       "style": "diorama",
       "title": "Wind farms are moving mud under the sea #shorts",
       "hook": "How could wind farms move 1.5 million tons of mud under the sea?",
-      "ratio": 0.06,
+      "ratio": 0.04,
       "verdict": "flop"
     },
     {
@@ -607,7 +644,7 @@
       "style": "diorama",
       "title": "How does your foot stop a whole car? #shorts",
       "hook": "How does your foot stop a car going 60?",
-      "ratio": 0.04,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -621,33 +658,7 @@
       "style": "diorama",
       "title": "Why is your pine tree still green in December? #shorts",
       "hook": "Your oak tree is bare by December. Why is the pine next to it still green?",
-      "ratio": 0.48,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-18-galton-board-builds-a-bell-curve-sunset",
-      "topic": "Galton board builds a bell curve (sunset)",
-      "url": "https://youtube.com/shorts/Gcml0i680u0",
-      "publishedAt": "2026-12-18T13:26:43.216Z",
-      "views": 0,
-      "kind": "satisfying",
-      "style": "satisfying-galton",
-      "title": "Guess where the tallest stack lands #satisfying #shorts",
-      "ratio": 0,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-18-europa-clipper-slingshots-past-earth-on-",
-      "topic": "Europa Clipper slingshots past Earth on its way to Jupiter (December 2026)",
-      "url": "https://youtube.com/shorts/KPumXzf8rqs",
-      "publishedAt": "2026-12-18T10:14:49.014Z",
-      "views": 4,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "Why did a Jupiter probe just fly past Earth? #shorts",
-      "hook": "Why would a probe headed to Jupiter fly back past Earth first?",
-      "ratio": 0.03,
+      "ratio": 0.33,
       "verdict": "flop"
     }
   ]
