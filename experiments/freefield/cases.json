@@ -1,49 +1,49 @@
 {
- "_about": "Skinless cheetah reel, step 9: blunt claws, wider chase and throat hold clips.",
+ "_about": "Skinless cheetah reel, step 10: throat hold with the gazelle's whole body.",
  "fetch": {},
  "cases": [
   {
-   "id": "thg-1",
+   "id": "thb-1",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:bite.png",
-    "prompt": "The open jaws of this skinless cheetah anatomy model are now closed around the throat of a gazelle. The gazelle's tan and white furry neck and head hang from its mouth on the left side, head tilted down, eyes closed, horns visible. Clean, no blood, no wounds, photorealistic. Keep the cheetah's head, muscles, tendons, position, background and light the same.",
+    "image": "asset:thb.png",
+    "prompt": "Turn the rough painted tan and cream shape into the real neck, shoulder and body of the gazelle: smooth short tan fur, white throat and chest, soft natural folds and light. The gazelle hangs limp, its neck runs unbroken from its head, through the cheetah's closed jaws, down into its body at the bottom of the picture. The cheetah's closed mouth grips the gazelle's throat. One whole animal, no cut, no wounds, no blood. Keep the cheetah's head, muscles, tendons, the gazelle's head and horns, the background and light the same. Photorealistic wildlife photo.",
     "seed": 1
    }
   },
   {
-   "id": "thg-2",
+   "id": "thb-2",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:bite.png",
-    "prompt": "The open jaws of this skinless cheetah anatomy model are now closed around the throat of a gazelle. The gazelle's tan and white furry neck and head hang from its mouth on the left side, head tilted down, eyes closed, horns visible. Clean, no blood, no wounds, photorealistic. Keep the cheetah's head, muscles, tendons, position, background and light the same.",
+    "image": "asset:thb.png",
+    "prompt": "Turn the rough painted tan and cream shape into the real neck, shoulder and body of the gazelle: smooth short tan fur, white throat and chest, soft natural folds and light. The gazelle hangs limp, its neck runs unbroken from its head, through the cheetah's closed jaws, down into its body at the bottom of the picture. The cheetah's closed mouth grips the gazelle's throat. One whole animal, no cut, no wounds, no blood. Keep the cheetah's head, muscles, tendons, the gazelle's head and horns, the background and light the same. Photorealistic wildlife photo.",
     "seed": 2
    }
   },
   {
-   "id": "thg-3",
+   "id": "thb-3",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:bite.png",
-    "prompt": "The open jaws of this skinless cheetah anatomy model are now closed around the throat of a gazelle. The gazelle's tan and white furry neck and head hang from its mouth on the left side, head tilted down, eyes closed, horns visible. Clean, no blood, no wounds, photorealistic. Keep the cheetah's head, muscles, tendons, position, background and light the same.",
+    "image": "asset:thb.png",
+    "prompt": "Turn the rough painted tan and cream shape into the real neck, shoulder and body of the gazelle: smooth short tan fur, white throat and chest, soft natural folds and light. The gazelle hangs limp, its neck runs unbroken from its head, through the cheetah's closed jaws, down into its body at the bottom of the picture. The cheetah's closed mouth grips the gazelle's throat. One whole animal, no cut, no wounds, no blood. Keep the cheetah's head, muscles, tendons, the gazelle's head and horns, the background and light the same. Photorealistic wildlife photo.",
     "seed": 3
    }
   },
   {
-   "id": "thg-4",
+   "id": "thb-4",
    "app": "qwen-edit",
    "values": {
-    "image": "asset:bite.png",
-    "prompt": "The open jaws of this skinless cheetah anatomy model are now closed around the throat of a gazelle. The gazelle's tan and white furry neck and head hang from its mouth on the left side, head tilted down, eyes closed, horns visible. Clean, no blood, no wounds, photorealistic. Keep the cheetah's head, muscles, tendons, position, background and light the same.",
+    "image": "asset:thb.png",
+    "prompt": "Turn the rough painted tan and cream shape into the real neck, shoulder and body of the gazelle: smooth short tan fur, white throat and chest, soft natural folds and light. The gazelle hangs limp, its neck runs unbroken from its head, through the cheetah's closed jaws, down into its body at the bottom of the picture. The cheetah's closed mouth grips the gazelle's throat. One whole animal, no cut, no wounds, no blood. Keep the cheetah's head, muscles, tendons, the gazelle's head and horns, the background and light the same. Photorealistic wildlife photo.",
     "seed": 4
    }
   },
   {
-   "id": "hold1",
+   "id": "holb1",
    "app": "wan-i2v",
    "values": {
-    "image": "@case:thg-1",
-    "prompt": "Close side view, a skinless cheetah anatomy model holds a gazelle by the throat, its big red jaw muscles tighten and swell, it holds on and breathes through its nose, the gazelle hangs completely still with eyes closed, golden savanna behind, no blood, photorealistic",
+    "image": "@case:thb-1",
+    "prompt": "Close view, a skinless cheetah anatomy model grips a gazelle by the throat and holds on, its big red jaw and neck muscles tighten and swell, its ears flick, it breathes through its nose, the gazelle's whole body hangs limp and still, golden savanna behind, no blood, photorealistic",
     "width": 576,
     "height": 1024,
     "frames": 81,
@@ -52,19 +52,19 @@
    "preset": "fast"
   },
   {
-   "id": "hold1-2x",
+   "id": "holb1-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:hold1",
+    "clip": "@case:holb1",
     "seed": 42
    }
   },
   {
-   "id": "hold2",
+   "id": "holb2",
    "app": "wan-i2v",
    "values": {
-    "image": "@case:thg-2",
-    "prompt": "Close side view, a skinless cheetah anatomy model holds a gazelle by the throat, its big red jaw muscles tighten and swell, it holds on and breathes through its nose, the gazelle hangs completely still with eyes closed, golden savanna behind, no blood, photorealistic",
+    "image": "@case:thb-2",
+    "prompt": "Close view, a skinless cheetah anatomy model grips a gazelle by the throat and holds on, its big red jaw and neck muscles tighten and swell, its ears flick, it breathes through its nose, the gazelle's whole body hangs limp and still, golden savanna behind, no blood, photorealistic",
     "width": 576,
     "height": 1024,
     "frames": 81,
@@ -73,19 +73,19 @@
    "preset": "fast"
   },
   {
-   "id": "hold2-2x",
+   "id": "holb2-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:hold2",
+    "clip": "@case:holb2",
     "seed": 42
    }
   },
   {
-   "id": "hold3",
+   "id": "holb3",
    "app": "wan-i2v",
    "values": {
-    "image": "@case:thg-3",
-    "prompt": "Close side view, a skinless cheetah anatomy model holds a gazelle by the throat, its big red jaw muscles tighten and swell, it holds on and breathes through its nose, the gazelle hangs completely still with eyes closed, golden savanna behind, no blood, photorealistic",
+    "image": "@case:thb-3",
+    "prompt": "Close view, a skinless cheetah anatomy model grips a gazelle by the throat and holds on, its big red jaw and neck muscles tighten and swell, its ears flick, it breathes through its nose, the gazelle's whole body hangs limp and still, golden savanna behind, no blood, photorealistic",
     "width": 576,
     "height": 1024,
     "frames": 81,
@@ -94,94 +94,31 @@
    "preset": "fast"
   },
   {
-   "id": "hold3-2x",
+   "id": "holb3-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:hold3",
+    "clip": "@case:holb3",
     "seed": 42
    }
   },
   {
-   "id": "pawb1",
+   "id": "holb4",
    "app": "wan-i2v",
    "values": {
-    "image": "asset:pawg.png",
-    "prompt": "Ground level slow motion macro, the paw with short thick blunt rounded claws lifts, slams down and presses its blunt claws into the dry dirt, tendons and muscles tighten, clods of earth and dust burst up as it pushes off",
+    "image": "@case:thb-4",
+    "prompt": "Close view, a skinless cheetah anatomy model grips a gazelle by the throat and holds on, its big red jaw and neck muscles tighten and swell, its ears flick, it breathes through its nose, the gazelle's whole body hangs limp and still, golden savanna behind, no blood, photorealistic",
     "width": 576,
     "height": 1024,
     "frames": 81,
-    "seed": 61
+    "seed": 54
    },
    "preset": "fast"
   },
   {
-   "id": "pawb1-2x",
+   "id": "holb4-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:pawb1",
-    "seed": 42
-   }
-  },
-  {
-   "id": "pawb2",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:pawg.png",
-    "prompt": "Ground level slow motion macro, the paw with short thick blunt rounded claws lifts, slams down and presses its blunt claws into the dry dirt, tendons and muscles tighten, clods of earth and dust burst up as it pushes off",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 62
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "pawb2-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:pawb2",
-    "seed": 42
-   }
-  },
-  {
-   "id": "chw1",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:chw.png",
-    "prompt": "Side tracking shot, a skinless cheetah anatomy model of deep red muscle and white tendons chases a gazelle at full sprint to the right, the gazelle gallops ahead, the cheetah stretches and folds right behind it with its head level and eyes locked on the gazelle, dust flies, the camera tracks alongside at the same speed so both animals stay in frame, dry plain rushes past, photorealistic",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 71
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "chw1-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:chw1",
-    "seed": 42
-   }
-  },
-  {
-   "id": "chw2",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:chw.png",
-    "prompt": "Side tracking shot, a skinless cheetah anatomy model of deep red muscle and white tendons chases a gazelle at full sprint to the right, the gazelle gallops ahead, the cheetah stretches and folds right behind it with its head level and eyes locked on the gazelle, dust flies, the camera tracks alongside at the same speed so both animals stay in frame, dry plain rushes past, photorealistic",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 72
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "chw2-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:chw2",
+    "clip": "@case:holb4",
     "seed": 42
    }
   }
