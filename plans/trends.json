@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T02:31:38.885Z",
+  "fetchedAt": "2026-12-26T08:29:12.647Z",
   "geos": [
     "US",
     "GB",
@@ -8,289 +8,122 @@
   ],
   "trends": [
     {
-      "title": "donte divincenzo",
-      "traffic": 400,
+      "title": "sa vs eng",
+      "traffic": 11500,
       "news": [
         {
-          "title": "Timberwolves' Donte DiVincenzo set for Christmas Day return from Achilles tear",
-          "url": "https://www.dazn.com/en-CA/news/basketball/timberwolves-donte-divincenzo-christmas-return-achilles-injury/1vc5t2ne1sbqj1qgdk2di4ys2u",
-          "source": "DAZN"
+          "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+          "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
+          "source": "BBC"
         },
         {
-          "title": "Donte DiVincenzo rejoins the Timberwolves for Christmas, 8 months after tearing his Achilles tendon",
-          "url": "https://www.thestar.com/sports/basketball/donte-divincenzo-rejoins-the-timberwolves-for-christmas-8-months-after-tearing-his-achilles-tendon/article_f08ab0ed-c5a3-5808-a4c6-de2db00d89e5.html",
-          "source": "Toronto Star"
+          "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+          "source": "Cricinfo"
         },
         {
-          "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
-          "url": "https://www.tsn.ca/nba/article/divincenzo-and-one-of-the-fastest-achilles-recoveries-in-nba-history-n1-50868864/",
-          "source": "TSN"
+          "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+          "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
+          "source": "Yahoo Sports"
         }
       ],
       "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "title": "dean wade",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "The Sixers have a Nick Nurse problem",
-          "url": "https://www.basketballnetwork.net/latest-news/the-sixers-have-a-nick-nurse-problem",
-          "source": "Basketball Network"
-        },
-        {
-          "title": "3 Glaring Issues Plaguing 76ers This Season",
-          "url": "https://www.si.com/nba/76ers/onsi/3-glaring-issues-plaguing-76ers-this-season-01man3ddpy80",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Bleacher Report Makes Stunning Assessment About the Philadelphia 76ers Starting Lineup",
-          "url": "https://heavy.com/sports/nba/philadelphia-76ers/bleacher-report-makes-stunning-assessment-about-the-philadelphia-76ers-starting-lineup/",
-          "source": "Heavy.com"
-        }
-      ],
-      "geos": [
+        "US",
         "GB",
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "aaron donald",
+      "title": "artificial intelligence",
+      "traffic": 600,
+      "news": [
+        {
+          "title": "A Sonnet for Another Machine",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+          "source": "OpenAI"
+        },
+        {
+          "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
+          "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "The Bizarre Wedding Where AI Agents Kissed, Danced and Got Back to Work",
+          "url": "https://www.wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a",
+          "source": "WSJ"
+        }
+      ],
+      "geos": [
+        "US",
+        "GB"
+      ]
+    },
+    {
+      "title": "kellie bright on danny dyer",
       "traffic": 20000,
       "news": [
         {
-          "title": "Seattle Seahawks wide receiver Rashid Shaheed's botched punt return catch is recovered by the home team",
-          "url": "https://www.nfl.com/videos/rashid-shaheed-s-botched-punt-return-catch-is-recovered-by-the-home-team",
-          "source": "NFL.com"
+          "title": "Danny Dyer returns to EastEnders and reunites with Linda in Xmas special",
+          "url": "https://www.thesun.co.uk/tv/41505040/danny-dyer-returns-eastenders-linda/",
+          "source": "The Sun"
         },
         {
-          "title": "NFL playoff picture: How the Vikings can clinch a playoff spot in Week 16",
-          "url": "https://www.sbnation.com/nfl/1140700/minnesota-vikings-playoff-picture-clinching-scenarios-tiebreakers-week-16",
-          "source": "SB Nation"
+          "title": "Mick's fate 'confirmed' in EastEnders as Janine finally reveals the truth",
+          "url": "https://metro.co.uk/2026/12/24/micks-fate-confirmed-eastenders-janine-finally-reveals-truth-29861754/",
+          "source": "Metro.co.uk"
         },
         {
-          "title": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
-          "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-          "source": "ESPN"
+          "title": "EastEnders airs Danny Dyer return as Mick Carter in Christmas cliffhanger",
+          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-danny-dyer-mick-carter-christmas-2026-return-kat-moon-max-branning-newsupdate/",
+          "source": "Radio Times"
         }
       ],
       "geos": [
-        "US"
+        "GB"
       ]
     },
     {
-      "title": "mixon",
+      "title": "south africa vs england",
       "traffic": 5000,
       "news": [
         {
-          "title": "Seahawks elevate RB Joe Mixon off practice squad to play vs. Rams",
-          "url": "https://www.espn.com/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-          "source": "ESPN"
+          "title": "South Africa vs England LIVE: Second Test, day one, Centurion - cricket score & updates",
+          "url": "https://www.bbc.com/sport/cricket/live/c992817ynjlt",
+          "source": "BBC"
         },
         {
-          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
-          "source": "NBC Sports"
+          "title": "SA vs ENG 2026/27, SA vs ENG 2nd Test Match Preview - Can upbeat England breach South Africa's fortress?",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/match-preview",
+          "source": "Cricinfo"
         },
         {
-          "title": "“Feels Like an Absolute Set Up,” “This Gotta Be a Joke”: Fans Disappointed as Seahawks Reportedly Turn to Joe Mixon Over Emanuel Wilson for Week 16 Clash vs. Rams",
-          "url": "https://sports.yahoo.com/nfl/articles/feels-absolute-set-gotta-joke-223659703.html",
+          "title": "SA vs ENG 2nd Test 2026 live scorecard, toss winner, winning probability, result and highlights from Centurion",
+          "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-2nd-test-071537902.html",
           "source": "Yahoo Sports"
         }
       ],
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "title": "peso mexicano",
+      "title": "kick",
       "traffic": 2000,
       "news": [
         {
-          "title": "Así está el dólar en México hoy: tipo de cambio y cotizaciones en bancos",
-          "url": "https://www.dallasnews.com/espanol/al-dia/mexico/article/precio-dolar-mexico-hoy-viernes-25-diciembre-2026-22597332.php",
-          "source": "Dallas News"
+          "title": "The Chicago Bears field an onside kick during the fourth quarter of their game Friday, Dec. 25, 2026 at Soldier Field in",
+          "url": "https://www.reutersconnect.com/item/the-chicago-bears-field-an-onside-kick-during-the-fourth-quarter-of-their-game-friday-dec-25-2026-at-soldier-field-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2NjE2MjA",
+          "source": "Reuters Connect"
         },
         {
-          "title": "Precio del dólar HOY viernes 25 de diciembre de 2026: Así cotiza el tipo de cambio en México",
-          "url": "https://www.milenio.com/negocios/precio-del-dolar-hoy-25-diciembre-2026-a-cuanto-cotiza-en-vivo-atm",
-          "source": "Milenio"
-        },
-        {
-          "title": "Precio del dólar hoy en México: cotización de apertura del 25 de diciembre",
-          "url": "https://www.infobae.com/mexico/2026/12/25/precio-del-dolar-hoy-en-mexico-cotizacion-de-apertura-del-25-de-diciembre/",
-          "source": "Infobae"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "finlande missile russe",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "La Finlande suspecte une nouvelle violation russe de son espace aérien",
-          "url": "https://www.lapresse.ca/international/europe/2026-12-25/la-finlande-suspecte-une-nouvelle-violation-russe-de-son-espace-aerien.php",
-          "source": "La Presse"
-        },
-        {
-          "title": "Carney condamne l’intrusion dans l’espace aérien finlandais",
-          "url": "https://www.latribune.ca/actualites/politique/2026/12/25/carney-condamne-l-intrusion-dans-l-espace-aerien-finlandais-DGZHMRXOG5H5XFOZ2AG3DLGENA/",
-          "source": "La Tribune"
-        },
-        {
-          "title": "EN DIRECT, guerre en Ukraine : la Finlande convoque l’ambassadeur russe après la « grave et exceptionnelle violation » de son espace aérien",
-          "url": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html",
-          "source": "Le Monde.fr"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "cam skattebo",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Lions must stop 'bowling ball' Cam Skattebo to beat New York Giants",
-          "url": "https://www.charlotteobserver.com/sports/article318715182.html",
-          "source": "Charlotte Observer"
-        },
-        {
-          "title": "Giants Insider Reveals Cam Skattebo Plans Before Browns Game",
-          "url": "https://www.newsbreak.com/news/5081629597041-giants-insider-reveals-cam-skattebo-plans-before-browns-game",
-          "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Cam Skattebo practices in full Thursday",
-          "url": "https://sports.yahoo.com/nfl/articles/cam-skattebo-practices-full-thursday-222113832.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "jason statham movies",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Jason Statham Takes on a ‘Tulsa King’ Star in Free Streaming’s Newest Thriller",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/jason-statham-takes-tulsa-king-101512736.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Homefront Arrives on Plex for Free Streaming January 1",
-          "url": "https://peradaban.id/en/homefront-free-streaming-plex",
-          "source": "Peradaban.id"
-        },
-        {
-          "title": "Jason Statham Meets 'Reacher' in 100-Minute Action Thriller That Shoots Onto Netflix Next Month",
-          "url": "https://www.imdb.com/news/ni66156533/?ref_=int_nwr_4",
-          "source": "IMDb"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "clima para amanhã",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Previsão do tempo em Manaus indica máxima de 32 °C",
-          "url": "https://diario.dopovo.com.br/2026/12/25/previsao-do-tempo-manaus-am-2026-12-25/",
-          "source": "Jornal Diário do Povo"
-        },
-        {
-          "title": "Manaus terá domingo de calor intenso, com máxima de 33°C e pancadas de chuva",
-          "url": "https://www.portalmarcossantos.com.br/2026/12/20/previsao-tempo-manaus-domingo-calor-chuva-passageira/",
-          "source": "Portal do Marcos Santos"
-        },
-        {
-          "title": "Previsão do tempo em Manaus hoje: veja como fica o clima nesta sexta-feira",
-          "url": "https://www.terra.com.br/noticias/previsao-do-tempo/previsao-do-tempo-em-manaus-hoje-veja-como-fica-o-clima-nesta-sexta-feira,f59f4796b2cc2648906a6634161e60cdevoxn4s8.html",
-          "source": "Terra"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "shai gilgeous-alexander",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Shai Gilgeous-Alexander’s Debut Nike Sneaker Has Landed",
-          "url": "https://www.gq.com/story/nike-shai-002-debut-12-25-2026",
-          "source": "GQ"
-        },
-        {
-          "title": "SGA Unveils Nike Shai 002, Thunder Star's 2nd Signature Shoe with Brand, in New Photos",
-          "url": "https://bleacherreport.com/articles/25549050-sga-unveils-nike-shai-002-thunder-stars-2nd-signature-shoe-brand-new-photos",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
-          "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697/",
-          "source": "WWD"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "sam darnold",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Seattle Seahawks wide receiver Rashid Shaheed's botched punt return catch is recovered by the home team",
-          "url": "https://www.nfl.com/videos/rashid-shaheed-s-botched-punt-return-catch-is-recovered-by-the-home-team",
+          "title": "Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks",
+          "url": "https://www.nfl.com/news/christmas-tripleheader-what-we-learned-from-packers-bears-bills-broncos-rams-seahawks",
           "source": "NFL.com"
         },
         {
-          "title": "Lions forge into first-place tie in NFC North, complete season sweep of Vikings",
-          "url": "https://www.espn.com/nfl/story/_/id/50810794/lions-beat-vikings-nfc-north-showdown-jahmyr-gibbs-pass-rush",
-          "source": "ESPN"
-        },
-        {
-          "title": "NFL roundup: Gibbs sparks Lions over Vikings; Rams eliminate Cowboys from playoff race",
-          "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-sunday-football-scores",
-          "source": "The Guardian"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "rudy gobert",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Anthony Davis is an upgrade over Rudy Gobert, but Timberwolves are right to avoid a trade",
-          "url": "https://dunkingwithwolves.com/anthony-davis-is-an-upgrade-over-rudy-gobert-but-timberwolves-are-right-to-avoid-a-trade",
-          "source": "Dunking with Wolves"
-        },
-        {
-          "title": "New Rudy Gobert Rumors on Wolves' Contract Stance Ahead of NBA Trade Deadline",
-          "url": "https://bleacherreport.com/articles/25548431-new-rudy-gobert-rumors-wolves-contract-stance-ahead-nba-trade-deadline",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Cavaliers Discussed Anthony Davis Trade, but Price Was Too High",
-          "url": "https://bvmsports.com/2026/12/23/cavaliers-discussed-anthony-davis-trade-but-price-was-too-high/",
-          "source": "BVM Sports"
+          "title": "Will the Packers game vs Bears be on local TV? Where to watch, time",
+          "url": "https://www.jsonline.com/story/sports/nfl/packers/2026/12/24/packer-vs-bears-christmas-start-time-where-to-watch-tv-channel/93369731007/",
+          "source": "Milwaukee Journal Sentinel"
         }
       ],
       "geos": [
@@ -298,23 +131,23 @@
       ]
     },
     {
-      "title": "timberwolves vs thunder",
-      "traffic": 500,
+      "title": "football on tv today",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Christmas Day Matchup Reminds Thunder How Far They Have Fallen",
-          "url": "https://www.si.com/nba/thunder/onsi/christmas-day-matchup-reminds-thunder-how-far-they-have-fallen",
-          "source": "Sports Illustrated"
+          "title": "NFL money line best bets and prop picks for Christmas Gameday live on Netflix including Bills @ Broncos",
+          "url": "https://www.sportinglife.com/nfl/news/nfl-money-line-best-bets-and-prop-picks-for-christmas-gameday-live-on-netflix-including-bills-broncos/236213",
+          "source": "Sporting Life"
         },
         {
-          "title": "OKC Thunder vs. Minnesota Timberwolves Live NBA Updates, Scores and Highlights",
-          "url": "https://bleacherreport.com/liveblogs/25548974-okc-thunder-vs-minnesota-timberwolves-live-nba-updates-scores-and-highlights",
-          "source": "Bleacher Report"
+          "title": "From 1971 to 2026 tripleheader for the ages, a look at history and future of NFL on Christmas",
+          "url": "https://www.nfl.com/news/from-1971-to-2026-tripleheader-for-the-ages-a-look-at-history-and-future-of-nfl-on-christmas",
+          "source": "NFL.com"
         },
         {
-          "title": "Wolves Host OKC in First Home Christmas Game | Daily Howl",
-          "url": "https://twolvesblog.com/daily-howl-2026-12-25/",
-          "source": "twolvesblog.com"
+          "title": "What Time Are The 2026 NFL Christmas Day Games? Here’s Where To Watch",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/25/nfl-christmas-day-football-is-back-with-three-big-matchups-on-netflix-and-fox/",
+          "source": "Forbes"
         }
       ],
       "geos": [
@@ -322,61 +155,71 @@
       ]
     },
     {
-      "title": "boxing day snowfall regions uk",
-      "traffic": 500,
+      "title": "cyber attacks",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Met Office names 15 areas facing snow on Boxing Day - full list",
-          "url": "https://www.express.co.uk/news/weather/2277003/met-office-names-15-areas-snow-boxing-day-full-list",
-          "source": "Daily Express"
+          "title": "Bank of Canada says cash withdrawals ‘over and above regular holiday demand’",
+          "url": "https://globalnews.ca/news/12205141/canada-bank-withdrawal-advice/",
+          "source": "Global News"
         },
         {
-          "title": "Temperatures could break century-old record on Christmas Day",
-          "url": "https://news.sky.com/story/wet-and-windy-start-to-week-expected-while-christmas-day-somewhat-uncertain-met-office-says-13625970",
-          "source": "Sky News"
+          "title": "Why some Canadian banks have run low on cash this week",
+          "url": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
+          "source": "CBC"
         },
         {
-          "title": "UK weather: Met Office ice warning as snow forecast for Christmas week",
-          "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
-          "source": "BBC"
+          "title": "Are cashless businesses going out of style? What experts think",
+          "url": "https://www.thestar.com/business/cashless-businesses-need-to-rethink-payment-model-amid-ai-enabled-cyberattacks-experts-say/article_39712109-0f02-4c72-ab06-bf4de4fb0260.html",
+          "source": "Toronto Star"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "hm",
-      "traffic": 500,
+      "title": "indigo",
+      "traffic": 2000,
       "news": [
         {
-          "title": "HandM exits Syre partnership after strategic disagreement",
-          "url": "https://www.retailsector.co.uk/746438-hm-sells-its-stake-in-textile-recycling-start-up-syre/",
-          "source": "Retail Sector"
+          "title": "Mumbai airport: Woman alleges sexual harassment while boarding IndiGo flight",
+          "url": "https://www.mid-day.com/mumbai/mumbai-news/article/delhi-woman-alleges-sexual-harassment-while-boarding-indigo-flight-at-mumbai-airport-questions-response-23665585",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "Delhi woman alleges sexual harassment on IndiGo flight in Mumbai",
+          "url": "https://www.newsbytesapp.com/news/india/delhi-woman-alleges-sexual-harassment-on-indigo-flight-in-mumbai/tldr",
+          "source": "NewsBytes"
+        },
+        {
+          "title": "Woman Alleges Sexual Harassment Before Boarding IndiGo Flight At Mumbai Airport; Airline Responds",
+          "url": "https://www.news18.com/viral/woman-says-she-was-sexually-harassed-before-boarding-indigo-flight-at-mumbai-airport-i-have-never-felt-so-helpless-ws-l-10476449.html",
+          "source": "News18"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "harriet sperling sandringham christmas",
-      "traffic": 500,
+      "title": "qantas flights",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Harriet Sperling Looks Elegant in Velvet Plum Dress for Her Royal Christmas Debut",
-          "url": "https://www.townandcountrymag.com/society/tradition/a74791698/harriet-sperling-royal-christmas-debut-2026-outfit-photos/",
-          "source": "Town & Country Magazine"
+          "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
+          "url": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "Royal Newlyweds Peter Phillips and Harriet Make Christmas Day Debut 6 Months After Wedding",
-          "url": "https://people.com/peter-phillips-harriet-phillips-royal-christmas-debut-6-months-after-royal-wedding-12403816",
-          "source": "People.com"
+          "title": "Update as Qantas pilot strike continues",
+          "url": "https://www.news.com.au/travel/travel-updates/qantaslink-cancellations-appear-to-ease-for-boxing-day-as-pilot-strike-nears-end/news-story/cc57d0aa3ea53e7e45a22f840694049e",
+          "source": "News.com.au"
         },
         {
-          "title": "Kate Middleton's royal Christmas gift that ‘could have gone horribly wrong’",
-          "url": "https://www.hola.com/us/royals/20261222942610/kate-middleton-royal-christmas-gift-horribly-wrong/",
-          "source": "HOLA"
+          "title": "Travellers disrupted as more Qantas flights axed amid pilots’ strike",
+          "url": "https://www.theaustralian.com.au/nation/more-qantas-flights-scrapped-across-melbourne-and-brisbane-as-pilot-industrial-action-continues/news-story/188d7c77e8fd8926e60cbbf77342ce62",
+          "source": "The Australian"
         }
       ],
       "geos": [
@@ -384,71 +227,47 @@
       ]
     },
     {
-      "title": "robotaxi",
-      "traffic": 200,
+      "title": "six vs hea",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Get-a-Waymo 2: S.F. burglary suspects used a robotaxi to flee — again",
-          "url": "https://www.sfchronicle.com/crime/article/waymo-getaway-car-sf-burglary-suspects-22586439.php",
-          "source": "San Francisco Chronicle"
+          "title": "Sydney Sixers v Brisbane Heat: match preview",
+          "url": "https://www.cricket.com.au/news/4627870/sydney-sixers-v-brisbane-heat-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+          "source": "cricket.com.au"
         },
         {
-          "title": "SF Mailroom Burglary: Suspects Fled in Waymo Robotaxi",
-          "url": "https://hoodline.com/2026/12/mason-street-mailroom-raid-marks-second-sf-robotaxi-getaway-this-year/",
-          "source": "Hoodline"
+          "title": "Sixers vs Heat LIVE: 'Why's he asking him?!' Gun's cheeky advice for rival bowler after wild start",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/sixers-v-heat-bbl-live/1qqvg2j2xkhji1k9dgr0dbnihv",
+          "source": "Fox Sports"
         },
         {
-          "title": "SF burglars use self-driving Waymo as getaway car in brazen heist — and it’s not the first time",
-          "url": "https://nypost.com/2026/12/25/us-news/bay-area-thieves-using-waymo-robotaxis-to-flee-brazen-crimes/",
-          "source": "New York Post"
+          "title": "Big Bash League (BBL16): Sixers vs Heat Betting Tips",
+          "url": "https://www.beforeyoubet.com.au/big-bash-league-bbl16-sixers-vs-heat-betting-tips",
+          "source": "Before You Bet"
         }
       ],
       "geos": [
-        "US"
+        "AU"
       ]
     },
     {
-      "title": "pamela anderson",
-      "traffic": 200,
+      "title": "is aldi open today",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
-          "url": "https://sg.news.yahoo.com/alix-earle-references-pamela-anderson-153841248.html",
-          "source": "Yahoo News Singapore"
-        },
-        {
-          "title": "Alix Earle’s New Pamela Anderson-Inspired Bangs Are the It-Girl Style of 2027",
-          "url": "https://swimsuit.si.com/beauty/alix-earle-new-pamela-anderson-inspired-bangs",
-          "source": "Sports Illustrated Swimsuit"
-        },
-        {
-          "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
-          "url": "https://wwd.com/pop-culture/celebrity-news/alix-earle-references-pamela-anderson-wispy-bangs-1239510905/",
-          "source": "WWD"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "food places open near me",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "These stores and restaurants will be open on Christmas Day 2026",
-          "url": "https://www.wusa9.com/article/news/nation-world/stores-restaurants-open-christmas-day-2026/507-53d5dd8a-76c1-4f02-944f-99a390261b15",
-          "source": "WUSA9"
-        },
-        {
-          "title": "What fast food restaurants are open Christmas Day",
-          "url": "https://www.newsnationnow.com/us-news/holidays/fast-food-restaurants-open-christmas-day/",
-          "source": "NewsNation"
-        },
-        {
-          "title": "Which restaurants are open on Christmas? See the list",
-          "url": "https://www.usatoday.com/story/food/dining/openings-closings/2026/12/23/restaurants-open-christmas-2026/93194602007/",
+          "title": "Need groceries on Christmas Day? See which stores are closed",
+          "url": "https://www.usatoday.com/story/grocery/stores/2026/12/24/christmas-day-grocery-store-run-see-whats-closed/93310833007/",
           "source": "USA Today"
+        },
+        {
+          "title": "Here’s what stores are open, and which ones are closed, on Christmas Day",
+          "url": "https://apnews.com/article/christmas-store-closings-retailers-holiday-76570c0bb03e54737b1150714e5f95d5",
+          "source": "AP News"
+        },
+        {
+          "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more.",
+          "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
+          "source": "CBS News"
         }
       ],
       "geos": [
@@ -456,167 +275,186 @@
       ]
     },
     {
-      "title": "boxing day sales 2026 uk",
-      "traffic": 200,
+      "title": "western sydney wanderers fc vs newcastle jets",
+      "traffic": 1000,
       "news": [
         {
-          "title": "All of the major supermarkets and shops closed on Boxing Day – full list",
-          "url": "https://www.mirror.co.uk/money/shopping-deals/boxing-day-shop-closures-2026-37992260",
-          "source": "The Mirror"
+          "title": "By the Numbers: Wanderers v Canberra United",
+          "url": "https://wswanderersfc.com.au/news/by-the-numbers-wanderers-v-canberra-united/",
+          "source": "Western Sydney Wanderers"
         },
         {
-          "title": "Aldi opening hours for Christmas 2026",
-          "url": "https://www.independent.co.uk/bulletin/lifestyle/aldi-christmas-opening-times-hours-2026-b3107992.html",
-          "source": "The Independent"
+          "title": "Western Sydney Wanderers v Canberra United | Ninja A-League Preview | Matchweek 9",
+          "url": "https://aleagues.com.au/videos/id/western-sydney-wanderers-v-canberra-united-ninja-a-league-preview-matchweek-9/6410029034112/",
+          "source": "A-Leagues"
         },
         {
-          "title": "Every supermarket and shop staying closed on Boxing Day 2026",
-          "url": "https://www.express.co.uk/life-style/life/2275305/supermarket-shop-boxing-day-closures-2026",
-          "source": "Daily Express"
+          "title": "ALW MATCH PREVIEW: MW7 vs Western Sydney Wanderers",
+          "url": "https://newcastlejetsfc.com.au/news/alw-match-preview-mw8-vs-canberra-united/",
+          "source": "Newcastle Jets"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "pat bryant",
-      "traffic": 200,
+      "title": "shane van gisbergen",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Pat Bryant Joins NFL Elite With Three Straight Strong Games",
-          "url": "https://cwibc.co.id/en/pat-bryant-nfl-breakout-streak",
-          "source": "cwibc.co.id"
+          "title": "Shane van Gisbergen’s warning to Supercars stars eyeing NASCAR",
+          "url": "https://speedcafe.com/nascar-news-2026-cup-series-shane-van-gisbergen-advice-supercars-drivers-broc-feeney-matt-payne/",
+          "source": "Speedcafe.com"
         },
         {
-          "title": "Young Broncos WR in ‘Elite Company’ Could Sting Bills on Christmas Day",
-          "url": "https://sports.yahoo.com/nfl/articles/young-broncos-wr-elite-company-174403851.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Pat Bryant continues late-season heroics in win",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/pat-bryant-continues-late-season-heroics-in-win",
-          "source": "NBC Sports"
+          "title": "SUMMER GRILL: SVG opens up on Trackhouse contract conundrum",
+          "url": "https://speedcafe.com/summer-grill-2026-nascar-news-shane-van-gisbergen-interview-season-review-trackhouse-racing-future-contract/",
+          "source": "Speedcafe.com"
         }
       ],
       "geos": [
-        "GB"
+        "AU"
       ]
     },
     {
-      "title": "matthew stafford",
-      "traffic": 200,
+      "title": "jockey",
+      "traffic": 1000,
       "news": [
         {
-          "title": "NFL: when Christmas has to wait for the players to return",
-          "url": "https://www.dazn.com/en-CA/news/football/nfl-christmas-players-families-festivities-travel/70nzlnzycyj910h9kezr6scgw",
-          "source": "DAZN"
+          "title": "‘Beyond bizarre’: Two jockeys hospitalised after rare incident",
+          "url": "https://www.nine.com.au/sport/horse-racing/news-andrew-adkins-tom-sherry-jockeys-injured-fall-whip-stolen-video-20261226-p61oud.html",
+          "source": "Nine.com.au"
         },
         {
-          "title": "NFL player Matthew Stafford told his daughters he called Santa to reschedule their Christmas gift delivery",
-          "url": "https://ew.com/matthew-stafford-told-his-kids-he-called-santa-to-reschedule-christmas-12411916",
-          "source": "Entertainment Weekly"
+          "title": "Whip grab overshadows falls as Lloyd grows premiership lead with treble",
+          "url": "https://www.smh.com.au/sport/racing/whip-grab-overshadows-falls-as-lloyd-grows-premiership-lead-with-treble-20261226-p61oth.html",
+          "source": "SMH.com.au"
         },
         {
-          "title": "Matthew Stafford's wife Kelly shares concerning news ahead of Rams vs. Seahawks Xmas showdown",
-          "url": "https://www.sportskeeda.com/nfl/news-matthew-stafford-s-wife-kelly-shares-concerning-news-ahead-rams-vs-seahawks-xmas-showdown",
-          "source": "Sportskeeda"
+          "title": "Adkins and Sherry escape serious injury in Randwick falls",
+          "url": "https://www.justhorseracing.com.au/news/australian-racing/adkins-and-sherry-escape-serious-injury-in-randwick-falls/922104",
+          "source": "Just Horse Racing"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "blake corum",
-      "traffic": 200,
+      "title": "michael hussey",
+      "traffic": 500,
       "news": [
         {
-          "title": "Blake Corum Leads Rams Backfield as Kyren Williams Loses Ground",
-          "url": "https://cwibc.co.id/en/corum-williams-rams-backfield-week16",
-          "source": "cwibc.co.id"
+          "title": "Australia avoid a Boxing Day financial disaster, but can’t prevent another top-order fizzer",
+          "url": "https://www.theage.com.au/sport/cricket/australia-avoid-a-boxing-day-financial-disaster-but-can-t-prevent-another-top-order-fizzer-20261226-p61otu.html",
+          "source": "The Age"
         },
         {
-          "title": "Blake Corum Emerges as 2026 Fantasy Football Steal",
-          "url": "https://sports.yahoo.com/general/videos/blake-corum-emerges-2026-fantasy-161314243.html",
-          "source": "Yahoo Sports"
+          "title": "Australia avoid a Boxing Day financial disaster, but can’t prevent another top-order fizzer",
+          "url": "https://www.smh.com.au/sport/cricket/australia-avoid-a-boxing-day-financial-disaster-but-can-t-prevent-another-top-order-fizzer-20261226-p61otu.html",
+          "source": "SMH.com.au"
         },
         {
-          "title": "Blake Nolan Corum Week 16 Preview vs. the Seahawks",
-          "url": "https://foxsports990.iheart.com/content/2026-12-24-blake-nolan-corum-week-16-preview-vs-the-seahawks/",
-          "source": "Fox Sports 990"
+          "title": "Australians look to turn tide at the G",
+          "url": "https://www.theaustralian.com.au/sport/cricket-crack-on-and-make-four-changes/news-story/e7fc1a5f270668be6c346acd635a242f",
+          "source": "The Australian"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "meghan markle",
+      "title": "noah jupe",
       "traffic": 200,
       "news": [
         {
-          "title": "‘Hope you find time’: Meghan’s message after King’s Christmas broadcast",
-          "url": "https://www.news24.com.au/lifestyle/celebrity-life/hope-you-find-time-meghan-markles-as-ever-shares-festive-message-after-king-charles-christmas-broadcast/news-story/25ebfa540e8886fad4cb7efddcb8e345",
-          "source": "News24"
+          "title": "Avengers: Secret Wars leak confirms A Quiet Place star Noah Jupe's role",
+          "url": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-leak-confirms-role-of-a-quiet-places-noah-jupe-in-upcoming-sequel/",
+          "source": "GamesRadar+"
         },
         {
-          "title": "Meghan shares festive Christmas video starring Princess Lilibet",
-          "url": "https://www.independent.co.uk/bulletin/news/meghan-harry-holiday-post-christmas-video-lilibet-b3108077.html",
-          "source": "The Independent"
+          "title": "Noah Jupe's Mystery Role in Avengers: Secret Wars Just Leaked",
+          "url": "https://www.imdb.com/news/ni66167542/?ref_=nmnw_art_perm",
+          "source": "IMDb"
         },
         {
-          "title": "Meghan Markle and Lilibet share sweet mother-daughter moment as they prepare for the holidays",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-lilibet-share-sweet-180328472.html",
+          "title": "Could Franklin Richards be in Secret Wars? Inside Noah Jupe's latest casting rumors",
+          "url": "https://www.soapcentral.com/entertainment/will-franklin-richards-secret-wars-inside-noah-jupe-s-latest-casting-rumors",
+          "source": "Soap Central"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "the rookie",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role",
+          "url": "https://www.imdb.com/news/ni66166807/",
+          "source": "IMDb"
+        },
+        {
+          "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
+          "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
+          "source": "Collider"
+        },
+        {
+          "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
           "source": "Yahoo"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "clint eastwood net worth",
+      "title": "seth meyers",
       "traffic": 200,
       "news": [
         {
-          "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
-          "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
-          "source": "The Guardian"
+          "title": "Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo'",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223",
+          "source": "BroadwayWorld"
         },
         {
-          "title": "From Dirty Harry to Unforgiven: 12 Clint Eastwood films that shaped America",
-          "url": "https://www.theaustralian.com.au/culture/film/12-clint-eastwood-movies-that-shaped-america-and-his-icon-status/news-story/fef45f11e69e1f05198a4df56937400d",
-          "source": "The Australian"
+          "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
+          "url": "https://ew.com/seth-meyers-details-how-he-sustained-bloody-fingernail-injury-12411276",
+          "source": "Entertainment Weekly"
         },
         {
-          "title": "The six best Clint Eastwood films",
-          "url": "https://www.economist.com/culture/2026/12/23/the-six-best-clint-eastwood-films",
-          "source": "The Economist"
+          "title": "Weekly Ratings: Kimmel Leads, NBC Rallies Ahead of Holiday Break",
+          "url": "https://latenighter.com/news/ratings/weekly-ratings-kimmel-nbc-holiday-break/",
+          "source": "LateNighter"
         }
       ],
       "geos": [
-        "AU"
+        "US"
       ]
     },
     {
-      "title": "monsoon",
-      "traffic": 100,
+      "title": "ollie robinson",
+      "traffic": 200,
       "news": [
         {
-          "title": "Drought tightens its grip on western and southern India",
-          "url": "https://www.downtoearth.org.in/natural-disasters/drought-tightens-grip-in-western-and-southern-india",
-          "source": "Down To Earth"
+          "title": "South Africa v England: Ollie Robinson and Joe Root top ICC rankings",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
+          "source": "BBC"
         },
         {
-          "title": "Why we must prepare for a back-to-back bad monsoon",
-          "url": "https://indianexpress.com/article/opinion/columns/el-nino-why-we-must-prepare-for-back-to-back-bad-monsoons-11017413/",
-          "source": "The Indian Express"
+          "title": "Ollie Robinson nearly quit cricket – now he is world’s best Test bowler",
+          "url": "https://www.telegraph.co.uk/cricket/2026/12/23/ollie-robinson-nearly-quit-cricket-best-test-bowler/",
+          "source": "The Telegraph"
         },
         {
-          "title": "Rainwater harvesting needs better design, maintenance and coordination",
-          "url": "https://www.business-standard.com/opinion/columns/rainwater-harvesting-needs-better-design-maintenance-and-coordination-126122000777_1.html",
-          "source": "Business Standard"
+          "title": "Joy for England as skipper and pacer claim No.1 Test ranking",
+          "url": "https://www.icc-cricket.com/news/joy-for-england-as-skipper-and-pacer-claim-no-1-test-ranking",
+          "source": "ICC"
         }
       ],
       "geos": [
@@ -624,195 +462,411 @@
       ]
     },
     {
-      "title": "james garner",
+      "title": "football on tv",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Charlton Athletic v Southampton: Championship stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c60qqzexdw0jt",
+          "source": "BBC"
+        },
+        {
+          "title": "Match Pack: Charlton vs Saints",
+          "url": "https://www.southamptonfc.com/en/news/article/match-pack-charlton-vs-saints-",
+          "source": "Southampton FC Official Site"
+        },
+        {
+          "title": "MATCH PREVIEW | Charlton v Southampton",
+          "url": "https://www.cafc.co.uk/news/match-preview-charlton-v-southampton-2",
+          "source": "Charlton Athletic Football Club"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "flights canceled",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "More than 100 flights to, from Jeju canceled amid strong winds",
+          "url": "https://www.koreatimes.co.kr/southkorea/society/20261225/more-than-100-flights-to-from-jeju-canceled-amid-strong-winds",
+          "source": "The Korea Times"
+        },
+        {
+          "title": "Winter's worst cold snap, heavy snow disrupt travel, empty tourist spots",
+          "url": "https://www.koreaherald.com/article/10980591",
+          "source": "The Korea Herald"
+        },
+        {
+          "title": "Jeju Airport issues strong wind and wind shear alerts; expect potential flight delays and cancellations",
+          "url": "https://news.jkn.co.kr/editions/english/post/1196316",
+          "source": "재경일보"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "stephen curry",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Warriors coach Steve Kerr expects Stephen Curry to play Christmas night",
+          "url": "https://www.sportsnet.ca/nba/article/warriors-coach-steve-kerr-expects-stephen-curry-to-play-christmas-night/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Warriors vs. Nuggets Injury Report: Steph Curry's Status Revealed",
+          "url": "https://ca.sports.yahoo.com/news/warriors-vs-nuggets-injury-report-154500434.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Denver Nuggets vs Golden State Warriors | December 26, 2026 | NBA Matchup",
+          "url": "https://www.thescore.com/nba/event/2462635?source=ticker_home",
+          "source": "theScore"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "vans",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Mattias Gollin Goes Galactic with the Vans Authentic Stella Pack",
+          "url": "https://www.soleretriever.com/news/articles/mattias-gollin-vans-authentic-stella-pack",
+          "source": "Sole Retriever"
+        },
+        {
+          "title": "Mattias Gollin and Vans Launch Four Authentic Stella Pack Designs",
+          "url": "https://gadget.qoo10.co.id/en/news/mattias-gollin-vans-authentic-stella-pack/",
+          "source": "gadget.qoo10.co.id"
+        },
+        {
+          "title": "Vans, Challenges and Grooming Tables: A Look Back at Nexsolace Super Groomer",
+          "url": "https://tucson.com/online_features/press_releases/article_f47c1009-590d-5bf7-aca6-aeed62f1a90f.html",
+          "source": "Arizona Daily Star"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "pink",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Pink and Ex Carey Hart Spend Christmas Together with Their Kids amid Divorce",
+          "url": "https://people.com/pink-and-carey-hart-celebrate-christmas-together-with-kids-after-divorce-12416004",
+          "source": "People.com"
+        },
+        {
+          "title": "Pink posts cryptic message ‘from the universe’ weeks after Carey Hart split",
+          "url": "https://pagesix.com/2026/12/25/celebrity-news/pink-posts-cryptic-message-from-the-universe-weeks-after-carey-hart-split/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/pink-estranged-husband-carey-hart-021005569.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "paris hilton",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Paris Hilton’s Kids Make Her Heart Melt in Traditional Thai Outfits",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/paris-hilton-kids-her-heart-160000381.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Paris Hilton’s Kids Have Clearly Picked Up One of Her Favorite Habits",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/paris-hilton-kids-clearly-picked-092248943.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Paris Hilton is in Thailand on a cute family trip",
+          "url": "https://www.lifestyleasia.com/bk/entertainment/celebrities/paris-hilton-is-in-thailand-on-a-cute-family-trip/",
+          "source": "Lifestyle Asia Hong Kong"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "golden state warriors vs denver nuggets",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Curry’s Christmas catalogue catalyzes conversation",
+          "url": "https://sports.yahoo.com/nba/articles/curry-christmas-catalogue-catalyzes-conversation-220730841.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Warriors Player Ratings: Stephen Curry Far From His Best In Christmas Day Loss To Nuggets",
+          "url": "https://fadeawayworld.net/nba/golden-state-warriors/warriors-player-ratings-stephen-curry-far-from-best-christmas-day-loss-nuggets",
+          "source": "Fadeaway World"
+        },
+        {
+          "title": "Nuggets 116-108 Warriors (26 Dec, 2026) Game Recap",
+          "url": "https://www.espn.com.au/nba/recap/_/gameId/401909101",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "the legend of zelda",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Hollywood Minute: ‘The Legend of Zelda’ heads to the big screen",
+          "url": "https://www.cnn.com/2026/12/23/entertainment/video/entertainment-showbiz-hollywood-minute-the-legend-of-zelda-movie-angry-birds-3-cast",
+          "source": "CNN"
+        },
+        {
+          "title": "Live-action Legend of Zelda gets first trailer",
+          "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+          "source": "Ars Technica"
+        },
+        {
+          "title": "The Internet Is Freaking Out About A Big Bang Theory Star Being In The Legend Of Zelda",
+          "url": "https://www.cinemablend.com/movies/internet-freaking-out-big-bang-theory-star-legend-of-zelda-simon-helberg",
+          "source": "Cinemablend"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "ascendia online codes",
       "traffic": 100,
       "news": [
         {
-          "title": "5 Lessons David Boreanaz's Rockford Files Needs To Learn From The Original Series",
-          "url": "https://www.tvline.com/2352722/david-boreanaz-rockford-files-original-series-lessons/",
-          "source": "TVLine"
+          "title": "Ascendia Online Codes (December 2026)",
+          "url": "https://beebom.com/ascendia-online-codes/",
+          "source": "Beebom"
         },
         {
-          "title": "‘The Rockford Files’ star David Boreanaz previews the reboot and talks filling James Garner’s shoes",
-          "url": "https://ew.com/david-boreanaz-profile-rockford-files-cover-story-exclusive-12390648",
-          "source": "Entertainment Weekly"
+          "title": "Ascendia Online codes (December 2026)",
+          "url": "https://www.dexerto.com/roblox/ascendia-online-codes-3439010/",
+          "source": "Dexerto"
         },
         {
-          "title": "David Boreanaz’s NBC Reboot of a Legendary Crime Series Officially Arrives in Less Than 2 Weeks",
-          "url": "https://www.imdb.com/news/ni66167676/?ref_=int_nwr_3",
+          "title": "Ascendia Online Codes (December 2026)",
+          "url": "https://gamerant.com/ascendia-online-codes-roblox/",
+          "source": "GameRant"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "x-men",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "All 9 X-Men In Avengers: Doomsday, Ranked From Wasted To MVP",
+          "url": "https://screenrant.com/avengers-doomsday-x-men-characters-ranked/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Avengers: Doomsday Reunites the Original X-Men for Patrick Stewart's Farewell as Feige Teases a New Mutant Era",
+          "url": "https://www.ibtimes.com.au/avengers-doomsday-original-x-men-cast-marvel-mutant-future-1881546",
+          "source": "International Business Times Australia"
+        },
+        {
+          "title": "Avengers: Doomsday makes one surprising X-Men character the star of the show",
+          "url": "https://www.imdb.com/news/ni66162004/?ref_=nmnw_art_perm",
           "source": "IMDb"
         }
       ],
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "title": "hailee steinfeld",
+      "title": "seattle mariners",
       "traffic": 100,
       "news": [
         {
-          "title": "Hailee Steinfeld Reveals “Small Joy” She’s Received Since Becoming a Mom to Her, Josh Allen’s Baby Girl",
-          "url": "https://www.eonline.com/news/1439052/hailee-steinfeld-reveals-her-josh-allens-baby-girl-is-giggling-in-update",
-          "source": "E! News"
+          "title": "Mariners and Nationals Agreed to a Trade After Cal Raleigh's All-Star Season",
+          "url": "https://athlonsports.com/mlb/seattle-mariners/cal-raleigh-mariners-harry-ford-trade-nationals-2025",
+          "source": "Athlon Sports"
         },
         {
-          "title": "Is Hailee Steinfeld at the Bills-Broncos Christmas game? Her holiday note came from Buffalo",
-          "url": "https://www.nacionale.com/en/articles/is-hailee-steinfeld-at-bills-broncos-christmas-game-josh-allen",
-          "source": "Nacionale"
+          "title": "Mariners Traded Harry Ford After Raleigh's 2025 Breakout",
+          "url": "https://peradaban.id/en/mariners-traded-harry-ford-raleigh",
+          "source": "Peradaban.id"
         },
         {
-          "title": "Why Josh Allen and Hailee Steinfeld let a Substack newsletter break their biggest news, from the pregnanc",
-          "url": "https://timesofindia.indiatimes.com/sports/nfl/news/why-josh-allen-and-hailee-steinfeld-let-a-substack-newsletter-break-their-biggest-news-from-the-pregnancy-to-the-baby-girl-and-keep-everything-else-private/articleshow/136873433.cms",
-          "source": "The Times of India"
+          "title": "Mariners Trade Harry Ford After Raleigh Breakout Season",
+          "url": "https://www.limapagi.id/en/mariners-trade-harry-ford-raleigh",
+          "source": "Limapagi"
         }
       ],
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "title": "the young and the restless",
+      "title": "barry",
       "traffic": 100,
       "news": [
         {
-          "title": "First Look Photos: The Young and the Restless Spoiler Pics for the Week of December 28",
-          "url": "https://www.soapoperadigest.com/photos/first-look-photos-the-young-and-the-restless-spoiler-pics-for-the-week-of-december-28/",
-          "source": "Soap Opera Digest"
-        },
-        {
-          "title": "Young & Restless Preview: As ‘Shick’ Makes a Date, [Spoiler] Gets Majorly Jealous",
-          "url": "https://soaps.sheknows.com/the-young-and-the-restless/news/856368/preview-nick-sharon-date-abby-jealous-devon-roxanne/",
-          "source": "Soaps.com"
-        },
-        {
-          "title": "Young and the Restless Spoilers Weekly Update: Phyllis Faces Danger as the Year Ends",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/young-restless-spoilers-weekly-phyllis-165412622.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "anthony edwards",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Timberwolves’ Edwards starts on-court workouts, targeting January return",
-          "url": "https://www.tsn.ca/nba/article/timberwolves-edwards-starts-on-court-workouts-targeting-january-return-n1-50874652/",
-          "source": "TSN"
-        },
-        {
-          "title": "Anthony Edwards Injury Update, Latest NBA Rumors on Return Timeline for T-Wolves Star",
-          "url": "https://bleacherreport.com/articles/25525594-anthony-edwards-injury-update-latest-nba-rumors-return-timeline-t-wolves-star",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Anthony Edwards (knee) targeting January return",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/anthony-edwards-knee-targeting-january-return",
-          "source": "NBC Sports"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "joe mixon",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Seahawks elevate RB Joe Mixon off practice squad, to play vs. Rams",
-          "url": "https://www.espn.com.au/nfl/story/_/id/50880005/seahawks-elevate-mixon-practice-squad-play-vs-rams",
-          "source": "ESPN"
-        },
-        {
-          "title": "Source: Seahawks currently plan to start RB Joe Mixon vs. Rams",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Seahawks Elevate RB Joe Mixon & CB Michael Dansby From Practice Squad",
-          "url": "https://www.seahawks.com/news/seahawks-elevate-rb-joe-mixon-cb-michael-dansby-from-practice-squad",
-          "source": "Seattle Seahawks"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "2027 market outlooks small caps",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "A Year of Market Shocks Leaves Wall Street Split on 2027 Trades",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-24/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "2027 Investment Perspectives & Economic Outlook",
-          "url": "https://www.blackstone.com/insights/article/office-of-the-cio-2027-investment-perspectives/",
-          "source": "Blackstone"
-        },
-        {
-          "title": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
-          "url": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/",
-          "source": "The Motley Fool"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "denver broncos vs buffalo bills",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Buffalo Bills vs. Denver Broncos Game Highlights",
-          "url": "https://www.espn.com.au/video/clip/_/id/50881136/buffalo-bills-vs-denver-broncos-game-highlights",
-          "source": "ESPN"
-        },
-        {
-          "title": "Josh Allen comes up big with a game-winning TD to DJ Moore to beat Broncos and get control of AFC's No. 1 seed",
-          "url": "https://sports.yahoo.com/nfl/live/bills-broncos-score-live-updates-highlights-stats-week-16-christmas-game-201941999.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Bills 24-20 Broncos (Dec 25, 2026) Game Recap",
-          "url": "https://www.espn.com/nfl/recap?gameId=401873142",
-          "source": "ESPN"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "bangladesh news",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-          "url": "https://www.bbc.com/news/articles/cqj33m7vg8exo",
+          "title": "Anthony Barry: Ipswich Town end talks with England assistant manager",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
           "source": "BBC"
         },
         {
-          "title": "Bangladesh ex-PM Hasina to return home after two years in exile, AFP reports",
-          "url": "https://www.reuters.com/world/asia-pacific/bangladesh-ex-pm-hasina-return-home-after-two-years-exile-afp-reports-2026-12-23/",
-          "source": "Reuters"
+          "title": "Ipswich head coach: Anthony Barry talks break down as Tractor Boys seek Gary O'Neil successor",
+          "url": "https://www.skysports.com/football/news/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
+          "source": "Sky Sports"
         },
         {
-          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
-          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return",
-          "source": "Al Jazeera"
+          "title": "Connor Bennett on Ipswich Town's sacking of head coach Gary O'Neil",
+          "url": "https://www.bbc.com/news/videos/cm4ggd47pw57o",
+          "source": "BBC"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
+      ]
+    },
+    {
+      "title": "richard eckersley",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "'I regret leaving Man Utd when I did - now run a shop for work'",
+          "url": "https://www.express.co.uk/sport/football/2276859/Man-Utd-Richard-Eckersley-now-shop",
+          "source": "Daily Express"
+        },
+        {
+          "title": "🔴Former Manchester United defender Richard Eckersley has had quite the change in career.\n\nThe 37-year-old still remembers his Manchester United debut against Tottenham Hotspur on January 24, 2009.\n\nSir Alex Ferguson brought him on for Fabio after 53 minutes alongside Gary Neville, Paul Scholes, Cristiano Ronaldo and Dimitar Berbatov.\n\nHe told the Manchester Evening News: \"I was playing with people I had watched growing up and I was giving them the ball.\"\n\nHe made only four senior appearances, though he keeps a 2009 League Cup medal he thinks is in the loft.\n\nLeaving United for Burnley brought mixed feelings, and he confessed: \"I think the decision to leave United was probably too early for me.\"\n\nLoans at Plymouth Argyle, Bradford City and Bury led to Toronto in April 2011 and 92 appearances.\n\nAfter New York Red Bulls and stints ending at Oldham Athletic, he realised he did not want to play anymore.\n\nAfter his daughter was born in the June, he retired at 26 on a ferry back from the Isle",
+          "url": "https://www.facebook.com/ManchesterEveningNews/posts/former-manchester-united-defender-richard-eckersley-has-had-quite-the-change-in/1709887944506897/",
+          "source": "Facebook"
+        },
+        {
+          "title": "Richard Eckersley Regrets Leaving Manchester United Too Soon",
+          "url": "https://cwibc.co.id/en/eckersley-regrets-united-departure",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "espncricinfo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Shreyanka Patil scores the most runs in an over in women's List-A cricket",
+          "url": "https://www.cricinfo.com/story/karnataka-s-shreyanka-patil-scores-the-most-runs-in-an-over-in-women-s-list-a-cricket-senior-women-s-one-day-trophy-1568323",
+          "source": "Cricinfo"
+        },
+        {
+          "title": "RCB batter scripts history, smashes List A world record with five sixes in five balls",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/rcb-batter-scripts-history-smashes-list-a-world-record-with-five-sixes-in-five-balls/articleshow/137043768.cms",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Shreyanka Patil sets World record in women's List A cricket",
+          "url": "https://www.rediff.com/cricket/report/shreyanka-patil-sets-world-record-in-womens-list-a-cricket/20261226.htm",
+          "source": "Rediff.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "denver nuggets vs golden state warriors match player stats",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Sharks 4-3 Golden Knights (Dec 16, 2026) Final Score",
+          "url": "https://www.espn.com/nhl/game/_/gameId/401892945/sharks-golden-knights",
+          "source": "ESPN"
+        },
+        {
+          "title": "Vancouver 1-0 New England (Dec 18, 2026) Final Score",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401938809/new-england-revolution-vancouver-whitecaps",
+          "source": "ESPN"
+        },
+        {
+          "title": "Real Ávila 1-3 Real Madrid (Dec 17, 2026) Final Score",
+          "url": "https://www.espn.com/soccer/match/_/gameId/401938083/real-madrid-real-avila",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "boss",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Bigg Boss 20: Scout, Qazi Touqeer and Gullu to reunite soon",
+          "url": "https://www.siasat.com/bigg-boss-20-scout-qazi-touqeer-and-gullu-to-reunite-soon-3606970/",
+          "source": "The Siasat Daily"
+        },
+        {
+          "title": "Qazi Touqeer Announces First Concert In Hyderabad After Bigg Boss 20 Check Venue And Ticket Details",
+          "url": "https://news.abplive.com/entertainment/celebrities/qazi-touqeer-announces-first-concert-in-hyderabad-after-bigg-boss-20-check-venue-and-ticket-details-1881747",
+          "source": "ABP Live English"
+        },
+        {
+          "title": "Bigg Boss 20 :Qazi Touqeer defends Salman Khan amid trolling, says 'He Gives Work To People Who Deserve It' - Exclusive",
+          "url": "https://www.tellychakkar.com/tv/tv-news/bigg-boss-20-qazi-touqeer-defends-salman-khan-amid-trolling-says-he-gives-work-people",
+          "source": "Tellychakkar.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "shoes",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Kevin Durant says his 'heart is with Nike at all times,' days after it terminated his deal",
+          "url": "https://www.espn.com/nba/story/_/id/50871145/kevin-durant-says-heart-nike-all-s-days-terminated-deal",
+          "source": "ESPN"
+        },
+        {
+          "title": "Nike’s Grasp on Elite Youth Basketball Is Starting to Slip",
+          "url": "https://www.wsj.com/business/retail/nikes-grasp-on-elite-youth-basketball-is-starting-to-slip-5321d7ad",
+          "source": "WSJ"
+        },
+        {
+          "title": "LeBron James says 'nothing is changing with Nike and me' after Kevin Durant fallout",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-says-nothing-is-changing-with-nike-and-me-after-kevin-durant-fallout-025320211.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "CA"
       ]
     }
   ]
