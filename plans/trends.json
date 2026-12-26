@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T14:18:53.024Z",
+  "fetchedAt": "2026-12-26T20:15:24.862Z",
   "geos": [
     "US",
     "GB",
@@ -8,95 +8,74 @@
   ],
   "trends": [
     {
-      "title": "telstra nsw act data issue",
-      "traffic": 20000,
+      "title": "newcastle vs man city",
+      "traffic": 26000,
       "news": [
         {
-          "title": "Telstra services being restored after mobile user issue",
-          "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "‘Issues’: Telstra customers hit by outages",
-          "url": "https://www.news.com.au/breaking-news/telstra-investigates-mobile-data-outage-impacting-4g-and-5g-customers/news-story/0080ae08e16d06de8744e9122d7d8027",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Telstra customers report issues in NSW and ACT",
-          "url": "https://www.nine.com.au/australia-news/telstra-outage-boxing-day-evening-nsw-and-act-20261226-p61oui.html",
-          "source": "Nine.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "aston villa vs leeds",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "Premier League: 10 things to look out for this weekend",
-          "url": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
+          "title": "Newcastle United v Manchester City: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
           "source": "The Guardian"
         },
         {
-          "title": "Ipswich Town vs Brentford: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t",
-          "source": "BBC"
+          "title": "Bouaddi and Semenyo return for Newcastle clash",
+          "url": "https://www.mancity.com/news/mens/newcastle-v-city-2026-team-news-63933904",
+          "source": "Manchester City FC"
         },
         {
-          "title": "Aston Villa vs Leeds Live Stream: How to Watch Boxing Day Clash as Nicolas Jackson Fires Villa Into Lead",
-          "url": "https://www.ibtimes.com.au/aston-villa-leeds-boxing-day-jackson-goal-1881950",
-          "source": "International Business Times Australia"
+          "title": "Newcastle vs. Man City LIVE: Premier League updates, score and commentary",
+          "url": "https://www.espn.com/soccer/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
+          "source": "ESPN"
         }
       ],
       "geos": [
+        "US",
+        "CA",
         "AU"
       ]
     },
     {
-      "title": "grocery stores open today",
-      "traffic": 2000,
+      "title": "hornets vs hawks",
+      "traffic": 5200,
       "news": [
         {
-          "title": "Christmas and Boxing Day in Toronto: what’s open and closed",
-          "url": "https://toronto.citynews.ca/2026/12/22/open-closed-toronto-christmas-boxing-day-toronto/",
-          "source": "CityNews Toronto"
+          "title": "Charlotte Hornets vs. Atlanta Hawks: Full Game Preview, Score Predictions",
+          "url": "https://sports.yahoo.com/nba/articles/charlotte-hornets-vs-atlanta-hawks-150536030.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Boxing Day Toronto and Ontario cities: What’s open and closed Dec. 26 and 28",
-          "url": "https://www.insauga.com/boxing-day-toronto-and-ontario-cities-whats-open-and-closed-dec-26-and-28/",
-          "source": "insauga.com"
+          "title": "Hornets vs Hawks Prediction, Pick, NBA Odds for Saturday, December 26",
+          "url": "https://www.actionnetwork.com/nba/charlotte-hornets-vs-atlanta-hawks-prediction-pick-nba-odds-saturday-december-26",
+          "source": "Action Network"
         },
         {
-          "title": "15 restaurants open on Christmas Day in Toronto",
-          "url": "https://www.blogto.com/eat_drink/2026/12/restaurants-open-christmas-day-toronto-2026/",
-          "source": "blogTO"
+          "title": "Hawks must dominate inferior opponent before scariest battle of the late year",
+          "url": "https://soaringdownsouth.com/hawks-dominate-opponent-battle-late-year",
+          "source": "Soaring Down South"
         }
       ],
       "geos": [
+        "US",
         "CA"
       ]
     },
     {
-      "title": "arch manning",
-      "traffic": 1000,
+      "title": "illinois vs unc",
+      "traffic": 20000,
       "news": [
         {
-          "title": "Arch Manning Makes Heartfelt Admission After Graduating From Texas",
-          "url": "https://sports.yahoo.com/college-football/articles/arch-manning-makes-heartfelt-admission-000000385.html",
-          "source": "Yahoo Sports"
+          "title": "UNC star Jordan Shipp vows Bill Belichick won't outrun post-win mayonnaise bath",
+          "url": "https://www.espn.com/college-football/story/_/id/50868482/unc-star-vows-bill-belichick-outrun-post-win-mayo-bath",
+          "source": "ESPN"
         },
         {
-          "title": "Arch Manning catching fire the key to a deep Texas playoff run",
-          "url": "https://www.on3.com/news/arch-manning-catching-fire-the-key-to-deep-texas-playoff-run/",
-          "source": "On3"
+          "title": "Illinois vs North Carolina Prediction, Top Picks & Odds Today: College Football Duke's Mayo Bowl",
+          "url": "https://www.covers.com/ncaaf/illinois-vs-north-carolina-prediction-picks-odds-best-bets-today-dec-26-2026",
+          "source": "Covers.com"
         },
         {
-          "title": "'His toughness permeates': Can QB Arch Manning push Texas to a national title? | Golden",
-          "url": "https://www.statesman.com/sports/columns/article/arch-manning-texas-football-cfp-22591076.php",
-          "source": "Austin American-Statesman"
+          "title": "Know the foe: North Carolina Tar Heels",
+          "url": "https://247sports.com/college/illinois/article/illinois-fighting-illini-football-north-carolina-tar-heels-preview-know-the-foe-294814879/",
+          "source": "247Sports"
         }
       ],
       "geos": [
@@ -104,114 +83,23 @@
       ]
     },
     {
-      "title": "spurs vs bournemouth",
-      "traffic": 500,
+      "title": "harry potter series hbo",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13623743/spurs-vs-bournemouth-live-premier-league-match-updates-team-news-and-score",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Confirmed line-ups | Spurs vs AFC Bournemouth",
-          "url": "https://www.tottenhamhotspur.com/news/1272206/confirmed-line-ups-spurs-vs-afc-bournemouth-premier-league-december-2026",
-          "source": "Tottenham Hotspur"
-        },
-        {
-          "title": "Tottenham Hotspur vs Bournemouth: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cm3vvkx4l22xt",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "brian madjo",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "7 Premier League prospects poised to break out in 2027",
-          "url": "https://www.dazn.com/en-GB/news/football/7-premier-league-prospects-poised-to-break-out-in-2027/1efkihkdq5sln1pz0ex29ky30q",
-          "source": "DAZN"
-        },
-        {
-          "title": "Could these players become 2027's breakout stars in the Premier League?",
-          "url": "https://www.flashscore.co.uk/news/football-premier-league-madjo-to-lacey-who-could-be-the-premier-league-s-breakout-stars-in-2027/C0gdF6y8/",
-          "source": "Flash Scores"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "everton vs sunderland",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Everton vs Sunderland: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cr5yy3dex763t",
+          "title": "Harry Potter fans and critics give their verdicts on new TV show",
+          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
           "source": "BBC"
         },
         {
-          "title": "Everton vs Sunderland LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13626724/everton-vs-sunderland-live-premier-league-match-updates-team-news-and-score",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: Everton vs. Sunderland - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html",
-          "source": "Sports Mole"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "product recall",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "B&M, TK Maxx and Mountain Warehouse among major UK stores issuing recall alerts",
-          "url": "https://www.express.co.uk/news/uk/2276632/latest-uk-product-food-recalls",
-          "source": "Daily Express"
-        },
-        {
-          "title": "B&M, TK Maxx, Mountain Warehouse, Nestle and more issue urgent recalls — full list",
-          "url": "https://www.mirror.co.uk/news/uk-news/latest-uk-food-product-recalls-38007742",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Popular B&M product URGENTLY recalled just days before Christmas",
-          "url": "https://www.essexcountynews.co.uk/news/26840681.essex-trading-standards-warning-b-m-recalls-item/",
-          "source": "https://www.essexcountynews.co.uk/"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "mitch marsh",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Cricket Australia poised to clear Marsh's PSL move",
-          "url": "https://www.canberratimes.com.au/story/9414140/cricket-australia-poised-to-clear-marshs-psl-move/",
+          "title": "JK Rowling backs Harry Potter show's Snape casting",
+          "url": "https://www.canberratimes.com.au/story/9414174/jk-rowling-backs-harry-potter-shows-snape-casting/",
           "source": "The Canberra Times"
         },
         {
-          "title": "'I'll start by being honest...': Marsh breaks silence on $13m move as Aussie legend signs new deal",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/david-warner-to-return-to-pakistan-super-league-psl-with-rival-pindiz/jog47k1o5mey1055zsjbe4tro",
-          "source": "Fox Sports"
-        },
-        {
-          "title": "Mitchell Marsh explains why he chose the PSL over the IPL",
-          "url": "https://www.cricbuzz.com/cricket-news/141428/mitchell-marsh-explains-why-he-chose-the-psl-over-the-ipl-cricbuzzcom",
-          "source": "Cricbuzz"
+          "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
+          "source": "The Guardian"
         }
       ],
       "geos": [
@@ -219,175 +107,23 @@
       ]
     },
     {
-      "title": "glenn maxwell",
-      "traffic": 500,
-      "news": [],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "xbox game pass game removals",
-      "traffic": 200,
+      "title": "nascar",
+      "traffic": 5000,
       "news": [
         {
-          "title": "December 31 Is A Dark Day For Xbox Game Pass",
-          "url": "https://screenrant.com/xbox-game-pass-games-leaving-december-31-2026/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Xbox Game Pass Leaving December 31: All 8 Games on Cloud, Console and PC, and the Arkheron Addition Explained",
-          "url": "https://stupiddope.com/2026/12/8-games-leave-xbox-game-pass-on-december-31-finish-the-mana-games-and-final-fantasy-first/",
-          "source": "stupidDOPE"
-        },
-        {
-          "title": "Xbox Game Pass loses three EA games in early 2027",
-          "url": "https://www.trueachievements.com/news/three-ea-games-leaving-xbox-game-pass-ea-play-2027",
-          "source": "TrueAchievements"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "bengals game today",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Bengals Make Roster Moves Ahead of Week 16 Against Colts | BENGALS ROSTER UPDATE",
-          "url": "https://www.bengals.com/news/bengals-roster-elevations-week-16-2026-colts-bengals-roster-update",
-          "source": "Cincinnati Bengals"
-        },
-        {
-          "title": "Bengals waive cornerback Jalen Davis, activate veteran linebacker from IR",
-          "url": "https://www.wlwt.com/article/cincinnati-bengals-jalen-davis-oren-burks-waivers-roster/74794615",
-          "source": "WLWT"
-        },
-        {
-          "title": "Bengals waive Jalen Davis, place Kyle Dugger on IR, and make more roster moves",
-          "url": "https://www.cincyjungle.com/cincinnati-bengals-news/209598/jalen-davis-kyle-dugger-ir-bengals-more-roster-moves-colts",
-          "source": "Cincy Jungle"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "world juniors 2027",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "On Tap: Day 1 of 2027 World Junior Championship",
-          "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Red Wings well represented at prestigious World Junior Championship",
-          "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/24/red-wings-well-represented-at-prestigious-world-junior-championships/93316114007/",
-          "source": "The Detroit News"
-        },
-        {
-          "title": "Group B Preview: Edmonton",
-          "url": "https://www.iihf.com/news-press-releases/group-b-preview-edmonton",
-          "source": "IIHF"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "retirement",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "California’s next retirement boom is coming to a backyard near you",
-          "url": "https://nypost.com/2026/12/25/opinion/californias-next-retirement-boom-is-coming-to-a-backyard-near-you/",
-          "source": "New York Post"
-        },
-        {
-          "title": "Jim Cramer urges investors to ditch short-term gains: Protect your retirement future with these 3 core assets",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-urges-investors-ditch-124000913.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "A New York Cop Retired at 47 and Left $101,670 in Retirement Checks on His Dresser for More Than a Month. The IRS Wanted $37,918. The Tax Court Learned Why and Let Him Keep the Rollover",
-          "url": "https://247wallst.com/personal-finance/2026/12/25/a-new-york-cop-retired-at-47-and-left-101670-in-retirement-checks-on-his-dresser-for-more-than-a-month-the-irs-wanted-37918-the-tax-court-learned-why-and-let-him-keep-the-rollover/",
-          "source": "24/7 Wall St."
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "marisol vista apartments",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Multiple people dead, including children, at St. Petersburg apartment complex, police say",
-          "url": "https://www.wtsp.com/article/news/crime/multiple-people-dead-including-children-st-petersburg-apartment-complex/67-f4150d5c-323c-46f3-a62b-4f03ccd0d460",
-          "source": "wtsp.com"
-        },
-        {
-          "title": "St. Petersburg police respond to ‘multiple fatalities’ at apartment complex, including children",
-          "url": "https://www.wfla.com/news/st-petersburg-police-respond-to-multiple-fatalities-at-apartment-complex-including-children/",
-          "source": "WFLA"
-        },
-        {
-          "title": "St. Petersburg stabbing leaves 3 children and woman dead, 3 hospitalized: SPPD",
-          "url": "https://www.fox13news.com/news/st-petersburg-stabbing-children-woman-dead-hospital-police",
-          "source": "FOX 13 Tampa Bay"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "penn state football",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Penn State vs. Kentucky: Music City Bowl Expert Score Predictions From Lions247",
-          "url": "https://247sports.com/college/penn-state/longformarticle/penn-state-vs-kentucky-music-city-bowl-expert-score-predictions-from-lions247--294827640/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Kentucky football to play in Music City Bowl against Penn State. What to know",
-          "url": "https://www.kentucky.com/sports/college/kentucky-sports/article318608057.html",
-          "source": "Lexington Herald Leader"
-        },
-        {
-          "title": "It's Penn State-Kentucky week: Game time, spread, channel, streaming info, storylines, more",
-          "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/its-penn-state-kentucky-week-game-time-spread-channel-streaming-info-storylines-more/",
-          "source": "On3"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "finebaum cignetti urban meyer feud",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Alabama Legend Hurls Accusations at Paul Finebaum Following Curt Cignetti Controversy",
-          "url": "https://www.si.com/fannation/college/cfb-hq/news/alabama-legend-hurls-accusations-at-paul-finebaum-following-curt-cignetti-controversy",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Urban Meyer Accuses Paul Finebaum of Making Personal Attacks for Viewership Over Curt Cignetti Disrespect: “Crazy”",
-          "url": "https://sports.yahoo.com/college-football/articles/urban-meyer-accuses-paul-finebaum-103000558.html",
+          "title": "Shane van Gisbergen Has a 2028 Option With Trackhouse and Says He Wants to Stay",
+          "url": "https://sports.yahoo.com/nascar/articles/shane-van-gisbergen-2028-option-181500176.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Two-time national champion Urban Meyer on Indiana's Curt Cignetti: 'Best job in my lifetime'",
-          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/22/what-two-time-national-champion-coach-urban-meyer-thinks-of-indianas-curt-cignetti/93347032007/",
-          "source": "IndyStar"
+          "title": "Shane van Gisbergen reveals contract wrinkle that could shake up NASCAR Silly Season",
+          "url": "https://www.on3.com/nascar/news/shane-van-gisbergen-reveals-contract-wrinkle-that-could-shake-up-nascar-silly-season/",
+          "source": "On3"
+        },
+        {
+          "title": "SUMMER GRILL: SVG opens up on Trackhouse contract conundrum",
+          "url": "https://speedcafe.com/summer-grill-2026-nascar-news-shane-van-gisbergen-interview-season-review-trackhouse-racing-future-contract/",
+          "source": "Speedcafe.com"
         }
       ],
       "geos": [
@@ -395,23 +131,71 @@
       ]
     },
     {
-      "title": "west ham vs norwich city",
-      "traffic": 200,
+      "title": "hull vs liverpool",
+      "traffic": 5000,
       "news": [
         {
-          "title": "West Ham United v Norwich City: Championship stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cmgeeyd4jnpjt",
+          "title": "Premier League LIVE: Fulham vs Brighton, Tottenham vs Bournemouth, Everton vs Sunderland and Ipswich vs Brentford",
+          "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t",
           "source": "BBC"
         },
         {
-          "title": "Starting XI | Hammers make one change for Norwich",
-          "url": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-for-norwich",
-          "source": "West Ham United"
+          "title": "Liverpool left fuming as John Egan earns Hull point with controversial equaliser",
+          "url": "https://www.theguardian.com/football/2026/dec/26/hull-liverpool-premier-league-match-report",
+          "source": "The Guardian"
         },
         {
-          "title": "Team News | West Ham United (A)",
-          "url": "https://www.canaries.co.uk/news/team-news-west-ham-united",
-          "source": "Norwich City Football Club"
+          "title": "Hull 1-1 Liverpool (27 Dec, 2026) Game Analysis",
+          "url": "https://www.espn.com.au/football/report/_/gameId/401878733",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "wasabi fenway bowl",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Pitt to start sophomore QB Beau Jackson in the Wasabi Fenway Bowl",
+          "url": "https://247sports.com/college/pittsburgh/article/pitt-football-beau-jackson-starting-quarterback-wasabi-fenway-bowl-294852756/",
+          "source": "247Sports"
+        },
+        {
+          "title": "Source: Pitt turning to walk-on Beau Jackson at quarterback in Fenway Bowl",
+          "url": "https://triblive.com/sports/source-pitt-turning-to-walk-on-beau-jackson-at-quarterback-in-fenway-bowl/",
+          "source": "TribLIVE.com"
+        },
+        {
+          "title": "Pitt Turns to Walk-On QB for Bowl Game",
+          "url": "https://sports.yahoo.com/college-football/articles/pitt-turns-walk-qb-bowl-190731395.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "call the midwife christmas special 2026 cast",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Call the Midwife: Sisters in Arms review – the TV equivalent of swapping turkey for trout",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/call-the-midwife-sisters-in-arms-review-bbc",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Call the Midwife: Sisters in Arms cast: Who stars in the wartime prequel?",
+          "url": "https://www.radiotimes.com/tv/drama/call-the-midwife-sisters-in-arms-cast-bbc/",
+          "source": "Radio Times"
+        },
+        {
+          "title": "Call the Midwife’s wartime prequel proves there’s plenty of life in the old show yet",
+          "url": "https://www.telegraph.co.uk/tv/0/call-the-midwife-sisters-in-arms-review/",
+          "source": "The Telegraph"
         }
       ],
       "geos": [
@@ -419,18 +203,47 @@
       ]
     },
     {
-      "title": "madjo",
-      "traffic": 200,
+      "title": "jevon kearse",
+      "traffic": 1000,
       "news": [
         {
-          "title": "7 Premier League prospects poised to break out in 2027",
-          "url": "https://www.dazn.com/en-GB/news/football/7-premier-league-prospects-poised-to-break-out-in-2027/1efkihkdq5sln1pz0ex29ky30q",
-          "source": "DAZN"
+          "title": "Jevon Kearse rooting for Jets' David Bailey to break his rookie sack record",
+          "url": "https://www.espn.com/nfl/story/_/id/50885422/kearse-rooting-jets-bailey-break-rookie-sack-record",
+          "source": "ESPN"
         },
         {
-          "title": "Could these players become 2027's breakout stars in the Premier League?",
-          "url": "https://www.flashscore.co.uk/news/football-premier-league-madjo-to-lacey-who-could-be-the-premier-league-s-breakout-stars-in-2027/C0gdF6y8/",
-          "source": "Flash Scores"
+          "title": "Jets coach Aaron Glenn hopeful rookie edge David Bailey will be ready to play Sunday vs. Patriots",
+          "url": "https://www.bostonglobe.com/2026/12/24/sports/nfl-patriots-jets-david-bailey-aaron-glenn/",
+          "source": "The Boston Globe"
+        },
+        {
+          "title": "David Bailey Hyped by Jevon Kearse as Jets Star Attempts to Break NFL Rookie Sack Record",
+          "url": "https://bleacherreport.com/articles/25549228-david-bailey-hyped-jevon-kearse-jets-star-attempts-break-nfl-rookie-sack-record",
+          "source": "Bleacher Report"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "zac efron",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "‘Judgement Day’: first-look photos of Will Ferrell and Zac Efron’s new movie",
+          "url": "https://entertainment-focus.com/2026/12/24/judgement-day-first-look-photos-of-will-ferrell-and-zac-efrons-new-movie/",
+          "source": "Entertainment Focus"
+        },
+        {
+          "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
+          "url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
+          "source": "Deadline"
+        },
+        {
+          "title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
+          "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
+          "source": "Entertainment Weekly"
         }
       ],
       "geos": [
@@ -438,22 +251,94 @@
       ]
     },
     {
-      "title": "fulham vs brighton",
-      "traffic": 200,
+      "title": "prince william",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Fulham vs Brighton LIVE! Premier League match updates, team news and score",
-          "url": "https://www.skysports.com/football/live-blog/13626716/fulham-vs-brighton-live-premier-league-match-updates-team-news-and-score",
+          "title": "Royal Family LIVE: Prince William’s savage three-word response to Harry and Meghan",
+          "url": "https://www.express.co.uk/news/royal/2277100/royal-family-live-prince-williams",
+          "source": "Daily Express"
+        },
+        {
+          "title": "Prince William, Princess Kate reduced to tears by King Charles' decision",
+          "url": "https://www.geo.tv/latest/696627-prince-william-princess-kate-reduced-to-tears-by-king-charles-decision",
+          "source": "Geo News"
+        },
+        {
+          "title": "Prince William's brutal Christmas 'message' to Harry and Meghan as he's 'done pretending'",
+          "url": "https://www.dailystar.co.uk/news/latest-news/prince-williams-brutal-christmas-message-38013448",
+          "source": "Daily Star"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "billy napier",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Billy Napier has opportunity to deliver remarkable first season following Florida departure",
+          "url": "https://sports.yahoo.com/college-football/articles/billy-napier-opportunity-deliver-remarkable-184205319.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Gutierrez Named ECAC Offensive Player of the Year; Five Navy Players Named All-East - Naval Academy Athletics",
+          "url": "https://navysports.com/news/2026/12/21/football-gutierrez-named-ecac-offensive-player-of-the-year-five-navy-players-named-all-east.aspx",
+          "source": "Naval Academy Athletics"
+        },
+        {
+          "title": "Two Owls Named to ECAC Division I FBS Team",
+          "url": "https://owlsports.com/news/2026/12/21/football-two-owls-named-to-ecac-division-i-fbs-team",
+          "source": "Temple University Athletics"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "trae young",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "A Tale of Two Somnambulations: Wizards loss to the Cavs is no Christmas Carol",
+          "url": "https://www.bulletsforever.com/washington-wizards-statistical-analysis/75019/a-tale-of-two-somnambulations-wizards-loss-to-the-cavs-is-no-christmas-carol",
+          "source": "Bullets Forever"
+        },
+        {
+          "title": "Video - Washington Wizards Eyeing Improved Late Game Execution After Loss",
+          "url": "https://roundtable.io/sports/nba/wizards/video/washington-wizards-eyeing-improved-late-game-execution-after-loss",
+          "source": "roundtable.io"
+        },
+        {
+          "title": "Kyshawn George drops 26 points Wednesday",
+          "url": "https://www.fantasypros.com/nba/news/628900/kyshawn-george-drops-26-points-wednesday.php",
+          "source": "FantasyPros"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "donnarumma",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Tony Pulis column: Manchester City's Donnarumma problem",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
+          "source": "BBC"
+        },
+        {
+          "title": "Gianluigi Donnarumma: Should Man City goalkeeper be replaced after several high-profile mistakes?",
+          "url": "https://www.skysports.com/football/news/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
           "source": "Sky Sports"
         },
         {
-          "title": "Fulham vs Brighton & Hove Albion: Premier League preview, team news, stats & head-to-head",
-          "url": "https://www.bbc.co.uk/sport/football/live/cmx22kxzd1z9t",
-          "source": "BBC"
-        },
-        {
-          "title": "Fulham’s rivals have blinked, but Alvaro Arbeloa remains … for now",
-          "url": "https://www.thetimes.com/sport/football/article/fulhams-relegation-rivals-blinked-standing-by-arbeloa-m55q859bn",
+          "title": "City sold next England No1 — now Maresca is stuck with Donnarumma",
+          "url": "https://www.thetimes.com/sport/football/article/gianluigi-donnarumma-manchester-city-enzo-maresca-gmkdx30dt",
           "source": "The Times"
         }
       ],
@@ -462,47 +347,47 @@
       ]
     },
     {
-      "title": "aerial operations over united kingdom",
-      "traffic": 200,
+      "title": "zendaya",
+      "traffic": 500,
       "news": [
         {
-          "title": "Secret mission launches tonight as RAF tracks cargo aircraft",
-          "url": "https://ukdefencejournal.org.uk/secret-mission-launches-tonight-as-raf-tracks-cargo-aircraft/",
-          "source": "UK Defence Journal"
+          "title": "Zendaya Comes Back with One More 'Dune: Part 3' Look",
+          "url": "https://www.wmagazine.com/fashion/zendaya-dune-part-3-christopher-esber",
+          "source": "W Magazine"
         },
         {
-          "title": "Why did the UK Defence Journal publish a fake RAF Christmas operation? The real rows behind the jokes",
-          "url": "https://www.nacionale.com/en/articles/what-was-uk-defence-journal-christmas-spoof-mocking-ajax-defence-investment-plan",
-          "source": "Nacionale"
+          "title": "Zendaya Dares To Bare in Nude Christopher Esber Backless Top for ‘Dune’",
+          "url": "https://www.thefashionspot.com/fashion-news/997765-zendaya-nude-backless-top-christopher-esber-dune-press",
+          "source": "theFashionSpot"
         },
         {
-          "title": "Massive aerial operation in British skies overnight",
-          "url": "https://ukdefencejournal.org.uk/massive-aerial-operation-in-british-skies-overnight/",
-          "source": "UK Defence Journal"
+          "title": "Zendaya’s High-Slit Christopher Esber Skirt Puts a Geometric Spin on Lace",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-high-slit-christopher-esber-045844162.html",
+          "source": "Yahoo"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "bc ferries",
-      "traffic": 200,
+      "title": "maddox schultz",
+      "traffic": 500,
       "news": [
         {
-          "title": "Coastal flooding warnings issued for B.C. coast",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/coastal-flooding-statement-bc-9.7474845",
+          "title": "Landon DuPont ready to prove he’s a man amongst boys at world juniors",
+          "url": "https://www.sportsnet.ca/world-juniors/article/landon-dupont-ready-to-prove-hes-a-man-amongst-boys-at-world-juniors/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Canada's youngest defenceman, NHL prospect Landon DuPont faces world junior test",
+          "url": "https://www.cbc.ca/sports/hockey/canada-world-juniors-landon-dupont-9.7474581",
           "source": "CBC"
         },
         {
-          "title": "No snow for the Lower Mainland but plenty of rain",
-          "url": "https://vancouver.citynews.ca/2026/12/25/wet-weather-across-bc-christmas/",
-          "source": "CityNews Vancouver"
-        },
-        {
-          "title": "B.C. storm disrupts holiday travel, cancels BC Ferries sailings",
-          "url": "https://globalnews.ca/news/12204737/bc-storm-disrupts-holiday-travel-bc-ferries/",
-          "source": "Global News"
+          "title": "Reschny, DuPont headline players to watch for Canada at 2027 World Juniors",
+          "url": "https://www.tsn.ca/hockey-canada/article/reschny-dupont-headline-players-to-watch-for-canada-at-2027-world-juniors/",
+          "source": "TSN"
         }
       ],
       "geos": [
@@ -510,94 +395,22 @@
       ]
     },
     {
-      "title": "électricité",
-      "traffic": 200,
+      "title": "kilmarnock vs rangers",
+      "traffic": 500,
       "news": [
         {
-          "title": "Conditions météorologiques | Plus de 36 000 ménages privés de courant au réveillon",
-          "url": "https://www.lapresse.ca/actualites/2026-12-24/conditions-meteorologiques/plus-de-36-000-menages-prives-de-courant-au-reveillon.php",
-          "source": "La Presse"
+          "title": "Kilmarnock vs Rangers: Scottish Premiership text updates & match report",
+          "url": "https://www.bbc.com/sport/football/live/cwddd47v0lqqt",
+          "source": "BBC"
         },
         {
-          "title": "Pannes de courant: «On est dans la dernière phase du rétablissement»",
-          "url": "https://www.985fm.ca/audio/824144/panne-de-courant-on-est-dans-la-derniere-phase-du-retablissement",
-          "source": "98.5 Montréal"
+          "title": "Team News: Derek McInnes Names Side To Face Kilmarnock",
+          "url": "https://www.rangers.co.uk/news/team-news-derek-mcinnes-names-side-face-kilmarnock",
+          "source": "Rangers Football Club"
         },
         {
-          "title": "Des milliers de foyers sans électricité dans l’Est-du-Québec",
-          "url": "https://ici.radio-canada.ca/article/info/2309555/vent-pluie-panne-courant-est-quebec",
-          "source": "Radio-Canada"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "carey hart",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Pink and Ex Carey Hart Spend Christmas Together with Their Kids amid Divorce",
-          "url": "https://people.com/pink-and-carey-hart-celebrate-christmas-together-with-kids-after-divorce-12416004",
-          "source": "People.com"
-        },
-        {
-          "title": "See Pink and Carey Hart Reunite for Christmas With Their Kids After Breakup",
-          "url": "https://www.eonline.com/ca/news/1439090/pink-carey-hart-reunite-after-breakup-for-christmas-with-kids",
-          "source": "E! News"
-        },
-        {
-          "title": "Pink posts cryptic message ‘from the universe’ weeks after Carey Hart split",
-          "url": "https://pagesix.com/2026/12/25/celebrity-news/pink-posts-cryptic-message-from-the-universe-weeks-after-carey-hart-split/",
-          "source": "Page Six"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "playstation 5",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Sony Sends Security Tips to All PS5 Players Amid Ongoing Social Engineering Scandal",
-          "url": "https://www.pushsquare.com/news/2026/12/sony-sends-security-tips-to-all-ps5-players-amid-ongoing-social-engineering-scandal",
-          "source": "Push Square"
-        },
-        {
-          "title": "PlayStation says support may be leaking PSN account logins, after YouTuber suffers hack",
-          "url": "https://www.notebookcheck.net/PlayStation-says-support-may-be-leaking-PSN-account-logins-after-YouTuber-suffers-hack.1483877.0.html",
-          "source": "Notebookcheck"
-        },
-        {
-          "title": "A blogger had their PlayStation account stolen and 100 games bought, Bungie shouldn't listen to Reddit — the highlights of December 21",
-          "url": "https://ixbt.games/en/news/2026/12/22/a-blogger-had-their-playstation-account-stolen-and-100-games-bought-bungie-shouldnt-listen-to-reddit-the-highlights-of-december-21.html",
-          "source": "iXBT.games"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "sheffield united vs middlesbrough",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Sheffield United vs Middlesbrough Live Stream – Where to Watch EFL Championship Free in HD | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4563775",
-          "source": "懂球帝"
-        },
-        {
-          "title": "Championship Predictions: Boxing Day 2026 Picks",
-          "url": "https://lastwordonsports.com/football/2026/12/23/championship-predictions-boxing-day/",
-          "source": "Last Word On Sports"
-        },
-        {
-          "title": "Watch Sheffield United vs Middlesbrough live today: Who is broadcasting the match on TV and via live stream?",
-          "url": "https://www.goal.com/en-ca/news/live-stream-online-tv-where-to-watch-sheffield-united-v-middlesbrough/bltd39152541b8d79ee",
+          "title": "Watch Kilmarnock vs Rangers live today: Who is broadcasting the match on TV and via live stream?",
+          "url": "https://www.goal.com/en-au/news/live-stream-online-tv-where-to-watch-kilmarnock-v-rangers/bltd4751d6295dc6ddf",
           "source": "Goal.com"
         }
       ],
@@ -606,23 +419,23 @@
       ]
     },
     {
-      "title": "lance morris",
-      "traffic": 200,
+      "title": "south africa vs india",
+      "traffic": 500,
       "news": [
         {
-          "title": "'100 per cent ready': Ex-Test opener backs Morris for Baggy Green",
-          "url": "https://www.cricket.com.au/news/4627869/zak-crawley-lance-morris-glowing-endorsement-perth-scorchers-bbl-16-australia-test-baggy-green-big-bash-league",
-          "source": "cricket.com.au"
+          "title": "Ghosh becomes second-youngest Indian woman to 100 T20Is in series-opener in Benoni",
+          "url": "https://www.cricinfo.com/story/richa-ghosh-becomes-second-youngest-indian-woman-to-100-t20is-in-series-opener-against-south-africa-in-benoni-1568396",
+          "source": "Cricinfo"
         },
         {
-          "title": "The Turner tactic that shows ‘Wild Thing’ ready for Tests",
-          "url": "https://thewest.com.au/sport/perth-scorchers/aaron-kirby-lance-morris-control-combined-with-raw-pace-shows-hes-ready-for-baggy-green-call-c-23342430",
-          "source": "The West Australian"
+          "title": "India shape dynamic squad for Champions Trophy quest",
+          "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/india-shape-dynamic-squad-for-champions-trophy-quest",
+          "source": "ICC"
         },
         {
-          "title": "Perth star's epic Test reminder as historic haul dismantles Hobart",
-          "url": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-perth-scorchers-vs-hobart-hurricanes-scores-highlights-videos-blog-match-report/fm3ro2p8tmrt14h7qbdb6ednq",
-          "source": "Fox Sports"
+          "title": "'May you score at least 78': Why Javed Akhtar wants Smriti Mandhana to achieve this special feat against",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/may-you-score-at-least-78-why-javed-akhtar-wants-smriti-mandhana-to-achieve-this-special-feat-against-south-africa/articleshow/137055872.cms",
+          "source": "The Times of India"
         }
       ],
       "geos": [
@@ -630,103 +443,23 @@
       ]
     },
     {
-      "title": "passengers",
+      "title": "rhamondre stevenson injury",
       "traffic": 200,
       "news": [
         {
-          "title": "Barcelona approves property tax surcharges of up to 150% for tourist apartments",
-          "url": "https://www.catalannews.com/housing-crisis/item/barcelona-approves-property-tax-surcharges-of-up-to-150-for-tourist-apartments",
-          "source": "Catalan News"
+          "title": "DeVito, Stevenson questionable vs. Jets; Henderson ruled out",
+          "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/tommy-devito-rhamondre-stevenson-questionable-vs-jets-henderson-ruled-out/821803/",
+          "source": "NBC Sports Boston"
         },
         {
-          "title": "Cruise passengers could pay $32 in taxes for just a few hours in this popular European city",
-          "url": "https://www.royalcaribbeanblog.com/2026/12/26/cruise-passengers-could-pay-32-taxes-just-few-hours-popular-european-city",
-          "source": "Royal Caribbean Blog"
-        },
-        {
-          "title": "Barcelona Raises Tourist Tax for Cruise Passengers",
-          "url": "https://karlobag.eu/en/travel/barcelona-raises-cruise-passenger-tourist-surcharge-short-visits-will-cost-more-y52dh/",
-          "source": "KarloBag.eu"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "mahli beardman",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "\"Lost 60% Of Salary\": Rs 24 Crore IPL Star Reveals The Massive Mistake He Once Committed",
-          "url": "https://sports.ndtv.com/ipl-2027/lost-60-per-cent-of-salary-rs-24-crore-ipl-star-sonny-baker-reveals-the-massive-mistake-he-once-committed-insurance-12504901",
-          "source": "NDTV Sports"
-        },
-        {
-          "title": "‘There is a presence and aura with him’: AB de Villiers on Sonny Baker",
-          "url": "https://indianexpress.com/article/sports/cricket/sonny-baker-delhi-capitals-24-crore-ab-de-villiers-ipl-auction-11019510/",
-          "source": "The Indian Express"
-        },
-        {
-          "title": "Ganguly backs Delhi Capitals squad, says team is stronger for IPL 2027",
-          "url": "https://telanganatoday.com/ganguly-backs-delhi-capitals-squad-says-team-is-stronger-for-ipl-2027",
-          "source": "Telangana Today"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "elizabeth debicki",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "best movies 2026",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "I watched dozens of new movies in 2026. Here are the best and the worst",
-          "url": "https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-        },
-        {
-          "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
-          "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
-          "source": "The Guardian"
-        },
-        {
-          "title": "The 10 best films of 2026, from 'The Odyssey' to 'La Bola Negra'",
-          "url": "https://www.thenewdaily.com.au/life/entertainment/movies/2026/12/25/10-best-films-of-2026",
-          "source": "The New Daily"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "johan manzambi",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Aston Villa's Johan Manzambi has made a strong start to life in the Premier League",
-          "url": "https://www.skysports.com/football/news/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Bayern Munich News: FC Barcelona, FC Bayern vying for Aston Villa star?; Liverpool, Arsenal to get active on Michael Olise?; and MORE!",
-          "url": "https://sports.yahoo.com/soccer/articles/bayern-munich-news-fc-barcelona-050000145.html",
+          "title": "Patriots Get Promising Rhamondre Stevenson Injury Update",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-promising-rhamondre-stevenson-injury-184838964.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "Jacob Tanswell on Johan Manzambi's frightening potential at Aston Villa",
-          "url": "https://roundtable.io/sports/soccer/premier-league/aston-villa/news/jacob-tanswell-on-johan-manzambis-frightening-potential-at-aston-villa",
-          "source": "roundtable.io"
+          "title": "Rhamondre Stevenson once again deserves kudos, and other snap count observations",
+          "url": "https://www.bostonglobe.com/2026/12/23/sports/patriots-snap-count-observations-rhamondre-stevenson/",
+          "source": "The Boston Globe"
         }
       ],
       "geos": [
@@ -734,47 +467,23 @@
       ]
     },
     {
-      "title": "club brugge",
-      "traffic": 100,
+      "title": "matias fernandez-pardo",
+      "traffic": 200,
       "news": [
         {
-          "title": "LIVE - Sluit Club Brugge zijn jaar af met een knaller tegen Charleroi?",
-          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/club-brugge-charleroi-live-sluit-club-brugge-zijn-jaar-af-met-een-knaller-tegen-charleroi~1781872329992/",
-          "source": "Sporza"
+          "title": "Because of Fernandez-Pardo: 3/10 Newcastle signing is finished on Tyneside",
+          "url": "https://www.footballfancast.com/because-of-fernandez-pardo-newcastle-woltemade-finished-on-tyneside/",
+          "source": "Football FanCast"
         },
         {
-          "title": "LIVE (13u30). Potts en Virgili staan aan de aftrap, Diakhon niet in de selectie: dit is de opstelling van Club Brugge voor duel met Charleroi",
-          "url": "https://www.hln.be/jupiler-pro-league/live-13u30-potts-en-virgili-staan-aan-de-aftrap-diakhon-niet-in-de-selectie-dit-is-de-opstelling-van-club-brugge-voor-duel-met-charleroi~aec226ce/",
-          "source": "HLN"
+          "title": "Fernandez-Pardo looks to have finished £15m star's Newcastle career",
+          "url": "https://www.footballfancast.com/fernandez-pardo-has-finished-osula-newcastle-career/",
+          "source": "Football FanCast"
         },
         {
-          "title": "LIVE - Club op voorsprong! Tresoldi breekt de ban van op de stip, Charleroi baalt om gemiste kansen",
-          "url": "https://www.headliner.nl/item/live-club-op-voorsprong-tresoldi-breekt-de-ban-van-op-de-stip-charleroi-baalt-om-gemiste-kansen-sporza-233756",
-          "source": "Headliner.nl"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "january 1 energy price rise",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Martin Lewis issues January 1 warning to millions of UK households – ‘take a photo now'",
-          "url": "https://www.express.co.uk/finance/personalfinance/2277080/martin-lewis-issues-january-1",
-          "source": "Daily Express"
-        },
-        {
-          "title": "Households urged to act before January 1 as energy bills set to soar by £443",
-          "url": "https://www.aol.co.uk/articles/households-urged-act-january-1-085700000.html",
-          "source": "AOL.co.uk"
-        },
-        {
-          "title": "'Take picture by January 1' as expert echoes same message as Martin Lewis and MSE",
-          "url": "https://www.walesonline.co.uk/news/uk-news/take-picture-january-1-expert-35099919",
-          "source": "Wales Online"
+          "title": "Newcastle United v Manchester City: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+          "source": "The Guardian"
         }
       ],
       "geos": [
@@ -782,23 +491,95 @@
       ]
     },
     {
-      "title": "john wick",
-      "traffic": 100,
+      "title": "elliot anderson",
+      "traffic": 200,
       "news": [
         {
-          "title": "Forget 'John Wick,' The Best Assassin Action Thriller Is Being Cut From Free Streaming",
-          "url": "https://movieweb.com/leon-the-professional-leaving-streaming-free-tubi-january-2026/",
-          "source": "MovieWeb"
+          "title": "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Palace vs Arsenal talking points",
+          "url": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+          "source": "Sky Sports"
         },
         {
-          "title": "Keanu Reeves Sets Official Return to John Wick Franchise for New Movie",
-          "url": "https://www.polygon.com/john-wick-animated-movie-keanu-reeves/",
-          "source": "Polygon.com"
+          "title": "Elliot Anderson returns to Newcastle a bonafide Man City star after showing breathtaking courage amid family tragedy",
+          "url": "https://www.thesun.co.uk/sport/41498310/elliot-anderson-man-city-newcastle/",
+          "source": "The Sun"
         },
         {
-          "title": "MAFEX Debuts New John Wick: Ballerina 1/12 Figure with Daniel Pine",
-          "url": "https://bleedingcool.com/collectibles/mafex-debuts-new-john-wick-ballerina-1-12-figure-with-daniel-pine/",
-          "source": "Bleeding Cool News"
+          "title": "\"He's Very Humble, Very Polite!\" - Enzo Maresca Hails Elliot Anderson Ahead of Newcastle United Return",
+          "url": "https://sports.yahoo.com/soccer/articles/hes-very-humble-very-polite-140038240.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "newcastle manager",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Thomas Tuchel backed to hand in-form Premier League star an England call-up",
+          "url": "https://talksport.com/football/4789026/thomas-tuchel-harvey-barnes-england-call-up-matthias-jaissle/",
+          "source": "talkSPORT"
+        },
+        {
+          "title": "Controversial Newcastle transfer of £69m attacker branded smart business with 'predatory star' to become Jaissle's 'best player'",
+          "url": "https://www.teamtalk.com/newcastle-united/controversial-69m-transfer-smart-business-jaissles-best-player-harvey-barnes",
+          "source": "TEAMtalk"
+        },
+        {
+          "title": "Jaissle backs Newcastle ace to force his way into England squad without his help",
+          "url": "https://www.thesun.co.uk/sport/41501240/matthias-jaissle-backs-star-for-england-squad/",
+          "source": "The Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "rufus sewell",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Rufus Sewell reveals ‘secret’ to playing a drunk character",
+          "url": "https://www.independent.co.uk/arts-entertainment/tv/news/rufus-sewell-drunk-pride-prejudice-b3107812.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "“Pride and Prejudice” stars Olivia Colman and Rufus Sewell reveal the secret to playing drunk",
+          "url": "https://uk.news.yahoo.com/pride-prejudice-stars-olivia-colman-141500120.html",
+          "source": "Yahoo News UK"
+        },
+        {
+          "title": "Rufus Sewell Reveals He Used to Drink Real Alcohol to Play Drunk as Olivia Colman Shares Her Own Experience",
+          "url": "https://www.aol.com/articles/rufus-sewell-reveals-used-drink-220035000.html",
+          "source": "AOL.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "demi moore",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Demi Moore Shares Intimate Family Christmas Photos with Her 3 Daughters and 3-Year-Old Granddaughter Louetta",
+          "url": "https://people.com/demi-moore-shares-intimate-family-christmas-photos-with-3-daughters-granddaughter-12417195",
+          "source": "People.com"
+        },
+        {
+          "title": "Demi Moore and Her 3 Daughters Rumer, Scout, and Tallulah Looked So Alike in Matching Christmas Pajamas",
+          "url": "https://www.instyle.com/demi-moore-daughters-matching-outfits-christmas-photo-2025-12267772",
+          "source": "InStyle"
+        },
+        {
+          "title": "Bruce Willis & Demi Moore’s Daughter Shares Rare Insight Into the Family’s Christmas Traditions: Photos",
+          "url": "https://entertainmentnow.com/90s-tv-shows/bruce-willis-demi-moore-daughters-christmas-traditions/",
+          "source": "EntertainmentNow"
         }
       ],
       "geos": [
@@ -806,23 +587,119 @@
       ]
     },
     {
-      "title": "why is it called boxing day",
-      "traffic": 100,
+      "title": "wizards vs trail blazers",
+      "traffic": 200,
       "news": [
         {
-          "title": "Why is the day after Christmas called Boxing Day?",
-          "url": "https://www.wthr.com/article/life/holidays/why-is-the-day-after-christmas-boxing-day/507-340e3927-9a40-43df-8939-d20e96a826e4",
-          "source": "WTHR"
+          "title": "Ja Morant Available in Blazers-Wizards Game",
+          "url": "https://www.blazersedge.com/trail-blazers-injury-report/120258/ja-morant-available-portland-trail-blazers-washington-wizards-injury-report",
+          "source": "Blazer's Edge"
         },
         {
-          "title": "It’s time for Americans to adopt Boxing Day | Dave Schilling",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/its-time-for-americans-to-adopt-boxing-day",
+          "title": "Injury Notes: Brooks, Peat, Brunson, Morant, Wolves, More",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-brooks-peat-brunson-morant-wolves-more.html",
+          "source": "Hoops Rumors"
+        },
+        {
+          "title": "NBA Injury Report Today: Embiid, Lillard, Banchero and Kyrie Irving Lead List of Stars Out for Wednesday Games",
+          "url": "https://www.ibtimes.com.au/nba-injury-report-embiid-lillard-banchero-wagner-curry-1881643",
+          "source": "International Business Times Australia"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "celtic fc",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Celtic vs Motherwell: Scottish Premiership radio commentary, updates & report",
+          "url": "https://www.bbc.com/sport/football/live/cx622r4mje7yt",
+          "source": "BBC"
+        },
+        {
+          "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
+          "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
           "source": "The Guardian"
         },
         {
-          "title": "What is celebrated on December 26 in Ukraine and around the world",
-          "url": "https://unn.ua/en/news/what-is-celebrated-on-december-26-in-ukraine-and-around-the-world",
-          "source": "Українські Національні Новини (УНН)"
+          "title": "‘Nasty’: Celtic facing injury crisis ahead of Rangers clash as festive issues mount up",
+          "url": "https://www.scotsman.com/sport/football/celtic/latest-celtic-news/nasty-celtic-facing-injury-crisis-ahead-of-rangers-clash-as-festive-issues-mount-up-9527670",
+          "source": "The Scotsman"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "efl championship",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Preston North End 1-1 Derby County: Alfie Devine strikes late to earn hosts draw",
+          "url": "https://www.bbc.com/sport/football/live/cmqjjrlk0e9vt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preston 1-1 Derby: Alfie Devine earns stoppage-time point for North End",
+          "url": "https://www.skysports.com/football/news/13627234/preston-1-1-derby-alfie-devine-earns-stoppage-time-point-for-north-end",
+          "source": "Sky Sports"
+        },
+        {
+          "title": "REPORT: Preston North End 1-1 Derby County",
+          "url": "https://www.dcfc.co.uk/news/2026/12/report-preston-north-end-vs-derby-county",
+          "source": "Derby County"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "kim min su",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The Rangers 'revelation' who trains in his local park",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6n90rnxlqr4o",
+          "source": "BBC"
+        },
+        {
+          "title": "Kim Min-su Stands Shoulder to Shoulder With Yamal Among Top Wingers",
+          "url": "https://www.chosun.com/english/sports-en/2026/12/26/WM7HHUJIKVEKNDICMKNV62AI5Q/",
+          "source": "조선일보"
+        },
+        {
+          "title": "\"Player with Great Potential\"... UK Falls in Love With South Korean Promising Star Kim Min-su",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909213",
+          "source": "SBS 뉴스"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "chase brown",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Chase Brown receives questionable tag for Week 16",
+          "url": "https://ca.sports.yahoo.com/news/chase-brown-receives-questionable-tag-204741275.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Chase Brown (ankle) upgrades to full, questionable",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-24/chase-brown-ankle-upgrades-to-full-questionable",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+          "url": "https://www.espn.com/nfl/story/_/id/50861307/taylor-defends-leaving-bengals-starters-blowout-injury",
+          "source": "ESPN"
         }
       ],
       "geos": [
@@ -830,27 +707,147 @@
       ]
     },
     {
-      "title": "hotel",
+      "title": "don cherry",
       "traffic": 100,
       "news": [
         {
-          "title": "Visa executive working at FIFA World Cup says hotel won’t pay for losing $100,000 in jewelry",
-          "url": "https://www.cnn.com/2026/12/26/us/visa-executive-working-at-fifa-world-cup-hotel-jewelry",
-          "source": "CNN"
+          "title": "WARMINGTON: New petition to get Don Cherry into Hockey Hall of Fame picking up steam",
+          "url": "https://torontosun.com/sports/new-petition-don-cherry-hockey-hall-fame/",
+          "source": "Toronto Sun"
         },
         {
-          "title": "FIFA executive and wife sue NYC hotel, saying it threw out safe with $100,000 in jewelry",
-          "url": "https://www.nbcnews.com/news/us-news/fifa-executive-wife-sue-nyc-hotel-saying-threw-safe-100000-jewelry-rcna616311",
-          "source": "NBC News"
+          "title": "News of the day: WARMINGTON: New petition to get Don Cherry into Hockey Hall of Fame picking up steam",
+          "url": "https://ca.news.yahoo.com/news-day-warmington-petition-don-223027405.html",
+          "source": "Yahoo News Canada"
         },
         {
-          "title": "FIFA bigwig, wife sue posh NYC hotel for allegedly throwing out safe with $100K in jewelry inside",
-          "url": "https://nypost.com/2026/12/24/us-news/fifa-bigwig-wife-sue-nyc-hotel-for-allegedly-throwing-out-safe-with-100k-in-jewelry-inside/",
-          "source": "New York Post"
+          "title": "WARMINGTON: New petition to get Don Cherry into Hockey Hall of Fame picking up steam",
+          "url": "https://ca.news.yahoo.com/warmington-petition-don-cherry-hockey-140000835.html",
+          "source": "Yahoo News Canada"
         }
       ],
       "geos": [
         "CA"
+      ]
+    },
+    {
+      "title": "xbox game pass",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Reminder: Eight Games Disappear From Xbox Game Pass At The End Of The Year",
+          "url": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+          "source": "Pure Xbox"
+        },
+        {
+          "title": "December 31 Is A Dark Day For Xbox Game Pass",
+          "url": "https://screenrant.com/xbox-game-pass-games-leaving-december-31-2026/",
+          "source": "ScreenRant"
+        },
+        {
+          "title": "Xbox Game Pass loses three EA games in early 2027",
+          "url": "https://www.trueachievements.com/news/three-ea-games-leaving-xbox-game-pass-ea-play-2027",
+          "source": "TrueAchievements"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "championnat mondial junior hockey 2027",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Quatre joueurs de 16 ans à avoir à l’œil au Championnat mondial junior",
+          "url": "https://www.tvasports.ca/article/quatre-joueurs-de-16-ans-a-avoir-a-loeil-au-championnat-mondial-junior-370879193",
+          "source": "TVA Sports"
+        },
+        {
+          "title": "Actualités sportives | Mondial junior: le Canada à Edmonton pour affronter la Suisse",
+          "url": "https://www.985fm.ca/audio/824150/mondial-junior-le-canada-a-edmonton-pour-affronter-la-suisse",
+          "source": "98.5 Montréal"
+        },
+        {
+          "title": "Petit guide pour regarder le Mondial junior de hockey",
+          "url": "https://ici.radio-canada.ca/en-bref/90-18327/championnat-hockey-mondial-junior-2027?liste=28-1013384",
+          "source": "Radio-Canada"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jack ivankovic",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "After annoying Canada 'mates with practice saves, Ivankovic ready for first Boxing Day start",
+          "url": "https://www.tsn.ca/video/2026/12/26/after-annoying-canada-mates-with-practice-saves-ivankovic-ready-for-first-boxing-day-start/",
+          "source": "TSN"
+        },
+        {
+          "title": "Why Canada Should Feel Great About Goalies Jack Ivankovic And William Lacelle At World Juniors",
+          "url": "https://www.flohockey.tv/articles/16695436-why-canadas-goaltending-is-a-major-strength-at-world-juniors",
+          "source": "FloHockey"
+        },
+        {
+          "title": "Meet Jack Ivankovic, Canada’s long-awaited World Junior starter",
+          "url": "https://www.dailyfaceoff.com/news/jack-ivankovic-team-2027-canada-world-juniors-goalie-scouting-report-profile-nashville-predators",
+          "source": "Daily Faceoff"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "artificial intelligence",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Iran threatens to turn US’s AI infrastructure ‘into ashes’ if more attacks are launched",
+          "url": "https://thehill.com/policy/defense/6302602-iran-threatens-us-ai-infrastructure/",
+          "source": "The Hill"
+        },
+        {
+          "title": "Iran’s AI infrastructure threat raises security concerns amid rising tensions",
+          "url": "https://www.foxnews.com/video/6410200913112",
+          "source": "Fox News"
+        },
+        {
+          "title": "IRGC Warns of Retaliatory Strikes on Enemy AI Datacenters",
+          "url": "https://www.tasnimnews.ir/en/news/2026/12/25/3780685/irgc-warns-of-retaliatory-strikes-on-enemy-ai-datacenters",
+          "source": "Tasnim"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "daniel ricciardo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "‘Who agreed to that?’ – Daniel Ricciardo contract talks spark Marko ‘fury’ in Horner book claim",
+          "url": "https://www.planetf1.com/news/daniel-ricciardo-red-bull-contract-christian-horner-helmut-marko",
+          "source": "PlanetF1"
+        },
+        {
+          "title": "Christian Horner thought Daniel Ricciardo was 'taking the p**s' when he left Red Bull for Renault",
+          "url": "https://www.gpfans.com/en/f1-news/1094565/christian-horner-daniel-ricciardo-joking-red-bull-exit-renault-2019/",
+          "source": "GPFans"
+        },
+        {
+          "title": "Horner Reveals Red Bull Rift Over Ricciardo Contract",
+          "url": "https://cwibc.co.id/en/horner-ricciardo-redbull-contract-dispute",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "AU"
       ]
     }
   ]
