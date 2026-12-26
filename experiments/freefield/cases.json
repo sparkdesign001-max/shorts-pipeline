@@ -1,26 +1,237 @@
 {
- "_about": "Skinless cheetah reel, step 3: glass head, nose, teeth, claws and the view from above.",
+ "_about": "Skinless cheetah reel, step 4: corrected nose and tooth, view from above, lion and cheetah mouths.",
  "fetch": {
-  "prof-1.png": "gh-51858111325-1/prof-1/z-image_00005_.png",
   "teeth-1.png": "gh-51858111325-1/teeth-1/z-image_00006_.png",
-  "mc-2.png": "gh-51858111325-1/mc-2/qwen-edit_00002_.png",
-  "mprof-1.png": "gh-51862352848-1/mprof-1/qwen-edit_00005_.png",
-  "earq-1.png": "gh-51862352848-1/earq-1/qwen-edit_00002_.png",
-  "c.mp4": "gh-51716592515-1/clip-c/wan-i2v_00001_.mp4",
-  "g.mp4": "gh-51716592515-1/clip-g/wan-i2v_00002_.mp4",
-  "g.png": "gh-51716592515-1/g-chase-22/z-image_00002_.png"
+  "mtop2.png": "gh-51864924765-1/mtop2-1/qwen-edit_00006_.png",
+  "mb-1.png": "gh-51858111325-1/mb-1/qwen-edit_00001_.png",
+  "b.mp4": "gh-51713477847-1/clip-b/wan-i2v_00001_.mp4",
+  "a.mp4": "gh-51713477847-1/clip-a/wan-i2v_00001_.mp4",
+  "ctl-a.mp4": "gh-51862352848-1/ctl-a/wan-control_00001_.mp4",
+  "prof.mp4": "gh-51864924765-1/prof/wan-i2v_00001_.mp4"
  },
  "cases": [
   {
-   "id": "prof",
+   "id": "rootf-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:roots2.png",
+    "prompt": "Clean up this picture so it looks like one real photograph: blend the drawn canine teeth into the skull so they look like natural ivory teeth with a short root in the jaw bone, smooth seams in the pink folds, and make the painted brown patch between the jaws look like the natural dark inside of the mouth. The upper and lower canine teeth stay separate and do not touch. Keep everything else exactly the same.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "rootf-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:roots2.png",
+    "prompt": "Clean up this picture so it looks like one real photograph: blend the drawn canine teeth into the skull so they look like natural ivory teeth with a short root in the jaw bone, smooth seams in the pink folds, and make the painted brown patch between the jaws look like the natural dark inside of the mouth. The upper and lower canine teeth stay separate and do not touch. Keep everything else exactly the same.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "rootf-3",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:roots2.png",
+    "prompt": "Clean up this picture so it looks like one real photograph: blend the drawn canine teeth into the skull so they look like natural ivory teeth with a short root in the jaw bone, smooth seams in the pink folds, and make the painted brown patch between the jaws look like the natural dark inside of the mouth. The upper and lower canine teeth stay separate and do not touch. Keep everything else exactly the same.",
+    "seed": 3
+   }
+  },
+  {
+   "id": "nosef-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:nose2.png",
+    "prompt": "Clean up this picture so it looks like one real photograph: blend the drawn canine teeth into the skull so they look like natural ivory teeth with a short root in the jaw bone, smooth seams in the pink folds, and make the painted brown patch between the jaws look like the natural dark inside of the mouth. The upper and lower canine teeth stay separate and do not touch. Keep everything else exactly the same. Keep the glowing inner ear.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "nosef-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:nose2.png",
+    "prompt": "Clean up this picture so it looks like one real photograph: blend the drawn canine teeth into the skull so they look like natural ivory teeth with a short root in the jaw bone, smooth seams in the pink folds, and make the painted brown patch between the jaws look like the natural dark inside of the mouth. The upper and lower canine teeth stay separate and do not touch. Keep everything else exactly the same. Keep the glowing inner ear.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "ctl-n",
+   "app": "wan-control",
+   "values": {
+    "image": "@case:nosef-1",
+    "prompt": "Side close-up tracking shot of a running cheetah whose head is clear as glass with a white skull inside, the snout is cut open showing pink scroll-shaped nasal passages, a glowing amber inner ear at the back, blurred golden savanna rushes past behind, photorealistic medical animation",
+    "width": 576,
+    "height": 1024,
+    "frames": 81,
+    "seed": 42,
+    "clip": "asset:prof.mp4"
+   },
+   "preset": "fast"
+  },
+  {
+   "id": "ctl-n-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:ctl-n",
+    "seed": 42
+   }
+  },
+  {
+   "id": "gc-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:gcrop.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "gc-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:gcrop.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "gc-3",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:gcrop.png",
+    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
+    "seed": 3
+   }
+  },
+  {
+   "id": "top",
    "app": "wan-i2v",
    "values": {
-    "image": "asset:prof-1.png",
-    "prompt": "Real-time speed, many quick strides, not slow motion. Side close-up tracking shot of the head and shoulders of a cheetah running at full speed to the left, the head stays level and steady while the shoulders and front leg pump up and down underneath, blurred golden savanna rushes past behind, real wildlife documentary footage",
+    "image": "asset:mtop2.png",
+    "prompt": "Photorealistic skinless cheetah anatomy model, bare deep red striated muscle with white tendons all over its body, muscles tensing and sliding with every stride, natural daylight, drone shot from above and behind following it as it gallops away at full speed, its spine bends and stretches with each bound, legs reaching far forward and back, dust flying, the ground rushes past below, real-time speed",
     "width": 576,
     "height": 1024,
     "frames": 81,
     "seed": 42
+   },
+   "preset": "fast"
+  },
+  {
+   "id": "top-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:top",
+    "seed": 42
+   }
+  },
+  {
+   "id": "mat-a",
+   "app": "video-remove-bg",
+   "values": {
+    "clip": "asset:a.mp4"
+   }
+  },
+  {
+   "id": "mat-ma",
+   "app": "video-remove-bg",
+   "values": {
+    "clip": "asset:ctl-a.mp4"
+   }
+  },
+  {
+   "id": "lmouth-1",
+   "app": "z-image",
+   "values": {
+    "prompt": "Extreme close-up of a male lion roaring at the camera, mouth wide open, huge long thick canine teeth, dark mane, golden savanna blurred behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 1
+   }
+  },
+  {
+   "id": "lmouth-2",
+   "app": "z-image",
+   "values": {
+    "prompt": "Extreme close-up of a male lion roaring at the camera, mouth wide open, huge long thick canine teeth, dark mane, golden savanna blurred behind, wildlife photography, photorealistic, sharp focus, natural light, no text, no labels",
+    "width": 768,
+    "height": 1280,
+    "steps": 10,
+    "seed": 2
+   }
+  },
+  {
+   "id": "lroar",
+   "app": "wan-i2v",
+   "values": {
+    "image": "@case:lmouth-1",
+    "prompt": "The lion roars at the camera with its mouth wide open showing its huge canine teeth, mane shaking, real wildlife documentary footage",
+    "width": 576,
+    "height": 1024,
+    "frames": 81,
+    "seed": 42
+   },
+   "preset": "fast"
+  },
+  {
+   "id": "lroar-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:lroar",
+    "seed": 42
+   }
+  },
+  {
+   "id": "cmouth-1",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:teeth-1.png",
+    "prompt": "Make this cheetah's four canine teeth much shorter and smaller, small teeth in a wide open mouth. Bring the camera closer so the face fills the frame. Keep the same cheetah and background.",
+    "seed": 1
+   }
+  },
+  {
+   "id": "cmouth-2",
+   "app": "qwen-edit",
+   "values": {
+    "image": "asset:teeth-1.png",
+    "prompt": "Make this cheetah's four canine teeth much shorter and smaller, small teeth in a wide open mouth. Bring the camera closer so the face fills the frame. Keep the same cheetah and background.",
+    "seed": 2
+   }
+  },
+  {
+   "id": "csnarl",
+   "app": "wan-i2v",
+   "values": {
+    "image": "@case:cmouth-1",
+    "prompt": "The cheetah opens its mouth in a small chirp showing its short little canine teeth, then half closes it, head almost still, real wildlife documentary footage",
+    "width": 576,
+    "height": 1024,
+    "frames": 81,
+    "seed": 42
+   },
+   "preset": "fast"
+  },
+  {
+   "id": "csnarl-2x",
+   "app": "upscale-video",
+   "values": {
+    "clip": "@case:csnarl",
+    "seed": 42
+   }
+  },
+  {
+   "id": "ctl-bq",
+   "app": "wan-control",
+   "values": {
+    "image": "asset:mb-1.png",
+    "prompt": "Photorealistic wildlife documentary footage. Side tracking shot of a cheetah without skin galloping at full speed from left to right through dry golden grass: real moist dark red muscle tissue with fine fibers, thin silvery fascia and white tendons, soft natural sunlight, muscles tensing and sliding with every stride, dust",
+    "width": 576,
+    "height": 1024,
+    "frames": 81,
+    "seed": 42,
+    "clip": "asset:b.mp4"
    },
    "overrides": [
     {
@@ -31,332 +242,11 @@
    ]
   },
   {
-   "id": "prof-2x",
+   "id": "ctl-bq-2x",
    "app": "upscale-video",
    "values": {
-    "clip": "@case:prof",
+    "clip": "@case:ctl-bq",
     "seed": 42
-   }
-  },
-  {
-   "id": "ctl-x",
-   "app": "wan-control",
-   "values": {
-    "image": "asset:xr.png",
-    "prompt": "Side close-up tracking shot of a running cheetah whose head is clear as glass, a complete white skull inside, blurred golden savanna rushes past behind, photorealistic medical animation, a glowing amber inner ear at the back of the skull",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42,
-    "clip": "@case:prof"
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "ctl-x-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:ctl-x",
-    "seed": 42
-   }
-  },
-  {
-   "id": "noseq-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:nose.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "noseq-2",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:nose.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same.",
-    "seed": 2
-   }
-  },
-  {
-   "id": "noseq-3",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:nose.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same.",
-    "seed": 3
-   }
-  },
-  {
-   "id": "rootq-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:roots.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same. The upper canine tooth is one smooth tooth from its white tip up to its short rounded root, which ends right under the nasal passage.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "rootq-2",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:roots.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same. The upper canine tooth is one smooth tooth from its white tip up to its short rounded root, which ends right under the nasal passage.",
-    "seed": 2
-   }
-  },
-  {
-   "id": "rootq-3",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:roots.png",
-    "prompt": "Turn the painted window in this skull into a photorealistic anatomical cross-section: a clean cut through the bone shows a big hollow nasal passage filled with thin moist pink scroll-shaped folds running from the nose opening to the back, bounded by a smooth cut edge of pale spongy bone. Below it the short ivory tooth roots sit in the jaw bone. Museum specimen quality, clean, no blood. Keep everything else, every position and size exactly the same. The upper canine tooth is one smooth tooth from its white tip up to its short rounded root, which ends right under the nasal passage.",
-    "seed": 3
-   }
-  },
-  {
-   "id": "ctl-n",
-   "app": "wan-control",
-   "values": {
-    "image": "@case:noseq-1",
-    "prompt": "Side close-up tracking shot of a running cheetah whose head is clear as glass, a complete white skull inside, blurred golden savanna rushes past behind, photorealistic medical animation, the snout is cut open showing pink nasal passages",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42,
-    "clip": "@case:prof"
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "ear",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:earq-1.png",
-    "prompt": "Slow orbit around the glowing glass-like inner ear, bright fluid with tiny particles swirls quickly around inside the three loops, light pulses, dark bone cavity, macro medical animation",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "ear-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:ear",
-    "seed": 42
-   }
-  },
-  {
-   "id": "mg-3",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:g.png",
-    "prompt": "Change only the cheetah in the foreground: remove its fur and skin so its body shows deep red muscles and white tendons like an anatomy model. It is still clearly a cheetah: small round cat head with a short muzzle, small rounded ears, NO horns, black tear lines. The gazelle in the back stays exactly the same with its brown and white fur. Same pose, positions and background.",
-    "seed": 3
-   }
-  },
-  {
-   "id": "mg-4",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:g.png",
-    "prompt": "Change only the cheetah in the foreground: remove its fur and skin so its body shows deep red muscles and white tendons like an anatomy model. It is still clearly a cheetah: small round cat head with a short muzzle, small rounded ears, NO horns, black tear lines. The gazelle in the back stays exactly the same with its brown and white fur. Same pose, positions and background.",
-    "seed": 4
-   }
-  },
-  {
-   "id": "mg-5",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:g.png",
-    "prompt": "Change only the cheetah in the foreground: remove its fur and skin so its body shows deep red muscles and white tendons like an anatomy model. It is still clearly a cheetah: small round cat head with a short muzzle, small rounded ears, NO horns, black tear lines. The gazelle in the back stays exactly the same with its brown and white fur. Same pose, positions and background.",
-    "seed": 5
-   }
-  },
-  {
-   "id": "pawq-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:paw.png",
-    "prompt": "Make the four claws shorter and thicker with rounded blunt worn tips like a dog's claws, slightly dug into the soil. Keep everything else the same.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "pawq-2",
-   "app": "qwen-edit",
-   "values": {
-    "image": "asset:paw.png",
-    "prompt": "Make the four claws shorter and thicker with rounded blunt worn tips like a dog's claws, slightly dug into the soil. Keep everything else the same.",
-    "seed": 2
-   }
-  },
-  {
-   "id": "paw",
-   "app": "wan-i2v",
-   "values": {
-    "image": "@case:pawq-1",
-    "prompt": "Ground level slow motion macro, the paw lifts, slams down and digs its claws into the dry dirt, tendons and muscles tighten, clods of earth and dust burst up as it pushes off",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "paw-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:paw",
-    "seed": 42
-   }
-  },
-  {
-   "id": "ctl-c",
-   "app": "wan-control",
-   "values": {
-    "image": "asset:mc-2.png",
-    "prompt": "Photorealistic skinless cheetah anatomy model, bare deep red striated muscle with white tendons all over its body, muscles tensing and sliding with every stride, natural daylight, side tracking shot of it galloping at full speed from right to left, all four paws leaving the ground",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42,
-    "clip": "asset:c.mp4"
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "ctl-c-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:ctl-c",
-    "seed": 42
-   }
-  },
-  {
-   "id": "bite",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:mprof-1.png",
-    "prompt": "The skinless cheetah anatomy model opens its jaws wide, then bites shut hard and holds, the thick jaw muscles on its cheek bulge and tighten, neck muscles tense, dry grass blurred behind",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "bite-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:bite",
-    "seed": 42
-   }
-  },
-  {
-   "id": "teeth",
-   "app": "wan-i2v",
-   "values": {
-    "image": "asset:teeth-1.png",
-    "prompt": "Close-up, the cheetah opens its mouth wide in a snarl showing its small teeth, then closes it and looks to the side, real wildlife documentary footage",
-    "width": 576,
-    "height": 1024,
-    "frames": 81,
-    "seed": 42
-   },
-   "preset": "fast"
-  },
-  {
-   "id": "teeth-2x",
-   "app": "upscale-video",
-   "values": {
-    "clip": "@case:teeth",
-    "seed": 42
-   }
-  },
-  {
-   "id": "top-1",
-   "app": "z-image",
-   "values": {
-    "prompt": "Drone photograph from high above and behind of one cheetah running at full speed away from the camera up the frame, its long slim back and spine in the center, front legs reaching forward, long spotted tail streaming behind, dust trail, dry golden savanna ground, whole animal in frame, photorealistic, sharp focus, natural light, no text, no labels",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 1
-   }
-  },
-  {
-   "id": "top-2",
-   "app": "z-image",
-   "values": {
-    "prompt": "Drone photograph from high above and behind of one cheetah running at full speed away from the camera up the frame, its long slim back and spine in the center, front legs reaching forward, long spotted tail streaming behind, dust trail, dry golden savanna ground, whole animal in frame, photorealistic, sharp focus, natural light, no text, no labels",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 2
-   }
-  },
-  {
-   "id": "top-3",
-   "app": "z-image",
-   "values": {
-    "prompt": "Drone photograph from high above and behind of one cheetah running at full speed away from the camera up the frame, its long slim back and spine in the center, front legs reaching forward, long spotted tail streaming behind, dust trail, dry golden savanna ground, whole animal in frame, photorealistic, sharp focus, natural light, no text, no labels",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 3
-   }
-  },
-  {
-   "id": "top-4",
-   "app": "z-image",
-   "values": {
-    "prompt": "Drone photograph from high above and behind of one cheetah running at full speed away from the camera up the frame, its long slim back and spine in the center, front legs reaching forward, long spotted tail streaming behind, dust trail, dry golden savanna ground, whole animal in frame, photorealistic, sharp focus, natural light, no text, no labels",
-    "width": 768,
-    "height": 1280,
-    "steps": 10,
-    "seed": 4
-   }
-  },
-  {
-   "id": "mtop1-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "@case:top-1",
-    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "mtop2-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "@case:top-2",
-    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "mtop3-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "@case:top-3",
-    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
-    "seed": 1
-   }
-  },
-  {
-   "id": "mtop4-1",
-   "app": "qwen-edit",
-   "values": {
-    "image": "@case:top-4",
-    "prompt": "Remove all of the cheetah's fur and skin so its whole body shows the muscles underneath, like a museum anatomy model: deep red striated muscles, white tendons and thin silvery connective tissue. The eyes, nose and claws stay. Clean and dry, no blood, anatomically accurate, photorealistic. Keep exactly the same pose, position, camera angle, background and light.",
-    "seed": 1
    }
   }
  ]
