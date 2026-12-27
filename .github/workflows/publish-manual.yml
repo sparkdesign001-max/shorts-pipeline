@@ -70,7 +70,7 @@ jobs:
           git config user.email "shorts-bot@users.noreply.github.com"
           cp state/history.json /tmp/new-history.json
           for i in 1 2 3 4 5; do
-            git fetch -q origin main && git checkout -q -B hist origin/main
+            git fetch -q origin main && git checkout -q -f -B hist origin/main
             node -e '
               const fs=require("fs"); const a=JSON.parse(fs.readFileSync("state/history.json","utf8")); const b=JSON.parse(fs.readFileSync("/tmp/new-history.json","utf8"));
               for (const id of process.argv.slice(1)) { const e=b.find(x=>x.id===id); if(!e) continue; const k=a.findIndex(x=>x.id===id); if(k>=0) a[k]={...a[k],...e}; else a.push(e); }
