@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T14:20:39.206Z",
+  "fetchedAt": "2026-12-27T20:16:12.403Z",
   "geos": [
     "US",
     "GB",
@@ -8,121 +8,96 @@
   ],
   "trends": [
     {
-      "title": "ind vs sl",
-      "traffic": 30000,
+      "title": "thunder vs rockets",
+      "traffic": 20500,
       "news": [
         {
-          "title": "Live Blog - India eye clean sweep, SL search for consolation",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog",
-          "source": "Cricinfo"
+          "title": "Injury Notes: Thunder, Wemby, Hornets, Wizards",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html",
+          "source": "Hoops Rumors"
         },
         {
-          "title": "India vs Sri Lanka, 3rd T20I: Preview",
-          "url": "https://www.cricbuzz.com/cricket-videos/226174/india-vs-sri-lanka-3rd-t20i-preview",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "India v Sri Lanka Third T20 Tips: toss bias makes Sri Lanka worth a shot",
-          "url": "https://betting.betfair.com/cricket/india-cricket/india-v-sri-lanka-third-t20-tips-toss-bias-makes-sri-lanka-worth-a-shot-261226-194.html",
-          "source": "Betfair"
-        }
-      ],
-      "geos": [
-        "GB",
-        "CA"
-      ]
-    },
-    {
-      "title": "coventry vs chelsea",
-      "traffic": 4000,
-      "news": [
-        {
-          "title": "Premier League LIVE: Coventry vs Chelsea before Man Utd vs Nottingham Forest and Crystal Palace vs Arsena;",
-          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
-          "source": "BBC"
-        },
-        {
-          "title": "Confirmed Chelsea line up vs Coventry City | News | Official Site",
-          "url": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-coventry-city-271226",
-          "source": "Chelsea Football Club"
-        },
-        {
-          "title": "Can Coventry City boss Frank Lampard give Chelsea the blues?",
-          "url": "https://www.dazn.com/en-CA/news/soccer/coventry-city-frank-lampard-chelsea-the-blues/3lgj9zw9be9k16hzswovmg8l3",
-          "source": "DAZN"
-        }
-      ],
-      "geos": [
-        "CA",
-        "AU"
-      ]
-    },
-    {
-      "title": "winter storm warning",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday",
-          "url": "https://www.autoblog.com/news/winter-storm-warnings-up-to-15-inches-of-snow-and-60-mph-gusts-into-monday",
-          "source": "Autoblog"
-        },
-        {
-          "title": "First Alert Forecast: Cloudy Sunday ahead of big nighttime rain",
-          "url": "https://www.12onyourside.com/2026/12/27/first-alert-forecast-cloudy-sunday-ahead-big-nighttime-rain/",
-          "source": "WWBT"
-        },
-        {
-          "title": "Winter weather expected Sunday night and Monday morning",
-          "url": "https://wset.com/weather/weather-extra/winter-weather-expected-sunday-night-and-monday-morning-december-2026",
-          "source": "WSET"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "india national cricket team vs sri lanka national cricket team match scorecard",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Live Blog - India eye clean sweep, SL search for consolation",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "India vs Sri Lanka, 3rd T20I: Preview",
-          "url": "https://www.cricbuzz.com/cricket-videos/226174/india-vs-sri-lanka-3rd-t20i-preview",
-          "source": "Cricbuzz"
-        },
-        {
-          "title": "IND vs SL 3rd T20I 2026 live scorecard, toss winner, winning probability, result and highlights from Pune",
-          "url": "https://sports.yahoo.com/cricket/articles/ind-vs-sl-3rd-t20i-124318271.html",
+          "title": "Thunder vs. Rockets: Live updates, highlights for Sunday's game",
+          "url": "https://sports.yahoo.com/nba/articles/thunder-vs-rockets-live-updates-193034884.html",
           "source": "Yahoo Sports"
+        },
+        {
+          "title": "Thunder vs Rockets Prediction, Pick, NBA Odds for Sunday, December 27",
+          "url": "https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-houston-rockets-prediction-pick-nba-odds-saturday-december-26",
+          "source": "Action Network"
         }
       ],
       "geos": [
-        "AU"
+        "US",
+        "CA"
       ]
     },
     {
-      "title": "tropical cyclone north queensland",
-      "traffic": 2000,
+      "title": "spencer rattler",
+      "traffic": 20000,
       "news": [
         {
-          "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+          "title": "NFL week 16 live: Browns v Ravens, Panthers v Steelers, Patriots v Jets and more – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/27/nfl-week-16-live-browns-v-ravens-panthers-v-steelers-patriots-v-jets-and-more-live",
           "source": "The Guardian"
         },
         {
-          "title": "Qld braces for impact as cyclone set to form before making landfall",
-          "url": "https://www.couriermail.com.au/news/queensland/weather/far-north-qld-on-alert-as-cyclone-owen-threatens-flash-flooding/news-story/067d5dfea2b517db4b55bab946bdfca3",
-          "source": "The Courier Mail"
+          "title": "What NFL games are on today: TV channels, live stream info, kickoff times for Week 16",
+          "url": "https://www.nbcsports.com/nfl/news/what-nfl-games-are-on-today-tv-channels-live-stream-info-kickoff-times-for-week-16",
+          "source": "NBC Sports"
         },
         {
-          "title": "Cyclone threat builds as heat surges",
-          "url": "https://www.news.com.au/technology/environment/blackouts-hit-80000-homes-as-severe-storms-spark-major-flood-warnings/news-story/c101d44e5e72f24ce4f9334f2d32e323",
-          "source": "News.com.au"
+          "title": "NFL Week 16 live scores and updates: Latest highlights, analysis from today’s games with Jets dominating Patriots",
+          "url": "https://www.nytimes.com/athletic/live-blogs/nfl-week-16-scores-live-updates-standings-playoff-picture/mrHNB3fmsHzB/",
+          "source": "The New York Times"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "will howard",
+      "traffic": 20000,
+      "news": [
+        {
+          "title": "Asked and Answered: Dec. 27",
+          "url": "https://www.steelers.com/news/asked-and-answered-dec-27-x2662",
+          "source": "Steelers.com"
+        },
+        {
+          "title": "Panthers vs. Steelers score, live updates: Will Howard throws two INTs in first quarter of first career start",
+          "url": "https://sports.yahoo.com/nfl/live/steelers-panthers-score-live-updates-highlights-stats-week-16-will-howard-164700973.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Who is Will Howard? New Steelers starting QB starred at Ohio State",
+          "url": "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/27/steelers-turn-to-ohio-state-national-champ-will-howard-at-qb-after-mason-rudolph-injury/93363600007/",
+          "source": "USA Today"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "man utd vs nottm forest",
+      "traffic": 10000,
+      "news": [
+        {
+          "title": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
+          "url": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Man United jump out of relegation zone with four-minute burst; shock after Chelsea hat-trick - PL wrap",
+          "url": "https://www.foxsports.com.au/en-AU/news/football/manchester-united-jump-out-of-relegation-zone-beat-nottingham-forest-as-stars-spark-desperate-four-minute-burst-pl-wrap/2v57m167tcck1lfoel0hiot3m",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Man Utd off the bottom as Rashford ends goal drought",
+          "url": "https://www.canberratimes.com.au/story/9414346/man-utd-off-the-bottom-as-rashford-ends-goal-drought/",
+          "source": "The Canberra Times"
         }
       ],
       "geos": [
@@ -130,23 +105,23 @@
       ]
     },
     {
-      "title": "wattimena",
-      "traffic": 1000,
+      "title": "martin schindler",
+      "traffic": 5000,
       "news": [
         {
-          "title": "World Darts Championship 2027 LIVE: Adam Gawlas vs Jermaine Wattimena - scores, results & updates",
+          "title": "World Darts Championship 2027 LIVE: Martin Schindler vs Krzysztof Ratajski - scores, results & updates",
           "url": "https://www.bbc.co.uk/sport/darts/live/cjlydn929627t",
           "source": "BBC"
         },
         {
-          "title": "World Darts Championship Betting Tips: 13/4 Day Fourteen Acca",
-          "url": "https://www.oddschecker.com/tips/darts/20261227-world-darts-championship-betting-tips-13-4-day-fourteen-acca",
-          "source": "Oddschecker"
+          "title": "Schindler Targets World Darts Title at Alexandra Palace",
+          "url": "https://beritajejaring.co.id/en/schindler-targets-world-darts-title",
+          "source": "BeritaJejaring.co.id"
         },
         {
-          "title": "Czech sensation Gawlas faces stern test against fast-paced Wattimena",
-          "url": "https://www.flashscore.co.uk/news/darts-pdc-world-championship-wattimena-to-prove-stern-test-for-gawlas-at-open-pdc-world-darts-championships/YTxxLcqJ/",
-          "source": "Flash Scores"
+          "title": "Schindler believes he can be World Champion thanks to German support",
+          "url": "https://oche180.com/news/schindler-believes-he-can-be-world-champion-thanks-to-german-support-61398d79-7f50-4959-837a-04ad3226d5b6",
+          "source": "Oche180"
         }
       ],
       "geos": [
@@ -154,143 +129,23 @@
       ]
     },
     {
-      "title": "neige",
-      "traffic": 1000,
+      "title": "elijah sarratt",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Après un Noël sans neige | Une bordée pourrait frapper le sud du Québec lundi",
-          "url": "https://www.lapresse.ca/actualites/environnement/2026-12-26/apres-un-noel-sans-neige/une-bordee-pourrait-frapper-le-sud-du-quebec-lundi.php",
-          "source": "La Presse"
+          "title": "Elijah Sarratt or Hunter Long: Who Should I Start in Week 16? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-elijah-sarratt-hunter-long",
+          "source": "RotoBaller"
         },
         {
-          "title": "Système costaud au Québec : une bordée en début desemaine",
-          "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/systeme-costaud-jusqua-30-cm-de-neige-pour-debuter-la-semaine",
-          "source": "MétéoMédia"
+          "title": "Deven Thompkins or Elijah Sarratt: Who Should I Start in Week 16? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-deven-thompkins-elijah-sarratt",
+          "source": "RotoBaller"
         },
         {
-          "title": "Des quantités de neige «significatives» pourraient tomber sur le Québec",
-          "url": "https://www.ledevoir.com/actualites/environnement/1034921/quantites-neige-significatives-pourraient-tomber-quebec",
-          "source": "Le Devoir"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "dominic mclaughlin",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Harry Potter fans and critics give their verdicts on new TV show",
-          "url": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
-          "source": "BBC"
-        },
-        {
-          "title": "JK Rowling loves the new Harry Potter. Should fans, and HBO, be worried?",
-          "url": "https://www.theage.com.au/culture/tv-and-radio/jk-rowling-loves-the-new-harry-potter-should-fans-and-hbo-be-worried-20261227-p61ow9.html",
-          "source": "The Age"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "ronnie o'sullivan",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "How To Watch The 2026 BetGoodwin British Seniors Snooker Open",
-          "url": "https://www.seniorssnooker.com/how-to-watch-the-2026-betgoodwin-british-seniors-snooker-open/",
-          "source": "World Seniors Snooker"
-        },
-        {
-          "title": "Snooker legend tips new venue as future of the sport and says 'it's beautiful'",
-          "url": "https://www.thesun.co.uk/sport/41507085/snooker-legend-ken-doherty-derby-venue/",
-          "source": "The Sun"
-        },
-        {
-          "title": "2026 British Seniors Snooker Open: Draw, results and other tournament information",
-          "url": "https://www.totallysnookered.com/sport/snooker/seniors-snooker/2026-british-seniors-snooker-open-draw-results-and-other-tournament-information-9527360",
-          "source": "Totally Snookered"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "fabrizio romano",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Fabrizio Romano confirms Man Utd contact for £33.5m Ligue 1 star",
-          "url": "https://www.teamtalk.com/manchester-united/man-utd-transfer-news-fabrizio-romano-mahamadou-nagida-contact-confirmed",
-          "source": "TEAMtalk"
-        },
-        {
-          "title": "Manchester United interested in Rennes’ Mahamadou Nagida",
-          "url": "https://www.getfootballnewsfrance.com/2026/manchester-united-interested-in-rennes-mahamadou-nagida/",
-          "source": "Get French Football News"
-        },
-        {
-          "title": "Man Utd make approach to sign £33m star wanted by Ruben Amorim at AC Milan",
-          "url": "https://metro.co.uk/2026/12/27/man-utd-make-approach-sign-33m-star-wanted-ruben-amorim-ac-milan-29863870/",
-          "source": "Metro.co.uk"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "burnham dog plan no 10",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
-          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Crowds for trail hunts after government ban pledge",
-          "url": "https://www.bbc.co.uk/news/articles/c6999x5kvxdeo",
-          "source": "BBC"
-        },
-        {
-          "title": "In pictures: Boxing Day hunt in Yorkshire as supporters tell Andy Burnham to 'back off'",
-          "url": "https://www.yorkshirepost.co.uk/country-and-farming/in-pictures-boxing-day-hunt-in-yorkshire-as-supporters-tell-andy-burnham-to-back-off-9528088",
-          "source": "Yorkshire Post"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "joni ernst",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Opinion | These Two Haunted Republicans Are a Warning to Their Colleagues",
-          "url": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Ernst: ‘I bit my tongue’ when it came to Trump many times while in office",
-          "url": "https://thehill.com/homenews/senate/6297936-jonni-ernst-trump-defense-tariffs/",
-          "source": "The Hill"
-        },
-        {
-          "title": "Exclusive / Sen. Joni Ernst’s final mission: Replace the US defense secretary",
-          "url": "https://www.semafor.com/article/12/21/2026/ernsts-final-mission-replace-hegseth-with-sullivan",
-          "source": "Semafor"
+          "title": "Cedrick Wilson Jr. or Elijah Sarratt: Who Should I Start in Week 16? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-cedrick-wilsonjr-elijah-sarratt",
+          "source": "RotoBaller"
         }
       ],
       "geos": [
@@ -298,263 +153,23 @@
       ]
     },
     {
-      "title": "chris long",
-      "traffic": 200,
+      "title": "palace vs arsenal",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Josh Allen walking away from Ryan Clark on Netflix ignites race debate and anti-Trump tirade from Chris Long",
-          "url": "https://www.foxnews.com/outkick-sports/josh-allen-walking-away-ryan-clark-netflix-ignites-race-debate-anti-trump-tirade-chris-long",
-          "source": "Fox News"
+          "title": "Crystal Palace v Arsenal: Premier League – live",
+          "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+          "source": "The Guardian"
         },
         {
-          "title": "Did Josh Allen Snub Ryan Clark? Postgame Clip of Bills QB, Netflix Analyst Goes Viral",
-          "url": "https://www.si.com/nfl/bills/onsi/did-josh-allen-snub-ryan-clark-postgame-clip-of-bills-qb-netflix-analyst-goes-viral-week-16",
-          "source": "Sports Illustrated"
-        },
-        {
-          "title": "Dez Bryant Notices Tension Between Josh Allen and Ryan Clark After Christmas Day Interview, and Fans Explain Why",
-          "url": "https://www.profootballnetwork.com/nfl-fans-educate-dez-bryant-josh-allen-ryan-clark/",
-          "source": "Pro Football Network"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "tgl schedule",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Third TGL season starts Sunday with Woods, McIlroy and others in action",
-          "url": "https://www.espn.com/golf/story/_/id/50858957/third-tgl-season-tiger-woods-rory-mcilroy-others-action",
+          "title": "Crystal Palace vs. Arsenal LIVE: Premier League updates, score and commentary",
+          "url": "https://www.espn.com.au/football/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score",
           "source": "ESPN"
         },
         {
-          "title": "TGL Season 3 opener: How our expert is betting Tiger’s return and Koepka’s debut",
-          "url": "https://sports.yahoo.com/betting/articles/tgl-season-3-opener-expert-130309260.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "TGL season-opening doubleheader: How to watch Boston Common battle Motor City; Jupiter Links vs. Los Angeles Golf Club",
-          "url": "https://www.pgatour.com/article/news/tgl/2026/12/25/how-to-watch-tgl-season-opener-boston-common-detroit-motor-city-golf-club-jupiter-links-los-angeles-golf-club",
-          "source": "PGA Tour"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "espncricinfo",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-          "url": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
-          "source": "BBC"
-        },
-        {
-          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
-          "source": "Cricinfo"
-        },
-        {
-          "title": "South Africa claims four wickets to leave England still trailing by 141 runs in Boxing Day test",
-          "url": "https://www.10tv.com/article/syndication/associatedpress/south-africa-claims-four-wickets-to-leave-england-still-trailing-by-141-runs-in-boxing-day-test/616-83685cd6-aeb6-46e1-ba60-f4b4a87b2231",
-          "source": "10TV"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "georgina sperling",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Lipreader reveals how Mike Tindall stepped in to call back young royals on Christmas",
-          "url": "https://www.express.co.uk/news/royal/2277255/lipreader-mike-tindall-christmas-walkabout",
-          "source": "Daily Express"
-        },
-        {
-          "title": "What did Kate say to Georgina? Moment royal pulls away on walkabout",
-          "url": "https://www.dailymail.com/news/royals/article-16394649/Kate-Georgina-Sperling-Lena-Tindall-pull-away-Sandringham.html",
-          "source": "Daily Mail"
-        },
-        {
-          "title": "WATCH: Kate’s awkward exchange sparks speculation",
-          "url": "https://www.dailytelegraph.com.au/entertainment/celebrity-life/royals/queen-camilla-misses-royal-family-christmas-church-service-after-falling-ill-with-flu/news-story/6b9b629b0005fce271f2e0d654fdc78c",
-          "source": "The Daily Telegraph"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "robbery",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Masked robbers force way into house on Boxing Day",
-          "url": "https://www.bbc.co.uk/news/articles/cvgllyy414w4o",
-          "source": "BBC"
-        },
-        {
-          "title": "Masked men force their way into home in Boxing Day robbery",
-          "url": "https://news.stv.tv/east-central/masked-men-force-their-way-into-east-lothian-home-in-boxing-day-robbery",
-          "source": "STV News"
-        },
-        {
-          "title": "Disabled pensioner robbed of life savings and precious items after masked thieves break in on Boxing Day",
-          "url": "https://www.edinburghnews.scotsman.com/news/crime/disabled-pensioner-robbed-of-life-savings-after-masked-thieves-break-in-9528116",
-          "source": "Edinburgh News"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "kyle kelly",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Liverpool to sell midfielder in January – he just scored a stunning volley",
-          "url": "https://www.thisisanfield.com/2026/12/liverpool-sell-kyle-kelly-january-stunning-volley/",
-          "source": "This Is Anfield"
-        },
-        {
-          "title": "Kidderminster Harriers 0-4 Forest Green Rovers",
-          "url": "https://www.bbc.co.uk/sport/football/live/c67449le83mrt",
-          "source": "BBC"
-        },
-        {
-          "title": "Watch the moment Liverpool loanee Kyle Kelly channels his inner Paul Gascoigne and Dele Ali with sensational Forest Green wonder goal",
-          "url": "https://stroudtimes.com/watch-the-moment-liverpool-loanee-kyle-kelly-channels-his-inner-paul-gascoigne-and-dele-ali-with-sensational-forest-green-wonder-goal/",
-          "source": "Stroud Times"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "old trafford",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Policing operation in place for Manchester United home fixture",
-          "url": "https://www.gmp.police.uk/news/greater-manchester/news/news/2026/december/policing-operation-in-place-for-manchester-united-home-fixture/",
-          "source": "Greater Manchester Police"
-        },
-        {
-          "title": "Man Utd make last-minute change ahead of Nottingham Forest clash due to protest fears",
-          "url": "https://www.mirror.co.uk/sport/football/news/man-utd-fans-protest-forest-38015980",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Cops trawl fan groups & deploy extra officers amid fears fed up Man Utd supporters could delay match again",
-          "url": "https://www.thesun.co.uk/sport/41525711/police-deploy-extra-officers-man-utd-protest/",
-          "source": "The Sun"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "lawsuit",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-          "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-          "source": "NBC News"
-        },
-        {
-          "title": "Donald Trump’s DOJ Moves to Sideline Judge Scrutinizing His Pet Projects",
-          "url": "https://uk.news.yahoo.com/donald-trump-doj-moves-sideline-015414621.html",
-          "source": "Yahoo News UK"
-        },
-        {
-          "title": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
-          "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
-          "source": "The Washington Post"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "cohere",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Ottawa’s made a big bet on Cohere, but some say it’s raising red flags",
-          "url": "https://www.ctvnews.ca/politics/article/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/",
-          "source": "CTV News"
-        },
-        {
-          "title": "62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4",
-          "url": "https://medicinehatnews.com/news/national-news/2026/12/27/ottawas-made-a-big-bet-on-cohere-but-some-say-its-raising-red-flags/attachment/62951d75e415f8f6c100c4fe3982088cd67df015f16b478cf2b32636b75404e4-2/",
-          "source": "Medicine Hat News"
-        },
-        {
-          "title": "Canada's $1.6 Billion Investment in Cohere Raises Questions About Transparency and Conflict of Interest",
-          "url": "https://arabcanadanews.ca/en/article/canadas-16-billion-investment-in-cohere-raises-questions-about-transparency-and-conflict-of-interest",
-          "source": "arabcanadanews.ca"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "finance",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "13 tips to get ahead with your finances and build wealth in 2027",
-          "url": "https://ca.finance.yahoo.com/news/13-tips-ahead-finances-build-110000131.html",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Video Smart money moves for 2027",
-          "url": "https://abcnews.com/video/139184760/",
-          "source": "ABC News - Breaking News, Latest News and Videos"
-        },
-        {
-          "title": "A financial advisor says if you want to cut your credit card debt, build your savings, or begin growing your retirement funds in 2027, follow these three rules: organize, prioritize, and be consistent.",
-          "url": "https://www.facebook.com/Boston25News/photos/a-financial-advisor-says-if-you-want-to-cut-your-credit-card-debt-build-your-sav/1686982380130088/",
-          "source": "Facebook"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "vaibhav sooryavanshi",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Vaibhav Sooryavanshi Wants To Break Virat Kohli's World Record Of Most 100s In ODIs",
-          "url": "https://www.news18.com/cricket/vaibhav-sooryavnashi-wants-to-break-virat-kohlis-world-record-of-most-100s-in-odisws-l-10482689-ws-l-10482689.html",
-          "source": "News18"
-        },
-        {
-          "title": "Not Kohli Or Rohit: Sooryavanshi Names His This Indian Star As Partner To Chase 80 Runs In 5 Overs",
-          "url": "https://www.ndtvprofit.com/sports/not-virat-kohli-or-rohit-sharma-vaibhav-sooryavanshi-names-hardik-pandya-as-partner-to-chase-80-runs-in-5-overs-12508838",
-          "source": "NDTV Profit"
-        },
-        {
-          "title": "Vaibhav Sooryavanshi 2 away from century of sixes in 2026: India aim for series whitewash; 3rd T20I in Pune...",
-          "url": "https://www.bhaskarenglish.in/sports/cricket/news/ind-vs-sl-3rd-t20-live-score-update-vaibhav-sooryavanshi-abhishek-sharma-shreyas-iyer-140104225.html",
-          "source": "Bhaskar English"
+          "title": "Mikel Arteta makes 'big alarm' admission as Arsenal boss warns of 'very dangerous' Crystal Palace threat",
+          "url": "https://www.goal.com/en-au/news/mikel-arteta-arsenal-crystal-palace-thomas-frank/blt7509099778a843b4",
+          "source": "Goal.com"
         }
       ],
       "geos": [
@@ -562,23 +177,23 @@
       ]
     },
     {
-      "title": "gus atkinson",
-      "traffic": 200,
+      "title": "al-nassr vs al wasl",
+      "traffic": 2000,
       "news": [
         {
-          "title": "South Africa vs England LIVE: Second Test, day two, Centurion - cricket score & updates",
-          "url": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
-          "source": "BBC"
+          "title": "Keeper blunder costs Ange guaranteed ACL last-16 spot",
+          "url": "https://www.canberratimes.com.au/story/9414345/keeper-blunder-costs-ange-guaranteed-acl-last-16-spot/",
+          "source": "The Canberra Times"
         },
         {
-          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary",
-          "source": "Cricinfo"
+          "title": "Cristiano Ronaldo hands Al-Nassr a blow before Asian clash with Al-Wasl",
+          "url": "https://www.goal.com/en/news/cristiano-ronaldo-hands-al-nassr-a-blow-before-asian-clash-with-al-wasl/bltd550edae40a1128b",
+          "source": "Goal.com"
         },
         {
-          "title": "South Africa v England - England in South Africa 2026/2027, 2nd Test - Cricket Score Centre - Live Cricket Scores",
-          "url": "https://www.abc.net.au/news/sport/score-centre/cricket/2026-12-27/saf-eng/67186",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Why is Cristiano Ronaldo not playing for Al-Nassr against Al-Wasl in the 2026-27 AFC Champions League Elite?",
+          "url": "https://worldsoccertalk.com/news/why-is-cristiano-ronaldo-not-playing-for-al-nassr-against-al-wasl-in-the-2026-27-afc-champions-league-elite/",
+          "source": "World Soccer Talk"
         }
       ],
       "geos": [
@@ -586,143 +201,23 @@
       ]
     },
     {
-      "title": "hearts vs hibernian",
-      "traffic": 200,
+      "title": "tamyra mensah stock",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Heart of Midlothian vs Hibernian LIVE: Scottish Premiership radio commentary, text updates & report",
-          "url": "https://www.bbc.com/sport/football/live/cm4ggl2d58z0t",
-          "source": "BBC"
-        },
-        {
-          "title": "Hearts vs Hibernian LIVE! Scottish Premiership score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13627111/hearts-vs-hibernian-live-scottish-premiership-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "source": "Sky Sports"
-        },
-        {
-          "title": "Preview: Hearts vs Hibernian - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/hearts/edinburgh-derby/preview/hearts-vs-hibernian-prediction-team-news-lineups_611816.html",
-          "source": "Sports Mole"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "elizabeth debicki",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-          "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-          "source": "Variety"
-        },
-        {
-          "title": "Elizabeth Debicki on Slapping Brad Pitt and the Romance in the New Cliff Booth Film",
-          "url": "https://karlobag.eu/en/entertainment/elizabeth-debicki-on-slapping-brad-pitt-and-the-romance-in-the-new-cliff-booth-f-3mjg9/",
-          "source": "KarloBag.eu"
-        },
-        {
-          "title": "Debicki says her 'Cliff Booth' character is the only grown-up in the room",
-          "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/elizabeth-debicki-the-further-misadventures-cliff-booth-netflix-interview/4171797871800/",
-          "source": "upi"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jude law",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "I Live Where ‘The Holiday’ Was Filmed. Visitors Are Always Sad This 1 Thing from the Movie Doesn’t Exist",
-          "url": "https://www.today.com/popculture/movies/life-in-the-holiday-filming-location-shere-surrey-england-rcna615958",
-          "source": "TODAY.com"
-        },
-        {
-          "title": "How The Holiday’s designers built a British fantasy",
-          "url": "https://www.newstatesman.com/culture/film/2026/12/how-the-holidays-designers-built-a-british-fantasy-0",
-          "source": "New Statesman"
-        },
-        {
-          "title": "Behind the Scenes: Unveiling 15 Secrets of the Beloved Rom-Com ‘The Holiday’",
-          "url": "https://www.imdb.com/news/ni66168083/?ref_=int_nwr_1",
-          "source": "IMDb"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "patriots injury report",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Roster Analysis: Patriots place FB Reggie Gilliam on injured reserve, CB Christian Gonzalez questionable for Sunday's game vs. Jets",
-          "url": "https://www.patriots.com/news/roster-analysis-patriots-place-fb-reggie-gilliam-on-injured-reserve-cb-christian-gonzalez-questionable-for-sunday-s-game-vs-jets",
-          "source": "New England Patriots"
-        },
-        {
-          "title": "Patriots place offensive starter on injured reserve, elevate pass rusher from practice squad",
-          "url": "https://www.bostonherald.com/2026/12/26/patriots-place-offensive-starter-on-injured-reserve-elevate-pass-rusher-from-practice-squad/",
-          "source": "Boston Herald"
-        },
-        {
-          "title": "Patriots call Christian Gonzalez questionable for Sunday’s game due to illness",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-call-christian-gonzalez-questionable-for-sundays-game-due-to-illness",
-          "source": "NBC Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "guardia nacional de méxico",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Golpean Ejército y GN a 'Los Chapitos', 'La Mayiza' y CJNG en operativos en cuatro estados",
-          "url": "https://www.jornada.com.mx/noticia/2026/12/26/politica/ejercito-y-guardia-nacional-golpean-a-carteles-en-cuatro-estados",
-          "source": "La Jornada"
-        },
-        {
-          "title": "Fallece Ramón Nodal Gil, abuelo materno de Christian Nodal",
-          "url": "https://www.elhorizonte.mx/escena/fallece-ramon-nodal-gil-abuelo-materno-de-christian-nodal/5085440996",
-          "source": "El Horizonte"
-        },
-        {
-          "title": "Ejército y Guardia Nacional realizan operativos contra cárteles en cuatro estados",
-          "url": "https://xeva.com.mx/nacional/301568/ejercito-y-guardia-nacional-realizan-operativos-contra-carteles-en-cuatro-estados",
-          "source": "XEVA"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "livvy dunne",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Livvy Dunne and Paul Skenes have Christmas date night, groom's insane wedding entrance & wild company parties",
-          "url": "https://www.foxnews.com/outkick-sports/livvy-dunne-paul-skenes-christmas-date-night-groom-insane-wedding-entrance-wild-company-parties",
+          "title": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry'",
+          "url": "https://www.foxnews.com/outkick-sports/ex-olympian-former-wwe-prospect-fires-critical-essay-pro-wrestling-smut-rewarding-industry",
           "source": "Fox News"
         },
         {
-          "title": "Livvy Dunne, Paul Skenes enjoy festive NYC date at iconic Rockefeller Christmas tree",
-          "url": "https://www.thebiglead.com/livvy-dunne-paul-skenes-nyc-date-iconic-rockefeller-christmas-tree-photos/",
-          "source": "The Big Lead"
+          "title": "Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry ‘Prioritizes Megalomaniacal Thots’",
+          "url": "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots/",
+          "source": "Fightful"
         },
         {
-          "title": "Olivia Dunne turns heads in an animal print look in New York alongside Paul Skenes and his family",
-          "url": "https://www.marca.com/en/lifestyle/celebrities/2026/12/23/olivia-dunne-turns-heads-in-an-animal-print-look-in-new-york-alongside-paul-skenes-and-his-family.html",
-          "source": "MARCA"
+          "title": "Former NXT talent regrets lowering her moral standards ‘for a chance at a greater income in a smut rewarding industry’",
+          "url": "https://www.wrestleview.com/wwe-news/400768-former-nxt-talent-regrets-in-wwe/",
+          "source": "Wrestleview.com"
         }
       ],
       "geos": [
@@ -730,23 +225,167 @@
       ]
     },
     {
-      "title": "kansas city royals",
-      "traffic": 100,
+      "title": "mmff awards",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Best Season in Kansas City Royals’ History: The 2015 Royals",
-          "url": "https://sports.yahoo.com/mlb/articles/best-season-kansas-city-royals-120044480.html",
+          "title": "Here Are the Winners at the 52nd Metro Manila Film Festival Gabi Ng Parangal",
+          "url": "https://metro.style/people/2026/12/28/here-are-the-winners-at-the-52nd-metro-manila-film-festival-gabi-ng-parangal-0020",
+          "source": "Metro.Style"
+        },
+        {
+          "title": "'Los Salvajes Bravos' is MMFF Best Picture; Kim Chiu wins Best Actress honors",
+          "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/28/-los-salvajes-bravos-is-mmff-best-picture-kim-chiu-wins-best-actress-honors-0052",
+          "source": "ABS-CBN"
+        },
+        {
+          "title": "BINI Jhoanna, Enchong Dee host MMFF 2026 Gabi ng Parangal",
+          "url": "https://www.philstar.com/entertainment/movies/2026/12/27/2579425/bini-jhoanna-enchong-dee-host-mmff-2026-gabi-ng-parangal",
+          "source": "Philstar.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "flyers vs blackhawks",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Flyers at Blackhawks projected lineups",
+          "url": "https://www.nhl.com/news/philadelphia-flyers-chicago-blackhawks-game-preview-december-27-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Philadelphia Flyers vs Chicago Blackhawks Prediction, Picks & Odds | 27 Dec 2026",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-chicago-blackhawks-prediction-odds-2026-12-27/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Flyers Game 40: Lines, Notes, & How to Watch @ Blackhawks",
+          "url": "https://sports.yahoo.com/nhl/articles/flyers-game-40-lines-notes-100000521.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "weather forecasting",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Potential bomb cyclone nor’easter threatens heavy rain, snow and wind across Northeast",
+          "url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+          "source": "CNN"
+        },
+        {
+          "title": "Powerful nor’easter threatens East Coast with flooding, damaging winds and heavy snow",
+          "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+          "source": "NBC News"
+        },
+        {
+          "title": "US northeast braces for another powerful winter storm",
+          "url": "https://www.bbc.com/news/articles/c3x22jev7rpqo",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "american dream",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Gunshots at one of the biggest US malls prompts large police response",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+          "source": "The Guardian"
+        },
+        {
+          "title": "American Dream Mall shooting in East Rutherford, NJ",
+          "url": "https://abc7ny.com/post/disturbance-brings-police-american-dream-mall-east-rutherford-nj/20198509/",
+          "source": "ABC7 New York"
+        },
+        {
+          "title": "Panic inside New Jersey shopping mall amid reports of active shooter",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter",
+          "source": "Al Jazeera"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "steelers",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Sources shed light on embattled Mike McCarthy's clock management sequence",
+          "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
+          "source": "ESPN"
+        },
+        {
+          "title": "The Steelers’ effort to explain last week’s overtime debacle is too little, too late",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-steelers-effort-to-explain-last-weeks-overtime-debacle-is-too-little-too-late",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "New NFL Rumors on Mike McCarthy's Controversial Tie and Steelers Players Agreeing with Aaron Rodgers",
+          "url": "https://bleacherreport.com/articles/25549308-new-nfl-rumors-mike-mccarthys-controversial-tie-and-steelers-players-agreeing-aaron-rodgers",
+          "source": "Bleacher Report"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "chuba hubbard",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Panthers’ Hubbard ties franchise record with 20th rushing TD",
+          "url": "https://www.sportsnet.ca/nfl/video/panthers-hubbard-ties-franchise-record-with-20th-rushing-td/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "FanDuel Sunday: Chuba Hubbard’s historic season continues in Pittsburgh",
+          "url": "https://www.tsn.ca/betting/video/2026/12/27/fanduel-sunday-chuba-hubbards-historic-season-continues-in-pittsburgh/",
+          "source": "TSN"
+        },
+        {
+          "title": "Chuba Hubbard's 20th TD of 2026 comes on fourth down against Steelers",
+          "url": "https://www.nfl.com/videos/chuba-hubbard-s-20th-td-of-2026-comes-on-fourth-down-against-steelers",
+          "source": "NFL.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "josiah trotter",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Buccaneers' Josiah Trotter: Won't return Sunday",
+          "url": "https://www.cbssports.com/fantasy/football/news/buccaneers-josiah-trotter-wont-return-sunday/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Buccaneers breakout rookie Josiah Trotter carted off after non-contact injury",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/buccaneers-breakout-rookie-josiah-trotter-carted-off-after-non-contact-injury-200145707.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "AL Central Offseason Rival Recaps: Kansas City Royals",
-          "url": "https://twinsdaily.com/minnesota-twins-news/twins/al-central-offseason-rival-recaps-kansas-city-royals-r21633/",
-          "source": "Twins Daily"
-        },
-        {
-          "title": "Kansas City Royals news: Christmas is a day away",
-          "url": "https://www.royalsreview.com/kansas-city-royals-news/109275/kansas-city-royals-news-christmas-is-a-day-away",
-          "source": "Royals Review"
+          "title": "What Happened to Josiah Trotter? Bucs LB Injury Update",
+          "url": "https://heavy.com/sports/nfl/tampa-bay-buccaneers/josiah-trotter-injury-leg/",
+          "source": "Heavy.com"
         }
       ],
       "geos": [
@@ -754,23 +393,23 @@
       ]
     },
     {
-      "title": "devin cochran detroit lions return",
-      "traffic": 100,
+      "title": "adonai mitchell",
+      "traffic": 200,
       "news": [
         {
-          "title": "Clean surgery led to surprise early return for Detroit Lions OT",
-          "url": "https://www.mlive.com/lions/2026/12/clean-surgery-led-to-surprise-early-return-for-detroit-lions-ot.html",
-          "source": "MLive.com"
+          "title": "Are New York Jets Closer To Success Than Fans Realize?",
+          "url": "https://www.abc10.com/video/sports/locked-on/lo-new-york/ny-jets-show/are-new-york-jets-closer-to-success-than-fans-realize/535-585b58ab-346b-4e72-b9ea-e3526357880f",
+          "source": "ABC10"
         },
         {
-          "title": "Lions OT makes surprise return to practice; RB Pacheco back, too",
-          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/24/lions-ot-makes-surprise-return-to-practice-rb-pacheco-back-too/93373971007/",
-          "source": "The Detroit News"
+          "title": "New York Jets May Be Closer to Success Than Their Record Suggests",
+          "url": "https://athlonsports.com/nfl/new-york-jets/new-york-jets-david-bailey-adonai-mitchell-azareyeh-thomas-2027-nfl-draft",
+          "source": "Athlon Sports"
         },
         {
-          "title": "Lions news roundup: A Devin Cochran sighting, Cade Mays out for the year, and more",
-          "url": "https://sidelionreport.com/lions-news-roundup-a-devin-cochran-sighting-cade-mays-out-for-the-year-and-more-01masbe892hz",
-          "source": "SideLion Report"
+          "title": "Jets Rookie & Sophomore Power Rankings See Plenty of Movement Before Week 16 vs. Patriots",
+          "url": "https://www.si.com/nfl/jets/onsi/jets-rookie-sophomore-power-rankings-plenty-movement-before-week-16-patriots-01mad60y5ejf",
+          "source": "Sports Illustrated"
         }
       ],
       "geos": [
@@ -778,95 +417,440 @@
       ]
     },
     {
-      "title": "horoscope janvier 2027",
-      "traffic": 100,
+      "title": "marcus freeman",
+      "traffic": 200,
       "news": [
         {
-          "title": "Horoscope Bélier 2027 : moral, amour, travail, argent",
-          "url": "https://www.vanityfair.fr/article/horoscope-belier-2027-moral-amour-travail-argent",
-          "source": "Vanity Fair"
+          "title": "Notre Dame WR Jordan Faison Sends Message to Departing Teammates Ahead of CFP",
+          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-wr-jordan-faison-150500259.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Le grand horoscope 2027, signe par signe",
-          "url": "https://madame.lefigaro.fr/astro/le-grand-horoscope-2027-signe-par-signe-20261226",
-          "source": "Madame Figaro"
+          "title": "Marcus Freeman's portal policy could help Notre Dame avoid an unnecessary CFP distraction",
+          "url": "https://slapthesign.com/notre-dame-football-marcus-freeman-transfer-portal-cfp-player-policy",
+          "source": "Slap the Sign"
         },
         {
-          "title": "L’horoscope d’Abigail Assor, spécial année 2027",
-          "url": "https://www.nouvelobs.com/horoscope/20261227.OBS315944/l-horoscope-d-abigail-assor-special-annee-2027.html",
-          "source": "Le Nouvel Obs"
+          "title": "Now-former Notre Dame QB makes official announcement about his future",
+          "url": "https://fightingirishwire.usatoday.com/story/sports/college/fighting-irish/football/2026/12/21/notre-dame-football-news-update-now-former-qb-blake-hebert-decision-future-transfer-portal/93333831007/",
+          "source": "Fighting Irish Wire"
         }
       ],
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "title": "elizabeth hurley",
-      "traffic": 100,
+      "title": "david krumholtz",
+      "traffic": 200,
       "news": [
         {
-          "title": "Elizabeth Hurley, 61, Poses In Nothing But A Christmas Stocking, And Fans Are Split",
-          "url": "https://rock1053.iheart.com/content/2026-12-26-elizabeth-hurley-61-poses-in-nothing-but-a-christmas-stocking-and-fans-are-split/",
-          "source": "ROCK 105.3"
+          "title": "‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting",
+          "url": "https://pagesix.com/2026/12/27/celebrity-news/david-krumholtz-reveals-the-real-reason-he-wanted-a-break-from-acting/",
+          "source": "Page Six"
         },
         {
-          "title": "Elizabeth Hurley Shares Cheeky Christmas Photo Posing Nude in Front of the Tree",
-          "url": "https://people.com/elizabeth-hurley-shares-christmas-photo-nude-12415857",
+          "title": "‘The Santa Clause’ Star David Krumholtz Says He Wants ‘Something New’ for His Life After Taking a Big Step Away from Acting",
+          "url": "https://people.com/david-krumholtz-wants-something-new-after-stepping-away-from-acting-12420665",
           "source": "People.com"
         },
         {
-          "title": "‘Weird’: Liz Hurley slammed over Xmas pic",
-          "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/elizabeth-hurley-sparks-backlash-for-posing-in-nothing-but-a-christmas-stocking-in-weird-tribute-to-her-daddy/news-story/75e58db173a8416dfce859dfa2b475be",
-          "source": "News.com.au"
+          "title": "David Krumholtz: Acting, Therapy Plans and New Roles",
+          "url": "https://karlobag.eu/en/entertainment/david-krumholtz-is-not-leaving-acting-therapist-training-is-on-his-mind-as-mr-ir-cxx4j/",
+          "source": "KarloBag.eu"
         }
       ],
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "title": "tiakola",
-      "traffic": 100,
+      "title": "kyle pitts",
+      "traffic": 200,
       "news": [
         {
-          "title": "Au moins neuf morts dans une bousculade avant un concert du rappeur Tiakola au Cameroun",
-          "url": "https://www.tvanouvelles.ca/2026/12/27/au-moins-neuf-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-au-cameroun",
-          "source": "TVA Nouvelles"
+          "title": "Kyle Pitts Sr. or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kyle-pittssr-ted-hurstiii",
+          "source": "RotoBaller"
         },
         {
-          "title": "Des morts dans une bousculade avant un concert du rappeur Tiakola au Cameroun",
-          "url": "https://www.lequotidien.com/arts/musique/2026/12/27/des-morts-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola-au-cameroun-BZSTJK32PBFIHHI4STYQL3E3OI/",
-          "source": "Le Quotidien"
+          "title": "Kyle Pitts Sr. Avoids injury designation",
+          "url": "https://www.thefantasyfootballers.com/news/655157/kyle-pitts-avoids-injury-designation/",
+          "source": "Fantasy Footballers Podcast"
         },
         {
-          "title": "Cameroun: de nombreux morts dans un mouvement de foule avant un concert du rappeur français Tiakola",
-          "url": "https://www.rfi.fr/fr/musique/20261227-cameroun-plusieurs-morts-dans-un-mouvement-de-foule-avant-un-concert-du-rappeur-fran%C3%A7ais-tiakola",
-          "source": "RFI"
+          "title": "Kyle Pitts Sr. Week 16 Outlook - Buccaneers at Falcons",
+          "url": "https://www.fantasypros.com/nfl/notes/527598/kyle-pitts-2026-week-16-outlook.php",
+          "source": "FantasyPros"
         }
       ],
       "geos": [
-        "CA"
+        "US"
       ]
     },
     {
-      "title": "daniel craig",
-      "traffic": 100,
+      "title": "jack drayton darts",
+      "traffic": 200,
       "news": [
         {
-          "title": "Time Is Running Out to Watch Daniel Craig's Flawed Sci-Fi Western Before It Rides Off Streaming in January",
-          "url": "https://comicbook.com/movies/news/time-is-running-out-to-watch-daniel-craigs-flawed-sci-fi-western-before-it-rides-off-streaming-in-january/",
-          "source": "ComicBook.com"
+          "title": "'She's world class' - Greaves' stock continues to rise",
+          "url": "https://www.bbc.com/sport/darts/articles/c8lyywrkxzz3o",
+          "source": "BBC"
         },
         {
-          "title": "Why Daniel Craig's Sequel To 21-Year-Old Classic Didn't Happen Clarified By Vince Vaughn",
-          "url": "https://www.imdb.com/news/ni66168593/?ref_=tt_nwr_1",
+          "title": "PDC World Darts third round: Beau Greaves and Luke Littler in action – live",
+          "url": "https://www.theguardian.com/sport/live/2026/dec/27/pdc-world-championship-darts-luke-littler-beau-greaves-scott-williams-jack-drayton",
+          "source": "The Guardian"
+        },
+        {
+          "title": "World Darts Championship LIVE: Third round updates, scores with Greaves, Littler in action",
+          "url": "https://www.espn.com/darts/story/_/id/50891322/world-darts-championship-live-updates-fourth-round-beau-greaves-littler",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "osorio crystal palace",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Mingueza reflects on Sunderland",
+          "url": "https://www.cpfc.co.uk/palace-tv/video/mingueza-reflects-on-sunderland-/2026-12-20/?id=6409960327112",
+          "source": "Crystal Palace F.C."
+        },
+        {
+          "title": "‘He’s a top player’ – Adam Wharton praises Crystal Palace teammate Dario Osorio after brace at Sunderland",
+          "url": "https://sports.yahoo.com/soccer/articles/top-player-adam-wharton-praises-074000890.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Dario Osorio to score or assist vs Arsenal: 10/3 (4.33) value",
+          "url": "https://footballwhispers.com/blog/dario-osorio-to-score-or-assist-vs-arsenal-10-3-4-33-value/",
+          "source": "Football Whispers"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "rebecca ferguson",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Rebecca Ferguson reveals why she won’t name her former co-star",
+          "url": "https://www.yahoo.com/entertainment/slideshows/rebecca-ferguson-reveals-why-she-064800329.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "best films 2026",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "The Guide #275: Don’t listen to us – these are your favourite films, music and TV of 2026",
+          "url": "https://www.theguardian.com/culture/2026/dec/22/dont-listen-to-us-these-are-your-favourite-films-music-and-tv-of-2026",
+          "source": "The Guardian"
+        },
+        {
+          "title": "I watched 86 films this year – these are my best (and worst) movies of 2026",
+          "url": "https://www.whathifi.com/streaming-entertainment/i-watched-86-films-this-year-these-are-my-best-and-worst-movies-of-2026",
+          "source": "What Hi-Fi?"
+        },
+        {
+          "title": "The 20 best movies of 2026",
+          "url": "https://www.independent.co.uk/arts-entertainment/films/features/best-films-movies-2026-the-odyssey-hoppers-b3108622.html",
+          "source": "The Independent"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "munster vs leinster",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "URC: Munster host Leinster after Ulster beat Connacht in festive derby double bill",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/live/cwg7lkrd0x4nt",
+          "source": "BBC"
+        },
+        {
+          "title": "Live: URC: Munster v Leinster updates",
+          "url": "https://www.rte.ie/sport/rugby/2026/1227/1604101-united-rugby-championship-munster-v-leinster-updates/",
+          "source": "RTE.ie"
+        },
+        {
+          "title": "Team News | Munster Side To Face Leinster",
+          "url": "https://www.munsterrugby.ie/news/team-news-munster-side-face-leinster",
+          "source": "Munster Rugby"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "cade klubnik",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Notable injuries, news from Sunday's Week 16 games",
+          "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-16-games-2026",
+          "source": "NFL.com"
+        },
+        {
+          "title": "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings",
+          "url": "https://www.si.com/nfl/how-movie-ends-for-kirk-cousins-and-vikings",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Ben Johnson locker room speech after Christmas Day win over Packers",
+          "url": "https://www.chicagobears.com/video/ben-johnson-locker-room-speech-after-christmas-day-win-over-packers",
+          "source": "Chicago Bears"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "olivia wilde",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Interview: Olivia Wilde – The Invite",
+          "url": "https://www.imdb.com/news/ni66166670/?ref_=ttnw_art_perm",
           "source": "IMDb"
         },
         {
-          "title": "Why Daniel Craig's Sequel To 21-Year-Old Classic Didn't Happen Clarified By Vince Vaughn",
-          "url": "https://screenrant.com/wedding-crashers-2-daniel-craig-not-happened-explained-vince-vaughn/",
-          "source": "ScreenRant"
+          "title": "'The Invite': Inside the film's precise framing of a failed marriage",
+          "url": "https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/the-invite-a24-olivia-wilde-adam-newport-berra",
+          "source": "Los Angeles Times"
+        },
+        {
+          "title": "How Olivia Wilde Staged Her Comeback Year",
+          "url": "https://www.vulture.com/article/olivia-wilde-comeback-year-invite-behemoth.html",
+          "source": "Vulture"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "derrick henry",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Derrick Henry Week 16 Outlook - Browns at Ravens",
+          "url": "https://www.fantasypros.com/nfl/notes/527600/derrick-henry-2026-week-16-outlook.php",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "Derrick Henry Player Props Week 16: Anytime TD Props and Odds vs. the Browns",
+          "url": "https://www.bleachernation.com/picks/2026/12/25/derrick-henry-player-props-week-16-anytime-td-props-and-odds-vs-the-browns/",
+          "source": "Bleacher Nation"
+        },
+        {
+          "title": "Ravens’ Declan Doyle Gets Browns Run Defense That Cam Skattebo Just Shredded",
+          "url": "https://athlonsports.com/nfl/ravens-declan-doyle-game-plan-browns-run-defense",
+          "source": "Athlon Sports"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jets vs patriots",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Geno Smith to medical tent after illegal hit by Milton Williams",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-to-medical-tent-after-illegal-hit-by-milton-williams",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen",
+          "url": "https://www.foxnews.com/outkick-sports/geno-smith-leaves-jets-game-left-knee-injury-delivers-choice-words-patriots-linemen",
+          "source": "Fox News"
+        },
+        {
+          "title": "Geno Smith Heated, Patriots Stars Held Back in Video After Jets QB Injured on Hard Hit",
+          "url": "https://bleacherreport.com/articles/25549456-geno-smith-heated-patriots-stars-held-back-video-after-jets-qb-injured-hard-hit",
+          "source": "Bleacher Report"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "man u",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Spotlight shock! Man Utd No.1 Lammens admits nothing prepares you for Old Trafford fame",
+          "url": "https://www.goal.com/en-au/news/senne-lammens-manchester-united-global-spotlight-pressure/bltcf0a114948715226",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Man Utd goalkeeper Senne Lammens: You can't prepare for the spotlight here, you have to adapt quickly",
+          "url": "https://m.dongqiudi.com/en/article/100106169",
+          "source": "懂球帝"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "lamar jackson",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Lamar Jackson Has 'Power to Dictate' Trade or New Contract, Ravens Rumors Reveal amid Injury Rehab",
+          "url": "https://bleacherreport.com/articles/25549310-lamar-jackson-has-power-dictate-trade-or-new-contract-ravens-rumors-reveal-amid-injury-rehab",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "Lamar Jackson (thumb) likely done for the year",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-27/lamar-jackson-thumb-likely-done-for-the-year",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Agent's Take: The Machiavellian approach Lamar Jackson should take on his contract negotiations",
+          "url": "https://www.cbssports.com/nfl/news/agents-take-lamar-jackson-baltimore-ravens-contract-negotations-2027/",
+          "source": "CBS Sports"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "steelers vs panthers",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "How to Watch Panthers vs. Steelers: TV Channel, Live Stream, Time",
+          "url": "https://www.foxsports.com/stories/nfl/how-to-watch-panthers-vs-steelers-tv-channel-live-stream-time-dec-27-2026",
+          "source": "FOX Sports"
+        },
+        {
+          "title": "NFL predictions: Nobody is afraid of Will Howard or Mike McCarthy",
+          "url": "https://www.catscratchreader.com/carolina-panthers-odds/63218/panthers-vs-steelers-predictions-week-16-picks",
+          "source": "Cat Scratch Reader"
+        },
+        {
+          "title": "Steelers-Panthers scouting report: Carolina’s red-hot offense will test Patrick Graham",
+          "url": "https://www.post-gazette.com/sports/steelers/steelers-panthers-scouting-report-IDA5GEQUOJDXHMBDU2XZKDK6YE/",
+          "source": "Pittsburgh Post-Gazette"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "ravens vs browns",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Browns vs. Ravens: How to Watch, Listen & Live Stream",
+          "url": "https://www.clevelandbrowns.com/news/browns-vs-ravens-how-to-watch-listen-live-stream-x9917",
+          "source": "Cleveland Browns"
+        },
+        {
+          "title": "Justice Hill gives Ravens early 7-0 lead with 24-yard touchdown run",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justice-hill-gives-ravens-early-7-0-lead-with-24-yard-touchdown-run",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Baltimore Ravens vs. Cleveland Browns Week 16 game discussion, chat",
+          "url": "https://www.baltimorebeatdown.com/baltimore-ravens-discussion/89182/baltimore-ravens-vs-cleveland-browns-week-16-game-discussion-chat",
+          "source": "Baltimore Beatdown"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "british royal family",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "A royal reckoning: The year the House of Windsor looked in the mirror",
+          "url": "https://www.abc.net.au/news/2026-12-27/royal-2026-prince-harry-andrew-king-charles/107533776",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Royal pic that completely stunned the world",
+          "url": "https://www.news.com.au/entertainment/celebrity-life/royals/royal-photos-that-stunned-the-world-in-2026/image-gallery/2da2821436172a0d5aa3961a3a3365a0",
+          "source": "News.com.au"
+        },
+        {
+          "title": "‘2026 will go down in history as being one of the busiest, most seismic years for the Windsors’",
+          "url": "https://www.nine.com.au/lifestyle/royals/british-royal-family-in-review-2026-busiest-most-seismic-year-20261224-p61kmm.html",
+          "source": "Nine.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "premier league table",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "2026–27 Premier League Table Without VAR on Christmas Day: Man Utd, Liverpool on the Rise",
+          "url": "https://www.si.com/soccer/2026-27-premier-league-table-without-var-christmas-day-man-utd-liverpool",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Liverpool drop five places: what would the Premier League table look like without VAR errors?",
+          "url": "https://www.goal.com/en/news/liverpool-drop-five-places-what-would-the-premier-league-table-look-like-without-var-errors/bltd2e34f63659e1642",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Premier League Table Without VAR on Christmas Day: Man Utd & Liverpool on the Rise",
+          "url": "https://www.fotmob.com/embed/news/01maf6j2wgpw/premier-league-table-without-var-christmas-day-man-utd-liverpool-rise",
+          "source": "FotMob"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "news today",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "The first half of 2027 will be make or break for Labor",
+          "url": "https://www.abc.net.au/news/2026-12-27/what-labor-summer-of-discontent-means-for-albanese/107535030",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "There’s a mass of speculation about Albanese’s future. It’s overblown",
+          "url": "https://www.smh.com.au/politics/federal/there-s-a-mass-of-speculation-about-albanese-s-future-it-s-overblown-20261228-p61ojs.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Newspoll: Victoria and Queensland turn on Anthony Albanese",
+          "url": "https://www.theaustralian.com.au/nation/politics/newspoll-women-youth-and-parttimers-abandon-anthony-albanese-in-new-quarterly-analysis-of-polls/news-story/50656f027ea090ef56540a7fdea0d53b",
+          "source": "The Australian"
         }
       ],
       "geos": [
