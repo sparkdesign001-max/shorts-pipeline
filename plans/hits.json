@@ -1,22 +1,37 @@
 {
-  "fetchedAt": "2026-12-26T01:26:51.868Z",
+  "fetchedAt": "2026-12-27T01:27:14.524Z",
   "rule": "normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less",
   "normal": 165,
   "advice": "\"How a fire sprinkler works (the glass bulb trigger)\" got 5.95x our normal views. Make the next scripts like it: same kind (explainer), series (How It Works), style (diorama), the same kind of idea and hook, with a new topic.",
   "hits": [
     {
+      "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
+      "topic": "Can quicksand swallow you whole? (why you float at your waist)",
+      "url": "https://youtube.com/shorts/Pmr4IRCTHFA",
+      "publishedAt": "2026-12-24T22:30:35.136Z",
+      "views": 962,
+      "kind": "other",
+      "series": "Myth Busted",
+      "style": "diorama",
+      "title": "Can quicksand swallow you whole? #science #shorts",
+      "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
+      "experiment": "myth-busted",
+      "ratio": 5.83,
+      "verdict": "hit"
+    },
+    {
       "id": "2026-12-23-why-onions-make-you-cry-and-the-knife-tr",
       "topic": "Why onions make you cry (and the knife trick that helps)",
       "url": "https://youtube.com/shorts/39NpxEaQLKI",
       "publishedAt": "2026-12-23T16:04:31.788Z",
-      "views": 836,
+      "views": 840,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "stick-figure",
       "title": "Why do onions make you cry? #science #shorts",
       "hook": "Why does an onion make you cry when it never touches your eyes?",
       "experiment": "stick-figure",
-      "ratio": 5.07,
+      "ratio": 5.09,
       "verdict": "hit"
     },
     {
@@ -108,30 +123,71 @@
       "name": "stick-figure",
       "reels": 1,
       "hits": 1,
-      "avgRatio": 5.07,
+      "avgRatio": 5.09,
       "verdict": "winning"
     },
     {
       "name": "myth-busted",
-      "reels": 1,
-      "hits": 0,
-      "avgRatio": 0.08,
-      "verdict": "too early"
+      "reels": 2,
+      "hits": 1,
+      "avgRatio": 2.96,
+      "verdict": "winning"
     }
   ],
   "reels": [
+    {
+      "id": "2026-12-24-why-trains-don-t-fall-off-curves-cone-sh",
+      "topic": "Why trains don't fall off curves (cone-shaped wheels)",
+      "url": "https://youtube.com/shorts/kpOXjn537Fc",
+      "publishedAt": "2026-12-24T23:56:57.655Z",
+      "views": 99,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why don't trains fall off curves? #howitworks #shorts",
+      "hook": "Why doesn't your train fly off the curve when its wheels can't steer?",
+      "ratio": 0.6,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
+      "topic": "Can quicksand swallow you whole? (why you float at your waist)",
+      "url": "https://youtube.com/shorts/Pmr4IRCTHFA",
+      "publishedAt": "2026-12-24T22:30:35.136Z",
+      "views": 962,
+      "kind": "other",
+      "series": "Myth Busted",
+      "style": "diorama",
+      "title": "Can quicksand swallow you whole? #science #shorts",
+      "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
+      "experiment": "myth-busted",
+      "ratio": 5.83,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-24-how-americans-bought-music-1973-to-2024-",
+      "topic": "How Americans bought music, 1973 to 2024 (vinyl, CDs, streaming)",
+      "url": "https://youtube.com/shorts/dQHnlebBKwo",
+      "publishedAt": "2026-12-24T16:05:48.232Z",
+      "views": 13,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "Vinyl sales crashed 99%, then came back #music #shorts",
+      "ratio": 0.08,
+      "verdict": "flop"
+    },
     {
       "id": "2026-12-23-how-traffic-lights-detect-your-car-the-w",
       "topic": "How traffic lights detect your car (the wire loop in the road)",
       "url": "https://youtube.com/shorts/ZciXz5WGiIY",
       "publishedAt": "2026-12-24T00:03:09.435Z",
-      "views": 205,
+      "views": 206,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "How do traffic lights detect cars? #howitworks #shorts",
       "hook": "How does a red light know your car is waiting at 2 a.m.?",
-      "ratio": 1.24,
+      "ratio": 1.25,
       "verdict": "normal"
     },
     {
@@ -139,14 +195,14 @@
       "topic": "Why onions make you cry (and the knife trick that helps)",
       "url": "https://youtube.com/shorts/39NpxEaQLKI",
       "publishedAt": "2026-12-23T16:04:31.788Z",
-      "views": 836,
+      "views": 840,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "stick-figure",
       "title": "Why do onions make you cry? #science #shorts",
       "hook": "Why does an onion make you cry when it never touches your eyes?",
       "experiment": "stick-figure",
-      "ratio": 5.07,
+      "ratio": 5.09,
       "verdict": "hit"
     },
     {
@@ -208,7 +264,7 @@
       "topic": "How a heatwave gets stuck over a city (Melbourne, December 2026)",
       "url": "https://youtube.com/shorts/YpHf6GxBzeA",
       "publishedAt": "2026-12-22T10:27:35.460Z",
-      "views": 57,
+      "views": 58,
       "kind": "trend",
       "series": "Explained in 60 Seconds",
       "style": "diorama",
@@ -250,8 +306,8 @@
       "topic": "Inside a woodpecker's head: how it hammers trees",
       "url": "https://youtube.com/shorts/Dbr_1sNkyYA",
       "publishedAt": "2026-12-22T06:16:12.045Z",
-      "views": 9,
-      "ratio": 0.05,
+      "views": 12,
+      "ratio": 0.07,
       "verdict": "flop"
     },
     {
@@ -327,13 +383,13 @@
       "topic": "Why car batteries die on cold mornings",
       "url": "https://youtube.com/shorts/39IVwdd1Ubo",
       "publishedAt": "2026-12-21T13:38:51.489Z",
-      "views": 40,
+      "views": 43,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why does your car battery die when it's cold? #shorts",
       "hook": "Your car battery loses about 60% of its strength at 0°F. Here's why.",
-      "ratio": 0.24,
+      "ratio": 0.26,
       "verdict": "flop"
     },
     {
@@ -341,13 +397,13 @@
       "topic": "How a transformer turns 7,200 volts into 120 (the gray can on the pole)",
       "url": "https://youtube.com/shorts/X4oPn2T8COM",
       "publishedAt": "2026-12-21T10:30:16.017Z",
-      "views": 51,
+      "views": 52,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "What does the gray can on a power pole do? #shorts",
       "hook": "Before that can on your pole: 7,200 volts. After it: 120 at your outlet.",
-      "ratio": 0.31,
+      "ratio": 0.32,
       "verdict": "flop"
     },
     {
@@ -377,13 +433,13 @@
       "topic": "One volcanic eruption can start centuries of cold (new study)",
       "url": "https://youtube.com/shorts/Ak0B-eSkwts",
       "publishedAt": "2026-12-21T04:28:50.028Z",
-      "views": 70,
+      "views": 71,
       "kind": "trend",
       "series": "Explained in 60 Seconds",
       "style": "diorama",
       "title": "How one volcano can chill Earth for centuries #shorts",
       "hook": "You think a volcano cools Earth for a year. Try centuries.",
-      "ratio": 0.42,
+      "ratio": 0.43,
       "verdict": "normal"
     },
     {
@@ -433,7 +489,7 @@
       "topic": "Forces near Japan helped tear Baja California from Mexico (new study)",
       "url": "https://youtube.com/shorts/RsuX1NQ0KwU",
       "publishedAt": "2026-12-20T16:08:12.950Z",
-      "views": 8,
+      "views": 9,
       "kind": "trend",
       "series": "Explained in 60 Seconds",
       "style": "diorama",
@@ -459,13 +515,13 @@
       "topic": "How a chimney pulls smoke out of your house (the stack effect)",
       "url": "https://youtube.com/shorts/S15hkq5uDu0",
       "publishedAt": "2026-12-20T10:07:37.072Z",
-      "views": 51,
+      "views": 52,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "Why does fireplace smoke go UP the chimney? #shorts",
       "hook": "Why does your fireplace smoke go up the chimney instead of filling your living room?",
-      "ratio": 0.31,
+      "ratio": 0.32,
       "verdict": "flop"
     },
     {
@@ -618,48 +674,6 @@
       "hook": "Why does your smoke alarm have a light aimed at nothing?",
       "ratio": 0.49,
       "verdict": "normal"
-    },
-    {
-      "id": "2026-12-18-offshore-wind-farms-are-moving-mud-on-th",
-      "topic": "Offshore wind farms are moving mud on the North Sea floor (new study)",
-      "url": "https://youtube.com/shorts/m8krSrUsh5M",
-      "publishedAt": "2026-12-18T22:04:40.219Z",
-      "views": 7,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "Wind farms are moving mud under the sea #shorts",
-      "hook": "How could wind farms move 1.5 million tons of mud under the sea?",
-      "ratio": 0.04,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-18-how-car-brakes-stop-a-car-disc-brakes",
-      "topic": "How car brakes stop a car (disc brakes)",
-      "url": "https://youtube.com/shorts/yWk65MfMyXg",
-      "publishedAt": "2026-12-18T19:27:29.748Z",
-      "views": 5,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How does your foot stop a whole car? #shorts",
-      "hook": "How does your foot stop a car going 60?",
-      "ratio": 0.03,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-18-why-pine-trees-stay-green-all-winter",
-      "topic": "Why pine trees stay green all winter",
-      "url": "https://youtube.com/shorts/5T4coeashVI",
-      "publishedAt": "2026-12-18T16:05:20.572Z",
-      "views": 55,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why is your pine tree still green in December? #shorts",
-      "hook": "Your oak tree is bare by December. Why is the pine next to it still green?",
-      "ratio": 0.33,
-      "verdict": "flop"
     }
   ]
 }
