@@ -319,7 +319,8 @@ topic isn't in `state/history.json` yet.
    `npm run race-data -- --csv energy --col solar_electricity --entities "China,United States,India,Japan,Germany,Brazil" --from 2005`
    `npm run race-data -- --csv population --col Value --entities "China,India,United States,Indonesia,Pakistan,Nigeria" --from 1960 --scale 1e-6 --decimals 0`
 3. **Write 8 to 11 lines, 85 to 125 words.** Each has the `year` the chart reaches as it ends, and `focus` (what lights up).
-   The first line holds on the first year and tells people what to watch ("Keep your eye on the sun"); that item goes
+   The first line tells people what to watch ("Keep your eye on the sun") while the chart is already moving: give it a
+   `year` a few years after the first one, so the opening is not a frozen chart; that item goes
    last in `items`, because the "Watch this one" bubble points there. Slow down (few years per line) where the story
    turns and speed through the quiet years. Say why things changed, with a source for each reason. The last line is a question.
 4. **Callouts** (`tags`, up to 2 a line): `{"item": "solar", "passes": "wind", "year": 2025}` for an overtake (the check
