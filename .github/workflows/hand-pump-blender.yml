@@ -1,0 +1,40 @@
+name: Hand pump remake (render only)
+# Renders the Blender test reel's frames, split over 17 runners (leaving room for the daily reels). It never posts anything.
+on:
+  push:
+    branches: [claude/project-thread-zaywrw]
+    paths: [experiments/hand-pump-blender/job.json]
+permissions:
+  contents: read
+concurrency: { group: hand-pump-blender, cancel-in-progress: true }
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Install Blender and the person's model
+        run: |
+          pip install -q bpy==5.3.1 numpy
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 > /dev/null
+          curl -sSfL --retry 5 -o "$RUNNER_TEMP/mh.deb" https://old-releases.ubuntu.com/ubuntu/pool/universe/m/makehuman/makehuman-data_1.1.1-1.2_all.deb
+          dpkg-deb -x "$RUNNER_TEMP/mh.deb" "$RUNNER_TEMP/mh"
+      - name: Render this part's frames
+        working-directory: experiments/hand-pump-blender
+        env:
+          MH: ${{ runner.temp }}/mh/usr/share/makehuman/data
+        run: |
+          read W S F < <(python -c "
+          import json; j=json.load(open('job.json')); fr=j['frames']
+          l=list(range(*map(int,fr.split(':')))) if ':' in fr else [int(x) for x in fr.split(',')]
+          print(j['width'], j['samples'], ','.join(map(str,l[${{ matrix.part }}::17])) or '-')")
+          [ "$F" = - ] || python render.py out "$W" "$S" "$F" | grep -E "BUILD|FRAME|Error"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'frames-${{ matrix.part }}', path: experiments/hand-pump-blender/out, compression-level: 0, if-no-files-found: ignore }
