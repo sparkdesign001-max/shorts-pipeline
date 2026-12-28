@@ -41,7 +41,7 @@ if os.environ.get('STILLS'):
         q=min((abs(int(x[:5])-f),x) for x in os.listdir(FD))[1]; f=int(q[:5]); draw(Image.open(f'{FD}/{q}').convert('RGB').resize((1080,1920)),info(f)).resize((270,480)).save(f'lab_{len(os.listdir("lab")):02d}.jpg') if False else draw(Image.open(f'{FD}/{q}').convert('RGB').resize((1080,1920)),info(f)).resize((270,480)).save(f'lab/{f:05d}.jpg')
     os._exit(0)
 N=1096
-p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS/every),'-i','-','-i',AUD,'-vf',f"ass='{ASS}':fontsdir='{FONTS}'",'-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','192k','-ar','48000','-shortest','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
+p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS/every),'-i','-','-i',AUD,'-vf',f"eq=saturation=1.2:contrast=1.07:gamma=1.02,ass='{ASS}':fontsdir='{FONTS}'",'-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','192k','-ar','48000','-shortest','-movflags','+faststart',OUT],stdin=subprocess.PIPE)
 last=None
 for f in range(0,N,every):
     q=f'{FD}/{f:05d}.jpg'
