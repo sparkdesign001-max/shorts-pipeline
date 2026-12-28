@@ -33,7 +33,8 @@ class Human:
         k=N('skin'); t=tex(k,MH+'/skins/textures/'+skin); f=k.noise(k.obj(),260,4); c=k.mix(.35,t.outputs[0],(.95,.62,.46),'MULTIPLY')
         sm=k.done(k.P(color=c,rough=.48,normal=k.bump(f,.12,.0008),sss=.18,sssr=(1,.35,.2),ssss=.012,spec=.4))
         s.add_part('body',v,z['fvert'][body],z['fuvs'][body],z['texco'],w,sm,hide)
-        for kind,fn,(cvv,cw,fz) in clo: s.add_part(kind,cvv,fz['fvert'],fz['fuvs'],fz['texco'],cw,s.mat(kind,fn),None)
+        lim=next((np.percentile(c[2][0][:,1],30) for c in clo if c[0]=='hat'),None)      # hair that would poke through the hat goes
+        for kind,fn,(cvv,cw,fz) in clo: s.add_part(kind,cvv,fz['fvert'],fz['fuvs'],fz['texco'],cw,s.mat(kind,fn),(cvv[:,1]>lim-.02) if kind=='hair' and lim else None)
     def load(s,fn,hide):
         sc=[1,1,1]; rows=[]; sect=None
         for l in open(f'{MH}/{fn}.mhclo'):
@@ -68,13 +69,13 @@ class Human:
             c=k.mix(.5,t.outputs[0],(.42,.40,.38)); return k.done(k.shade(t.outputs['Alpha'],k.n('BsdfTransparent').outputs[0],k.P(color=c,rough=.5)))
         o=k.obj()
         if kind=='hat':
-            lum=k.n('RGBToBW',i={0:t.outputs[0]}).outputs[0]; f=k.noise(o,320,3); g=k.noise(o,14,5); c=k.mix(k.maprange(g,.35,.65),(.20,.115,.05),(.36,.23,.11)); c=k.mix(k.maprange(lum,.02,.10,.8,0),c,(.04,.022,.012)); return k.done(k.P(color=c,rough=.9,sheen=.4,normal=k.bump(f,.4,.0015)))
+            lum=k.n('RGBToBW',i={0:t.outputs[0]}).outputs[0]; f=k.noise(o,320,3); g=k.noise(o,14,5); c=k.mix(k.maprange(g,.35,.65),(.20,.115,.05),(.36,.23,.11)); c=k.mix(k.maprange(lum,.02,.10,.8,0),c,(.04,.022,.012)); return k.done(k.P(color=c,rough=.92,normal=k.bump(f,.4,.0015)))
         nm=find('normal'); f=k.noise(o,55,5,.65); fab=k.noise(o,420,2); nrm=None
         if nm: nn=k.n('NormalMap'); k.put(nn.inputs['Color'],tex(k,nm,True).outputs[0]); k.put(nn.inputs['Strength'],1.2); nrm=nn.outputs[0]
-        dirt=k.maprange(k.noise(o,6,6,.65),.5,.72); c=k.mix(k.math('MULTIPLY',dirt,.45),t.outputs[0],(.16,.11,.07)); c=k.mix(k.math('MULTIPLY',k.maprange(f,.5,.75),.3),c,(.45,.45,.44))
-        return k.done(k.P(color=c,rough=.85 if kind=='suit' else .5,sheen=.2 if kind=='suit' else 0,normal=k.bump(k.math('ADD',f,k.math('MULTIPLY',fab,.8)),.25,.002,nrm)))
+        dirt=k.maprange(k.noise(o,6,6,.65),.5,.72); c=k.mix(k.math('MULTIPLY',dirt,.45),k.mix(1.,t.outputs[0],(.62,.66,.74),'MULTIPLY') if kind=='suit' else t.outputs[0],(.13,.09,.06)); c=k.mix(k.math('MULTIPLY',k.maprange(f,.5,.75),.3),c,(.45,.45,.44))
+        return k.done(k.P(color=c,rough=.85 if kind=='suit' else .5,normal=k.bump(k.math('ADD',f,k.math('MULTIPLY',fab,.8)),.25,.002,nrm)))
     def add_part(s,name,co,fv,fu,uv,w,mat,hide):
-        if hide is not None: keep=~hide[fv].all(1); fv=fv[keep]; fu=fu[keep]
+        if hide is not None: keep=~(hide[fv].any(1) if name=='hair' else hide[fv].all(1)); fv=fv[keep]; fu=fu[keep]
         used=np.unique(fv); mp=np.full(len(co),-1); mp[used]=np.arange(len(used)); F=mp[fv]; P=cv(co[used])
         faces=[tuple(int(x) for x in (f if f[3]!=f[0] and f[3]!=f[2] else f[:3])) for f in F]
         me=D.meshes.new(name); me.from_pydata([tuple(p) for p in P],[],faces); l=me.uv_layers.new(name='uv'); U=[]

@@ -8,7 +8,7 @@ SH=[('A',0,'surf',((2.65,-1.02,.72),(-.35,.02,.90),40,5.6),((2.25,-.95,.92),(-.3
  ('C',3.24,'cut',((.75,-3.7,1.05),(0,0,.42),42,None),((.40,-3.0,-3.75),(0,0,-3.95),42,None)),
  ('D',6.0,'cut',((.75,-2.35,-4.35),(0,0,-4.72),40,5.6),((.40,-1.85,-4.62),(0,0,-4.86),40,5.6)),
  ('E',8.03,'cut',((.50,-1.42,PZ0+.42),(0,0,PZ0+.10),46,5.6),((.16,-1.18,PZ0+.24),(0,0,PZ0+.11),46,5.6)),
- ('F',10.9,'cut',((.30,-1.7,-4.05),(0,0,-4.15),42,None),((.10,-3.05,1.42),(-.62,0,1.34),42,None)),
+ ('F',10.9,'cut',((.30,-1.7,-4.05),(0,0,-4.15),42,None),((-.75,-3.15,1.42),(-1.16,0,1.28),42,None)),
  ('G',13.46,'surf',((-.15,-4.0,1.35),(-1.02,0,1.02),40,None),((-.55,-3.5,1.25),(-1.02,0,.98),40,None)),
  ('H',15.1,'cut',((.42,-1.75,PZ0+.40),(0,0,PZ0+.16),44,None),((.30,-1.80,PZ0+.62),(0,0,PZ0+.36),44,None)),
  ('I',18.4,'cut',((.46,-1.12,ZC+.24),(0,0,ZC+.02),42,5.6),((-.24,-1.02,ZC+.15),(0,0,ZC+.03),42,5.6)),
@@ -96,6 +96,9 @@ class Inflow:
             c=[.5*(2*p[1][a]+(p[2][a]-p[0][a])*f+(2*p[0][a]-5*p[1][a]+4*p[2][a]-p[3][a])*f*f+(3*p[1][a]-p[0][a]-3*p[2][a]+p[3][a])*f**3) for a in(0,1)]
             e=min(1,u/.6,(len(K)-1.001-u)/.6); x=max(c[0],.018); o.location=(sd*x+.004*math.sin(t*4+ph*40),-.004 if x<.16 else .0-.05*of,c[1]+.004*math.cos(t*3+ph*70)); o.scale=(sz*max(e,.02),)*3
 
+def cam_at(c,sh,end,t):
+    u=min(1,max(0,(t-sh[1])/(end-sh[1]))); a,b=sh[3],sh[4]; e=u if sh[0] not in 'CF' else u*u*(3-2*u); L=lambda p,q:tuple(x+(y-x)*e for x,y in zip(p,q)); loc=L(a[0],b[0]); look=L(a[1],b[1])
+    h=.0045 if sh[0]!='N' else .008; sway=lambda k:h*noise.noise(Vector((t*.7,k,0))); loc=(loc[0]+sway(1),loc[1],loc[2]+sway(2)); aim(c,loc,look,a[2]+(b[2]-a[2])*e,a[3],{'A':2.45}.get(sh[0]))
 class Stage:
     def __init__(s,name):
         s.name=name; reset(); M=s.M=mats(); M['wood']=m_wood('gw',(.42,.22,.09),(.2,.09,.03),axis=2,scale=2); R=random.Random(5); random.seed(3); cut=name in('cut','head'); s.cut=cut
@@ -111,11 +114,12 @@ class Stage:
         if name=='head': s.wh=wbody('wh',.0825,0,1,M['water']); s.Bh=Bubbles(60,.04,.76,.078,M['bubble'],8,(.001,.004))
         s.c=cam()
     def frame(s,f,only_cam=False):
-        t=f/FPS; sh,end=shot_at(t); u=(t-sh[1])/(end-sh[1]); a,b=sh[3],sh[4]
-        e=u if sh[0] not in 'CF' else u*u*(3-2*u); L=lambda p,q:tuple(x+(y-x)*e for x,y in zip(p,q))
-        rise,op,q=hist(t); sv=lift(t); loc=L(a[0],b[0]); look=L(a[1],b[1])
-        h=.0045 if sh[0]!='N' else .008; sway=lambda k:h*noise.noise(Vector((t*.7,k,0))); loc=(loc[0]+sway(1),loc[1],loc[2]+sway(2))
-        fd={'A':2.45,'J':None,'M':None}.get(sh[0]); aim(s.c,loc,look,a[2]+(b[2]-a[2])*e,a[3],fd)
+        t=f/FPS; sh,end=shot_at(t); rise,op,q=hist(t); sv=lift(t); sc=C.scene; fast=sh[0] in 'CF'
+        s.c.animation_data_clear(); sc.render.use_motion_blur=fast; sc.render.motion_blur_shutter=.5
+        if fast:     # the two quick dives get real motion blur from the camera's own speed
+            for k,d in((0,-1),(2,1)): cam_at(s.c,sh,end,t+d/FPS); s.c.keyframe_insert('location',frame=k); s.c.keyframe_insert('rotation_euler',frame=k)
+            sc.frame_set(1)
+        else: cam_at(s.c,sh,end,t)
         pv=1-op; foot=op
         if sh[0]=='I': foot=ss(18.95,19.6,t)*(1-ss(22.75,23.1,t)); pv=0
         if sh[0]=='K': pv=ss(24.95,25.6,t); foot=0

@@ -3,7 +3,7 @@ CUT=(0,180)            # the front half (y<0) of cut parts is taken away
 ARM=.25
 TRAVEL=.20             # rod / piston travel
 ZC=-4.70               # foot-valve seat height
-PZ0=ZC+.20             # lowest piston position
+PZ0=ZC+.235             # lowest piston position
 MAT={}
 def mats():
     M=MAT
@@ -177,7 +177,7 @@ def pump_head(M,cutaway=False):
     for sy in (-1,1): hexbolt('pn',.021,.014,M['steel'],PV+Vector((0,sy*.044,0)),(-sy*math.pi/2,0,.3))
     # lever, built around the pivot
     h=D.objects.new('lever',None); link(h); h.location=PV; S['lever']=h
-    L=[(ARM,0,0),(.14,0,.014),(0,0,.018),(-.15,0,.0),(-.40,0,-.075),(-.70,0,-.185),(-1.0,0,-.275),(-1.16,0,-.300)]
+    L=[(ARM,0,0),(.14,0,.014),(0,0,.018),(-.15,0,.0),(-.40,0,-.095),(-.70,0,-.240),(-1.0,0,-.350),(-1.16,0,-.385)]
     pts=[]; 
     for i in range(len(L)-1):
         p0,p1,p2,p3=[Vector(L[max(0,min(len(L)-1,i+j))]) for j in (-1,0,1,2)]

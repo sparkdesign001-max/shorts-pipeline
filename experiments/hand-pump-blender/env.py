@@ -72,7 +72,7 @@ def broadleaf(seed,bark,leaf,H=6.,nleaf=26000,ls=.11):
     return tm,leaves_mesh(P,Nn,ls,seed,leaf)
 def conifer(seed,bark,leaf,H=9.,n=9000,ls=.30):
     R=np.random.default_rng(seed); u=R.random(n)**.75; z=H*(.10+.9*(1-u)); layer=np.floor(z/ (H*.052)); a=R.uniform(0,6.283,n); arm=np.floor(a/6.283*9+layer*.37)
-    a=(arm+.5-layer*.37)/9*6.283+R.normal(size=n)*.16; rm=(H-z)*.24+.05; r=rm*np.sqrt(R.random(n)); z2=layer*H*.052-r*.38+R.normal(size=n)*.05+H*.05
+    a=(arm+.5-layer*.37)/9*6.283+R.normal(size=n)*.16; rm=(H-z)*.24+.05; r=rm*np.sqrt(R.random(n)); z2=layer*H*.052-r*.42+R.normal(size=n)*.10+H*.05+.10*np.sin(arm*2.3+layer)
     P=np.stack([r*np.cos(a),r*np.sin(a),z2],1); Nn=np.stack([np.cos(a),np.sin(a),-.4*np.ones(n)],1); t=lathe('t',[(0,-.2),(H*.018,-.2),(.01,H),(0,H)],bark,seg=10,smooth=180); tm=t.data; D.objects.remove(t)
     return tm,leaves_mesh(P,Nn,ls,seed,leaf)
 def plant(pair,loc,s=1,rz=0,tilt=0):
@@ -266,7 +266,7 @@ def world(M,cut,R,trees=True,near=True):
     flowers(R,6,170,cut)
     if trees:
         bark=m_plain('bark',(.13,.085,.055),.95,0,.9,30,.5); l1=m_leaf('leaf1',(.075,.125,.018),(.19,.24,.035),fog); l2=m_leaf('leaf2',(.018,.05,.018),(.05,.10,.03),fog)
-        T=[broadleaf(3,bark,l1),broadleaf(8,bark,l1,7,30000,.12)]; Cn=[conifer(1,bark,l2),conifer(2,bark,l2,11,11000,.33)]
+        T=[broadleaf(3,bark,l1),broadleaf(8,bark,l1,7,30000,.12)]; Cn=[conifer(1,bark,l2,9,30000,.17),conifer(2,bark,l2,11,36000,.18)]
         B=broadleaf(21,bark,l1,1.7,7000,.055)
         for x,y,s,i in((-2.0,11.5,1.0,0),(6.9,12.5,1.15,1),(11.5,18,1.2,0),(-16,14,1.2,1),(1.5,30,1.2,0),(-13.5,27,1.35,1),(-13,-5.5,1.1,0),(-17,3.2,1.25,1),(-24,-8,1.3,0)): plant(T[i],(x,y,height(x,y)),s,x*2)
         for x,y in((3.4,6.6),(4.5,7.1),(-4.4,8.9),(-9.4,7.2),(-10,-2.6),(-11.5,2.0),(7.2,7.2),(-9,9)): plant(B,(x,y,height(x,y)-.1),R.uniform(.7,1.05),x*3)
