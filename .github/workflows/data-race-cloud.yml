@@ -1,0 +1,79 @@
+name: Data race sample (render only)
+on:
+  push:
+    branches: [claude/data-race-cloud-render]
+    paths: [job.json]
+permissions:
+  contents: read
+concurrency: { group: data-race-cloud, cancel-in-progress: true }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      parts: ${{ steps.p.outputs.parts }}
+      video: ${{ steps.p.outputs.video }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          echo "parts=$(jq -c '[range(.parts)]' job.json)" >> "$GITHUB_OUTPUT"
+          echo "video=$(jq -r .video job.json)" >> "$GITHUB_OUTPUT"
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - name: Install Blender
+        run: |
+          pip install -q bpy==5.3.1 numpy
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb libxkbcommon0 libsm6 libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libgl1-mesa-dri libegl-mesa0 mesa-vulkan-drivers > /dev/null
+      - name: Render
+        env: { RT: '0', PART: '${{ matrix.part }}' }
+        run: |
+          python - > list.txt <<'P'
+          import json,os
+          j=json.load(open('job.json')); s=j['frames']; F=list(range(*map(int,s.split(':')))) if ':' in s else list(map(int,s.split(',')))
+          print(','.join(map(str,F[int(os.environ['PART'])::j['parts']])))
+          P
+          xvfb-run -a python src/render.py -- out 1080 8 "$(cat list.txt)" eevee > render.log 2>&1 || RC=$?
+          grep -E "BUILD|^FRAME|Error|ERROR" render.log | tail -n 100; tail -n 20 render.log
+          python -c "import os;F=open('list.txt').read().strip().split(',');m=[f for f in F if not os.path.exists(f'out/{int(f):05d}.jpg')];print('missing',m);raise SystemExit(bool(m))"
+          exit ${RC:-0}
+      - if: always()
+        run: mkdir -p out && cp render.log "out/log-${{ matrix.part }}.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'race-${{ matrix.part }}', path: out, compression-level: 0, retention-days: 3 }
+  collect:
+    needs: [plan, render]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'race-*', path: cloud, merge-multiple: true }
+      - name: Put the video together
+        if: needs.plan.outputs.video == 'true'
+        run: |
+          pip install -q pillow==13.0.0 imageio-ffmpeg
+          python assemble.py
+      - name: Save the result
+        env: { GH_TOKEN: '${{ github.token }}', VIDEO: '${{ needs.plan.outputs.video }}' }
+        run: |
+          mkdir res && cp cloud/log-*.txt res/
+          if [ "$VIDEO" = true ]; then cp -r final/* res/; else cp cloud/*.jpg res/ || true; fi
+          cd res && git init -q -b out && git add . && git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Data race cloud render result"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" out:refs/heads/claude/data-race-cloud-out
