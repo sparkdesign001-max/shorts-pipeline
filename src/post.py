@@ -45,7 +45,7 @@ if __name__=='__main__':
         os.makedirs(OUT,exist_ok=True)
         for n,f in enumerate(map(int,sys.argv[3].split(','))): draw(look(load(f)),f).save(f'{OUT}/{n:02d}.jpg',quality=92)
         sys.exit()
-    p=subprocess.Popen([FF,'-v','error','-y',*grade(),'-i',B+'/chart-version.mp4','-f','lavfi','-i','anoisesrc=c=brown:r=48000:a=0.5:seed=4','-filter_complex',f"[1:a]aresample=48000[v];[2:a]highpass=f=120,lowpass=f=1400,tremolo=f=0.13:d=0.5,volume=0.05[w];[v][w]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,afade=t=out:st={TL['end']-.5}:d=.5[a]",'-map','0:v','-map','[a]','-c:v','libx264','-preset','medium','-crf','17','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-t',str(TL['end']),'-movflags','+faststart',OUT],stdin=subprocess.PIPE)
+    p=subprocess.Popen([FF,'-v','error','-y',*grade(),'-i',B+'/chart-version.mp4','-f','lavfi','-i','anoisesrc=c=brown:r=48000:a=0.5:seed=4','-filter_complex',f"[1:a]aresample=48000[v];[2:a]highpass=f=120,lowpass=f=1400,tremolo=f=0.13:d=0.5,volume=0.05[w];[v][w]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9,afade=t=out:st={TL['end']-.5}:d=0.5[a]",'-map','0:v','-map','[a]','-c:v','libx264','-preset','medium','-crf','18','-maxrate','12M','-bufsize','24M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-t',str(TL['end']),'-movflags','+faststart',OUT],stdin=subprocess.PIPE)
     last=None
     for f in range(N):
         if os.path.exists(f'{FD}/{f:05d}.jpg'): last=load(f)
