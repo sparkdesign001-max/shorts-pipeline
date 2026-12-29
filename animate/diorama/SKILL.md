@@ -1,10 +1,23 @@
 ---
 name: diorama
-description: A soft, toy-like 3D world built from code where a machine visibly works, glowing flows show energy or water moving, and black pill labels point at parts. The pipeline's "how it works" style, modelled on 3D explainer reels.
+description: A realistic 3D world built from a JSON script where a machine visibly works, glowing flows show energy or water moving, and black pill labels point at parts. The pipeline's "how it works" style, modelled on 3D explainer reels.
 license: MIT
 ---
 
-# diorama: show the machine working in a little 3D world
+# diorama: show the machine working in a 3D world
+
+**The look is realistic.** GitHub renders these scripts in Blender (`animate/realistic`): real wood, brick, steel, glass
+and water, real people, grass, trees, hills or sea to the horizon, sun and sky. `animate/diorama/template.html` draws the
+same script as a simple toy version; it is the quick preview, and the backup if the realistic render fails. So one
+script must read well in both. What makes a scene look real is **real parts and real proportions**, not more objects:
+
+- Build the main machine out of its real parts (section 1, "Detailed parts"): turned housings with flanges and rings,
+  bolts, washers, seals, springs, valves, and cut it open so the inside shows. A plain cylinder looks like a plain
+  cylinder. Worked example: `examples/hand-pump-detailed.json` (compare it with the simple `examples/hand-pump.json`).
+- Give people something to do: `figure` with `hold` grips a moving handle. Never build people from spheres and boxes.
+- Use material names (wood, steel, iron, copper, brass, stone, concrete, brick, rubber, glass, water) rather than hex
+  colours for anything that has a real material. Hex colours become paint.
+- Keep sizes true to life next to a 1.9 m figure, unless something is giant on purpose.
 
 One world is shared by every shot of a short. Each shot is one or two camera moves through it, with labels, flows and
 animations timed to that shot's line. Captions are added by the pipeline (one word at a time in a black pill near the
@@ -37,6 +50,21 @@ Kinds (main options):
   `shaft` (`size [diameter, length]`, along x), `pipe` (`path` of points, `size` = diameter, can be `material: glass`), `wire`
   (`path`, `sag`), `pylon` (`height`), `pole`, `tank`, `bulb` (lights up with `lightsOn`), `arrow` (points along +x), `panel`
   (flat sign: `size [w, h]`, `text`).
+- **Detailed parts** (use these for the machine the reel is about):
+  - `lathe`: any round part. `profile` = `[[radius, y], ...]` from bottom to top, so rings, flanges, necks, nozzles and
+    valve seats are just extra points. For a hollow pipe, list the wall as a closed shape:
+    `[[0.38, 0], [0.46, 0], [0.46, 9.6], [0.38, 9.6]]`. `"cut": true` saws the front half away and paints the sawn metal
+    in `section` (red by default): the way to show what moves inside.
+  - `bolts`: a ring of hex bolts, `count`, `radius` of the ring, `size` of a bolt, `arc` for part of a ring.
+  - `water`: a body of water with ripples of light, `size` `[diameter, height]` or `[w, h, d]` (base at the part's y), `bubbles`
+    (how many), `"cut": true` when it sits inside a cut `lathe`. Best for full pipes, tanks, wells and buckets.
+  - `rocks`: loose stones over `size [w, d]`, `count`, `rock` (size of one).
+- `figure` also takes `"hold": "partId"` with `holdOffset` `[x, y, z]` (the grip point in that part's axes) and `grip`
+  (distance between the hands): both hands stay on it while it moves. Stand them about 0.4 m from the grip, facing it.
+- Where it is: the ground's colour decides the land around it (green = grass, trees and hills; sand = desert; white =
+  snow; blue = open water; grey = floor). `ground.surface` sets it by hand (grass, sand, snow, water, floor, boards),
+  a wide flat blue `box` along the back edge becomes the sea, and `"setting": "room"` or `"studio"` in the world keeps
+  the horizon away for indoor and close-up scenes.
 - Primitives: `box` (`size [w, h, d]`, `radius`), `cylinder` (`size [diameter, height]`, `top` = top radius), `sphere`, `cone`,
   `torus` (`size [diameter, thickness]`, `arc`). `"anchor": "bottom"` puts the base at the part's y (use it for things
   that grow, like a rising water column).
@@ -103,6 +131,10 @@ Animations (`anim` on a part runs on the reel's clock so it carries on across cu
 
 ## 3. Check
 
+Best check, a realistic still of every shot in about a minute (Python 3.13):
+`bash animate/realistic/setup.sh && python animate/realistic/preview.py plan.json sheet.jpg`. If that can't be installed,
+use the toy stills below; the shapes, camera and labels are the same. Look for `PART FAILED` in its output.
+
 Look at stills of every shot before you queue it (`src/animate/clip.ts` `renderClip(..., { still: t })` with
 `REMOTION_BROWSER=/opt/pw-browsers/chromium`): the part the line talks about is big and in frame, labels point at the
 right thing and don't sit in the top fifth, and nothing shows the underside of the ground.
@@ -110,9 +142,12 @@ right thing and don't sit in the top fifth, and nothing shows the underside of t
 ## 4. Recipes: staging any topic as a little 3D world
 
 Diorama is the main style for almost every short, not only machines. Build what the line talks about from the kit and
-primitives, keep it chunky and colourful, and make something move in every shot. Worked example of a non-machine
+primitives, keep it clear and colourful, and make something move in every shot. Worked example of a non-machine
 topic: `examples/twin-storms.json` (an ocean slab split by a glowing equator, two storms spinning opposite ways, a
 spinning globe on a stand).
+
+(Symbols such as a storm made of rings or a globe with green balls still look like plastic models in the realistic
+render. Use them for a shot, not a whole reel, and prefer topics with a real object to build.)
 
 - **Weather**: an ocean slab (`grass` and `layers` in blues), a storm = a `group` of 3 or 4 flat white `torus` rings
   (`arc` 270, `rot [90, 0, ry]` with a different `ry` each, stacked a little higher and smaller) spinning on `y`, with
@@ -143,5 +178,5 @@ Palette and setting change every short (see `plans/WRITING.md` 2a): day, dusk (`
 (`["#0d1b2a", "#27405f"]` with lit windows and glowing flows), stormy (`["#5d6d7e", "#aab7c4"]`), desert slabs in
 sand colours, snow slabs in white and pale blue.
 
-Keep render time in mind: every frame is drawn on GitHub's CPU runners (the 36-second hand pump took about 19 minutes
-on a 2-core runner). Keep worlds lean: no huge `forest` counts, and only a few flows on screen at once.
+Keep render time in mind: the realistic frames are spread over 17 GitHub runners and take 1 to 2.5 hours, and what isn't
+ready in time is bridged or falls back to the toy look. Keep worlds lean: no huge `forest` counts, and only a few flows on screen at once.

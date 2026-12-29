@@ -504,7 +504,9 @@ KIT.water = p => {
   const q = p.size || [1, 1], m = mat(p.color || '#2f9fc0', { opacity: p.opacity ?? 0.85, rough: 0.1 }); let o;
   if (q.length > 2) o = mesh(new THREE.BoxGeometry(q[0], q[1], q[2]), m, { cast: false });
   else o = mesh(new THREE.CylinderGeometry(q[0] / 2, q[0] / 2, q[1], 48, 1, false, p.cut ? Math.PI / 2 : 0, p.cut ? Math.PI : Math.PI * 2), m, { cast: false });
-  o.position.y = q[1] / 2; const g = new THREE.Group(); g.add(o); return g;
+  o.position.y = q[1] / 2; const g = new THREE.Group(); g.add(o);
+  if (p.cut && q.length < 3) { const f = mesh(new THREE.PlaneGeometry(q[0], q[1]), mat(p.color || '#2f9fc0', { opacity: 0.5, rough: 0.1 }), { cast: false }); f.position.y = q[1] / 2; g.add(f); }
+  return g;
 };
 // rocks: loose stones scattered over "size" [w, d], "count" of them, about "rock" across.
 KIT.rocks = p => { const g = new THREE.Group(), [w, d] = sz(p, [4, 2]), s = p.rock ?? 0.25, m = M(p, '#8d867a'); for (let i = 0; i < Math.min(300, p.count ?? 20); i++) { const b = mesh(new THREE.IcosahedronGeometry(s * (0.45 + rnd() * 0.85), 1), m); b.position.set((rnd() - 0.5) * w, s * 0.25, (rnd() - 0.5) * d); b.rotation.set(rnd() * 6, rnd() * 6, 0); g.add(b); } return g; };
