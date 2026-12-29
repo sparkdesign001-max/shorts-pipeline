@@ -1,0 +1,117 @@
+00:03.308  cycles           | WARNING CUEW initialization failed: Error opening the library
+BUILD 3.1 7838
+BAND hidden 165
+01:51.950  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00006.jpg'
+FRAME 6 108.7
+03:01.912  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00023.jpg'
+FRAME 23 70.0
+04:12.653  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00040.jpg'
+FRAME 40 70.8
+05:24.660  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00057.jpg'
+FRAME 57 72.0
+06:36.412  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00074.jpg'
+FRAME 74 71.8
+07:48.249  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00091.jpg'
+FRAME 91 71.8
+08:56.532  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00108.jpg'
+FRAME 108 68.3
+10:05.182  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00125.jpg'
+FRAME 125 68.7
+11:16.038  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00142.jpg'
+FRAME 142 70.9
+12:24.011  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00159.jpg'
+FRAME 159 68.0
+13:32.192  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00176.jpg'
+FRAME 176 68.2
+14:40.085  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00193.jpg'
+FRAME 193 67.9
+15:46.674  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00210.jpg'
+FRAME 210 66.6
+16:53.277  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00227.jpg'
+FRAME 227 66.6
+18:01.214  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00244.jpg'
+FRAME 244 67.9
+19:09.403  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00261.jpg'
+FRAME 261 68.2
+20:17.939  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00278.jpg'
+FRAME 278 68.5
+21:32.647  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00295.jpg'
+FRAME 295 74.7
+22:40.637  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00312.jpg'
+FRAME 312 68.0
+23:47.320  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00329.jpg'
+FRAME 329 66.7
+25:01.687  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00346.jpg'
+FRAME 346 74.4
+26:15.665  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00363.jpg'
+FRAME 363 74.0
+27:30.723  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00380.jpg'
+FRAME 380 75.1
+28:45.287  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00397.jpg'
+FRAME 397 74.6
+30:02.827  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00414.jpg'
+FRAME 414 77.5
+31:20.632  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00431.jpg'
+FRAME 431 77.8
+32:36.834  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00448.jpg'
+FRAME 448 76.2
+33:55.098  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00465.jpg'
+FRAME 465 78.3
+35:06.800  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00482.jpg'
+FRAME 482 71.7
+36:20.972  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00499.jpg'
+FRAME 499 74.2
+37:35.143  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00516.jpg'
+FRAME 516 74.2
+38:48.564  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00533.jpg'
+FRAME 533 73.4
+40:03.009  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00550.jpg'
+FRAME 550 74.4
+41:15.492  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00567.jpg'
+FRAME 567 72.5
+42:26.572  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00584.jpg'
+FRAME 584 71.1
+43:37.107  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00601.jpg'
+FRAME 601 70.5
+44:48.478  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00618.jpg'
+FRAME 618 71.4
+45:58.931  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00635.jpg'
+FRAME 635 70.5
+47:09.729  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00652.jpg'
+FRAME 652 70.8
+48:20.571  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00669.jpg'
+FRAME 669 70.8
+49:32.928  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00686.jpg'
+FRAME 686 72.4
+50:46.231  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00703.jpg'
+FRAME 703 73.3
+52:00.713  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00720.jpg'
+FRAME 720 74.5
+53:15.214  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00737.jpg'
+FRAME 737 74.5
+54:28.555  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00754.jpg'
+FRAME 754 73.3
+55:40.604  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00771.jpg'
+FRAME 771 72.0
+56:52.835  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00788.jpg'
+FRAME 788 72.2
+58:07.232  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00805.jpg'
+FRAME 805 74.4
+59:21.719  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00822.jpg'
+FRAME 822 74.5
+01:00:36.030  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00839.jpg'
+FRAME 839 74.3
+01:01:50.355  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00856.jpg'
+FRAME 856 74.3
+01:03:04.510  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00873.jpg'
+FRAME 873 74.2
+01:04:19.274  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00890.jpg'
+FRAME 890 74.8
+01:05:34.117  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00907.jpg'
+FRAME 907 74.8
+01:06:48.974  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00924.jpg'
+FRAME 924 74.9
+01:08:04.691  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00941.jpg'
+FRAME 941 75.7
+01:09:21.412  render           | Saved: '/home/runner/work/shorts-pipeline/shorts-pipeline/out/00958.jpg'
+FRAME 958 76.7
