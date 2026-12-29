@@ -102,7 +102,6 @@ export const DataRaceSchema = z.object({
     });
   });
   if (p.lines.at(-1)!.year !== last) bad(['lines'], `the last line must reach ${last}`);
-  if (p.lines[0].year !== first) bad(['lines', 0, 'year'], `the hook holds on the first year (${first})`);
   const words = p.lines.map((l) => l.text).join(' ').split(/\s+/).length;
   if (words < 50 || words > 150) bad(['lines'], `spoken words should be 50-150, got ${words}`);
 });
