@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T20:24:13.668Z",
+  "fetchedAt": "2026-12-29T03:30:34.670Z",
   "geos": [
     "US",
     "GB",
@@ -8,123 +8,71 @@
   ],
   "trends": [
     {
-      "title": "demar derozan",
-      "traffic": 2200,
+      "title": "lake tahoe",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Sources -- Nuggets granting veteran DeMar DeRozan his release",
-          "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
-          "source": "ESPN"
+          "title": "Winter Storm Watches: Up to 11 Feet of Snow and 100 MPH Gusts Starting Tuesday",
+          "url": "https://www.autoblog.com/news/winter-storm-watches-up-to-11-feet-of-snow-and-100-mph-gusts-starting-tuesday",
+          "source": "Autoblog"
         },
         {
-          "title": "DeMar DeRozan Reportedly Released from Nuggets Contract After Leaving Team",
-          "url": "https://bleacherreport.com/articles/25548819-demar-derozan-reportedly-released-nuggets-contract-after-leaving-team",
-          "source": "Bleacher Report"
+          "title": "Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says",
+          "url": "https://www.sfchronicle.com/bayarea/article/amtrak-bus-train-cancellation-22600458.php",
+          "source": "San Francisco Chronicle"
         },
         {
-          "title": "DeMar DeRozan not with Nuggets, sides reportedly discussing future",
-          "url": "https://www.nbcsports.com/nba/news/demar-derozan-not-with-nuggets-sides-reportedly-discussion-future",
-          "source": "NBC Sports"
+          "title": "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
+          "url": "https://www.sfgate.com/weather/article/sierra-snowstorm-new-year-22600291.php",
+          "source": "SFGATE"
         }
       ],
       "geos": [
-        "US",
+        "US"
+      ]
+    },
+    {
+      "title": "montréal",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Frappes américaines contre Cuba | La Chine condamne un usage « arbitraire » de la force",
+          "url": "https://www.lapresse.ca/international/caraibes/2026-12-28/frappes-americaines-contre-cuba/la-chine-condamne-un-usage-arbitraire-de-la-force.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "Trump a inventé une fausse menace cubaine, selon un ancien officier des Forces armées canadiennes",
+          "url": "https://www.journaldemontreal.com/2026/12/28/trump-a-invente-une-fausse-menace-cubaine-selon-un-ancien-officier-des-forces-armees-canadiennes",
+          "source": "Le Journal de Montréal"
+        },
+        {
+          "title": "«J’ai vraiment peur»: une photographe montréalaise craint pour ses proches après le bombardement à Cuba",
+          "url": "https://www.tvanouvelles.ca/2026/12/28/cest-un-acte-criminel-une-photojournaliste-montrealaise-denonce-le-bombardement-americain-a-cuba",
+          "source": "TVA Nouvelles"
+        }
+      ],
+      "geos": [
         "CA"
       ]
     },
     {
-      "title": "gta patch",
+      "title": "why is teslaa inactive",
       "traffic": 2000,
       "news": [
         {
-          "title": "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
-          "url": "https://www.forbes.com/sites/paultassi/2026/12/28/gta-6-is-about-to-patch-a-widespread-player-complaint/",
-          "source": "Forbes"
-        },
-        {
-          "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There’s a Catch",
-          "url": "https://www.vice.com/en/article/rockstar-quietly-adds-gta-6-vignette-option-but-theres-a-catch/",
-          "source": "VICE"
-        },
-        {
-          "title": "GTA VI may finally let players reduce its heavy vignette effect",
-          "url": "https://www.kitguru.net/gaming/matthew-wilson/gta-vi-may-finally-let-players-reduce-its-heavy-vignette-effect/",
-          "source": "KitGuru"
-        }
-      ],
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "title": "porto vs nacional",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Preview: Porto vs Nacional - prediction, team news, lineups",
-          "url": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
-          "source": "Sports Mole"
-        },
-        {
-          "title": "Porto-Nacional on Monday: Porto have won 4 of the last 5 meetings",
-          "url": "https://www.tufutbolero.com/en/news/porto-nacional-on-monday-porto-have-won-4-of-the-last-5-c925c0",
-          "source": "Tu Futbolero"
-        },
-        {
-          "title": "Zaidu's Porto Seek Eighth Straight Home League Win Against Nacional",
-          "url": "https://m.dongqiudi.com/en/news/50006337",
-          "source": "懂球帝"
-        }
-      ],
-      "geos": [
-        "US",
-        "GB"
-      ]
-    },
-    {
-      "title": "vancouver international airport",
-      "traffic": 700,
-      "news": [
-        {
-          "title": "YVR ranked best among Canada's major airports for flight disruption complaints",
-          "url": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
-          "source": "Daily Hive"
-        },
-        {
-          "title": "These Canadian airports are notorious for travel disruption complaints, study finds",
-          "url": "https://nationalpost.com/news/canada/canadian-airports-notorious-travel-disruption-complaints-study/",
-          "source": "National Post"
-        },
-        {
-          "title": "No One Likes a Disruption: Airports and Airlines with the Most Complaints in Canada",
-          "url": "https://www.travelpulse.ca/news/airlines-airports/no-one-likes-a-disruption-airports-and-airlines-with-the-most-complaints-in-canada",
-          "source": "TravelPulse Canada"
-        }
-      ],
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "title": "rose bowl",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "College Football Playoff quarterfinal odds, picks: Best bets for Texas-Wake Forest",
-          "url": "https://sports.yahoo.com/college-football/betting/article/college-football-playoff-quarterfinal-odds-picks-best-bets-for-texas-wake-forest-222507120.html",
+          "title": "Concerning Isaac TeSlaa Development Surfaces After Lions Announce Inactives",
+          "url": "https://sports.yahoo.com/nfl/articles/concerning-isaac-teslaa-development-surfaces-235749403.html",
           "source": "Yahoo Sports"
         },
         {
-          "title": "2027 Rose Bowl weather forecast: Rare metorogical event threatening to dump rain on CFP quarterfinal",
-          "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
-          "source": "CBS Sports"
+          "title": "Isaac TeSlaa inactive for Week 16",
+          "url": "https://www.fantasypros.com/nfl/news/629784/isaac-teslaa-inactive-week-16.php",
+          "source": "FantasyPros"
         },
         {
-          "title": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl",
-          "url": "https://247sports.com/college/texas/article/crunching-the-numbers-on-wake-forests-offense-texas-longhorns-up-against-formidable-foe-in-rose-bowl-294867100/",
-          "source": "247Sports"
+          "title": "Isaac TeSlaa Won't play Monday",
+          "url": "https://www.thefantasyfootballers.com/news/655733/isaac-teslaa-wont-play-monday/",
+          "source": "Fantasy Footballers Podcast"
         }
       ],
       "geos": [
@@ -132,23 +80,23 @@
       ]
     },
     {
-      "title": "kate middleton",
-      "traffic": 1000,
+      "title": "sione vaki",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
-          "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070",
-          "source": "People.com"
+          "title": "Clinching the postseason could allow Lions to lean into running back experimentation",
+          "url": "https://sidelionreport.com/clinching-the-postseason-could-allow-lions-to-lean-into-running-back-experimentation-01mashm0b9n0",
+          "source": "SideLion Report"
         },
         {
-          "title": "Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance",
-          "url": "https://www.cheatsheet.com/news/princess-kate-goes-viral-after-breach-of-protol-and-remarks-during-christmas-day-appearance.html/",
-          "source": "Showbiz Cheat Sheet"
+          "title": "Lions Consider Expanding Pacheco and Vaki Roles Before Playoffs",
+          "url": "https://peradaban.id/en/lions-running-back-playoff-rotation",
+          "source": "Peradaban.id"
         },
         {
-          "title": "Princess Kate flouts age-old royal rule in rare rebellious moment",
-          "url": "https://www.hellomagazine.com/healthandbeauty/943164/kate-middleton-breaks-royal-protocol-christmas-day/",
-          "source": "HELLO!"
+          "title": "Lions Consider Expanding Pacheco and Vaki Roles Before Playoffs",
+          "url": "https://www.limapagi.id/en/lions-running-back-playoff-experiment",
+          "source": "Limapagi"
         }
       ],
       "geos": [
@@ -156,23 +104,47 @@
       ]
     },
     {
-      "title": "tom parker bowles",
-      "traffic": 1000,
+      "title": "super bowl 2027",
+      "traffic": 2000,
       "news": [
         {
-          "title": "'Prince William and Prince Harry showed true colours at my wedding with persuasive plea'",
-          "url": "https://www.express.co.uk/news/royal/2277488/prince-william-prince-harry-tom-parker-bowles-wedding",
+          "title": "FAA Issues Special Flight Procedures for Super Bowl LXI",
+          "url": "https://generalaviationnews.com/2026/12/28/faa-issues-special-flight-procedures-for-super-bowl-lxi/",
+          "source": "General Aviation News"
+        },
+        {
+          "title": "FAA Sets Ramp Reservations at 14 Southern California Airports for Super Bowl LXI, Feb. 10–15",
+          "url": "https://avi-go.com/news/articles/06c3b0b8a98518f08d7175bc4e0679ed",
+          "source": "Avi-Go"
+        },
+        {
+          "title": "FAA Issues Super Bowl Air Traffic Guidance",
+          "url": "https://www.ainonline.com/aviation-news/business-aviation/2026-12-07/faa-issues-super-bowl-air-traffic-guidance",
+          "source": "Aviation International News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "dwp payments",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "More than 1m pensioners missing out on DWP payment worth £5,959",
+          "url": "https://www.independent.co.uk/news/uk/home-news/dwp-benefits-attendance-allowance-pension-claim-b3109055.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Martin Lewis’s MSE urges pensioners to apply after 1m miss out on £6,000 DWP grant",
+          "url": "https://www.express.co.uk/finance/personalfinance/2277577/martin-lewis-mse-pensioners-apply-dwp-grant",
           "source": "Daily Express"
         },
         {
-          "title": "Prince William and Harry's surprising wedding plea as bride shares what they're really like",
-          "url": "https://www.mirror.co.uk/news/royals/prince-william-harrys-surprising-wedding-38017630",
-          "source": "The Mirror"
-        },
-        {
-          "title": "TOM PARKER BOWLES: I've reviewed 52 restaurants this year - and these were the best eight",
-          "url": "https://www.dailymail.com/lifestyle/article-16388999/TOM-PARKER-BOWLES-Ive-reviewed-52-restaurants-year-best-eight.html",
-          "source": "Daily Mail"
+          "title": "Brits aged over 66 could be due £5,959 a year from DWP - no means testing",
+          "url": "https://www.aol.co.uk/articles/brits-aged-over-66-could-114300000.html",
+          "source": "AOL.co.uk"
         }
       ],
       "geos": [
@@ -180,127 +152,23 @@
       ]
     },
     {
-      "title": "cody gakpo tottenham transfer decision",
+      "title": "lions vs giants",
       "traffic": 1000,
       "news": [
         {
-          "title": "Tottenham 'eye shock January transfer for Cody Gakpo just days after Liverpool star scored twice in Spurs defeat'",
-          "url": "https://www.thesun.co.uk/sport/41531100/tottenham-eye-shock-january-transfer-for-cody-gakpo/",
-          "source": "The Sun"
+          "title": "How to watch Giants vs. Lions: TV channel and streaming options for December 28",
+          "url": "https://www.nytimes.com/athletic/7894652/2026/12/28/giants-vs-lions-stream-how-to-watch-dec-28/",
+          "source": "The New York Times"
         },
         {
-          "title": "Tottenham to keep bidding and bidding for Liverpool star until deal finally agreed",
-          "url": "https://www.football365.com/news/spurs-keep-bidding-liverpool-cody-gakpo-until-deal-finally-agreed",
-          "source": "Football365"
+          "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
+          "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
+          "source": "CBS Sports"
         },
         {
-          "title": "Tottenham reignite January move to sign attacker who can’t stop scoring against them",
-          "url": "https://www.teamtalk.com/news/tottenham-reignite-january-move-sign-attacker-cannot-stop-scoring-against-them",
-          "source": "TEAMtalk"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "bank",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-          "url": "https://www.reuters.com/legal/government/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-2026-12-27/",
-          "source": "Reuters"
-        },
-        {
-          "title": "China Tightens Corporate Payment Controls Following Cyberattacks",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/china-tightens-corporate-payment-controls-following-cyberattacks",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "source": "TechCrunch"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "rieger lorenz",
-      "traffic": 500,
-      "news": [],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "giga chikadze",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Hype Armenia fight card, start time, date and location | Tsarukyan vs. Chikadze",
-          "url": "https://www.mmamania.com/bjj-news/494318/hype-armenia-fight-card-start-time-date-and-location-tsarukyan-vs-chikadze",
-          "source": "MMA Mania"
-        },
-        {
-          "title": "Video: Shara Magomedov clocks Giga Chikadze in massive brawl at press conference",
-          "url": "https://mmajunkie.usatoday.com/story/sports/mma/2026/12/28/shara-magomedov-punches-giga-chikadze-massive-hype-fc-brawl-ufc-fighters-mma/93398442007/",
-          "source": "MMA Junkie"
-        },
-        {
-          "title": "Arman Tsarukyan: The UFC will announce my fight soon",
-          "url": "https://sport.news.am/en/news/170945",
-          "source": "NEWS.am Sport - Ամենը՝ սպորտի մասին"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "trump mexico",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Mexican President Claudia Sheinbaum warns against military action in Cuba as U.S. pressure ramps up",
-          "url": "https://www.cbsnews.com/news/mexico-claudia-sheinbaum-warns-military-intervention-cuba-us-pressure/",
-          "source": "CBS News"
-        },
-        {
-          "title": "Sheinbaum, AMLO Risk Trump Feud by Standing With Cuba",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/sheinbaum-amlo-risk-trump-feud-by-standing-with-cuba",
-          "source": "Bloomberg.com"
-        },
-        {
-          "title": "Rosas: The U.S. Attacks Cuba. What Are the Implications for Mexico?",
-          "url": "https://riograndeguardian.com/stories/rosas-the-us-attacks-cuba-what-are-the-implications-for-mexico,94852",
-          "source": "Rio Grande Guardian"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ralph fiennes",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ralph Fiennes’ Best Villain Role Better Than Voldemort Officially Returns to Netflix",
-          "url": "https://www.imdb.com/news/ni66169976/?ref_=nmnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "Over the holiday break, Spielberg's seven-Oscar historical drama is worth the long evening it asks of you",
-          "url": "https://3dvf.com/en/over-the-holiday-break-spielberg-s-seven-oscar-historical-drama-is-worth-the-long-evening-it-asks-of/",
-          "source": "3DVF"
-        },
-        {
-          "title": "Steven Spielberg’s WWII Masterpiece Officially Arrives on Netflix Next Week",
-          "url": "https://collider.com/schindlers-list-streaming-netflix-january-2027/",
-          "source": "Collider"
+          "title": "Week 16 DraftKings Monday Night Football Showdown Lineup: Jahmyr Gibbs is Worth the Price",
+          "url": "https://www.si.com/onsi/fantasy/news/week-16-draftkings-monday-night-football-showdown-lineup-jahmyr-gibbs-is-worth-the-price",
+          "source": "Sports Illustrated"
         }
       ],
       "geos": [
@@ -309,7 +177,7 @@
     },
     {
       "title": "roma",
-      "traffic": 500,
+      "traffic": 1000,
       "news": [
         {
           "title": "Matías Soulé Needs to Break His Six-Month Curse at Roma",
@@ -328,27 +196,27 @@
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "west aussie millionaire medley winner",
-      "traffic": 500,
+      "title": "ben stokes",
+      "traffic": 1000,
       "news": [
         {
-          "title": "One West Aussie joins millionaire club with epic lotto win",
-          "url": "https://www.perthnow.com.au/lifestyle/lotto/millionaire-medley-draw-4800-one-west-aussie-joins-the-millionaire-club-with-lotto-win-c-23347429",
-          "source": "PerthNow"
+          "title": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+          "url": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season",
+          "source": "Al Jazeera"
         },
         {
-          "title": "Hobart man’s lifelong TattsLotto numbers deliver $2.1 million Boxing Day windfall",
-          "url": "https://www.thelott.com/real-winners/saturday-lotto/hobart-man-lifelong-tattslotto-numbers-deliver-2million-boxing-day-windfall",
-          "source": "The Lott"
+          "title": "“He reminds me of Shane Warne from the RR days” - AB de Villiers’s massive remark on new signing at IPL 2027 auction",
+          "url": "https://www.sportskeeda.com/cricket/news-he-reminds-shane-warne-rr-days-ab-de-villiers-s-massive-remark-new-signing-ipl-2027-auction",
+          "source": "Sportskeeda"
         },
         {
-          "title": "Aussies celebrate Xmas with big lotto wins",
-          "url": "https://www.news24.com.au/latest/what-a-christmas-gift-australian-lottery-players-pocket-millions-over-christmas/news-story/bcb38d7063831ecd9eb18d9f2619e319",
-          "source": "News24"
+          "title": "How did Ben Stokes fare against Brisbane Heat in BBL?",
+          "url": "https://www.newsbytesapp.com/news/sports/ben-stokes-fails-to-shine-against-brisbane-heat-in-bbl/story",
+          "source": "NewsBytes"
         }
       ],
       "geos": [
@@ -356,18 +224,47 @@
       ]
     },
     {
-      "title": "madison hock",
-      "traffic": 200,
+      "title": "jim maxwell",
+      "traffic": 1000,
       "news": [
         {
-          "title": "ESPN Sideline Reporter Madison Hock Is Having Second Thoughts About Wearing Her Outfit On Live TV",
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5095467534364-espn-sideline-reporter-madison-hock-is-having-second-thoughts-about-wearing-her-outfit-on-live-tv",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
+          "url": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "ESPN Sideline Reporter Madison Hock Is Very Worried About Her Outfit Monday",
-          "url": "https://thespun.com/sports-media/espn-sideline-reporter-madison-hock-is-very-worried-about-her-outfit-monday",
-          "source": "The Spun"
+          "title": "Jim Maxwell to retire from commentary after Sydney Test",
+          "url": "https://www.smh.com.au/sport/cricket/jim-maxwell-to-retire-from-commentary-after-sydney-test-20261229-p61p7e.html",
+          "source": "SMH.com.au"
+        },
+        {
+          "title": "Tributes as Aussie broadcasting icon quits",
+          "url": "https://www.news.com.au/sport/cricket/australian-broadcasting-icon-jim-maxwell-announces-retirement-after-53year-career/news-story/30f87e1a7915941ae265f7190c264d11",
+          "source": "News.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "charles barkley",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "How the (NFL) Grinch stole the NBA’s Christmas - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7887047/2026/12/25/nfl-christmas-nba-tv-ratings-grinch/",
+          "source": "The New York Times"
+        },
+        {
+          "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+          "url": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "“I’m So Mad at Y’all”: Charles Barkley Blasts NFL’s “Greedy Pigs” Over Christmas Day Competition With NBA",
+          "url": "https://sports.yahoo.com/nba/articles/m-mad-y-charles-barkley-113800242.html",
+          "source": "Yahoo Sports"
         }
       ],
       "geos": [
@@ -375,23 +272,71 @@
       ]
     },
     {
-      "title": "grace dent",
-      "traffic": 200,
+      "title": "devin booker",
+      "traffic": 500,
       "news": [
         {
-          "title": "‘Twelve restaurants from 2026 that shine fluorescently in my mind’ | Grace Dent on restaurants",
-          "url": "https://www.theguardian.com/food/2026/dec/27/12-best-restaurants-from-2026-grace-dent-reviews",
-          "source": "The Guardian"
+          "title": "Cooper Flagg Makes NBA History in Mavs' Win vs. Devin Booker's Suns, Box Score Stats & Highlights",
+          "url": "https://bleacherreport.com/articles/25549291-cooper-flagg-makes-nba-history-mavs-win-vs-devin-bookers-suns-box-score-stats-highlights",
+          "source": "Bleacher Report"
         },
         {
-          "title": "The 10 best restaurants our critic ate at in 2026",
-          "url": "https://www.thetimes.com/life-style/food-drink/article/camilla-long-best-restaurants-2026-dvq9q7bx6",
-          "source": "The Times"
+          "title": "Mavericks 117-109 Suns (Dec 26, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910193",
+          "source": "ESPN"
         },
         {
-          "title": "2026 In Review: 12 memorable dishes, more restaurant highlights and Top 10 most-read",
-          "url": "https://leytonstoner.substack.com/p/2026-in-review-12-memorable-dishes",
-          "source": "Substack"
+          "title": "Three quarters of quality basketball and another Dallas disaster",
+          "url": "https://www.brightsideofthesun.com/phoenx-suns-player-of-the-game/116658/dallas-mavericks-loss-cooper-flagg-fourth-quarter-offensive-execution-shot-quality-interior-pressure",
+          "source": "Bright Side Of The Sun"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "spacex starlink exploit",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+          "url": "https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+          "source": "Chaos Computer Club"
+        },
+        {
+          "title": "Starlink hacked: Students take full control of the satellite dish",
+          "url": "https://techxplore.com/news/2026-12-starlink-hacked-students-full-satellite.html",
+          "source": "Tech Xplore"
+        },
+        {
+          "title": "Starlink dish hack wins two Vienna students a $100,000 SpaceX bounty",
+          "url": "https://thenextweb.com/news/starlink-dish-hack-tu-wien-students-spacex-bounty",
+          "source": "The Next Web"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "suns vs warriors",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Golden State Warriors vs Phoenix Suns Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-phoenix-suns-prediction-odds-6020027/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Devin Booker Leads Suns vs. Shorthanded Warriors",
+          "url": "https://sports.yahoo.com/general/videos/devin-booker-leads-suns-vs-185312756.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "『𝑾𝑨𝑻𝑪𝑯 𝑳𝑰𝑽𝑬』Golden State Warriors vs Phoenix Suns NBA Basketball",
+          "url": "https://www.enterprise-journal.com/node/568777",
+          "source": "The Enterprise Journal"
         }
       ],
       "geos": [
@@ -399,23 +344,23 @@
       ]
     },
     {
-      "title": "historic english canal embankment failure",
-      "traffic": 200,
+      "title": "celtics vs cavaliers",
+      "traffic": 500,
       "news": [
         {
-          "title": "Boaters helped past canal breach as repairs begin",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrqdnpjkzo",
-          "source": "BBC"
+          "title": "Cleveland Cavaliers (14-17) at Boston Celtics (23-8) Game #32 12/28/26",
+          "url": "https://www.celticsblog.com/boston-celtics-game-previews/153311/cleveland-cavaliers-14-17-at-boston-celtics-23-8-game-32-12-28-26",
+          "source": "CelticsBlog"
         },
         {
-          "title": "Two canal boats dropped into a crater when a 200-year-old English waterway burst its bank before dawn, and a year later pumps are still pushing more than 10 million gallons a day around the gap while a new concrete channel is readied to go across it",
-          "url": "https://www.autonocion.com/us/two-canal-boats-crater-200-year-old-english-waterway-pumps/",
-          "source": "Autonocion.com"
+          "title": "LIVE: Hottest Teams in the East Collide as Celtics Host Cavs",
+          "url": "https://bvmsports.com/2026/12/28/live-hottest-teams-in-the-east-collide-as-celtics-host-cavs/",
+          "source": "BVM Sports"
         },
         {
-          "title": "Whitchurch canal collapse first anniversary: How far away is its reopening?",
-          "url": "https://www.shropshirestar.com/news/whitchurch-canal-collapse-first-anniversary-how-far-away-is-its-reopening-9508847",
-          "source": "Shropshire Star"
+          "title": "NBA Prop Bets: Cavaliers at Celtics Best Bets for Monday 12/28/26",
+          "url": "https://dknetwork.draftkings.com/2026/12/28/nba-prop-bets-cavaliers-at-celtics-best-bets-for-monday-12-28-26/",
+          "source": "DraftKings Network"
         }
       ],
       "geos": [
@@ -423,239 +368,23 @@
       ]
     },
     {
-      "title": "roberto fernandez",
-      "traffic": 200,
+      "title": "timberwolves vs nuggets",
+      "traffic": 500,
       "news": [
         {
-          "title": "Tottenham poised to trigger release clause of 56-goal LaLiga striker as January race ignites",
-          "url": "https://www.teamtalk.com/news/tottenham-poised-trigger-release-clause-56-goal-laliga-striker-january-race-ignites",
-          "source": "TEAMtalk"
-        },
-        {
-          "title": "Everton ready to pay required price for Spain ace wanted by Man United",
-          "url": "https://www.footballfancast.com/everton-transfers-roberto-fernandez-espanyol-man-united/",
-          "source": "Football FanCast"
-        },
-        {
-          "title": "THIS Is Why Manchester United Want Roberto Fernández!",
-          "url": "https://onefootball.com/fr/video/this-is-why-manchester-united-want-roberto-fernandez-3Nte3J2OFZBtAyGxUrklSmAE85e",
-          "source": "OneFootball"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "zonneveld",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Zonneveld bijt door en plaatst zich na zware strijd voor derde ronde op WK",
-          "url": "https://www.omroepbrabant.nl/nieuws/6040407/zonneveld-bijt-door-en-plaatst-zich-na-zware-strijd-voor-derde-ronde-op-wk",
-          "source": "Omroep Brabant"
-        },
-        {
-          "title": "‘Er is helaas niks meer aan te veranderen’ Niels Zonnevel...",
-          "url": "https://sportnieuws.nl/short/er-is-helaas-niks-meer-aan-te-veranderen-niels-zonneveld-doet-in-de-sportnieuwsnl-podcast-wk-darts-18199071784411245/",
-          "source": "Sportnieuws.nl"
-        },
-        {
-          "title": "Zonneveld ten koste van Nebrida naar derde ronde WK darts",
-          "url": "https://www.rtl.nl/nieuws/sport/artikel/5672031/zonneveld-ten-koste-van-nebrida-naar-derde-ronde-wk-darts",
-          "source": "RTL.nl"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "penelope cruz",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Penélope Cruz’s Golden Globe Awards Style Through the Years, Photos",
-          "url": "https://wwd.com/pop-culture/celebrity-news/gallery/penelope-cruz-golden-globes-style-photos-1239513764/",
-          "source": "WWD"
-        },
-        {
-          "title": "Penélope Cruz Showcases Golden Globes Fashion Through the Years",
-          "url": "https://cwibc.co.id/en/penelope-cruz-golden-globes-fashion",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "Penélope Cruz's Most Unforgettable Red-Carpet Moments Revealed!",
-          "url": "https://www.yahoo.com/entertainment/videos/pen-lope-cruzs-most-unforgettable-163500773.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "zac brown",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
-          "url": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
-          "source": "TMZ"
-        },
-        {
-          "title": "Zac Brown and Kendra Scott Split 7 Months After Their Wedding Ceremony",
-          "url": "https://people.com/zac-brown-kendra-scott-split-12182085",
-          "source": "People.com"
-        },
-        {
-          "title": "Zac Brown and Kendra Scott split after just 6 months of marriage as reason for breakup is revealed",
-          "url": "https://pagesix.com/2026/12/28/celebrity-news/zac-brown-and-kendra-scott-split-after-just-6-months-of-marriage-as-reason-for-breakup-is-revealed/",
-          "source": "Page Six"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "spider-man",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "What to Stream: ‘Spider-Man: Brand New Day,’ New Year’s Eve specials, ‘Forgotten Island’",
-          "url": "https://apnews.com/article/december-2026-streaming-movies-music-tv-c99ec5c52eba950be718bfcfc1364afd",
-          "source": "AP News"
-        },
-        {
-          "title": "What to Stream: 'Spider-Man: Brand New Day,' New Year's Eve specials, 'Forgotten Island'",
-          "url": "https://www.joplinglobe.com/region/national_entertainment/what-to-stream-spider-man-brand-new-day-new-years-eve-specials-forgotten-island/article_998127c0-68fd-59b5-9388-4ebde21b07a5.html",
-          "source": "The Joplin Globe"
-        },
-        {
-          "title": "What to Stream: 'Spider-Man: Brand New Day,' New Year's Eve specials, 'Forgotten Island'",
-          "url": "https://kdhnews.com/news/nation/what-to-stream-spider-man-brand-new-day-new-years-eve-specials-forgotten-island/article_b3833be6-cd36-5908-812f-f49e856b257a.html",
-          "source": "The Killeen Daily Herald"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "ai",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Trump calls Taiwan part of China in social media post",
-          "url": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
-          "source": "Reuters"
-        },
-        {
-          "title": "China scoffs at America’s new chip controls",
-          "url": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
-          "source": "The Economist"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-          "source": "BBC"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "meteor shower",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "A Major Meteor Shower Opens 2027: The Night Sky This Week",
-          "url": "https://www.forbes.com/sites/jamiecartereurope/2026/12/28/a-major-meteor-shower-opens-2027-the-night-sky-this-week/",
-          "source": "Forbes"
-        },
-        {
-          "title": "'Fireball' meteor shower to end the year and start 2027",
-          "url": "https://au.news.yahoo.com/fireball-meteor-shower-end-start-141619352.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Can you see the Quadrantid meteor shower from Australia? Only a few meteors, low in the north",
-          "url": "https://www.nacionale.com/en/articles/can-you-see-quadrantid-meteor-shower-from-australia-2027",
-          "source": "Nacionale"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "casualty",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "When is Casualty returning? BBC show still on hiatus despite Strictly ending",
-          "url": "https://www.oxfordmail.co.uk/news/national/uk-today/26848667.bbcs-casualty-returning-long-hiatus/",
-          "source": "Oxford Mail"
-        },
-        {
-          "title": "When is Casualty back on? Latest explained on BBC One drama's return as Strictly ends",
-          "url": "https://metro.co.uk/2026/12/26/casualty-back-latest-explained-bbc-one-dramas-return-strictly-ends-29862887/",
-          "source": "Metro.co.uk"
-        },
-        {
-          "title": "When is Casualty returning? BBC show still on hiatus despite Strictly ending",
-          "url": "https://www.ealingtimes.co.uk/news/national/uk-today/26848667.bbcs-casualty-returning-long-hiatus/",
-          "source": "Ealing Times"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "guy ritchie",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Guy Ritchie’s (Very) R-Rated Crime Thriller Officially Surges on Netflix",
-          "url": "https://collider.com/guy-ritchie-the-gentlemen-tv-show-100-million-views-netflix/",
-          "source": "Collider"
-        },
-        {
-          "title": "Guy Ritchie & Theo James' 16-Episode Netflix Series Is One of the Most-Watched Shows of the Year",
-          "url": "https://movieweb.com/the-gentlemen-most-watched-series-netflix-december-2026/",
-          "source": "MovieWeb"
-        },
-        {
-          "title": "Film director accused of breaking bird flu rules after secret filming at £30m estate",
-          "url": "https://uk.news.yahoo.com/film-director-accused-breaking-bird-154414770.html",
-          "source": "Yahoo News UK"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "army vs virginia tech",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Bowl games today: Previewing two college football games on Dec. 28 with ACC centerstage",
-          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/28/college-football-bowl-games-schedule-today-dec-28/93379100007/",
-          "source": "USA Today"
-        },
-        {
-          "title": "Army vs Virginia Tech Prediction, Top Picks & Best Bets Today: College Football Military Bowl",
-          "url": "https://www.covers.com/ncaaf/army-vs-virginia-tech-prediction-picks-odds-best-bets-today-dec-28-2026",
+          "title": "Timberwolves vs Nuggets Prediction, Top Picks & Best Bet for Tonight's NBA Game",
+          "url": "https://www.covers.com/nba/timberwolves-vs-nuggets-prediction-picks-dec-28-2026",
           "source": "Covers.com"
         },
         {
-          "title": "Virginia Tech-Army, Duke-Arizona odds, picks, predictions: Polymarket promo code CBSSPORTS for up to $70 bonus",
-          "url": "https://www.cbssports.com/prediction/news/virginia-tech-army-duke-arizona-odds-picks-predictions-polymarket-promo-code-cbssports-for-up-to-70-bonus/",
-          "source": "CBS Sports"
+          "title": "Denver Nuggets Injury Report: Every Status vs. Minnesota Timberwolves",
+          "url": "https://www.si.com/nba/nuggets/onsi/denver-nuggets-injury-report-every-status-vs-minnesota-timberwolves",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Preview: Nuggets look to spring the trap in back-to-back with wounded Wolves",
+          "url": "https://www.denverstiffs.com/preview-nuggets-look-to-spring-the-trap-in-back-to-back-with-wounded-wolves/",
+          "source": "Denver Stiffs"
         }
       ],
       "geos": [
@@ -663,47 +392,23 @@
       ]
     },
     {
-      "title": "al ahly vs al ittihad",
-      "traffic": 100,
+      "title": "police officer",
+      "traffic": 500,
       "news": [
         {
-          "title": "Al Ahly vs Al Ittihad Alexandria – Match highlights | All Football",
-          "url": "https://m.dongqiudi.com/en/live/4614784",
-          "source": "懂球帝"
-        },
-        {
-          "title": "Today's matches, Monday 28 December 2026: fixtures and kick-off times",
-          "url": "https://jadwallive.com/en/news/22328",
-          "source": "jadwallive.com"
-        },
-        {
-          "title": "Egyptian Premier League fixtures: midweek schedule and kick-off times (29 December 2026)",
-          "url": "https://sportnewsafrica.com/en/news/egyptian-premier-league-fixtures-midweek-schedule-and-kick-off-times-29-december-2026/",
-          "source": "Sport News Africa"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "i miss you vintage",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Vintage clothing store targeted in vehicle smash-and-grab in Toronto’s west end",
-          "url": "https://www.ctvnews.ca/toronto/article/vintage-clothing-store-targeted-in-vehicle-smash-and-grab-in-torontos-west-end/",
+          "title": "Police officers suffering from PTSD say they’ve been ‘thrown away like a broken toy’",
+          "url": "https://www.ctvnews.ca/canada/article/opp-officer-says-hes-been-left-to-struggle-with-ptsd-alone-after-killing-an-ontario-man/",
           "source": "CTV News"
         },
         {
-          "title": "Thieves slam car into Ossington vintage store",
-          "url": "https://toronto.citynews.ca/2026/12/28/thieves-slam-car-into-ossington-vintage-store/",
-          "source": "CityNews Toronto"
+          "title": "Katie Timmerman’s family willing to sue for answers as Oregon police confirm video evidence",
+          "url": "https://www.fox13now.com/news/local-news/logan/katie-timmermans-family-willing-to-sue-for-answers-as-oregon-police-confirm-video-evidence",
+          "source": "FOX 13 News Utah"
         },
         {
-          "title": "Thieves run car into trendy vintage clothing store in Trinity-Bellwoods area",
-          "url": "https://torontosun.com/news/crime/local-crime/thieves-run-car-trendy-vintage-clothing-store-toronto/",
-          "source": "Toronto Sun"
+          "title": "Katie Timmerman shooting: Police won’t share select evidence",
+          "url": "https://www.kptv.com/2026/12/26/burns-chief-video-exists-shooting-katie-timmerman/",
+          "source": "KPTV"
         }
       ],
       "geos": [
@@ -711,23 +416,23 @@
       ]
     },
     {
-      "title": "connections hint",
-      "traffic": 100,
+      "title": "nuggets vs timberwolves",
+      "traffic": 500,
       "news": [
         {
-          "title": "NYT Connections hints today: Meanings for each word for Dec. 28, 2026",
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-28-2026",
-          "source": "Mashable"
+          "title": "Nuggets play Timberwolves on back-to-back",
+          "url": "https://nuggets.com/news/nuggets-play-timberwolves-on-back-to-back",
+          "source": "NBA.com"
         },
         {
-          "title": "Today’s NYT Connections Hints and Answers for Monday, Dec. 28, #1296",
-          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-28-puzzle-1296/",
-          "source": "CNET"
+          "title": "BetMGM Promo Code WCP150: Get Up to $1,500 for Timberwolves vs. Nuggets (Dec. 28)",
+          "url": "https://washingtoncitypaper.com/article/800696/betmgm-promo-code-wcp150-1500-timberwolves-vs-nuggets-december-28-2026/",
+          "source": "Washington City Paper"
         },
         {
-          "title": "Connections: Sports Edition today: Hints and answers for Dec. 28, 2026, puzzle No. 826",
-          "url": "https://www.nytimes.com/athletic/7893390/2026/12/28/connections-sports-edition-today-hints-and-answers-for-dec-28-2026-puzzle-no-826/",
-          "source": "The New York Times"
+          "title": "How & Where to Watch Timberwolves vs. Nuggets (Dec. 28)",
+          "url": "https://www.nbc.com/nbc-insider/how-to-watch-timberwolves-vs-nuggets-dec-28",
+          "source": "NBC TV"
         }
       ],
       "geos": [
@@ -735,23 +440,23 @@
       ]
     },
     {
-      "title": "weather adelaide",
-      "traffic": 100,
+      "title": "british royal family",
+      "traffic": 500,
       "news": [
         {
-          "title": "Weather report for Adelaide",
-          "url": "https://www.adelaidenow.com.au/messenger/city/hyperlocal/heres-what-you-can-expect-with-todays-adelaide-weather/news-story/87d3cc15264c436bc281880b0c201565",
-          "source": "Adelaide Now"
+          "title": "Royals attend Christmas Day church service without Queen Camilla",
+          "url": "https://www.bbc.com/news/videos/c6wyyded9k8vo",
+          "source": "BBC"
         },
         {
-          "title": "Adelaide weather forecast for Monday December 28th and the days ahead",
-          "url": "https://glamadelaide.com.au/adelaide-weather-forecast-for-monday-december-28th-and-the-days-ahead/",
-          "source": "Glam Adelaide"
+          "title": "Members of the British royal family leave church after attending the Christmas service on Friday",
+          "url": "https://www.cnn.com/2026/12/25/world/video/british-royals-leave-church-after-christmas-service-intldsk",
+          "source": "CNN"
         },
         {
-          "title": "Weather report for Kensington Gardens",
-          "url": "https://www.adelaidenow.com.au/messenger/east-hills/hyperlocal/heres-what-you-can-expect-with-todays-kensington-gardens-weather/news-story/62c49d431257fe9eb958aa51285d9e81",
-          "source": "Adelaide Now"
+          "title": "King Charles, Kate Middleton, and Prince William Make Their Annual Walk to the Sandringham Christmas Day Service as Queen Camilla Stays Home",
+          "url": "https://www.vanityfair.com/story/king-charles-kate-middleton-christmas-day-services",
+          "source": "Vanity Fair"
         }
       ],
       "geos": [
@@ -759,23 +464,378 @@
       ]
     },
     {
-      "title": "news today",
+      "title": "drew petzing",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Steelers' head coach candidates if Mike McCarthy is fired before 2027 season",
+          "url": "https://steelerswire.usatoday.com/story/sports/nfl/steelers/2026/12/28/steelers-head-coach-options-mike-mccarthy-fired-nfl-news/93387759007/",
+          "source": "Steelers Wire"
+        },
+        {
+          "title": "Analyst: Patrick Graham Should Become Steelers’ New Head Coach",
+          "url": "https://steelersdepot.com/2026/12/analyst-patrick-graham-should-become-steelers-new-head-coach/",
+          "source": "Steelers Depot"
+        },
+        {
+          "title": "Steelers can already cross out 2 coaching candidates if they fire Mike McCarthy",
+          "url": "https://sports.yahoo.com/nfl/articles/steelers-already-cross-2-coaching-150004605.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "buffalo bills tight end signing",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Bills sign a familiar face in TE Zach Davidson to the active roster",
+          "url": "https://www.buffalobills.com/news/bills-sign-a-familiar-face-in-te-zach-davidson-to-the-active-roster",
+          "source": "Buffalo Bills"
+        },
+        {
+          "title": "Bills sign familiar tight end to roster before Dolphins rematch",
+          "url": "https://buffalonews.com/sports/professional/nfl/bills/article_1ca0c24d-b152-446a-83a1-c088549b8ba1.html",
+          "source": "Buffalo News"
+        },
+        {
+          "title": "Bills sign familiar tight end to active roster ahead of game vs. Dolphins",
+          "url": "https://www.buffalorumblings.com/buffalo-bills-news/148866/buffalo-bills-sign-familiar-tight-end-to-active-roster",
+          "source": "Buffalo Rumblings"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "raptors vs pelicans",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "New Orleans Pelicans vs Toronto Raptors Prediction, Picks & Odds | NBA Monday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-toronto-raptors-prediction-odds-6020029/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Raptors 108-95 Pelicans (Dec 28, 2026) Game Recap",
+          "url": "https://www.espn.com/nba/recap/_/gameId/401910207",
+          "source": "ESPN"
+        },
+        {
+          "title": "Jamahl Mosley | Pelicans vs. Raptors Pregame Interview 12/28/26",
+          "url": "https://www.nba.com/pelicans/videos/jamahl-mosley-pelicans-vs-raptors-pregame-interview-12-28-26",
+          "source": "NBA.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "collin murray-boyles",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Hot or Not: CMB is an untouchable asset for the Raptors",
+          "url": "https://www.tsn.ca/nba/video/2026/12/24/hot-or-not-cmb-is-an-untouchable-asset-for-the-raptors/",
+          "source": "TSN"
+        },
+        {
+          "title": "Collin Murray-Boyles News: Outstanding defensive production Saturday",
+          "url": "https://www.rotowire.com/basketball/headlines/collin-murray-boyles-news-outstanding-defensive-production-saturday-545680",
+          "source": "RotoWire"
+        },
+        {
+          "title": "Collin Murray-Boyles with the block",
+          "url": "https://www.nba.com/watch/video/collin-murray-boyles-with-the-block",
+          "source": "NBA.com"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "kings – canucks",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Kings at Canucks projected lineups",
+          "url": "https://www.nhl.com/news/los-angeles-kings-vancouver-canucks-game-preview-december-28-2026",
+          "source": "NHL.com"
+        },
+        {
+          "title": "LIVE THREAD – Kings at Canucks, 12/28",
+          "url": "https://lakingsinsider.com/2026/12/28/live-thread-kings-at-canucks-12-28/",
+          "source": "LA Kings Insider"
+        },
+        {
+          "title": "Scenes from morning skate: Lankinen starts for Canucks vs. Kings; DeBrusk and Brisebois skate in non-contact red",
+          "url": "https://canucksarmy.com/news/scenes-morning-skate-lankinen-starts-vancouver-canucks-los-angeles-kings-debrusk-brisebois-skate-non-contact-red",
+          "source": "Canucks Army"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "rj barrett",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "RJ Barrett's evaporating trade value highlights the Raptors' missed chance to sell high",
+          "url": "https://raptorsrapture.com/rj-barrett-s-evaporating-trade-value-highlights-the-raptors-missed-chance-to-sell-high",
+          "source": "Raptors Rapture"
+        },
+        {
+          "title": "Jack Armstrong on RJ Barrett’s future with the Raptors & more",
+          "url": "https://bvmsports.com/2026/12/23/jack-armstrong-on-rj-barretts-future-with-the-raptors-more/",
+          "source": "BVM Sports"
+        },
+        {
+          "title": "The case for benching RJ Barrett",
+          "url": "https://www.raptorshq.com/raptors-game-previews/53454/the-case-for-benching-rj-barrett",
+          "source": "Raptors HQ"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "janus electric battery fire australia",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "EV truck catches fire after firm scores $26.1m taxpayer grant",
+          "url": "https://www.theaustralian.com.au/business/technology/ev-firm-janus-electric-grounds-aussie-fleet-after-truck-battery-fire-and-securing-up-to-261m-from-taxpayers/news-story/81e627298d2e82de2aa46a0ee80867ea",
+          "source": "The Australian"
+        },
+        {
+          "title": "Battery blaze grounds EV truck fleet, $28m wiped off shares",
+          "url": "https://www.dailytelegraph.com.au/business/new-south-wales/battery-blaze-grounds-ev-truck-fleet-28m-wiped-off-shares/news-story/b703b17f229459f07620501dcaa841d2",
+          "source": "The Daily Telegraph"
+        },
+        {
+          "title": "Janus Electric (ASX:JNS) Grounds Australian Fleet as FY27 Guidance Comes Under Pressure",
+          "url": "https://stocksdownunder.com/janus-electric-asxjns-moorebank-fire-stand-down/",
+          "source": "Stocks Down Under"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "bushfire watch and act",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Residents abandon fire-ravaged town ahead of catastrophic weather conditions",
+          "url": "https://www.heraldsun.com.au/leader/ballarat/dereel-residents-evacuate-town-near-ballarat-as-weather-conditions-set-to-worsen-tuesday-afternoon/news-story/63d7bcf60f09b8d3b797d4f49d497864",
+          "source": "Herald Sun"
+        },
+        {
+          "title": "They didn’t know many of their neighbours before a fire destroyed their home. Now they have hugged everyone in town",
+          "url": "https://www.theage.com.au/national/victoria/they-didn-t-know-many-of-their-neighbours-before-a-fire-destroyed-their-home-now-they-have-hugged-everyone-in-town-20261227-p61owy.html",
+          "source": "The Age"
+        },
+        {
+          "title": "Crews patrolling Dereel fire as extreme fire conditions batter the region",
+          "url": "https://www.thecourier.com.au/story/9413157/fire-response-near-dereel-as-temperatures-head-for-high-30s/",
+          "source": "The Courier | Ballarat, VIC"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "temperature",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "How locals can help grey-headed flying-foxes faces as Benalla faces high temperatures",
+          "url": "https://www.riverineherald.com.au/news/extreme-heat-threatens-grey-headed-flying-foxes-in-benalla/",
+          "source": "Riverine Herald"
+        },
+        {
+          "title": "How locals can help grey-headed flying-foxes faces as Benalla faces high temperatures",
+          "url": "https://www.benallaensign.com.au/news/extreme-heat-threatens-grey-headed-flying-foxes-in-benalla/",
+          "source": "Benalla Ensign"
+        },
+        {
+          "title": "Sleep Experts Agree This Is the Best Temperature for a Good Night’s Sleep",
+          "url": "https://www.realsimple.com/best-temperature-for-restful-sleep-12324301",
+          "source": "Real Simple"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "2027",
       "traffic": 100,
       "news": [
         {
-          "title": "Buying a second-hand electric vehicle? Here's what to look for",
-          "url": "https://www.abc.net.au/news/science/2026-12-29/what-to-look-for-when-buying-a-second-hand-ev/107447430",
-          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+          "title": "Andy Burnham confirms six new laws - one starts on January 1",
+          "url": "https://www.express.co.uk/news/uk/2277546/andy-burnham-new-laws-2027",
+          "source": "Daily Express"
         },
         {
-          "title": "Australia’s used electric vehicle sales accelerate as more leases end",
-          "url": "https://tradersunion.com/news/business-wealth/show/4889081-australia-used-ev-sales-accelerate/",
-          "source": "Traders Union"
+          "title": "Seven new laws coming into force in 2027 - from wet wipe ban to wage rise",
+          "url": "https://www.bristolpost.co.uk/news/bristol-news/seven-new-laws-coming-force-11294866",
+          "source": "Bristol Live"
         },
         {
-          "title": "These are the used electric cars actually rising in value",
-          "url": "https://www.stuff.tv/features/these-are-the-used-electric-cars-actually-rising-in-value/",
-          "source": "Stuff"
+          "title": "🔴 The next year will see a wide range of law changes",
+          "url": "https://www.facebook.com/ManchesterEveningNews/posts/the-next-year-will-see-a-wide-range-of-law-changes/1713665804129111/",
+          "source": "Facebook"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jake weatherald",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "‘Nervous’: Aussie’s career hits crossroads",
+          "url": "https://www.theaustralian.com.au/sport/cricket/jake-weatherald-test-career-in-doubt-after-australian-opening-crisis-deepens-at-mcg/news-story/7a56329c0b546e543010d1acc2f434b7",
+          "source": "The Australian"
+        },
+        {
+          "title": "Weatherald in the gun for Sydney Test after ‘rash’ shot",
+          "url": "https://www.indailysa.com.au/news/just-in/2026/12/29/weatherald-in-the-gun-for-sydney-test-after-rash-shot",
+          "source": "InDaily South Australia"
+        },
+        {
+          "title": "Weatherald Faces Sydney Test Selection Battle After Melbourne Failure",
+          "url": "https://cwibc.co.id/en/weatherald-sydney-selection-battle",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "snooker results",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "O'Sullivan motivated by Woods in bid to end trophy drought",
+          "url": "https://www.tntsports.co.uk/snooker/masters/2027/ronnie-osullivan-tiger-woods-end-trophy-drought_sto23367627/story.shtml",
+          "source": "TNT Sports"
+        },
+        {
+          "title": "O'Sullivan Turns to Tiger Woods for Snooker Comeback",
+          "url": "https://beritajejaring.co.id/en/osullivan-tiger-woods-comeback",
+          "source": "BeritaJejaring.co.id"
+        },
+        {
+          "title": "O'Sullivan Draws Inspiration From Tiger Woods to End Trophy Drought",
+          "url": "https://cwibc.co.id/en/osullivan-tiger-woods-trophy-drought",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "judi dench",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Judi Dench Reveals Awkward Clint Eastwood Moment That Nearly Cost Her Iconic Role: ‘I Was Mortified’",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/judi-dench-reveals-awkward-clint-153731893.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Judi Dench thought Clint Eastwood’s phone call was a prank and nearly hung up on him",
+          "url": "https://pagesix.com/2026/12/28/entertainment/judi-dench-thought-clint-eastwoods-phone-call-was-a-prank-and-nearly-hung-up-on-him/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Judi Dench recalls Hollywood producer's brutal judgment of her looks: 'I knew it was true'",
+          "url": "https://www.thenews.com.pk/amp/1429409-judi-dench-recalls-hollywood-producers-brutal-judgment-of-her-looks-i-knew-it-was-true",
+          "source": "The News International"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "saddiq bey",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "3-pointer by Saddiq Bey",
+          "url": "https://www.nba.com/watch/video/3-pointer-by-saddiq-bey-12",
+          "source": "NBA.com"
+        },
+        {
+          "title": "Saddiq Bey Posts 17 Points in Pelicans' Loss at Nets on Saturday",
+          "url": "https://knup.com/sports/nba/player-news/performance/saddiq-bey-performance-12-26-2026-736362/",
+          "source": "knup.com"
+        },
+        {
+          "title": "Saddiq Bey News: Knocks down three triples in loss",
+          "url": "https://www.rotowire.com/basketball/headlines/saddiq-bey-news-knocks-down-three-triples-in-loss-545034",
+          "source": "RotoWire"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "sam mitchell",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Who could be Hawthorn's next captain under Sam Mitchell?",
+          "url": "https://au.news.yahoo.com/could-hawthorns-next-captain-under-210431428.html",
+          "source": "Yahoo News Australia"
+        },
+        {
+          "title": "Hawthorn duo need to deliver for Sam Mitchell in 2027 amid 'enormous expectations'",
+          "url": "https://au.news.yahoo.com/hawthorn-duo-deliver-sam-mitchell-202617259.html",
+          "source": "Yahoo News Australia"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "jahmyr gibbs",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Monday Night Football: Jahmyr Gibbs, Lions lead Giants 14-0 at halftime",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-jahmyr-gibbs-lions-lead-giants-14-0-at-halftime",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Monday Brew: Keeping a close eye on seeding, and more",
+          "url": "https://www.panthers.com/news/monday-brew-keeping-a-close-eye-on-seeding-and-more-ikem-ekwonu-damien-lewis-guard-chuba-hubbard",
+          "source": "Carolina Panthers"
+        },
+        {
+          "title": "You can watch the Detroit Lions face the New York Giants on Monday Night Football streaming live for free - Here’s how",
+          "url": "https://www.mlive.com/tv/2026/12/you-can-watch-the-detroit-lions-face-the-new-york-giants-on-monday-night-football-streaming-live-for-free-heres-how.html",
+          "source": "MLive.com"
         }
       ],
       "geos": [
