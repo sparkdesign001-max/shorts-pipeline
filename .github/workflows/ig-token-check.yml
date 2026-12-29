@@ -1,0 +1,23 @@
+name: Check Instagram token
+# Read-only: lists the token's permissions and reads the publishing limit. Posts nothing.
+on:
+  push:
+    branches: [claude/project-thread-6viegi]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          U: ${{ secrets.IG_USER_ID }}
+          T: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          case "$T" in IG*) H=https://graph.instagram.com;; *) H=https://graph.facebook.com/v23.0;; esac
+          echo "host $H"
+          get() { curl -sS -G "$H/$1" --data-urlencode "access_token=$T" "${@:2}"; }
+          echo "account:"; get "$U" -d fields=username | jq -c '{username, error: .error.message}'
+          echo "permissions:"; get me/permissions | jq -c '[.data[]? | "\(.permission)=\(.status)"], .error.message'
+          echo "publishing limit (needs instagram_content_publish):"
+          get "$U/content_publishing_limit" -d fields=quota_usage,config | jq -c '{data, error: .error.message}'
+          echo "token expiry:"; get debug_token --data-urlencode "input_token=$T" | jq -c '{type: .data.type, valid: .data.is_valid, expires_at: .data.expires_at, scopes: .data.scopes, error: .error.message}'
