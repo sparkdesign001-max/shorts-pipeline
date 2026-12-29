@@ -4,3 +4,6 @@ scratch/
 *.json.key
 gcp*.json
 .env
+__pycache__/
+prep/
+frames/

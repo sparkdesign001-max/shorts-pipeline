@@ -24,7 +24,7 @@ async function main() {
     catch (e) { errors.push(`YouTube: ${(e as Error).message}`); }
   }
   if (targets.includes('instagram')) {
-    try { result.instagram = await uploadToInstagram(video, id, meta.caption); console.log('Instagram:', result.instagram); }
+    try { result.instagram = await uploadToInstagram(video, id, meta.caption, meta.aiGenerated === true); console.log('Instagram:', result.instagram); }
     catch (e) { errors.push(`Instagram: ${(e as Error).message}`); }
   }
   await writeFile(path.join(dir, 'published.json'), JSON.stringify({ ...result, errors, at: new Date().toISOString() }, null, 2));
