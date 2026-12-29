@@ -90,7 +90,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
   let board: Storyboard | undefined;
   let kind = 'trend';
   // Kept with the short so the analytics review (src/tools/stats.ts) can compare what was chosen with how it did.
-  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[]; experiment?: string; look?: string } = {};
+  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[]; experiment?: string; look?: string; aiGenerated?: boolean } = {};
   if (planFile) {
     // Written ahead by the daily Claude task (plans/WRITING.md): script, sources and animation specs.
     const plan = await loadPlan(planFile);
@@ -147,7 +147,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     seconds = reel.seconds;
     style = reel.storyboard.style;
     const used = [...new Set(reel.storyboard.shots.map((s) => s.style))];
-    if (reel.realistic) chosen = { ...chosen, look: 'realistic' };
+    if (reel.realistic) chosen = { ...chosen, look: 'realistic', aiGenerated: true };   // looks like real footage, so Instagram gets its AI label
     visualsNote = [
       ...(reel.realistic ? ['- Look: **realistic**, rendered in Blender. People made with MakeHuman (CC0).'] : []),
       `- Style: **${style}**${used.length > 1 ? ` (with ${used.filter((s) => s !== style).join(', ')} shots)` : ''}. ${reel.storyboard.why}`,
