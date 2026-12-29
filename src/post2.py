@@ -23,12 +23,35 @@ PASS=passes()
 LUT=[min(255,max(0,round(255*(min(1,max(0,((i/255-.5)*1.08+.5)))**(1/1.10))))) for i in range(256)]*3
 def look(im): return ImageEnhance.Color(im.point(LUT)).enhance(1.22)
 BASEIM=None
+import numpy as np
+from PIL import ImageFilter
+REF=None
+def slivers(d,most=90):
+    """keep only small separate dark shapes, so whole trees and towers are left alone"""
+    left=set(zip(*map(lambda q:q.tolist(),np.nonzero(d)))); out=np.zeros(d.shape,bool)
+    while left:
+        st=[left.pop()]; c=list(st)
+        while st:
+            y,x=st.pop()
+            for dy in(-1,0,1):
+                for dx in(-1,0,1):
+                    n=(y+dy,x+dx)
+                    if n in left: left.remove(n); st.append(n); c.append(n)
+        if len(c)<=most: out[tuple(zip(*c))]=True
+    return out
+def clean(im):
+    """paint out the tiny black slivers that sit in the hazy far trees; they never move, so the first frame shows where they are"""
+    global REF
+    if REF is None:
+        r=Image.open(f"{FD}/{os.environ.get('REF','00000')}.jpg").convert('RGB'); m=r.filter(ImageFilter.MedianFilter(15)); a=np.asarray(r).astype(int); b=np.asarray(m).astype(int); la,lb=a.mean(2),b.mean(2)
+        k=slivers(la<118)&(lb>122); k[540:]=False; k=np.asarray(Image.fromarray((k*255).astype('uint8')).filter(ImageFilter.MaxFilter(5)))>0; REF=(a,b,k); print('specks: pixels painted out',int(k.sum()))
+    a,b,k=REF; x=np.asarray(im).copy(); q=k&(np.abs(x.astype(int)-a).max(2)<26); x[q]=b[q]; return Image.fromarray(x)
 def load(f):
     global BASEIM
     im=Image.open(f'{FD}/{f:05d}.jpg').convert('RGB')
     if im.size==(1080,1010):
         if BASEIM is None: BASEIM=Image.open(FD+'/base.jpg').convert('RGB')
-        q=BASEIM.copy(); q.paste(im,(0,340)); return q
+        q=BASEIM.copy(); q.paste(clean(im),(0,340)); return q
     im=Image.open(f'{FD}/{f:05d}.jpg').convert('RGB'); return im if im.size==(1080,1920) else im.resize((1080,1920),Image.LANCZOS)
 def text(d,xy,tx,s,fill,a=1,anchor='mm',w=5): d.text(xy,tx,font=ft(s),fill=(*fill,int(255*a)),anchor=anchor,stroke_width=w,stroke_fill=(12,16,24,int(215*a)))
 BASE=float(os.environ.get('BASE','1345'))
