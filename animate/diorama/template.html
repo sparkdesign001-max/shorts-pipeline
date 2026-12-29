@@ -17,6 +17,7 @@
 </head>
 <body>
 <canvas id="gl" width="1080" height="1920"></canvas>
+<canvas id="photo" width="1080" height="1920" style="display:none"></canvas>
 <canvas id="ui" width="1080" height="1920"></canvas>
 <script>
 window.SPEC = /*SPEC*/null;
@@ -73,6 +74,17 @@ sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.
 Object.assign(sun.shadow.camera, { left: -SPAN, right: SPAN, top: SPAN, bottom: -SPAN, near: 1, far: SPAN * 5 });
 scene.add(sun, sun.target);
 const camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 400);
+// "photo" mode: the pictures were already rendered in Blender from this same spec (animate/realistic). This page then only
+// shows them and draws the labels on top; it still moves the parts and the camera so the labels point at the right place.
+const PHOTO = S.photo || null;   // {"urls": [one per frame], "fps": 30}
+const photoCtx = PHOTO && document.getElementById('photo').getContext('2d');
+if (PHOTO) { document.getElementById('gl').style.display = 'none'; document.getElementById('photo').style.display = 'block'; photoCtx.imageSmoothingQuality = 'high'; photoCtx.filter = 'saturate(1.24) contrast(1.09)'; }
+let photoUrl = '';
+async function showPhoto(t) {
+  const url = PHOTO.urls[Math.max(0, Math.min(PHOTO.urls.length - 1, Math.round(t * PHOTO.fps)))];
+  if (!url || url === photoUrl) return;
+  const im = new Image(); im.src = url; await im.decode(); photoCtx.drawImage(im, 0, 0, W, H); photoUrl = url;
+}
 
 // ---------- materials ----------
 const mats = new Map();
@@ -471,6 +483,32 @@ KIT.tower = p => {
   return g;
 };
 
+// ---------- detailed machine parts (plain versions; the realistic renderer adds bolts' washers, bubbles, worn metal) ----------
+// lathe: any turned part (pump body, valve, piston, nozzle, tank). "profile": [[radius, y], ...] going round the outline.
+// "cut": true saws the front half away; "section" is the colour of the sawn face.
+KIT.lathe = p => {
+  const pts = (p.profile || [[0, 0], [0.5, 0], [0.5, 1], [0, 1]]).map(q => new THREE.Vector2(Math.max(0, q[0]), q[1])); const g = new THREE.Group();
+  const m = M(p, 'steel').clone(); m.side = THREE.DoubleSide;
+  g.add(mesh(new THREE.LatheGeometry([...pts, pts[0]], 64, p.cut ? Math.PI / 2 : 0, p.cut ? Math.PI : Math.PI * 2), m));
+  if (p.cut) { const sm = mat(p.section || '#c23a2c', { side: THREE.DoubleSide }); for (const sd of [1, -1]) { const f = mesh(new THREE.ShapeGeometry(new THREE.Shape(pts.map(q => new THREE.Vector2(q.x * sd, q.y)))), sm); f.position.z = 0.002; g.add(f); } }
+  return g;
+};
+// bolts: a ring of hex bolts round y. "radius" of the ring, "count", "size" of one bolt, optional "arc" [from, to] degrees.
+KIT.bolts = p => {
+  const g = new THREE.Group(), n = p.count ?? 8, r = p.radius ?? 1, s = sz(p, [0.12])[0], [a0, a1] = p.arc || [0, 360], m = M(p, 'steel');
+  for (let i = 0; i < n; i++) { const a = (a0 + (a1 - a0) * (a1 - a0 >= 359.9 ? i / n : i / Math.max(1, n - 1))) * Math.PI / 180; const b = mesh(new THREE.CylinderGeometry(s / 2, s / 2, s * 0.7, 6), m); b.position.set(Math.cos(a) * r, s * 0.35, -Math.sin(a) * r); g.add(b); }
+  return g;
+};
+// water: a body of water standing in something, base at y 0. "size" [diameter, height] or [w, h, d], "cut" like its container.
+KIT.water = p => {
+  const q = p.size || [1, 1], m = mat(p.color || '#2f9fc0', { opacity: p.opacity ?? 0.85, rough: 0.1 }); let o;
+  if (q.length > 2) o = mesh(new THREE.BoxGeometry(q[0], q[1], q[2]), m, { cast: false });
+  else o = mesh(new THREE.CylinderGeometry(q[0] / 2, q[0] / 2, q[1], 48, 1, false, p.cut ? Math.PI / 2 : 0, p.cut ? Math.PI : Math.PI * 2), m, { cast: false });
+  o.position.y = q[1] / 2; const g = new THREE.Group(); g.add(o); return g;
+};
+// rocks: loose stones scattered over "size" [w, d], "count" of them, about "rock" across.
+KIT.rocks = p => { const g = new THREE.Group(), [w, d] = sz(p, [4, 2]), s = p.rock ?? 0.25, m = M(p, '#8d867a'); for (let i = 0; i < Math.min(300, p.count ?? 20); i++) { const b = mesh(new THREE.IcosahedronGeometry(s * (0.45 + rnd() * 0.85), 1), m); b.position.set((rnd() - 0.5) * w, s * 0.25, (rnd() - 0.5) * d); b.rotation.set(rnd() * 6, rnd() * 6, 0); g.add(b); } return g; };
+
 // ---------- build the world (parts can nest with "parts") ----------
 const byId = {};
 const animated = [];   // [object, anims[]]
@@ -675,10 +713,10 @@ function frame(t) {
   for (const [w, rpm] of wheels) w.rotation.z = (t + T0) * rpm / 60 * Math.PI * 2;
   placeCamera(t);
   scene.updateMatrixWorld(true);
-  renderer.render(scene, camera);
+  if (PHOTO) camera.updateMatrixWorld(); else renderer.render(scene, camera);
   drawUI(t);
 }
-window.render = t => { frame(Math.max(0, Math.min(t, window.DURATION))); return true; };
+window.render = async t => { t = Math.max(0, Math.min(t, window.DURATION)); if (PHOTO) await showPhoto(t); frame(t); return true; };
 await Promise.race([document.fonts.load('900 40px Nunito'), new Promise(r => setTimeout(r, 4000))]).catch(() => {});
 // Two warm-up frames so shadows and shaders are compiled before the first real frame.
 frame(0); frame(0);

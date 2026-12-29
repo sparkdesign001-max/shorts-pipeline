@@ -6,6 +6,7 @@ def reset():
     bpy.ops.wm.read_factory_settings(use_empty=True)
 
 def link(o,coll=None):
+    o.color=(0,0,0,0)      # object colour is the glow control (mats.py): off until a shot turns it on
     (coll or C.scene.collection).objects.link(o); return o
 
 def mesh_obj(name,verts,faces,mats=(),mi=None,smooth=30,uv=None,coll=None):

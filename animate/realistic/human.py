@@ -1,13 +1,13 @@
 from lib import *
 import json,os
-MH=os.environ.get('MH','/tmp/mh/x/usr/share/makehuman/data')
+MH=os.environ.get('MH') or os.path.expanduser('~/.cache/makehuman/data')
 def cv(p): p=np.asarray(p,dtype=np.float64)/10; return np.stack([p[...,0],-p[...,2],p[...,1]],-1)
 def tex(k,path,nc=False):
     im=D.images.load(path,check_existing=True); 
     if nc: im.colorspace_settings.name='Non-Color'
     return k.n('TexImage',image=im)
 class Human:
-    def __init__(s,tg=(('caucasian-male-old',1.),('universal-male-old-averagemuscle-averageweight',1.)),skin='old_lightskinned_male_diffuse2.png',suit='male_worksuit01',shoes='shoes01',hat=True):
+    def __init__(s,tg=(('caucasian-male-old',1.),('universal-male-old-averagemuscle-averageweight',1.)),skin='old_lightskinned_male_diffuse2.png',suit='male_worksuit01',shoes='shoes01',hat=True,hair='short02'):
         z=np.load(MH+'/3dobjs/base.npz'); T=np.load(MH+'/targets.npz'); v=z['coord'].astype(np.float64).copy()
         for n,w in tg:
             i=T[f'targets/macrodetails/{n}.index']; d=T[f'targets/macrodetails/{n}.vector'].astype(np.float64); d=d*(1e-3 if T[f'targets/macrodetails/{n}.vector'].dtype.kind=='i' else 1); v[i]+=d*w
@@ -28,7 +28,7 @@ class Human:
         w/=np.maximum(w.sum(1,keepdims=True),1e-9); s.w=w
         s.parts=[]; hide=np.zeros(len(v),bool)
         clo=[]
-        for kind,fn in [('suit',f'clothes/{suit}/{suit}'),('shoes',f'clothes/{shoes}/{shoes}'),('hair','hair/short02/short02'),('eyes','eyes/high-poly/high-poly'),('brow','eyebrows/eyebrow010/eyebrow010')]+([('hat','clothes/fedora01/fedora')] if hat else []):
+        for kind,fn in [('suit',f'clothes/{suit}/{suit}'),('shoes',f'clothes/{shoes}/{shoes}'),('hair',f'hair/{hair}/{hair}'),('eyes','eyes/high-poly/high-poly'),('brow','eyebrows/eyebrow010/eyebrow010')]+([('hat','clothes/fedora01/fedora')] if hat else []):
             clo.append((kind,fn,s.load(fn,hide)))
         k=N('skin'); t=tex(k,MH+'/skins/textures/'+skin); f=k.noise(k.obj(),260,4); c=k.mix(.35,t.outputs[0],(.95,.62,.46),'MULTIPLY')
         sm=k.done(k.P(color=c,rough=.48,normal=k.bump(f,.12,.0008),sss=.18,sssr=(1,.35,.2),ssss=.012,spec=.4))
@@ -52,7 +52,7 @@ class Human:
                 while i<len(p):
                     if i+2<len(p) and p[i+1]=='-': hide[int(p[i]):int(p[i+2])+1]=True; i+=3
                     else: hide[int(p[i])]=True; i+=1
-            elif sect=='v': sect=None
+            # other lines (material, tag...) can sit between 'verts' and the numbers
         a=np.array(rows); I=a[:,:3].astype(int); w=a[:,3:6]; o=a[:,6:]*np.array(sc)
         return (s.base[I]*w[:,:,None]).sum(1)+o,(s.w[I]*w[:,:,None]).sum(1),np.load(f'{MH}/{fn}.npz')
     def mat(s,kind,fn):
@@ -118,34 +118,3 @@ def Rot(ax,deg): M=np.eye(4); M[:3,:3]=np.array(Matrix.Rotation(math.radians(deg
 def rotto(a,b): M=np.eye(4); M[:3,:3]=np.array(Vector(a).rotation_difference(Vector(b)).to_matrix()); return M
 def frame(f,n): f=f/np.linalg.norm(f); n=n-f*n.dot(f); n/=np.linalg.norm(n); return np.stack([f,n,np.cross(f,n)],1)
 
-def pump_pose(H,grip,s,look=0.,stand=(-1.93,0),t=0):
-    """figure's frame: faces -y, so turned +90 about z it faces +x. grip = world point of the bar centre"""
-    Wm=Tr((stand[0],stand[1],.012-H.floor))@Rot((0,0,1),90); inv=np.linalg.inv(Wm); g=(inv@np.r_[np.array(grip),1])[:3]
-    low=1-s if False else s; bend=low    # s=1: rod high, handle low, man bent
-    drop=.02+.13*bend; root=Tr((0,-.03-.03*bend,-drop))
-    r={}
-    X=(1,0,0)
-    r['spine05']=Rot(X,8+9*bend); r['spine04']=Rot(X,3+7*bend); r['spine03']=Rot(X,2+6*bend); r['spine02']=Rot(X,2+5*bend); r['spine01']=Rot(X,2+3*bend)
-    r['neck01']=Rot(X,-3-4*bend); r['neck02']=Rot(X,-2-3*bend); r['head']=Rot(X,-3-5*bend+look)
-    for sd in 'LR':
-        r['clavicle.'+sd]=Rot(X,0)
-        for f in range(2,6):
-            pass
-    H.fk(r,root)
-    for sd,sg in(('L',1),('R',-1)):
-        ank=H.head['foot.'+sd].copy(); ank[0]=sg*(.13 if sd=='L' else .15); ank[1]+= -.17 if sd=='L' else .15
-        H.ik('upperleg01.'+sd,'lowerleg01.'+sd,'foot.'+sd,ank,ank+np.array([sg*.25,-3,1.0]))
-        toe=H.tail['foot.'+sd]-H.head['foot.'+sd]; c=(H.G['foot.'+sd][:3,:3]@toe); out=Rot((0,0,1),sg*14)[:3,:3]@toe; up=np.array([0,0,1.]); H.orient('foot.'+sd,c,H.G['foot.'+sd][:3,:3]@up,out,up)
-        bar=g+np.array([sg*.085,0,0]); fwd=np.array([0,-.86,-.50+.62*(1-s)*0+.25*(s-.5)]); nrm=np.array([0,.45,-.9])    # hand direction, palm normal
-        fwd=fwd/np.linalg.norm(fwd); wr=bar-fwd*.088+np.array([0,.0,.030])
-        k=H.head['finger3-1.'+sd]-H.head['wrist.'+sd]; a=H.head['finger2-1.'+sd]-H.head['finger5-1.'+sd]; pn=np.cross(k,a)*(-sg); 
-        H.ik('upperarm01.'+sd,'lowerarm01.'+sd,'wrist.'+sd,wr,H.pt('upperarm01.'+sd,H.head['upperarm01.'+sd])+np.array([sg*.75,.35,-.7]))
-        G=H.G['wrist.'+sd][:3,:3]; H.orient('wrist.'+sd,G@k,G@pn,fwd,nrm)
-        for f,cc in((2,(48,62,42)),(3,(52,66,44)),(4,(54,66,44)),(5,(56,62,40))):
-            for j in(1,2,3):
-                b=f'finger{f}-{j}.{sd}'; G=H.G[b][:3,:3]; d=G@(H.tail[b]-H.head[b]); n=H.G['wrist.'+sd][:3,:3]@pn; ax=np.cross(d,n); ax/=np.linalg.norm(ax); H.turn(b,Rot(ax,cc[j-1]),H.pt(b,H.head[b]))
-        for j,an in((1,22),(2,30),(3,38)):
-            b=f'finger1-{j}.{sd}'; G=H.G[b][:3,:3]; d=G@(H.tail[b]-H.head[b]); n=H.G['wrist.'+sd][:3,:3]@pn; ax=np.cross(d,n); ax/=np.linalg.norm(ax); H.turn(b,Rot(ax,an),H.pt(b,H.head[b]))
-    H.apply(Wm)
-def make(**k):
-    H=Human(**k); H.floor=min(P[:,2].min() for o,P,w in H.parts if o.name.startswith('shoes')); return H

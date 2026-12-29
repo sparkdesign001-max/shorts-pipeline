@@ -1,0 +1,74 @@
+name: Try the realistic look
+# Makes one queued script with the realistic look without posting it: push a change to animate/realistic/try.json
+# ({"plan": <issue number>}) on a claude/ branch, or start it by hand. The queue and the history stay as they are; the
+# finished reel is the "try-<plan>" artifact.
+on:
+  push:
+    branches: ['claude/**']
+    paths: [animate/realistic/try.json]
+  workflow_dispatch:
+    inputs:
+      plan: { description: Queued issue number, required: true }
+
+permissions:
+  contents: read
+  issues: read
+
+concurrency: { group: 'realistic-try-${{ github.ref }}', cancel-in-progress: true }
+
+jobs:
+  which:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      plan: ${{ steps.n.outputs.plan }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: n
+        env:
+          PLAN: ${{ inputs.plan }}
+        run: |
+          N="${PLAN:-$(jq -r .plan animate/realistic/try.json)}"
+          [[ "$N" =~ ^[0-9]+$ ]] && echo "plan=$N" >> "$GITHUB_OUTPUT"
+  look:
+    needs: which
+    uses: ./.github/workflows/realistic-render.yml
+    with:
+      plan: ${{ fromJSON(needs.which.outputs.plan) }}
+  reel:
+    needs: [which, look]
+    if: ${{ !cancelled() && needs.look.outputs.realistic == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      N: ${{ needs.which.outputs.plan }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - name: Install
+        run: |
+          npm ci
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          npx playwright install --with-deps --only-shell chromium
+      - uses: actions/download-artifact@v4
+        with: { name: 'prep-${{ needs.which.outputs.plan }}', path: prep }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'frames-${{ needs.which.outputs.plan }}-*', path: frames, merge-multiple: true }
+      - name: Put the reel together
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PLAN_FILE: ${{ runner.temp }}/plan.json
+          PREP_DIR: prep
+          REALISTIC_FRAMES: frames
+          MUSIC_SOURCE: ${{ vars.MUSIC_SOURCE || 'mix' }}
+        run: |
+          npx tsx src/tools/queue.ts fetch "$N" "$PLAN_FILE"
+          npm run create
+      - uses: actions/upload-artifact@v4
+        with:
+          name: try-${{ needs.which.outputs.plan }}
+          path: |
+            output/*/video.mp4
+            output/*/meta.json
+          retention-days: 14
