@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { chromium, type Browser } from 'playwright';
 
 // The first five are from maverickmaltin/claude-animate-skills; the line-* ones are GSAP (HyperFrames) templates
-// from artemnovitckii/claude-animation-skills (MIT), drawn by seeking their timeline. diorama is our own 3D world (animate/diorama).
+// from artemnovitckii/claude-animation-skills (MIT), drawn by seeking their timeline. diorama is our own 3D world (animate/diorama);
+// its shots can also be rendered realistically in Blender first (animate/realistic).
 // paper-map (Vox-style paper collage map) and space-scale (Kurzgesagt-style flat space) are built on the same repo's
 // vox and kurzgesagt skills, with scenes rewritten to take any place or any set of objects.
 export const STYLES = ['stick-figure', 'graph', 'minimal-graphics', 'map-route', 'breakdown', 'line-tree', 'line-steps', 'line-graph', 'diorama', 'paper-map', 'space-scale'] as const;
@@ -38,6 +39,9 @@ async function serve(): Promise<number> {
     const url = (req.url ?? '').split('?')[0];
     const html = pages.get(url);
     if (html) { res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(html); return; }
+    // Pictures rendered in Blender for a realistic reel (src/animate/realistic.ts): /photo/<shot>-<frame>.jpg
+    const photo = url.match(/^\/photo\/(\d+-\d+\.jpg)$/);
+    if (photo && process.env.REALISTIC_FRAMES) { try { res.writeHead(200, { 'content-type': 'image/jpeg' }).end(await readFile(path.join(process.env.REALISTIC_FRAMES, photo[1]))); } catch { res.writeHead(404).end(); } return; }
     if (url === '/paper-map/world.json') { res.writeHead(200, { 'content-type': 'application/json' }).end(await readFile(path.join(animateDir, 'paper-map', 'world.json'))); return; }
     if (url === '/vendor/gsap.min.js') { res.writeHead(200, { 'content-type': 'text/javascript' }).end(await readFile(path.join(root, 'node_modules/gsap/dist/gsap.min.js'))); return; }
     const font = url.match(/^\/fonts\/([\w.-]+\.(woff2|ttf))$/);

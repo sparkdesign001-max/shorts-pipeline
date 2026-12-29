@@ -20,7 +20,9 @@ async function call(method: 'GET' | 'POST', p: string, params: Record<string, st
   return body;
 }
 
-async function waitAndPublish(userId: string, containerId: string) {
+const aiParam = (ai: boolean): Record<string, string> => (ai ? { is_ai_generated: 'true' } : {});
+
+async function waitAndPublish(userId: string, containerId: string, ai: boolean) {
   for (let i = 0; i < 60; i++) {
     const { status_code, status } = await call('GET', containerId, { fields: 'status_code,status' });
     if (status_code === 'FINISHED') break;
@@ -29,14 +31,16 @@ async function waitAndPublish(userId: string, containerId: string) {
   }
   const published = await call('POST', `${userId}/media_publish`, { creation_id: containerId });
   const { permalink } = await call('GET', published.id, { fields: 'permalink' });
-  return { id: published.id as string, url: permalink as string };
+  // Read the label back; a failed read must not look like a failed post.
+  const aiLabel = ai ? await call('GET', published.id, { fields: 'is_ai_generated' }).then((r) => r.is_ai_generated ?? 'unknown', () => 'unknown') : undefined;
+  return { id: published.id as string, url: permalink as string, ...(ai ? { aiLabel } : {}) };
 }
 
 // Resumable upload: the video goes straight to Meta's upload server, so no public hosting is needed.
 // https://developers.facebook.com/docs/instagram-platform/content-publishing/resumable-uploads/
-async function resumableUpload(file: string, caption: string) {
+async function resumableUpload(file: string, caption: string, ai: boolean) {
   const { userId, accessToken } = config.instagram();
-  const container = await call('POST', `${userId}/media`, { media_type: 'REELS', upload_type: 'resumable', caption, share_to_feed: 'true' });
+  const container = await call('POST', `${userId}/media`, { media_type: 'REELS', upload_type: 'resumable', caption, share_to_feed: 'true', ...aiParam(ai) });
   const uri: string = container.uri ?? `https://rupload.facebook.com/ig-api-upload/${process.env.IG_API_VERSION ?? 'v23.0'}/${container.id}`;
   const video = await readFile(file);
   const up = await fetch(uri, {
@@ -46,7 +50,7 @@ async function resumableUpload(file: string, caption: string) {
   });
   const upBody = await up.json().catch(() => ({})) as any;
   if (!up.ok || upBody.success === false || upBody.error) throw new Error(`Instagram upload: ${up.status} ${JSON.stringify(upBody.error ?? upBody).slice(0, 300)}`);
-  return waitAndPublish(userId, container.id);
+  return waitAndPublish(userId, container.id, ai);
 }
 
 // Fallback: Meta fetches the video from a public URL instead. On GitHub Actions in a public repo the
@@ -71,27 +75,28 @@ async function hostOnGitHub(file: string, name: string) {
   return { url: asset.browser_download_url as string, remove: () => gh(`repos/${repo}/releases/assets/${asset.id}`, { method: 'DELETE' }).catch(() => null) };
 }
 
-async function urlUpload(file: string, id: string, caption: string) {
+async function urlUpload(file: string, id: string, caption: string, ai: boolean) {
   const hosted = await hostOnGitHub(file, `${id}.mp4`);
   if (!hosted) throw new Error('no public host for the video (needs GITHUB_REPOSITORY and GH_TOKEN)');
   try {
     const { userId } = config.instagram();
-    const container = await call('POST', `${userId}/media`, { media_type: 'REELS', video_url: hosted.url, caption, share_to_feed: 'true' });
-    return await waitAndPublish(userId, container.id);
+    const container = await call('POST', `${userId}/media`, { media_type: 'REELS', video_url: hosted.url, caption, share_to_feed: 'true', ...aiParam(ai) });
+    return await waitAndPublish(userId, container.id, ai);
   } finally { await hosted.remove(); }
 }
 
 // IG_UPLOAD_MODE: auto (resumable, then URL fallback; default), resumable, or url.
-export async function uploadToInstagram(file: string, id: string, caption: string) {
+// ai: true adds Instagram's "AI info" label. It can only be set before publishing, not afterwards.
+export async function uploadToInstagram(file: string, id: string, caption: string, ai = false) {
   const mode = process.env.IG_UPLOAD_MODE ?? 'auto';
-  if (mode === 'url') return urlUpload(file, id, caption);
-  try { return await resumableUpload(file, caption); }
+  if (mode === 'url') return urlUpload(file, id, caption, ai);
+  try { return await resumableUpload(file, caption, ai); }
   catch (e) {
     const msg = (e as Error).message;
     // Only fall back when the upload step itself was refused, not when the account or token is blocked.
     if (mode === 'resumable' || !msg.startsWith('Instagram upload:')) throw e;
     console.warn(`${msg}\nRetrying Instagram with a public video URL instead.`);
-    try { return await urlUpload(file, id, caption); }
+    try { return await urlUpload(file, id, caption, ai); }
     catch (e2) { throw new Error(`${msg}; URL fallback: ${(e2 as Error).message}`); }
   }
 }

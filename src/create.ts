@@ -1,8 +1,10 @@
 // Step 1 of 2: make a video and stop for human review. Never publishes.
 //   npm run create                      picks today's best trend and makes one short
 //   PLAN_FILE=plans/<date>/<n>.json npm run create   voices and renders a plan written by the daily Claude task
+//   PLAN_FILE=... STAGE=prepare PREP_DIR=prep npm run create   only voices the plan and writes the scene for the realistic render
+//   PLAN_FILE=... PREP_DIR=prep REALISTIC_FRAMES=frames npm run create   finishes it with those voices and pictures
 //   TREND_JSON='{...}' npm run create   makes a short about that trend (the daily workflow uses TRENDS_B64 + SLOT)
-import { mkdir, writeFile } from 'node:fs/promises';
+import { cp, mkdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { config } from './config.js';
@@ -12,7 +14,7 @@ import { synthesize } from './voice.js';
 import { findClip, stockSource } from './visuals.js';
 import { renderShort } from './render.js';
 import { readHistory, upsertHistory } from './history.js';
-import { makeReel } from './animate/reel.js';
+import { makeReel, prepareScene } from './animate/reel.js';
 import { STYLES, type Style } from './animate/clip.js';
 import { boardFromPlan, type Storyboard } from './animate/storyboard.js';
 import { loadPlan, SatisfyingSchema, type SatisfyingPlan } from './plans.js';
@@ -22,6 +24,10 @@ import { DataRaceSchema, makeDataRace, type DataRacePlan } from './datarace.js';
 import type { SegmentProps, ShortProps } from '../remotion/types.js';
 
 const GAP_SECONDS = 0.25;
+// Reads what STAGE=prepare left: the short's id (it carries the day it was started) and its voice.
+const readPrep = async (): Promise<{ id: string; voice: Awaited<ReturnType<typeof synthesize>> } | null> =>
+  process.env.PREP_DIR && process.env.STAGE !== 'prepare' ? JSON.parse(await readFile(path.join(process.env.PREP_DIR, 'prep.json'), 'utf8').catch(() => 'null')) : null;
+const output = async (line: string) => { if (process.env.GITHUB_OUTPUT) await writeFile(process.env.GITHUB_OUTPUT, `${line}\n`, { flag: 'a' }); };
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
 const hash = (s: string) => [...s].reduce((h, c) => (Math.imul(h, 31) + c.charCodeAt(0)) >>> 0, 7);
 
@@ -72,6 +78,8 @@ async function createDataRace(plan: DataRacePlan): Promise<string> {
 export async function createShort(focus?: Trend, planFile?: string): Promise<string> {
   if (planFile) {
     const raw = JSON.parse(await readFile(planFile, 'utf8'));
+    // Only stories told mostly in the 3D world get the realistic render; everything else is made in one go as before.
+    if (process.env.STAGE === 'prepare' && !(raw?.style === 'diorama' && Array.isArray(raw.shots))) { await output('realistic=false'); return ''; }
     if (raw?.kind === 'satisfying') return createSatisfying(SatisfyingSchema.parse(raw));
     if (raw?.kind === 'data-race') return createDataRace(DataRaceSchema.parse(raw));
   }
@@ -82,7 +90,7 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
   let board: Storyboard | undefined;
   let kind = 'trend';
   // Kept with the short so the analytics review (src/tools/stats.ts) can compare what was chosen with how it did.
-  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[]; experiment?: string } = {};
+  let chosen: { series?: string; hookScore?: number; titleScore?: number; tags?: string[]; experiment?: string; look?: string; aiGenerated?: boolean } = {};
   if (planFile) {
     // Written ahead by the daily Claude task (plans/WRITING.md): script, sources and animation specs.
     const plan = await loadPlan(planFile);
@@ -102,7 +110,8 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     console.log('Writing script with Gemini...');
     script = await writeScript(trends, recent, focus?.title);
   }
-  const id = `${new Date().toISOString().slice(0, 10)}-${slug(script.topic)}`;
+  const prep = await readPrep();
+  const id = prep?.id ?? `${new Date().toISOString().slice(0, 10)}-${slug(script.topic)}`;
   const dir = path.resolve(config.outputDir, id);
   await mkdir(dir, { recursive: true });
   console.log(`Topic: ${script.topic} -> ${dir}`);
@@ -113,8 +122,18 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     { kind: 'cta' as const, text: script.cta, visual: script.beats.at(-1)!.visual, emphasis: undefined },
   ];
 
-  console.log('Generating voiceover...');
-  const voice = await synthesize(parts.map((p) => p.text), dir);
+  if (prep) await Promise.all(prep.voice.map((v) => cp(path.join(process.env.PREP_DIR!, v.file), path.join(dir, v.file))));
+  else console.log('Generating voiceover...');
+  const voice = prep?.voice ?? await synthesize(parts.map((p) => p.text), dir);
+  if (process.env.STAGE === 'prepare' && board) {
+    const to = path.resolve(process.env.PREP_DIR || 'prep'); await mkdir(to, { recursive: true });
+    const frames = await prepareScene({ parts: voice, dir, board, file: path.join(to, 'scene.json') });
+    await Promise.all(voice.map((v) => cp(path.join(dir, v.file), path.join(to, v.file))));
+    await writeFile(path.join(to, 'prep.json'), JSON.stringify({ id, voice }));
+    console.log(`Scene ready: ${frames} frames to render`);
+    await output('realistic=true');
+    return id;
+  }
 
   let seconds: number;
   let visualsNote: string[];
@@ -128,7 +147,9 @@ export async function createShort(focus?: Trend, planFile?: string): Promise<str
     seconds = reel.seconds;
     style = reel.storyboard.style;
     const used = [...new Set(reel.storyboard.shots.map((s) => s.style))];
+    if (reel.realistic) chosen = { ...chosen, look: 'realistic', aiGenerated: true };   // looks like real footage, so Instagram gets its AI label
     visualsNote = [
+      ...(reel.realistic ? ['- Look: **realistic**, rendered in Blender. People made with MakeHuman (CC0).'] : []),
       `- Style: **${style}**${used.length > 1 ? ` (with ${used.filter((s) => s !== style).join(', ')} shots)` : ''}. ${reel.storyboard.why}`,
       `- ${reel.shots.length} shots, animated from the claude-animate-skills templates (MIT). ${board ? 'Script and animation plan written by Claude. ' : ''}Sound effects from earshot (public-domain recordings) and code.`,
       `- Music: ${reel.music ? `"${reel.music.title}" by ${reel.music.creator}, ${reel.music.license} (${reel.music.source}) ${reel.music.url}` : 'made in code'}`,

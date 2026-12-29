@@ -66,10 +66,11 @@ idea every time; channels that jump between random topics and styles stall aroun
 Works" in 3D**: the hidden mechanism inside something people see or use every day. Every script should fit that
 promise, even trends and mysteries.
 
-**The look of the channel is the 3D `diorama` style**: a colourful, toy-like 3D world where the thing really moves,
+**The look of the channel is the 3D `diorama` style, rendered realistically**: real materials, people and landscape, a machine built
+from its real parts and cut open so you see it work,
 glowing flows show what travels, and one-word captions pop in a black pill. That's what Thejas wants most of the
-reels to look like (example: the hand pump reel, instagram.com/reel/Dgxjy_QPxX0). So pick topics that become a little
-3D world, and write them in diorama.
+reels to look like (example: the realistic hand pump reel, youtube.com/shorts/qsKCVxn0g70). So pick topics that become a 3D
+world, write them in diorama, and spend the detail on the main machine (`animate/diorama/SKILL.md`, "Detailed parts").
 
 Every 3 shorts in a row (a day) are one of each:
 
@@ -237,17 +238,19 @@ Styles and what they're for. Read `animate/<style>/SKILL.md` (section 2, or "Spe
   number with real values the script says.
 - The line-* styles are quiet, text-led accents: use one or two of them per short (often the hook or the cta), not as
   the main style for every shot. Keep each line under about 28 characters.
-- `diorama` (**the main style**, see 2a): a soft, toy-like 3D world built from code (ground slab with a cut-away,
+- `diorama` (**the main style**, see 2a): a realistic 3D world rendered in Blender from your script (ground slab with a cut-away,
   houses, rivers, pylons, pipes, gears, coils, wheels, figures, cars, plus boxes, spheres, cylinders and tori for
   anything else) where the machine really moves, glowing flows show water, air, heat or energy travelling, and black
   pill labels point at parts. Captions become one word at a time in a black pill near the top. Write the `world` once
   in the first shot; later shots reuse it and only give `cams`, `labels`, `flows`, `anim` and an optional `chapter`.
   Make every shot diorama when you can. Change the camera every 1.5 to 3 seconds, go close on the part each line
   talks about, and keep labels out of the top fifth. Full format: `animate/diorama/SKILL.md`; worked examples:
-  `animate/diorama/examples/hand-pump.json` (an explainer), `animate/diorama/examples/roller-coaster.json` (a
+  `animate/diorama/examples/hand-pump-detailed.json` (an explainer with a detailed cut-open machine and a person
+  working it: **match this level of detail**), `animate/diorama/examples/roller-coaster.json` (a
   busy theme park: a track with a riding train, a follow camera, close-ups, badges and a gauge) and
   `animate/diorama/examples/twin-storms.json` (a trend
-  staged as a 3D scene, built only from primitives). Render a still of each shot to check it before queueing.
+  staged as a 3D scene, built only from primitives). Render a still of each shot to check it before queueing, realistic
+  if you can (`animate/realistic/preview.py`).
 - `paper-map`: a Vox-style paper collage map of anywhere in the world: pins with name strips, red yarn between them
   (`"route": "plane"` adds a paper plane for long trips), an `area` that pops up out of the map, a serif headline card
   with a highlighter swipe and one yellow `label` (`{"title": ["Why planes", "avoid Tibet"], "highlight": "Tibet",
