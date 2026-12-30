@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T02:35:18.811Z",
+  "fetchedAt": "2026-12-30T08:39:56.006Z",
   "geos": [
     "US",
     "GB",
@@ -8,72 +8,23 @@
   ],
   "trends": [
     {
-      "title": "maple leafs vs ducks",
-      "traffic": 1500,
+      "title": "littler dekker world darts championship",
+      "traffic": 10000,
       "news": [
         {
-          "title": "Gerard Gallant | Pre Game at Anaheim Ducks |",
-          "url": "https://www.nhl.com/mapleleafs/video/gerard-gallant-pre-game-at-anaheim-ducks-6410296554112",
-          "source": "NHL.com"
+          "title": "Luke Littler explains fiery moments in World Darts Championship win over Cor Dekker in fourth round",
+          "url": "https://www.skysports.com/darts/news/13628560/luke-littler-explains-fiery-moments-in-world-darts-championship-win-over-cor-dekker-in-fourth-round",
+          "source": "Sky Sports"
         },
         {
-          "title": "Maple Leafs vs Ducks Prediction, Picks & Odds for Tonight’s NHL Game",
-          "url": "https://www.covers.com/nhl/maple-leafs-vs-ducks-prediction-picks-dec-29-2026",
-          "source": "Covers.com"
+          "title": "6-foot-9 Cor Dekker says 5-foot-8 Luke Littler may be 'perfect' height for darts",
+          "url": "https://www.espn.co.uk/darts/story/_/id/50901236/cor-dekker-height-luke-littler-world-darts-championship",
+          "source": "ESPN"
         },
         {
-          "title": "How to watch Maple Leafs vs. Ducks: TV channel and streaming options for December 29",
-          "url": "https://www.nytimes.com/athletic/7896885/2026/12/29/maple-leafs-vs-ducks-stream-how-to-watch-dec-29/",
-          "source": "The New York Times"
-        }
-      ],
-      "geos": [
-        "US",
-        "CA"
-      ]
-    },
-    {
-      "title": "vancouver canucks",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Canucks sunk by offensive shortcomings in loss to Kings",
-          "url": "https://www.sportsnet.ca/nhl/article/canucks-sunk-by-offensive-shortcomings-in-loss-to-kings/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Doughty breaks tie in third period, Kings edge Canucks",
-          "url": "https://www.nhl.com/news/los-angeles-kings-vancouver-canucks-game-recap-december-28-2026",
-          "source": "NHL.com"
-        },
-        {
-          "title": "FINAL – Kings 3, Canucks 2 – Haula, Doughty, Laviolette",
-          "url": "https://lakingsinsider.com/2026/12/28/final-kings-3-canucks-2-haula-doughty-laviolette/",
-          "source": "LA Kings Insider"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "rhys ifans laura linney",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
-          "source": "The Guardian"
-        },
-        {
-          "title": "A romcom about Parkinson’s shouldn’t work – but Rhys Ifans makes it soar",
-          "url": "https://www.telegraph.co.uk/tv/2026/12/29/onwards-and-sideways-bbc-one-review/",
-          "source": "The Telegraph"
-        },
-        {
-          "title": "Paul Mayhew-Archer: ‘I try to cherish the funny bits of Parkinson’s’",
-          "url": "https://www.thetimes.com/culture/tv-radio/article/paul-mayhew-archer-onwards-and-sideways-z3097hpkv",
-          "source": "The Times"
+          "title": "Relieve Beau Greaves and Luke Littler winning to reach last 16 of PDC World Championship",
+          "url": "https://www.bbc.co.uk/sport/darts/live/cjlydn929627t",
+          "source": "BBC"
         }
       ],
       "geos": [
@@ -81,17 +32,70 @@
       ]
     },
     {
-      "title": "valero",
-      "traffic": 500,
+      "title": "lebron james",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Valero Energy: The Futures Do Not Support The Current Price (NYSE:VLO)",
-          "url": "https://seekingalpha.com/article/4980621-valero-energy-the-futures-do-not-support-the-current-price",
-          "source": "Seeking Alpha"
+          "title": "LeBron posts triple-double ahead of 42nd birthday",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/lebron-posts-triple-double-ahead-of-42nd-birthday",
+          "source": "NBC Sports"
         },
         {
-          "title": "Valero Stock Just Topped a $100 Billion Market Cap in Its Best Year Since 2005. Time to Take Profits?",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/valero-stock-just-topped-100-203224776.html",
+          "title": "LeBron James celebrates his final night as a 41-year-old with a triple-double",
+          "url": "https://www.thestar.com/sports/basketball/lebron-james-celebrates-his-final-night-as-a-41-year-old-with-a-triple-double/article_241aeab4-2471-5052-9958-34f90ce60235.html",
+          "source": "Toronto Star"
+        },
+        {
+          "title": "Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/clock-strikes-midnight-for-lebron-james-as-fastest-career-triple-double-lands-on-his-birthday-eve-060505795.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "google ai hack safety warning",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.com/news/articles/cw3dd82971jgo",
+          "source": "BBC"
+        },
+        {
+          "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+          "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938",
+          "source": "AP News"
+        },
+        {
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "source": "Reuters"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "wendy's",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Court to consider sale of 215 Meritage restaurants",
+          "url": "https://www.woodtv.com/news/grand-rapids/court-to-consider-sale-of-215-meritage-restaurants/",
+          "source": "WOODTV.com"
+        },
+        {
+          "title": "Wendy’s to acquire 143 restaurants from bankrupt franchisee",
+          "url": "https://chainstoreage.com/wendys-acquire-143-restaurants-bankrupt-franchisee",
+          "source": "Chain Store Age"
+        },
+        {
+          "title": "Wendy’s Broke Up With One of Its Biggest Franchisees. Now It’s Keeping Over 163 of the Restaurants: ‘This is Our Dave’s Way Strategy’",
+          "url": "https://finance.yahoo.com/small-business/articles/wendy-broke-one-biggest-franchisees-182814553.html",
           "source": "Yahoo Finance"
         }
       ],
@@ -100,47 +104,23 @@
       ]
     },
     {
-      "title": "dante moore",
-      "traffic": 500,
+      "title": "princess kate",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Oregon Football: Five things we want to see from Dante Moore in 2027",
-          "url": "https://duckswire.usatoday.com/story/sports/college/ducks/football/2026/12/27/oregon-football-five-things-want-see-from-dante-moore-2027/93352572007/",
-          "source": "Ducks Wire"
+          "title": "Lipreader reveals Kate's 9-word message to young royals at Christmas walkabout",
+          "url": "https://www.express.co.uk/news/royal/2277227/what-really-happened-princess-kate-georgina-sperling",
+          "source": "Daily Express"
         },
         {
-          "title": "Dante’s Journey",
-          "url": "https://www.addictedtoquack.com/general-college-football/65966/dantes-journey",
-          "source": "Addicted To Quack"
+          "title": "Truth about the viral moment Princess Kate 'scolded' Georgina Sperling finally revealed",
+          "url": "https://www.hellomagazine.com/royalty/943197/truth-viral-moment-kate-middleton-georgina-sperling-revealed/",
+          "source": "HELLO!"
         },
         {
-          "title": "Oregon Quarterback Dante Moore's 2027 Heisman Trophy Chances Turn Heads",
-          "url": "https://www.si.com/college/oregon/football/oregon-quarterback-dante-moore-2027-heisman-trophy-chances-turn-heads",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "grizzlies vs spurs",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "LIVESTREAMs!!FREEIIHF NBA BASketball Live Streams: Spurs Vs Grizzlies…",
-          "url": "https://steady.page/en/nba-game/posts/de162d53-f53d-48dd-97dd-c003a53818b4",
-          "source": "Steady"
-        },
-        {
-          "title": "Grizz Weekend, Spurs in Town Tomorrow, Memphis FB Star Returning, Cooper Flagg | Gary Parrish Show",
-          "url": "https://grindcitymedia.com/2026/12/28/grizz-weekend-spurs-in-town-tomorrow-memphis-fb-star-returning-cooper-flagg-gary-parrish-show",
-          "source": "Grind City Media"
-        },
-        {
-          "title": "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
-          "url": "https://sports.yahoo.com/nba/articles/grizzlies-await-victor-wembanyama-spurs-194512594.html",
-          "source": "Yahoo Sports"
+          "title": "Body language expert analyses royal newbie's Princess Kate encounter",
+          "url": "https://www.dailymail.com/news/article-16395271/Sandringham-Georgina-Sperling-royal-protocol-leapfrogging-Princess-Wales.html",
+          "source": "Daily Mail"
         }
       ],
       "geos": [
@@ -148,23 +128,23 @@
       ]
     },
     {
-      "title": "eels sign bradman best",
-      "traffic": 500,
+      "title": "bullets vs 36ers",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Knights fans turn on star after shock claim",
-          "url": "https://www.news.com.au/sport/nrl/bradman-best-enrages-newcastle-knights-fans-with-revelation-about-contract-saga/news-story/ca47c2eebb48b308b3b15a3bdc4daf55",
-          "source": "News.com.au"
+          "title": "Match Preview: Four straight and Ignite Cup points on offer in Brisbane",
+          "url": "https://www.adelaide36ers.com/news/match-preview-four-straight-and-ignite-cup-points-on-offer-in-brisbane",
+          "source": "Adelaide 36ers"
         },
         {
-          "title": "Best reveals why he felt ‘disrespected’ by Newcastle in contract talks",
-          "url": "https://www.nine.com.au/sport/nrl/bradman-best-newcastle-knights-offer-disrespect-parramatta-eels-four-year-deal-podcast-unscripted-episode-20261228-p61p01.html",
-          "source": "Nine.com.au"
+          "title": "Bullets vs 36ers Prediction & Tips: NBL27 Round 15",
+          "url": "https://www.beforeyoubet.com.au/bullets-vs-36ers-prediction-tips-nbl27-round-15",
+          "source": "Before You Bet"
         },
         {
-          "title": "'Just felt disrespected': Honest Best reveals how Eels move could have never happened",
-          "url": "https://www.foxsports.com.au/en-AU/news/rugby-league/bradman-best-opens-up-on-move-from-newcastle-knights-to-parramatta-eels-and-why-he-signed-new-contract/j8xg9s17356h15ma6uqfcnegi",
-          "source": "Fox Sports"
+          "title": "SuperCoach NBL: Who to Buy, Hold, Sell for round 15, top captains",
+          "url": "https://www.heraldsun.com.au/sport/basketball/nbl/supercoach-news/supercoach-nbl-who-to-buy-hold-sell-and-captain-for-round-15/news-story/75971107ae72179b5e2c429291848876",
+          "source": "Herald Sun"
         }
       ],
       "geos": [
@@ -172,167 +152,23 @@
       ]
     },
     {
-      "title": "cooper flagg age",
-      "traffic": 200,
+      "title": "google hack ai code stolen",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Cooper Flagg becomes youngest player in NBA history with at least 40 points, 15 assists in a game to lead Mavericks past Suns",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html",
-          "source": "Yahoo Sports"
+          "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+          "source": "The Guardian"
         },
         {
-          "title": "Cooper Flagg's Minutes Addressed by Dusty May as Mavs Star Makes NBA History and Breaks Records",
-          "url": "https://bleacherreport.com/articles/25549465-cooper-flaggs-minutes-addressed-dusty-may-mavs-star-makes-nba-history-and-breaks-records",
-          "source": "Bleacher Report"
+          "title": "Google Says AI Code Stolen in Hack",
+          "url": "https://www.bbc.co.uk/iplayer/episode/l0059952/google-says-ai-code-stolen-in-hack",
+          "source": "BBC"
         },
         {
-          "title": "Final Five: Breaking down the Mavericks’ clutch 117-109 win over the Phoenix Suns",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64978/mavericks-clutch-117-109-win-over-suns-cooper-flagg-history-caleb-martin",
-          "source": "Mavs Moneyball"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "baba miller",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Dynasty Basketball Stock Watch: Baba Miller rises, Michael Porter Jr. falls",
-          "url": "https://sports.yahoo.com/fantasy/articles/dynasty-basketball-stock-watch-baba-003809764.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Anthony Davis traded to Warriors",
-          "url": "https://www.fantasypros.com/nba/news/629998/anthony-davis-traded-to-warriors.php",
-          "source": "FantasyPros"
-        },
-        {
-          "title": "Former Raiders CB Signs Contract With Ravens",
-          "url": "https://sports.yahoo.com/nfl/articles/former-raiders-cb-signs-contract-040614161.html",
-          "source": "Yahoo Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "lidom",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Erik González repite como Caballero del Año de Lidom",
-          "url": "https://listindiario.com/el-deporte/beisbol/20261229/erik-gonzalez-repite-caballero-ano-lidom_935451.html",
-          "source": "Listín Diario"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año en la LIDOM",
-          "url": "https://elseis.do/noticias/erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano-en-la-lidom",
-          "source": "El Seis - Canal 6"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año de la Lidom",
-          "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano/3761700",
-          "source": "Diario Libre"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "rose parade 2027",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "The Rose Parade faces a ‘life-threatening’ storm, but organizers don’t plan to postpone",
-          "url": "https://www.latimes.com/california/story/2026-12-29/la-me-rain-rose-parade",
-          "source": "Los Angeles Times"
-        },
-        {
-          "title": "Public invited to watch Rose Parade floats take shape in Pasadena",
-          "url": "https://www.nbclosangeles.com/news/local/public-invited-to-watch-rose-parade-floats-take-shape-in-pasadena/3986807/",
-          "source": "NBC Los Angeles"
-        },
-        {
-          "title": "Rose Parade float preparations continue with powerful storm posing threat to New Year's Day parade",
-          "url": "https://www.cbsnews.com/losangeles/video/rose-parade-float-preparations-continue-with-powerful-storm-posing-threat-to-new-years-day-parade/",
-          "source": "CBS News"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "dakorien moore",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "What three notebooks revealed to Dan Lanning about Dakorien Moore’s growth at Oregon",
-          "url": "https://247sports.com/college/oregon/article/what-three-notebooks-revealed-to-dan-lanning-about-dakorien-moores-growth-at-oregon-294922196/",
-          "source": "247Sports"
-        },
-        {
-          "title": "Oregon star promises UH a 'long ass night' at Alamo Bowl",
-          "url": "https://www.chron.com/sports/college/article/oregon-houston-cougars-mascot-fight-22599995.php",
-          "source": "Chron"
-        },
-        {
-          "title": "Oregon Ducks Coach Dan Lanning Makes One Thing Clear About Dakorien Moore",
-          "url": "https://www.si.com/college/oregon/football/oregon-ducks-coach-dan-lanning-dakorien-moore-makes-one-thing-clear",
-          "source": "Sports Illustrated"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ucla basketball",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "San Diego State vs UCLA Prediction, Picks & Odds | 29 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-diego-state-aztecs-vs-ucla-bruins-prediction-odds-2026-12-29/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "UCLA Basketball v. San Diego State Preview",
-          "url": "https://www.on3.com/sites/bruin-report-online/news/ucla-basketball-v-san-diego-state-preview/",
-          "source": "On3"
-        },
-        {
-          "title": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-          "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-          "source": "CBS Sports"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "mavericks vs heat",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
-          "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets",
-          "source": "Fox News"
-        },
-        {
-          "title": "Miami Heat visit Dallas following Cooper Flagg's 41-point outing against Phoenix",
-          "url": "https://www.nbcdfw.com/news/sports/dallas-mavericks/miami-visits-dallas-following-flaggs-41-point-outing/4122731/",
-          "source": "NBC 5 Dallas-Fort Worth"
-        },
-        {
-          "title": "Kyrie, Washington & Lively's status for Heat-Mavs: Injuries, Odds, Starters & How to Watch",
-          "url": "https://www.si.com/nba/heat/onsi/kyrie-washington-lively-s-status-for-heat-mavs-injuries-odds-starters-how-to-watch-01mb11hetkzw",
-          "source": "Sports Illustrated"
+          "title": "FBI investigates theft of Google’s state of the art AI model",
+          "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+          "source": "Financial Times"
         }
       ],
       "geos": [
@@ -340,23 +176,47 @@
       ]
     },
     {
-      "title": "pacers vs clippers",
-      "traffic": 200,
+      "title": "thu vs sco",
+      "traffic": 1000,
       "news": [
         {
-          "title": "LA Clippers vs Indiana Pacers Prediction, Picks & Odds | NBA Tuesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/la-clippers-vs-indiana-pacers-prediction-odds-6020025/",
-          "source": "Sportsgambler"
+          "title": "Perth Scorchers v Sydney Thunder: match preview",
+          "url": "https://www.cricket.com.au/news/4628918/big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
+          "source": "cricket.com.au"
         },
         {
-          "title": "Is Anthony Richardson Worth a $40 Million Contract?",
-          "url": "https://1075thefan.com/739546/is-anthony-richardson-worth-a-40-million-contract/",
-          "source": "93.5 / 107.5 The Fan"
+          "title": "Scorchers v Thunder LIVE: Top four on the line in Perth's BBL blockbuster",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/big-bash-league-perth-scorchers-vs-sydney-thunder-live-scores-video-highlights-blog/1ix48wfxk99m114bqeuplzu9p7",
+          "source": "Fox Sports"
         },
         {
-          "title": "Injury report looks better for Pacers for game vs. Clippers",
-          "url": "https://www.indystar.com/story/sports/nba/pacers/2026/12/28/pacers-injury-report-improves-but-pascal-siakam-jarace-walker-questionable/93402566007/",
-          "source": "IndyStar"
+          "title": "Bosisto joins squad for Perth clash at Optus Stadium",
+          "url": "https://www.sydneythunder.com.au/news/4628916/bosisto-joins-squad-for-perth-clash-at-optus-stadium",
+          "source": "Sydney Thunder"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "martin lewis",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Popular Martin Lewis-backed 1p savings challenge returns with 2027 rule change",
+          "url": "https://finance.yahoo.com/small-business/articles/popular-martin-lewis-backed-1p-090255192.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "It could help with next Christmas. 🎅🤑\n\n#NewsForYou",
+          "url": "https://www.facebook.com/ManchesterEveningNews/posts/it-could-help-with-next-christmas-newsforyou/1714054857423539/",
+          "source": "Facebook"
+        },
+        {
+          "title": "Martin Lewis’ MSE explains how to save £667.95 in 2027",
+          "url": "https://www.express.co.uk/finance/personalfinance/2277793/martin-lewis-mse-explain-how-to-save",
+          "source": "Daily Express"
         }
       ],
       "geos": [
@@ -364,103 +224,71 @@
       ]
     },
     {
-      "title": "dustin hoffman",
+      "title": "malin akerman",
       "traffic": 200,
       "news": [
         {
-          "title": "After The Graduate Everyone Knew Dustin Hoffman — Including Peers In The Unemployment Line",
-          "url": "https://www.thelist.com/2351904/after-the-graduate-everyone-knew-dustin-hoffman-including-unemployment-line-peers/",
-          "source": "The List"
-        },
-        {
-          "title": "Dustin Hoffman’s Career Spans Hollywood Success and New Projects",
-          "url": "https://cwibc.co.id/en/dustin-hoffman-hollywood-career",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "The Graduate Cast: Who Plays Who and Their Real Ages",
-          "url": "https://adigitalboom.com/culture/the-graduate-cast/",
-          "source": "Digital Boom"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "76ers vs kings",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Kings Look to End Losing Streak Against Surging 76ers",
-          "url": "https://ca.sports.yahoo.com/news/kings-look-end-losing-streak-204537004.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "76ers at Kings odds, picks and predictions",
-          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/29/76ers-at-kings-odds-picks-and-predictions/93413981007/",
-          "source": "Sportsbook Wire"
-        },
-        {
-          "title": "76ers vs Kings Prediction 12/29/2026 NBA Picks Today",
-          "url": "https://pickdawgz.com/nba-picks/76ers-vs-kings-prediction-12-29-2026-nba-picks-today/",
-          "source": "PickDawgz"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "ella purnell",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Ella Purnell's (Very) R-Rated 4-Part Thriller Is Officially a Streaming Smash",
-          "url": "https://movieweb.com/yellowjackets-stream-paramount-december-2026/",
+          "title": "9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed",
+          "url": "https://movieweb.com/2-broke-girls-nielsen-streaming-ratings/",
           "source": "MovieWeb"
         },
         {
-          "title": "Yellowjackets 406 Recap: I’m a Lesbian",
-          "url": "https://www.autostraddle.com/yellowjackets-406-recap-im-a-lesbian/",
-          "source": "Autostraddle"
-        },
-        {
-          "title": "Yellowjackets Season 4 Reveals The Tree Symbol's Origin And Answers Two Other Major Mysteries",
-          "url": "https://www.slashfilm.com/2358126/yellowjackets-season-4-tree-symbol-origin-mysteries-explained/",
-          "source": "SlashFilm"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "vladimir tarasenko",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "houston vs oregon",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Dan Lanning Identifies How the Oregon Ducks Are Embracing Alamo Bowl Practices",
-          "url": "https://ca.sports.yahoo.com/news/dan-lanning-identifies-oregon-ducks-020000808.html",
+          "title": "Cancelled CBS Sitcom Overtakes Netflix’s ‘The Hunting Wives’ on Streaming",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/cancelled-cbs-sitcom-overtakes-netflix-230018538.html",
           "source": "Yahoo"
         },
         {
-          "title": "How to Watch Houston vs. Oregon: Alamo Bowl TV Channel, Live Stream, Time",
-          "url": "https://www.foxsports.com/stories/college-football/how-to-watch-houston-vs-oregon-tv-channel-live-stream-time-dec-29-2026",
-          "source": "FOX Sports"
+          "title": "CBS' Canceled 138-Episode Sitcom Hits More Than Half a Billion Minutes Viewed 9 Years Later",
+          "url": "https://www.cbr.com/cbs-sitcom-2-broke-girls-nielsen-streaming-success-dec-2026/",
+          "source": "Comic Book Resources"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "ukhsa cold weather alert",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Cold weather health alert issued across South East",
+          "url": "https://www.bbc.co.uk/news/articles/ck4ggm7d0erpo",
+          "source": "BBC"
         },
         {
-          "title": "Houston vs Oregon Prediction, Top Picks & Odds Tonight: College Football Alamo Bowl",
-          "url": "https://www.covers.com/ncaaf/houston-vs-oregon-prediction-picks-odds-best-bets-today-dec-29-2026",
-          "source": "Covers.com"
+          "title": "Cold-health alert issued for Norfolk as temperatures plunge amid cold snap",
+          "url": "https://www.edp24.co.uk/news/26852571.yellow-cold-health-alert-issued-norfolk-amid-cold-snap/",
+          "source": "EDP24"
+        },
+        {
+          "title": "Cold health alert issued across West Sussex as residents urged to take precautions",
+          "url": "https://www.sussexexpress.co.uk/news/weather/cold-health-alert-issued-across-west-sussex-as-residents-urged-to-take-precautions-9531240",
+          "source": "SussexWorld"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "north korea",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "North Korean leader condemns U.S. over Cuba and says nuclear weapons expansion protects his country",
+          "url": "https://www.nbcnews.com/world/asia/north-korea-kim-jong-un-condemns-us-cuba-nuclear-weapons-expansion-rcna616999",
+          "source": "NBC News"
+        },
+        {
+          "title": "North Korea's Kim calls US Cuba strike 'barbaric' despite 'good feelings' for Trump",
+          "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
+          "source": "Reuters"
+        },
+        {
+          "title": "North Korea’s Kim Cites ‘Good’ Trump Feelings, Slams Cuba Strike",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/n-korea-s-kim-cites-good-trump-feelings-slams-cuba-strike",
+          "source": "Bloomberg.com"
         }
       ],
       "geos": [
@@ -468,23 +296,23 @@
       ]
     },
     {
-      "title": "devils vs mammoth",
+      "title": "aaron taylor johnson",
       "traffic": 200,
       "news": [
         {
-          "title": "On Tap: Mammoth seek franchise point streak at home",
-          "url": "https://www.nhl.com/news/nhl-on-tap-news-and-notes-december-29-2026",
-          "source": "NHL.com"
+          "title": "‘Werwulf’ Review: Robert Eggers’s Gothic Gorefest",
+          "url": "https://www.wsj.com/arts-culture/film/werwulf-review-robert-eggerss-gothic-gorefest-5879d2c5",
+          "source": "WSJ"
         },
         {
-          "title": "2026-27 Gamethread #41: New Jersey Devils at Utah Mammoth",
-          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-41-jersey-000000678.html",
-          "source": "Yahoo Sports"
+          "title": "Robert Eggers on Why Werwulf's Ending Was Always Going to Be 'Incredibly Bleak and Merciless'",
+          "url": "https://time.com/article/2026/12/25/werwulf-ending-robert-eggers-interview/",
+          "source": "Time Magazine"
         },
         {
-          "title": "New Jersey Devils vs Utah Mammoth Prediction, Picks & Odds | 29 Dec 2026",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/new-jersey-devils-vs-utah-mammoth-prediction-odds-2026-12-29/",
-          "source": "Sportsgambler"
+          "title": "Ask a Medievalist: How Stinky Would the Characters in Werwulf Really Be?",
+          "url": "https://www.vulture.com/article/how-stinky-would-the-people-in-werwulf-really-be.html",
+          "source": "Vulture"
         }
       ],
       "geos": [
@@ -492,23 +320,23 @@
       ]
     },
     {
-      "title": "kings vs 76ers",
+      "title": "singapore changi airport",
       "traffic": 200,
       "news": [
         {
-          "title": "Sixers rule Jaylen Brown (hamstring management) out vs. Kings",
-          "url": "https://www.espn.com.au/nba/story/_/id/50913274/sixers-jaylen-brown-hamstring-management-vs-kings",
-          "source": "ESPN"
+          "title": "Singapore Reels From Cyberattacks as AI Raises the Threat Level",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/singapore-cyberattacks-expose-millions-of-records-as-ai-fuels-hacking-threats",
+          "source": "Bloomberg.com"
         },
         {
-          "title": "Jaylen Brown ruled out for Kings matchup with LeBron James, Joel Embiid up in the air",
-          "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-ruled-kings-matchup-222933776.html",
-          "source": "Yahoo Sports"
+          "title": "CNA Now: More cyber incidents in Singapore as banks step up defences, plus other news as it happens",
+          "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-30-live-blog-6741126",
+          "source": "CNA"
         },
         {
-          "title": "76ers change Jaylen Brown's status vs Kings with back-to-back in play",
-          "url": "https://thesixersense.com/76ers-change-jaylen-brown-status-vs-kings-with-back-back-in-play",
-          "source": "The Sixer Sense"
+          "title": "Singapore urges firms to tighten cybersecurity after breaches",
+          "url": "https://www.techinasia.com/news/singapore-urges-firms-tighten-cybersecurity-breaches",
+          "source": "Tech in Asia"
         }
       ],
       "geos": [
@@ -516,119 +344,191 @@
       ]
     },
     {
-      "title": "kate middleton",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "26 candid photos of Prince William, Kate Middleton, and their children over the years",
-          "url": "https://www.businessinsider.com/candid-photos-of-prince-william-kate-middleton-and-their-children-2026-12",
-          "source": "Business Insider"
-        },
-        {
-          "title": "‘Determined’ Kate’s new year resolution: ‘She wants the brothers to make peace by August’",
-          "url": "https://www.nowtolove.com.au/royals/kate-middleton-prince-william-prince-harry-reunion/",
-          "source": "Now To Love"
-        },
-        {
-          "title": "Kate Middleton's olive branch to Meghan Markle comes to light",
-          "url": "https://www.thenews.com.pk/latest/1429546-kate-middletons-olive-branch-to-meghan-markle-comes-to-light",
-          "source": "The News International"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "tesla",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "US expands Tesla door handle probe to almost all vehicles in the country",
-          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country",
-          "source": "Al Jazeera"
-        },
-        {
-          "title": "The Government Is Probing 3.7 Million Teslas Over Potential Safety Defect",
-          "url": "https://gizmodo.com/the-government-is-probing-3-7-million-teslas-over-potential-safety-defect-2000858016",
-          "source": "Gizmodo"
-        },
-        {
-          "title": "Is Tesla (NASDAQ:TSLA) Edging Closer to a Recall as Door Probe Hits 3.7 Million Cars?",
-          "url": "https://kalkine.com.au/news/consumer/is-tesla-nasdaqtsla-edging-closer-to-a-recall-as-door-probe-hits-37-million-cars",
-          "source": "Kalkine"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "francesca eastwood",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Clint Eastwood's Daughter Francesca Reveals Last Photo She Took of Him",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-last-photo-daughter-francesca-eastwood-1236786713/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "Clint Eastwood Outlasted His America",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-outlasted-america-141816248.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
-          "url": "https://www.cnbc.com/2026/12/29/sarat-sethi-buying-ferrari-stock-for-a-competitive-edge-few-companies-can-match.html",
-          "source": "CNBC"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "cooper flagg",
+      "title": "lol",
       "traffic": 100,
       "news": [
         {
-          "title": "Kia MVP Ladder: Cooper Flagg reaches Top 5 for first time",
-          "url": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026",
-          "source": "NBA.com"
+          "title": "Bilibili Gaming is the team that played the most games in competitive LoL in 2026",
+          "url": "https://www.sheepesports.com/en/articles/bilibili-gaming-is-the-team-that-played-the-most-games-in-competitive-lol-in-2026/en",
+          "source": "Sheep Esports"
         },
         {
-          "title": "Bill Simmons Sends Message To Mavericks Fans About Luka Trade",
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5094782735389-bill-simmons-sends-message-to-mavericks-fans-about-luka-trade",
+          "title": "Every new item in League of Legends Season 2027",
+          "url": "https://esports.gg/guides/league-of-legends/every-new-item-in-league-of-legends-season-2027/",
+          "source": "Esports.gg"
+        },
+        {
+          "title": "How the new Kleptomancy in League of Legends 2027 works",
+          "url": "https://esports.gg/guides/league-of-legends/how-the-new-kleptomancy-in-league-of-legends-2027-works/",
+          "source": "Esports.gg"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "nicki minaj",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Kenneth Petty's Longtime Attorney Says He Was Dismissed by Text as Jennifer Hough Lawsuit Continues",
+          "url": "https://www.musictimes.com/articles/113676/20261229/kenneth-pettys-longtime-attorney-says-he-was-dismissed-text-jennifer-hough-lawsuit-continues.htm",
+          "source": "Music Times"
+        },
+        {
+          "title": "Nicki Minaj's Husband Kenneth Petty Reportedly Cuts Ties With Lawyer Through Text",
+          "url": "https://www.complex.com/music/a/treyalston/nicki-minaj-kenneth-petty-fires-lawyer-text-jennifer-hough-lawsuit",
+          "source": "Complex"
+        },
+        {
+          "title": "Kenneth Petty Ends Lawyer Representation Before Key Court Filing",
+          "url": "https://bsinews.id/en/petty-lawyer-civil-lawsuit",
+          "source": "bsinews.id"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "sfo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
+          "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/",
+          "source": "CBS News"
+        },
+        {
+          "title": "SFO travelers face 5-hour flight delays as staffing issues disrupt holiday travel",
+          "url": "https://www.sfchronicle.com/travel/article/sfo-flight-delays-holiday-22599186.php",
+          "source": "San Francisco Chronicle"
+        },
+        {
+          "title": "Wind-Related Ground Delays Continue at SFO After Lengthy Delays Sunday",
+          "url": "https://sfist.com/2026/12/28/wind-related-ground-delays-continue-at-sfo-after-lengthy-delays-sunday/",
+          "source": "SFist"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "miles teller",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "We Already Pretty Much Know Who’s Going to Win the Best Actress Oscar, and She Absolutely Deserves It",
+          "url": "https://slate.com/culture/2026/12/paper-tiger-adam-driver-miles-teller-scarlett-johansson-movie.html",
+          "source": "Slate"
+        },
+        {
+          "title": "James Gray Has Some Brutal Truths",
+          "url": "https://www.interviewmagazine.com/film/james-gray-has-some-brutal-truths",
+          "source": "Interview Magazine"
+        },
+        {
+          "title": "Movie Review – Paper Tiger (2026)",
+          "url": "https://www.flickeringmyth.com/movie-review-paper-tiger-2026-2/",
+          "source": "Flickering Myth"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "stable ronaldo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Streamer begins 72-hour isolation in white room with no phone and canned chicken for food",
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5098270799371-streamer-begins-72-hour-isolation-in-white-room-with-no-phone-and-canned-chicken-for-food",
           "source": "NewsBreak: Local News & Alerts"
         },
         {
-          "title": "Cooper Flagg’s All-NBA Rise Blocks Dallas Trade Moves",
-          "url": "https://ca.sports.yahoo.com/news/cooper-flagg-nba-rise-blocks-180714797.html",
+          "title": "StableRonaldo Starts a 72-Hour Twitch Stream Alone in an All-White Room",
+          "url": "https://earlygame.com/news/influencers/stableronaldo-starts-a-72-hour-twitch-stream-alone-in-an-all-white-room",
+          "source": "EarlyGame"
+        },
+        {
+          "title": "StableRonaldo begins 72-hour White Room Challenge with no phone, games or human contact",
+          "url": "https://timesofindia.indiatimes.com/world/us-streamers/stableronaldo-begins-72-hour-white-room-challenge-with-no-phone-games-or-human-contact/articleshow/137152040.cms",
+          "source": "The Times of India"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "vin diesel",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Vin Diesel Teases Big News About the Next Movie in His Cult-Hit Sci-Fi Franchise",
+          "url": "https://comicbook.com/movies/news/vin-diesel-teases-big-news-about-the-next-movie-in-his-cult-hit-sci-fi-franchise/",
+          "source": "ComicBook.com"
+        },
+        {
+          "title": "Vin Diesel's $346M Action Sequel Is Coming to Paramount+",
+          "url": "https://www.cbr.com/vin-diesel-return-of-xander-cage-action-paramount-plus-january-2027/",
+          "source": "Comic Book Resources"
+        },
+        {
+          "title": "Vin Diesel's R-Rated Sci-Fi Action Trilogy Gears Up for New Streaming Home",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/vin-diesels-r-rated-sci-140012520.html",
           "source": "Yahoo"
         }
       ],
       "geos": [
-        "GB"
+        "US"
       ]
     },
     {
-      "title": "white",
+      "title": "ubisoft",
       "traffic": 100,
       "news": [
         {
-          "title": "US college athletes get a lesson in unequal economics",
-          "url": "https://www.ft.com/content/2f9cd935-d954-4388-a47b-aebe8bca650d?syn-25a6b1a6=1",
-          "source": "Financial Times"
+          "title": "Ubisoft Shares Back Above €4.62, Erasing Monday's Decline",
+          "url": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-back-above-eur4-62-erasing-monday-s-decline/32541.html",
+          "source": "Idéal Investisseur"
         },
         {
-          "title": "The Protect College Sports Act is Political Theater Aaron Sorkin Would Be Proud Of",
-          "url": "https://wideleft.football/p/the-protect-college-sports-act-is-political-theater-aaron-sorkin-would-be-proud-of",
-          "source": "Wide Left"
+          "title": "Ubisoft Shares Rebound as Switch 2 Listing Surfaces",
+          "url": "https://www.limapagi.id/en/ubisoft-shares-switch-two-listing",
+          "source": "Limapagi"
         },
         {
-          "title": "What’s in the college sports bill heading to Trump’s desk? | Sports | bdemo.com",
-          "url": "https://www.bdemo.com/sports/what-s-in-the-college-sports-bill-heading-to-trump-s-desk/article_30c3fe9f-ae66-4aae-bd0b-186ab9f53bd9.html",
-          "source": "The Bloomfield Democrat"
+          "title": "Ubisoft Shares Rebound as Switch 2 Game Leak Draws Attention",
+          "url": "https://bsinews.id/en/ubisoft-shares-switch-two-leak",
+          "source": "bsinews.id"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "alina fernández",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Strikes give us ‘hope’: Fidel Castro’s exiled daughter says",
+          "url": "https://www.cnn.com/2026/12/28/world/video/alina-fernandez-reaction-us-strikes-cuba-fidel-castro-kaitlan-collins-hnk-digvid",
+          "source": "CNN"
+        },
+        {
+          "title": "Fidel Castro's daughter, living in exile, says Cuba's government needs to be \"pushed out\"",
+          "url": "https://www.cbsnews.com/news/fidel-castro-daughter-alina-fernandez-cuba-government/",
+          "source": "CBS News"
+        },
+        {
+          "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+          "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
+          "source": "Fox News"
         }
       ],
       "geos": [
@@ -636,114 +536,215 @@
       ]
     },
     {
-      "title": "thunder vs bucks",
+      "title": "claire sweeney",
       "traffic": 100,
       "news": [
         {
-          "title": "Milwaukee Bucks vs Oklahoma City Thunder Prediction, Picks & Odds | NBA Tuesday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-oklahoma-city-thunder-prediction-odds-6020022/",
-          "source": "Sportsgambler"
+          "title": "I’m a Celeb star bags huge GMB job after jungle - and battles virus on first day",
+          "url": "https://www.thesun.co.uk/tv/41530967/im-a-celeb-claire-sweeney-gmb-presenter-job-itv/",
+          "source": "The Sun"
         },
         {
-          "title": "Shai Gilgeous-Alexander (ankle) off injury report",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-28/shai-gilgeous-alexander-ankle-off-injury-report",
+          "title": "Where is Richard Arnold? Claire Sweeney takes over on Good Morning Britain",
+          "url": "https://www.thepinknews.com/2026/12/28/where-is-richard-arnold-gmb-claire-sweeney/",
+          "source": "PinkNews"
+        },
+        {
+          "title": "I’m A Celeb star lands huge TV role after leaving jungle",
+          "url": "https://www.express.co.uk/celebrity-news/2277466/im-celeb-claire-sweeney-good-morning-britain",
+          "source": "Daily Express"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "alexandr wang",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces",
+          "url": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+          "source": "Fox Business"
+        },
+        {
+          "title": "Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/meta-ai-chief-apologizes-for-totally-dumb-remarks-to-founders",
+          "source": "Bloomberg.com"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "météo",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Météo très venteuse et pluvieuse pour le changement d’année",
+          "url": "https://meteofrance.com/actualites/meteo-tres-venteuse-et-pluvieuse-pour-le-changement-dannee",
+          "source": "meteo france"
+        },
+        {
+          "title": "Vigilance jaune crues-inondation : situation à surveiller dans le Pas-de-Calais ce 30 décembre 2026",
+          "url": "https://www.franceinfo.fr/environnement/meteo/alertes-meteo-et-vigilances/vigilance-jaune-crues-inondation-situation-a-surveiller-dans-le-pas-de-calais-ce-30-decembre-2026_8349491.html",
+          "source": "Franceinfo"
+        },
+        {
+          "title": "Météo en Bretagne : des averses et des rafales de vent jusqu’à 80 km/h ce mercredi",
+          "url": "https://www.letelegramme.fr/bretagne/toutes-les-infos/meteo-en-bretagne-de-la-pluie-des-averses-et-des-rafales-de-vent-jusqua-80-kmh-ce-mercredi-7187180.php",
+          "source": "Le Télégramme"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "jennifer lawrence",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Emma Stone Responds to Close Friend Jennifer Lawrence’s Claims That She Would Beat Her in a Physical Fight",
+          "url": "https://people.com/emma-stone-responds-to-jennifer-lawrence-claim-beat-her-in-fight-12408276",
+          "source": "People.com"
+        },
+        {
+          "title": "Emma Stone Claps Back at Jennifer Lawrence’s Fight Jokes",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/emma-stone-claps-back-jennifer-173423659.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "'I'd Eat Her Alive': Emma Stone Says Jennifer Lawrence Would Beat Her in a Fight, But She'll Win at One Thing",
+          "url": "https://www.ibtimes.co.uk/emma-stone-jennifer-lawrence-fight-battle-wits-1841510",
+          "source": "International Business Times UK"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jennifer aniston",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Jennifer Aniston, 57, Wore the Flattering Skinny-Jean Alternative Hailey Bieber, 30, Is Also on Board With",
+          "url": "https://www.instyle.com/jennifer-aniston-hailey-bieber-cigarette-jeans-12387343",
+          "source": "InStyle"
+        },
+        {
+          "title": "Jennifer Aniston Had a Go-To MAC Lipstick in the ’90s. She Described It as ‘a browny brick’",
+          "url": "https://graziamagazine.com/us/articles/jennifer-aniston-90s-lipstick-mac-paramount/",
+          "source": "Grazia"
+        },
+        {
+          "title": "Jennifer Aniston Revives MAC Paramount Lipstick From the 90s",
+          "url": "https://cwibc.co.id/en/jennifer-aniston-mac-paramount-lipstick",
+          "source": "cwibc.co.id"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "darius acuff jr.",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Darius Acuff Jr. scores 14 points vs. 76ers",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/darius-acuff-jr-scores-14-points-vs-76ers",
           "source": "NBC Sports"
         },
         {
-          "title": "LIVESTREAMs!!FREEIIHF NBA BASketball Live Streams: Thunder Vs Bucks…",
-          "url": "https://steady.page/en/nba-game/posts/8977672a-68c0-4ee0-8014-945638adb80e",
-          "source": "Steady"
+          "title": "Darius Acuff Jr. earns top-20 spot in first NBA All-Star Fan Returns",
+          "url": "https://sactownsports.com/nba/sacramento-kings/darius-acuff-as-fan",
+          "source": "Sactown Sports 1140 AM"
+        },
+        {
+          "title": "Could Darius Acuff Jr. Actually Make the NBA All-Star Team?",
+          "url": "https://sactownsports.com/watch/could-darius-acuff-jr-actually-make-the-nba-all-star-team/01a2c35d-0130-8008-d794-bf2814ea95cb",
+          "source": "Sactown Sports 1140 AM"
         }
       ],
       "geos": [
-        "GB"
+        "CA"
       ]
     },
     {
-      "title": "joseph zada",
+      "title": "anthony stolarz",
       "traffic": 100,
       "news": [
         {
-          "title": "Joseph Zada: Where You’ve Seen the New Haymitch Before",
-          "url": "https://adigitalboom.com/culture/joseph-zada/",
-          "source": "Digital Boom"
+          "title": "Gerard Gallant Makes First Goalie Decision As Maple Leafs Interim Coach",
+          "url": "https://sports.yahoo.com/nhl/articles/gerard-gallant-makes-first-goalie-042743334.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Mckenna Grace Found a Friend in Her ‘Hunger Games’ Co-Star",
-          "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm",
+          "title": "TOR@MTL: Stolarz with a great save against Alexandre Texier",
+          "url": "https://www.nhl.com/mapleleafs/video/tor-mtl-stolarz-with-a-great-save-against-alexandre-texier-6410211037112",
+          "source": "NHL.com"
+        },
+        {
+          "title": "Gerard Gallant unveils his first lineup as Maple Leafs head coach",
+          "url": "https://editorinleaf.com/gerard-gallant-unveils-his-first-lineup-as-maple-leafs-head-coach",
+          "source": "Editor In Leaf"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "excavator",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Driver abandons stolen excavator, trailer after Highway 1 overpass strike",
+          "url": "https://www.thecanadianpressnews.ca/prairies_bc/bc/driver-abandons-stolen-excavator-trailer-after-highway-1-overpass-strike/article_5f0ac4cb-642d-552c-9feb-c07b163a08c6.html",
+          "source": "thecanadianpressnews.ca"
+        },
+        {
+          "title": "Police looking for driver after excavator left behind following Surrey overpass strike",
+          "url": "https://vancouver.citynews.ca/2026/12/29/surrey-overpass-strike-stolen-excavator/",
+          "source": "CityNews Vancouver"
+        },
+        {
+          "title": "Police looking for driver who struck an overpass on Hwy. 1, ditched a stolen excavator",
+          "url": "https://fraservalleytoday.ca/2026/12/29/police-looking-for-driver-who-struck-an-overpass-on-hwy-1-ditched-a-stolen-excavator/",
+          "source": "Fraser Valley Today"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "stick season 3",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Apple TV's ‘Ted Lasso’ Replacement Has 1 Episode Left Before Its Hiatus",
+          "url": "https://collider.com/stick-renewed-season-3-owen-wilson-season-2-finale-december-30/",
+          "source": "Collider"
+        },
+        {
+          "title": "Stick Season 2 Ending Explained: Pryce Wins US Open, $25M Nike Deal",
+          "url": "https://www.mcgoo.com.au/stick-season-2-ending-explained-pryce-wins-us-open-25m-nike-deal/",
+          "source": "www.mcgoo.com.au"
+        },
+        {
+          "title": "‘Stick’ Season 2 Ending Explained and Finale Recap: Will There Be A Season 3?",
+          "url": "https://www.imdb.com/news/ni66171557/?ref_=ttnw_art_perm",
           "source": "IMDb"
-        },
-        {
-          "title": "Mckenna Grace and Joseph Zada Form Friendship on Hunger Games Set",
-          "url": "https://beritajejaring.co.id/en/grace-zada-hunger-games-friendship",
-          "source": "BeritaJejaring.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "malhotra hockey",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "'Got nothing on me': Malhotra will 'try not to laugh' while facing fellow Canucks pick Aaram-Olsen",
-          "url": "https://www.tsn.ca/video/2026/12/29/got-nothing-on-me-malhotra-will-try-not-to-laugh-while-facing-fellow-canucks-pick-aaram-olsen/",
-          "source": "TSN"
-        },
-        {
-          "title": "Aaram-Olsen excited to face BU teammates Malhotra, Lawrence in clash against Canada",
-          "url": "https://www.tsn.ca/video/2026/12/28/aaram-olsen-excited-to-face-bu-teammates-malhotra-lawrence-in-clash-against-canada/",
-          "source": "TSN"
-        },
-        {
-          "title": "WJC takeaways: Flames pick Cole Reschny enjoys big night in Canadian rout",
-          "url": "https://www.sportsnet.ca/world-juniors/article/wjc-takeaways-flames-pick-cole-reschny-enjoys-big-night-in-canadian-rout/",
-          "source": "Sportsnet.ca"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "gary sinise",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Gary Sinise says he’s 'not surprised' Chris Pratt, Mark Wahlberg are vocal about faith: ‘We need God’",
-          "url": "https://www.foxnews.com/entertainment/gary-sinise-not-surprised-chris-pratt-mark-wahlberg-vocal-faith-need-god",
-          "source": "Fox News"
-        },
-        {
-          "title": "‘Forrest Gump’ Actor Gary Sinise Praises Chris Pratt and Mark Wahlberg for Being Openly Religious",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/forrest-gump-actor-gary-sinise-230947466.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Gary Sinise praises Mark Wahlberg, Chris Pratt for being vocal about faith: 'We need God'",
-          "url": "https://www.foxnews.com/video/6410111497112",
-          "source": "Fox News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "desmond bane",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
-          "url": "https://www.espn.com.au/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition",
-          "source": "ESPN"
-        },
-        {
-          "title": "Desmond Bane Wants NBA To Recognize Nigerian Players More",
-          "url": "https://dallassportsjournal.com/former-tcu-guard-desmond-bane-magic-nigerian-players-nba-recognition/",
-          "source": "Dallas Hoops Journal"
         }
       ],
       "geos": [
@@ -751,23 +752,23 @@
       ]
     },
     {
-      "title": "ultimate fighting championship",
+      "title": "chow chow",
       "traffic": 100,
       "news": [
         {
-          "title": "Arman Tsarukyan open to fighting Diego Lopes for vacant UFC title",
-          "url": "https://www.sherdog.com/news/news/Arman-Tsarukyan-open-to-fighting-Diego-Lopes-for-vacant-UFC-title-204160",
-          "source": "Sherdog"
+          "title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
         },
         {
-          "title": "‘A lot depends on Justin Gaethje’: Diego Lopes’ manager opens up on UFC plans",
-          "url": "https://boxing-social.com/news/a-lot-depends-on-justin-gaethje-diego-lopes-manager-opens-up-on-ufc-plans/",
-          "source": "Boxing Social"
+          "title": "Max, a puppy welcomed into the papal household",
+          "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html",
+          "source": "Vatican News"
         },
         {
-          "title": "Arman Tsarukyan Names Surprise Opponent For Vacant UFC Lightweight Title",
-          "url": "https://www.lowkickmma.com/arman-tsarukyan-names-surprise-opponent-for-vacant-ufc-lightweight-title/",
-          "source": "LowKickMMA.com"
+          "title": "Vatican publishes photos of new papal puppy Max",
+          "url": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+          "source": "The Guardian"
         }
       ],
       "geos": [
@@ -775,23 +776,47 @@
       ]
     },
     {
-      "title": "beyond the valley festival queues",
+      "title": "banana ball",
       "traffic": 100,
       "news": [
         {
-          "title": "Festivalgoers defy warning in 40km queue",
-          "url": "https://www.news.com.au/entertainment/music/music-festivals/beyond-the-valley-revellers-queue-overnight-on-highway-despite-warnings-after-heat-cancellations/news-story/ec4bd990f7e577970d3d39921d60145d",
-          "source": "News.com.au"
+          "title": "Seahawks' Week 18 showdown with the Rams might mean something after all",
+          "url": "https://12thmanrising.com/seattle-seahawks-week-18-showdown-rams-might-mean-something-after-all",
+          "source": "12th Man Rising"
         },
         {
-          "title": "Beyond the Valley opens gates at midnight after there are too many fans to turn away",
-          "url": "https://www.geelongadvertiser.com.au/news/thousands-stuck-in-beyond-the-valley-traffic-gridlock-stretching-back-to-neighbouring-towns/news-story/b8848b7552f5c34af7eaaa2e04eaffaa",
-          "source": "Geelong Advertiser"
+          "title": "NFL Christmas Day preview: Rams facing last call on their playoff hopes in showdown vs. Seahawks",
+          "url": "https://sports.yahoo.com/nfl/article/nfl-christmas-day-preview-rams-facing-last-call-on-their-playoff-hopes-in-showdown-vs-seahawks-221459481.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Beyond the Valley festivalgoers stranded as severe weather cancels day 2",
-          "url": "https://www.smh.com.au/national/beyond-the-valley-festivalgoers-stranded-as-severe-weather-cancels-day-2-20261229-p61p4w.html",
-          "source": "SMH.com.au"
+          "title": "Who's going to have a 'Holly Jolly' Christmas and who will be saying 'Bah Humbug'? | 'GMFB'",
+          "url": "https://www.nfl.com/videos/who-s-going-to-have-a-holly-jolly-christmas-and-who-will-be-saying-bah-humbug-gmfb",
+          "source": "NFL.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "novak djokovic",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
+          "url": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Djokovic beats Zverev to set up Musetti final in Riyadh",
+          "url": "https://www.thechronicle.com.au/sport/djokovic-beats-zverev-to-set-up-musetti-final-in-riyadh/video/f8aa0f058ec419160b5c851e2d376bcf",
+          "source": "Toowoomba Chronicle"
+        },
+        {
+          "title": "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz",
+          "url": "https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
+          "source": "Sky Sports"
         }
       ],
       "geos": [
