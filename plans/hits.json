@@ -1,135 +1,16 @@
 {
-  "fetchedAt": "2026-12-29T02:09:34.157Z",
+  "fetchedAt": "2026-12-30T01:28:35.268Z",
   "rule": "normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less",
-  "normal": 205.5,
-  "advice": "\"How fireworks draw hearts in the sky (stars, card and a slow fuse)\" got 5.46x our normal views. Make the next scripts like it: same kind (explainer), series (How It Works), style (diorama), the same kind of idea and hook, with a new topic.",
+  "normal": 429.5,
+  "advice": "\"Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds\" got 3.14x our normal views. Make the next scripts like it: same kind (?), series (?), style (?), the same kind of idea and hook, with a new topic.",
   "hits": [
     {
-      "id": "2026-12-26-why-the-hook-on-your-tape-measure-is-loo",
-      "topic": "Why the hook on your tape measure is loose (the 1/16-inch slide)",
-      "url": "https://youtube.com/shorts/eEzxRTUe8as",
-      "publishedAt": "2026-12-26T23:54:06.504Z",
-      "views": 975,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why does your tape measure hook wiggle? #howitworks #shorts",
-      "hook": "Why is the hook on your tape measure always loose?",
-      "ratio": 4.74,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-26-what-if-you-fell-through-a-hole-in-the-e",
-      "topic": "What if you fell through a hole in the Earth (38 minutes to the other side)",
-      "url": "https://youtube.com/shorts/k_9BczSIrtg",
-      "publishedAt": "2026-12-26T19:58:12.564Z",
-      "views": 1080,
-      "kind": "other",
-      "series": "What If",
-      "style": "diorama",
-      "title": "What if you fell through the Earth? #whatif #shorts",
-      "hook": "If you fell into a hole through the Earth, you'd pop out the other side in 38 minutes.",
-      "experiment": "what-if",
-      "ratio": 5.26,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-25-how-fireworks-draw-hearts-in-the-sky-sta",
-      "topic": "How fireworks draw hearts in the sky (stars, card and a slow fuse)",
-      "url": "https://youtube.com/shorts/oU40piW-vSQ",
-      "publishedAt": "2026-12-25T23:50:10.287Z",
-      "views": 1122,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How do fireworks make shapes? #fireworks #shorts",
-      "hook": "You light a firework, it explodes. So how does it draw a heart?",
-      "ratio": 5.46,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
-      "topic": "Can quicksand swallow you whole? (why you float at your waist)",
-      "url": "https://youtube.com/shorts/Pmr4IRCTHFA",
-      "publishedAt": "2026-12-24T22:30:35.136Z",
-      "views": 964,
-      "kind": "other",
-      "series": "Myth Busted",
-      "style": "diorama",
-      "title": "Can quicksand swallow you whole? #science #shorts",
-      "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
-      "experiment": "myth-busted",
-      "ratio": 4.69,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-23-why-onions-make-you-cry-and-the-knife-tr",
-      "topic": "Why onions make you cry (and the knife trick that helps)",
-      "url": "https://youtube.com/shorts/39NpxEaQLKI",
-      "publishedAt": "2026-12-23T16:04:31.788Z",
-      "views": 840,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "stick-figure",
-      "title": "Why do onions make you cry? #science #shorts",
-      "hook": "Why does an onion make you cry when it never touches your eyes?",
-      "experiment": "stick-figure",
-      "ratio": 4.09,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-22-why-manhole-covers-are-round-and-can-t-f",
-      "topic": "Why manhole covers are round (and can't fall in)",
-      "url": "https://youtube.com/shorts/eKxBCVXCsYM",
-      "publishedAt": "2026-12-22T16:31:17.061Z",
-      "views": 953,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why are manhole covers round? #engineering #shorts",
-      "hook": "Why are the manhole covers under your feet almost always round?",
-      "ratio": 4.64,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-22-how-a-fire-sprinkler-works-the-glass-bul",
-      "topic": "How a fire sprinkler works (the glass bulb trigger)",
-      "url": "https://youtube.com/shorts/qqPvsESbaMA",
-      "publishedAt": "2026-12-22T13:39:15.757Z",
-      "views": 981,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
-      "hook": "Why doesn't one fire set off every sprinkler in your building?",
-      "ratio": 4.77,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-21-why-soda-cans-have-a-domed-bottom-the-de",
-      "topic": "Why soda cans have a domed bottom (the dent underneath)",
-      "url": "https://youtube.com/shorts/2bPJpI5lQPo",
-      "publishedAt": "2026-12-21T22:11:43.114Z",
-      "views": 777,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why are soda can bottoms curved? #science #shorts",
-      "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
-      "ratio": 3.78,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-21-kinetic-sand-sliced-layer-by-layer-sunse",
-      "topic": "Kinetic sand sliced layer by layer (sunset)",
-      "url": "https://youtube.com/shorts/3bbdx4NB2xU",
-      "publishedAt": "2026-12-21T07:55:54.163Z",
-      "views": 886,
-      "kind": "satisfying",
-      "series": "Oddly Satisfying",
-      "style": "satisfying-slice",
-      "title": "The last slice is the best one #satisfying #shorts",
-      "ratio": 4.31,
+      "id": "2026-12-27-harmonic-polyrhythm-orbs",
+      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
+      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
+      "publishedAt": "2026-12-27T20:57:28.583Z",
+      "views": 1347,
+      "ratio": 3.14,
       "verdict": "hit"
     }
   ],
@@ -137,65 +18,124 @@
     {
       "name": "what-if",
       "reels": 1,
-      "hits": 1,
-      "avgRatio": 5.26,
-      "verdict": "winning"
+      "hits": 0,
+      "avgRatio": 2.51,
+      "verdict": "too early"
     },
     {
       "name": "stick-figure",
-      "reels": 2,
-      "hits": 1,
-      "avgRatio": 2.88,
-      "verdict": "winning"
+      "reels": 3,
+      "hits": 0,
+      "avgRatio": 1.37,
+      "verdict": "losing"
     },
     {
       "name": "myth-busted",
       "reels": 2,
-      "hits": 1,
-      "avgRatio": 2.38,
-      "verdict": "winning"
+      "hits": 0,
+      "avgRatio": 1.14,
+      "verdict": "too early"
     }
   ],
   "reels": [
+    {
+      "id": "2026-12-27-what-the-test-and-reset-buttons-on-a-bat",
+      "topic": "What the test and reset buttons on a bathroom outlet do (how a GFCI works)",
+      "url": "https://youtube.com/shorts/hswU2w6QGwY",
+      "publishedAt": "2026-12-27T23:54:39.868Z",
+      "views": 265,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "How does a GFCI outlet work? #howitworks #shorts",
+      "hook": "What do the 2 little buttons on your bathroom outlet do?",
+      "ratio": 0.62,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-27-harmonic-polyrhythm-orbs",
+      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
+      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
+      "publishedAt": "2026-12-27T20:57:28.583Z",
+      "views": 1347,
+      "ratio": 3.14,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-27-why-you-can-t-tickle-yourself-and-the-ro",
+      "topic": "Why you can't tickle yourself (and the robot that found a loophole)",
+      "url": "https://youtube.com/shorts/n93jzkbuB6M",
+      "publishedAt": "2026-12-27T19:52:33.652Z",
+      "views": 579,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why can't you tickle yourself? #science #shorts",
+      "hook": "Why does a friend's finger tickle you when your own finger never can?",
+      "experiment": "stick-figure",
+      "ratio": 1.35,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-27-america-s-no-1-boy-names-100-years-from-",
+      "topic": "America's No. 1 boy names: 100 years from Robert to Liam, 1925 to 2025",
+      "url": "https://youtube.com/shorts/cGNF4M7kiW0",
+      "publishedAt": "2026-12-27T15:52:54.055Z",
+      "views": 75,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "Most popular boy names, 1925 to 2025 #names #shorts",
+      "ratio": 0.17,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-27-cheetah-without-skin",
+      "topic": "What is under a cheetah's skin: spine, claws, inner ear, nose and teeth",
+      "url": "https://youtube.com/shorts/9F_iuB4hceg",
+      "publishedAt": "2026-12-27T02:05:01.000Z",
+      "views": 15,
+      "ratio": 0.03,
+      "verdict": "flop"
+    },
     {
       "id": "2026-12-26-why-the-hook-on-your-tape-measure-is-loo",
       "topic": "Why the hook on your tape measure is loose (the 1/16-inch slide)",
       "url": "https://youtube.com/shorts/eEzxRTUe8as",
       "publishedAt": "2026-12-26T23:54:06.504Z",
-      "views": 975,
+      "views": 976,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why does your tape measure hook wiggle? #howitworks #shorts",
       "hook": "Why is the hook on your tape measure always loose?",
-      "ratio": 4.74,
-      "verdict": "hit"
+      "ratio": 2.27,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-26-what-if-you-fell-through-a-hole-in-the-e",
       "topic": "What if you fell through a hole in the Earth (38 minutes to the other side)",
       "url": "https://youtube.com/shorts/k_9BczSIrtg",
       "publishedAt": "2026-12-26T19:58:12.564Z",
-      "views": 1080,
+      "views": 1078,
       "kind": "other",
       "series": "What If",
       "style": "diorama",
       "title": "What if you fell through the Earth? #whatif #shorts",
       "hook": "If you fell into a hole through the Earth, you'd pop out the other side in 38 minutes.",
       "experiment": "what-if",
-      "ratio": 5.26,
-      "verdict": "hit"
+      "ratio": 2.51,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-26-how-chicken-beat-beef-american-meat-per-",
       "topic": "How chicken beat beef: American meat per person, 1909 to 2025",
       "url": "https://youtube.com/shorts/n_-MkvihDxk",
       "publishedAt": "2026-12-26T15:51:25.434Z",
-      "views": 6,
+      "views": 7,
       "kind": "data-race",
       "style": "data-race",
       "title": "America's favorite meat, 1909 to 2025 #food #shorts",
-      "ratio": 0.03,
+      "ratio": 0.02,
       "verdict": "flop"
     },
     {
@@ -209,8 +149,8 @@
       "style": "diorama",
       "title": "How do fireworks make shapes? #fireworks #shorts",
       "hook": "You light a firework, it explodes. So how does it draw a heart?",
-      "ratio": 5.46,
-      "verdict": "hit"
+      "ratio": 2.61,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-25-why-your-foot-falls-asleep-the-squashed-",
@@ -224,7 +164,7 @@
       "title": "Why does your foot fall asleep? #science #shorts",
       "hook": "Why does your foot go numb when you sit on it, then buzz like TV static?",
       "experiment": "stick-figure",
-      "ratio": 1.67,
+      "ratio": 0.8,
       "verdict": "normal"
     },
     {
@@ -236,7 +176,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "Nigeria was half of Japan in 1960 #population #shorts",
-      "ratio": 0.09,
+      "ratio": 0.04,
       "verdict": "flop"
     },
     {
@@ -244,14 +184,14 @@
       "topic": "Why trains don't fall off curves (cone-shaped wheels)",
       "url": "https://youtube.com/shorts/kpOXjn537Fc",
       "publishedAt": "2026-12-24T23:56:57.655Z",
-      "views": 128,
+      "views": 129,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why don't trains fall off curves? #howitworks #shorts",
       "hook": "Why doesn't your train fly off the curve when its wheels can't steer?",
-      "ratio": 0.62,
-      "verdict": "normal"
+      "ratio": 0.3,
+      "verdict": "flop"
     },
     {
       "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
@@ -265,8 +205,8 @@
       "title": "Can quicksand swallow you whole? #science #shorts",
       "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
       "experiment": "myth-busted",
-      "ratio": 4.69,
-      "verdict": "hit"
+      "ratio": 2.24,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-24-how-americans-bought-music-1973-to-2024-",
@@ -277,7 +217,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "Vinyl sales crashed 99%, then came back #music #shorts",
-      "ratio": 0.07,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -291,7 +231,7 @@
       "style": "diorama",
       "title": "How do traffic lights detect cars? #howitworks #shorts",
       "hook": "How does a red light know your car is waiting at 2 a.m.?",
-      "ratio": 1.01,
+      "ratio": 0.48,
       "verdict": "normal"
     },
     {
@@ -306,8 +246,8 @@
       "title": "Why do onions make you cry? #science #shorts",
       "hook": "Why does an onion make you cry when it never touches your eyes?",
       "experiment": "stick-figure",
-      "ratio": 4.09,
-      "verdict": "hit"
+      "ratio": 1.96,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-22-nuclear-power-by-country-1970-to-2025",
@@ -318,7 +258,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "How Japan went from nuclear giant to zero #nuclear #shorts",
-      "ratio": 0.01,
+      "ratio": 0,
       "verdict": "flop"
     },
     {
@@ -332,7 +272,7 @@
       "style": "diorama",
       "title": "How does a seat belt lock? #howitworks #shorts",
       "hook": "Why does your seat belt lock the second you yank it?",
-      "ratio": 2.51,
+      "ratio": 1.2,
       "verdict": "normal"
     },
     {
@@ -346,8 +286,8 @@
       "style": "diorama",
       "title": "Why are manhole covers round? #engineering #shorts",
       "hook": "Why are the manhole covers under your feet almost always round?",
-      "ratio": 4.64,
-      "verdict": "hit"
+      "ratio": 2.22,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-22-how-a-fire-sprinkler-works-the-glass-bul",
@@ -360,21 +300,21 @@
       "style": "diorama",
       "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
       "hook": "Why doesn't one fire set off every sprinkler in your building?",
-      "ratio": 4.77,
-      "verdict": "hit"
+      "ratio": 2.28,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-22-how-a-heatwave-gets-stuck-over-a-city-me",
       "topic": "How a heatwave gets stuck over a city (Melbourne, December 2026)",
       "url": "https://youtube.com/shorts/YpHf6GxBzeA",
       "publishedAt": "2026-12-22T10:27:35.460Z",
-      "views": 61,
+      "views": 64,
       "kind": "trend",
       "series": "Explained in 60 Seconds",
       "style": "diorama",
       "title": "What causes a heatwave? Melbourne at 41°C #science #shorts",
       "hook": "How does a city by the sea hit 106°F right before Christmas?",
-      "ratio": 0.3,
+      "ratio": 0.15,
       "verdict": "flop"
     },
     {
@@ -388,7 +328,7 @@
       "style": "diorama",
       "title": "Why do clocks go tick tock? #howitworks #shorts",
       "hook": "Why does your clock go tick, then tock?",
-      "ratio": 0.99,
+      "ratio": 0.47,
       "verdict": "normal"
     },
     {
@@ -402,7 +342,7 @@
       "style": "diorama",
       "title": "How does a gas pump know when to stop? #howitworks #shorts",
       "hook": "The pump can't see inside your tank. So how does it know when to stop?",
-      "ratio": 0.82,
+      "ratio": 0.39,
       "verdict": "normal"
     },
     {
@@ -410,8 +350,8 @@
       "topic": "Inside a woodpecker's head: how it hammers trees",
       "url": "https://youtube.com/shorts/Dbr_1sNkyYA",
       "publishedAt": "2026-12-22T06:16:12.045Z",
-      "views": 29,
-      "ratio": 0.14,
+      "views": 39,
+      "ratio": 0.09,
       "verdict": "flop"
     },
     {
@@ -422,7 +362,7 @@
       "views": 7,
       "kind": "data-race",
       "style": "data-race",
-      "ratio": 0.03,
+      "ratio": 0.02,
       "verdict": "flop"
     },
     {
@@ -436,7 +376,7 @@
       "style": "diorama",
       "title": "Why do bridges have metal teeth? #engineering #shorts",
       "hook": "Why do the bridges you drive over have metal teeth?",
-      "ratio": 0.78,
+      "ratio": 0.37,
       "verdict": "normal"
     },
     {
@@ -450,8 +390,8 @@
       "style": "diorama",
       "title": "Why are soda can bottoms curved? #science #shorts",
       "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
-      "ratio": 3.78,
-      "verdict": "hit"
+      "ratio": 1.81,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-21-does-lightning-strike-the-same-place-twi",
@@ -465,7 +405,7 @@
       "title": "Why lightning hits the same place twice #science #shorts",
       "hook": "You've heard lightning never strikes the same place twice. Try 8 times in 24 minutes.",
       "experiment": "myth-busted",
-      "ratio": 0.07,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -479,7 +419,7 @@
       "style": "diorama",
       "title": "Why airplane windows have 3 panes #aviation #shorts",
       "hook": "Why does your airplane window have 3 panes, and a tiny hole in the middle one?",
-      "ratio": 2.79,
+      "ratio": 1.34,
       "verdict": "normal"
     },
     {
@@ -487,13 +427,13 @@
       "topic": "Why car batteries die on cold mornings",
       "url": "https://youtube.com/shorts/39IVwdd1Ubo",
       "publishedAt": "2026-12-21T13:38:51.489Z",
-      "views": 43,
+      "views": 45,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why does your car battery die when it's cold? #shorts",
       "hook": "Your car battery loses about 60% of its strength at 0°F. Here's why.",
-      "ratio": 0.21,
+      "ratio": 0.1,
       "verdict": "flop"
     },
     {
@@ -507,7 +447,7 @@
       "style": "diorama",
       "title": "What does the gray can on a power pole do? #shorts",
       "hook": "Before that can on your pole: 7,200 volts. After it: 120 at your outlet.",
-      "ratio": 0.26,
+      "ratio": 0.13,
       "verdict": "flop"
     },
     {
@@ -515,13 +455,13 @@
       "topic": "Kinetic sand sliced layer by layer (sunset)",
       "url": "https://youtube.com/shorts/3bbdx4NB2xU",
       "publishedAt": "2026-12-21T07:55:54.163Z",
-      "views": 886,
+      "views": 888,
       "kind": "satisfying",
       "series": "Oddly Satisfying",
       "style": "satisfying-slice",
       "title": "The last slice is the best one #satisfying #shorts",
-      "ratio": 4.31,
-      "verdict": "hit"
+      "ratio": 2.07,
+      "verdict": "normal"
     },
     {
       "id": "2026-12-21-quiet-supersonic-jet-nose",
@@ -529,7 +469,7 @@
       "url": "https://youtube.com/shorts/1Y2SetiXl5o",
       "publishedAt": "2026-12-21T07:25:09.458Z",
       "views": 8,
-      "ratio": 0.04,
+      "ratio": 0.02,
       "verdict": "flop"
     },
     {
@@ -543,8 +483,8 @@
       "style": "diorama",
       "title": "How one volcano can chill Earth for centuries #shorts",
       "hook": "You think a volcano cools Earth for a year. Try centuries.",
-      "ratio": 0.35,
-      "verdict": "normal"
+      "ratio": 0.17,
+      "verdict": "flop"
     },
     {
       "id": "2026-12-21-how-an-electric-motor-spins-magnets-coil",
@@ -557,7 +497,7 @@
       "style": "diorama",
       "title": "How does an electric motor actually spin? #shorts",
       "hook": "Your fan, your blender and your car's windows all spin with this trick.",
-      "ratio": 2.4,
+      "ratio": 1.15,
       "verdict": "normal"
     },
     {
@@ -571,7 +511,7 @@
       "style": "diorama",
       "title": "Why frozen pipes burst where there's no ice #shorts",
       "hook": "When your pipes freeze, the burst happens where there's no ice. Here's why.",
-      "ratio": 0.02,
+      "ratio": 0.01,
       "verdict": "flop"
     },
     {
@@ -585,7 +525,7 @@
       "style": "diorama",
       "title": "How does a dishwasher clean with 3 gallons? #shorts",
       "hook": "Your dishwasher never fills up. So how do 3 gallons clean every plate?",
-      "ratio": 0.06,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -599,7 +539,7 @@
       "style": "diorama",
       "title": "Japan helped rip Baja California off Mexico? #shorts",
       "hook": "Look at Baja on your map. Something 5,600 miles away helped tear it off Mexico.",
-      "ratio": 0.05,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -619,82 +559,13 @@
       "topic": "How a chimney pulls smoke out of your house (the stack effect)",
       "url": "https://youtube.com/shorts/S15hkq5uDu0",
       "publishedAt": "2026-12-20T10:07:37.072Z",
-      "views": 55,
+      "views": 56,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "Why does fireplace smoke go UP the chimney? #shorts",
       "hook": "Why does your fireplace smoke go up the chimney instead of filling your living room?",
-      "ratio": 0.27,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-why-cars-hydroplane-on-wet-roads-and-wha",
-      "topic": "Why cars hydroplane on wet roads (and what tire grooves do)",
-      "url": "https://youtube.com/shorts/lHX05QgLtXI",
-      "publishedAt": "2026-12-20T07:37:46.289Z",
-      "views": 4,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why does your car float on a wet road? #shorts",
-      "hook": "Why does your car float on a wet road? Your tires lost a fight with the water.",
-      "ratio": 0.02,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-tardigrades-could-survive-on-mars-for-1-",
-      "topic": "Tardigrades could survive on Mars for 1,000 years (new study)",
-      "url": "https://youtube.com/shorts/9tbclnAsnH0",
-      "publishedAt": "2026-12-20T04:17:32.880Z",
-      "views": 1,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "This animal could survive on Mars for 1,000 years #shorts",
-      "hook": "This animal could nap on Mars for 1,000 years. How?",
-      "ratio": 0,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-how-an-espresso-machine-makes-a-shot-of-",
-      "topic": "How an espresso machine makes a shot of espresso",
-      "url": "https://youtube.com/shorts/mbPT6VExHBE",
-      "publishedAt": "2026-12-20T01:39:02.643Z",
-      "views": 6,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How does an espresso machine work? #shorts",
-      "hook": "Your espresso gets 4 times more pressure than your car tires. Here's why.",
-      "ratio": 0.03,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-19-domino-spiral-falls-to-the-center-pastel",
-      "topic": "Domino spiral falls to the center (pastel)",
-      "url": "https://youtube.com/shorts/yIhTzB-jOPo",
-      "publishedAt": "2026-12-19T21:56:52.116Z",
-      "views": 1,
-      "kind": "satisfying",
-      "series": "Oddly Satisfying",
-      "style": "satisfying-dominoes",
-      "title": "Count the clicks to the center #satisfying #shorts",
-      "ratio": 0,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-19-why-dune-part-three-on-70mm-imax-film-pl",
-      "topic": "Why Dune: Part Three on 70mm IMAX film plays on only 41 screens",
-      "url": "https://youtube.com/shorts/0wWBtMfRO-s",
-      "publishedAt": "2026-12-19T19:13:25.118Z",
-      "views": 2,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "Why only 41 screens can show Dune 3 on film #shorts",
-      "hook": "Only 41 screens on Earth can show you Dune: Part Three on real film.",
-      "ratio": 0.01,
+      "ratio": 0.13,
       "verdict": "flop"
     }
   ]
