@@ -45,6 +45,7 @@ jobs:
     if: ${{ !cancelled() && needs.look.outputs.realistic == 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    permissions: { contents: write, issues: read }
     env:
       N: ${{ needs.which.outputs.plan }}
     steps:
@@ -78,3 +79,9 @@ jobs:
             output/*/video.mp4
             output/*/meta.json
           retention-days: 14
+      - name: Save the result (test branch only)
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          mkdir res && cp output/*/video.mp4 output/*/meta.json output/*/review.md frames/01-0000.jpg res/ && ls frames | wc -l > res/frames.txt
+          cd res && git init -q -b out && git add . && git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "Test render of a data race"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" out:refs/heads/claude/realistic-data-races-out
