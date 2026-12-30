@@ -131,8 +131,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     try {
       const p = await loadAnyPlan(f);
       if (p.kind === 'data-race') {
-        console.log(`OK  ${f}  (data race, ${p.items.length} items, ${p.years[0]}-${p.years.at(-1)}, ${p.lines.length} lines)`);
-        console.log(`    hook ${formatScore(scoreHook(p.lines[0].text))}`);
+        console.log(`OK  ${f}  (data race, ${p.items.length} items, ${p.years[0]}-${p.years.at(-1)}, ${p.lines.length ? `${p.lines.length} lines` : 'still camera, music only'})`);
+        if (p.lines.length) console.log(`    hook ${formatScore(scoreHook(p.lines[0].text))}`);
         console.log(`    title ${formatTitle(checkTitle(p.title, p.heading)).replace(/\n/g, '\n    ')}`);
         for (const q of queryTest(p.searchQueries ?? [], p.title, p.description)) console.log(`    query "${q.query}": ${q.missing.length ? `missing ${q.missing.join(', ')} in the title and first line of the description` : 'ok'}`);
         continue;

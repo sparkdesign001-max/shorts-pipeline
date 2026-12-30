@@ -88,7 +88,7 @@ Every 9 shorts in a row (3 days) are about 5 how-it-works reels, 3 experiments a
      Staged as a 3D scene (recipes in `animate/diorama/SKILL.md` section 4). Skip deaths, crime, tragedies,
      elections, religion and anything about a private person. If no trend fits, write another explainer instead. A
      trend can wait more than a day in the queue, so pick one that will still matter then.
-2. **A data race** (`"kind": "data-race"`, series "Data Race", see 4d): one chart that changes shape year by year.
+2. **A data race** (`"kind": "data-race"`, series "Data Race", see 4d): a row of real-looking towers that grow and sink year by year, with music only.
    One every 3 days (Thejas's choice, 2026-12-29: the daily ones got far fewer views than the 3D reels).
 3. **An experiment** (see 2b): a new style or a new kind of content, so we find out what else works.
 
@@ -304,11 +304,9 @@ No script and no research: pick a scene, a palette and a short on-screen line. F
 
 ## 4d. Data race
 
-One radar-shaped chart that changes year by year while the voice says what to watch, with a flag or icon and a live
-number for each of 5 to 8 items round the edge. Example Thejas liked: `animate/data-race/examples/what-powers-the-world.json`
-(youtube.com/shorts/puy00n6ohlQ). Copy its format; field notes are in `animate/data-race/SKILL.md`.
-`animate/data-race/examples/nuclear-by-country.json` is finished and checked: queue it as the next data race if its
-topic isn't in `state/history.json` yet.
+One still camera on a row of real-looking towers, one for each of 5 to 8 items, each as tall as its number. The years run, the
+towers grow and sink, and there is music but no voice (Thejas's choice for every data race, 2026-12-30). Copy the format of
+`animate/data-race/examples/favorite-cheese.json`; every field is explained in `animate/data-race/SKILL.md`.
 
 1. **Pick a story, not just a dataset.** Something has to flip: an unknown climbs from nothing, a giant falls, the lead
    changes. Print the numbers first and look for it. If number 1 and the order never change, pick another topic.
@@ -321,14 +319,12 @@ topic isn't in `state/history.json` yet.
    its numbers come from and is up to date. Examples:
    `npm run race-data -- --csv energy --col solar_electricity --entities "China,United States,India,Japan,Germany,Brazil" --from 2005`
    `npm run race-data -- --csv population --col Value --entities "China,India,United States,Indonesia,Pakistan,Nigeria" --from 1960 --scale 1e-6 --decimals 0`
-3. **Write 8 to 11 lines, 85 to 125 words.** Each has the `year` the chart reaches as it ends, and `focus` (what lights up).
-   The first line tells people what to watch ("Keep your eye on the sun") while the chart is already moving: give it a
-   `year` a few years after the first one, so the opening is not a frozen chart; that item goes
-   last in `items`, because the "Watch this one" bubble points there. Slow down (few years per line) where the story
-   turns and speed through the quiet years. Say why things changed, with a source for each reason. The last line is a question.
-4. **Callouts** (`tags`, up to 2 a line): `{"item": "solar", "passes": "wind", "year": 2025}` for an overtake (the check
-   refuses it if the numbers don't show it), or `{"item": "japan", "text": "2011: Fukushima", "year": 2011}`.
-5. Every number, "first", "peak" or "a third" you say must match the numbers in the plan. Read them again after writing.
+3. **No `lines`, no `voice`.** The picture has to tell the story by itself, so the change must be big enough to see in the
+   towers' heights: they are to scale, and something at 1% of the leader is a stub.
+4. **Give every tower its `look`:** made of the thing itself, with something on top that says what it is. Drawn energy icons and
+   country flags need none. This is what makes people stop, so spend the effort here.
+5. Every number, "first" or "peak" in the title and description must match the numbers in the plan. Read them again after writing.
+   Say why things changed in the description, with a source for each reason.
 
 ## 5. Check and queue
 

@@ -1,6 +1,7 @@
 name: Try the realistic look
 # Makes one queued script with the realistic look without posting it: push a change to animate/realistic/try.json
-# ({"plan": <issue number>}) on a claude/ branch, or start it by hand. The queue and the history stay as they are; the
+# ({"plan": <issue number>}, or {"file": "animate/data-race/examples/favorite-cheese.json"} for a script in this repository)
+# on a claude/ branch, or start it by hand. The queue and the history stay as they are; the
 # finished reel is the "try-<plan>" artifact.
 on:
   push:
@@ -22,12 +23,15 @@ jobs:
     timeout-minutes: 5
     outputs:
       plan: ${{ steps.n.outputs.plan }}
+      file: ${{ steps.n.outputs.file }}
     steps:
       - uses: actions/checkout@v4
       - id: n
         env:
           PLAN: ${{ inputs.plan }}
         run: |
+          F=$(jq -r '.file // ""' animate/realistic/try.json)
+          if [ -z "$PLAN" ] && [[ "$F" =~ ^animate/[a-z0-9/-]+\.json$ ]]; then echo "plan=0" >> "$GITHUB_OUTPUT"; echo "file=$F" >> "$GITHUB_OUTPUT"; exit 0; fi
           N="${PLAN:-$(jq -r .plan animate/realistic/try.json)}"
           [[ "$N" =~ ^[0-9]+$ ]] && echo "plan=$N" >> "$GITHUB_OUTPUT"
   look:
@@ -35,6 +39,7 @@ jobs:
     uses: ./.github/workflows/realistic-render.yml
     with:
       plan: ${{ fromJSON(needs.which.outputs.plan) }}
+      file: ${{ needs.which.outputs.file }}
   reel:
     needs: [which, look]
     if: ${{ !cancelled() && needs.look.outputs.realistic == 'true' }}
@@ -59,11 +64,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           PLAN_FILE: ${{ runner.temp }}/plan.json
+          FILE: ${{ needs.which.outputs.file }}
           PREP_DIR: prep
           REALISTIC_FRAMES: frames
           MUSIC_SOURCE: ${{ vars.MUSIC_SOURCE || 'mix' }}
         run: |
-          npx tsx src/tools/queue.ts fetch "$N" "$PLAN_FILE"
+          if [ -n "$FILE" ]; then cp "$FILE" "$PLAN_FILE"; else npx tsx src/tools/queue.ts fetch "$N" "$PLAN_FILE"; fi
           npm run create
       - uses: actions/upload-artifact@v4
         with:

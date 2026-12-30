@@ -100,11 +100,14 @@ def sea(name,c,sc,gl,wave=1.):
 def emissive(name,c,g,s): k=N(name); return k,k.n('Emission',i={0:g,1:s}).outputs[0]
 
 _cache={}
+# "finish" on a part says what it is made of when the colour alone would be guessed wrong (a yellow cheese is not brass)
+FINISH=dict(matte='satin',shiny='gloss',paint='enamel',metal='metal',wood='wood',stone='mineral',soft='flesh',plaster='plaster')
 def mat(p,fallback='#cccccc',kind='box',size=(1,1,1),role=None):
     name=p.get('material') or p.get('color') or fallback; hx=NAMED.get(name,name); op=p.get('opacity',{'water':.82,'glass':.28}.get(name,1)); op=1 if op is None else op
     big=max(.05,max(size)); sc=2**round(math.log2(min(16,max(.12,2.2/big)))); H,S,V=hsv(hx); c=rgb(hx); ax=int(np.argmax(size)); pl=0
     lum=.3*c[0]+.6*c[1]+.1*c[2]; flat=size[2]<.12*max(size[0],size[1])
     if role: st=role
+    elif p.get('finish') in FINISH: st=FINISH[p['finish']]
     elif op<.72 and name!='water': st='glass'
     elif name=='water' or (op<1 and 180<H<225 and S>.35): st='water'
     elif name in('wood','darkwood'): st='wood'
