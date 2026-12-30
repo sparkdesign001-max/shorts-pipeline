@@ -7,7 +7,9 @@ def setup(w,spp):
     sc=C.scene; sc.render.engine='CYCLES'; c=sc.cycles; c.samples=spp; c.use_adaptive_sampling=True; c.adaptive_threshold=.03; c.use_denoising=True; c.denoiser='OPENIMAGEDENOISE'; c.max_bounces=7; c.diffuse_bounces=2; c.glossy_bounces=3; c.transmission_bounces=5; c.transparent_max_bounces=14; c.caustics_reflective=False; c.caustics_refractive=False; c.sample_clamp_indirect=5
     sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Punchy'; sc.view_settings.exposure=.62; sc.render.resolution_x,sc.render.resolution_y=w,w*16//9; sc.render.image_settings.file_format='JPEG'; sc.render.image_settings.quality=95; sc.render.use_persistent_data=True
 if __name__=='__main__':
-    src,out,w,spp,fr=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),sys.argv[5]; J=json.load(open(src)); fps=J.get('fps',30); S=J['shots']; os.makedirs(out,exist_ok=True)
+    src,out,w,spp,fr=sys.argv[1],sys.argv[2],int(sys.argv[3]),int(sys.argv[4]),sys.argv[5]; J=json.load(open(src)); os.makedirs(out,exist_ok=True)
+    if J.get('race'): sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import race; os._exit(race.main(J['race'],out,1080,8,fr))      # a data race has its own size and look
+    fps=J.get('fps',30); S=J['shots']
     al=[(i,f) for i,s in enumerate(S) if s.get('spec') for f in range(round(s['len']*fps))]
     if '/' in fr: a,b=map(int,fr.split('/')); al=al[a::b]; al=al[::2]+al[1::2]
     elif fr!='all': al=[al[x] for x in (range(*map(int,fr.split(':'))) if ':' in fr else map(int,fr.split(','))) if x<len(al)]

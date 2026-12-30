@@ -1,5 +1,7 @@
 // Data race reels: one chart that changes shape year by year (animate/data-race), with a voiceover that says what to
 // watch. The plan carries real yearly numbers (npm run race-data) and the year each spoken line should reach.
+// A plan without lines is a tower race, the look Thejas picked for all of them (2026-12-30): one still camera, a row of
+// real-looking towers rendered in Blender (animate/realistic/race.py), music and no voice. See src/towerrace.ts.
 import { mkdir, writeFile } from 'node:fs/promises';
 import { spawn } from 'node:child_process';
 import os from 'node:os';
@@ -8,6 +10,7 @@ import { z } from 'zod';
 import { launchBrowser, renderClip, stopServer } from './animate/clip.js';
 import { makeMusicAndSfx } from './animate/audio.js';
 import type { MusicCredit } from './animate/music.js';
+import { Look, defaultLook, isTowerRace, makeTowerRace, raceClock } from './towerrace.js';
 import { synthesize, type Segment } from './voice.js';
 
 const LINE_GAP = 0.28;
@@ -49,6 +52,8 @@ export const DataRaceSchema = z.object({
     id: z.string(), name: z.string().min(2).max(16),
     icon: z.string().min(1).max(16),
     color: z.string().regex(/^#[0-9a-f]{6}$/i),
+    // Tower races: what this item's tower is made of (src/towerrace.ts).
+    look: Look.optional(),
     values: YearList,
   })).min(5).max(8),
   years: z.array(z.number().int()).min(5),
@@ -56,7 +61,8 @@ export const DataRaceSchema = z.object({
   total: z.array(z.number().positive()).optional(),
   shareLabel: z.string().max(26).optional(),
   credit: z.string().min(3).max(60),
-  lines: z.array(Line).min(5).max(12),
+  // None = a tower race with music only. With lines (5 to 12) it is the older voiced chart.
+  lines: z.array(Line).max(12).default([]),
   voice: z.string().default('am_michael'),
   description: z.string().min(10),
   hashtags: z.array(z.string().regex(/^#\S+$/)).min(1).max(8),
@@ -101,6 +107,12 @@ export const DataRaceSchema = z.object({
       else if (others.every((o) => v(me.values, k - 1) > v(o!.values, k - 1))) bad(at, `${me.name} was already ahead in ${p.years[k - 1]}`);
     });
   });
+  if (!p.lines.length) {
+    p.items.forEach((it, i) => { if (!defaultLook(it)) bad(['items', i, 'look'], 'a race without lines needs a look for every item (animate/data-race/SKILL.md)'); });
+    if (raceClock(p.years).seconds < 14) bad(['years'], 'too few years for a race without lines: at least 7 years from first to last');
+    return;
+  }
+  if (p.lines.length < 5) bad(['lines'], 'give 5 to 12 lines, or none for a race with music only');
   if (p.lines.at(-1)!.year !== last) bad(['lines'], `the last line must reach ${last}`);
   const words = p.lines.map((l) => l.text).join(' ').split(/\s+/).length;
   if (words < 50 || words > 150) bad(['lines'], `spoken words should be 50-150, got ${words}`);
@@ -140,8 +152,9 @@ const run = (args: string[]) => new Promise<void>((res, rej) => {
   p.on('error', rej); p.on('close', (c) => (c === 0 ? res() : rej(new Error(`ffmpeg exited ${c}`))));
 });
 
-export async function makeDataRace(o: { dir: string; plan: DataRacePlan; seed: number }): Promise<{ file: string; seconds: number; music: MusicCredit | null }> {
+export async function makeDataRace(o: { dir: string; plan: DataRacePlan; seed: number }): Promise<{ file: string; seconds: number; music: MusicCredit | null; realistic?: boolean }> {
   const work = path.join(o.dir, 'shots'); await mkdir(work, { recursive: true });
+  if (isTowerRace(o.plan)) return makeTowerRace(o);
   const before = process.env.KOKORO_VOICE;
   process.env.KOKORO_VOICE = o.plan.voice;
   let segs: Segment[];

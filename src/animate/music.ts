@@ -62,11 +62,12 @@ async function fromEarshot(seconds: number, seed: number, out: string): Promise<
   return { source: 'earshot loop (public-domain recordings)', title: f.replace(/\.\w+$/, ''), creator: 'earshot', license: 'free for any use', url: 'https://github.com/Leonxlnx/earshot' };
 }
 
+// `loop`: never the code-made underscore under "mix", for reels where the music is all there is to hear.
 // Writes music to `out` and returns its credit, or returns null when the caller should make its own.
-export async function pickMusic(o: { seconds: number; seed: number; out: string }): Promise<MusicCredit | null> {
+export async function pickMusic(o: { seconds: number; seed: number; out: string; loop?: boolean }): Promise<MusicCredit | null> {
   let start = (process.env.MUSIC_SOURCE || 'mix').toLowerCase();
   // Openverse turned out to hold almost no CC0 music (December 2026 tests found none), so it's opt-in.
-  if (start === 'mix') { if (o.seed % 3 === 0) return null; start = 'earshot'; }
+  if (start === 'mix') { if (o.seed % 3 === 0 && !o.loop) return null; start = 'earshot'; }
   const work = path.dirname(o.out);
   await mkdir(work, { recursive: true });
   if (start === 'openverse') {

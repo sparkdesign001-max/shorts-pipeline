@@ -5,9 +5,10 @@ on:
   workflow_call:
     inputs:
       plan: { type: number, required: true }
+      file: { type: string, default: '', description: 'A script in this repository to use instead of a queued one (Try the realistic look)' }
     outputs:
       realistic:
-        description: '"true" when the script is told in the 3D world and its frames were rendered'
+        description: '"true" when the script is told in the 3D world (or is a data race with towers) and its frames were rendered'
         value: ${{ jobs.prepare.outputs.realistic }}
 
 permissions:
@@ -42,7 +43,8 @@ jobs:
       - name: Fetch the script
         env:
           GH_TOKEN: ${{ github.token }}
-        run: npx tsx src/tools/queue.ts fetch "${{ inputs.plan }}" "$RUNNER_TEMP/plan.json"
+          FILE: ${{ inputs.file }}
+        run: if [ -n "$FILE" ]; then cp "$FILE" "$RUNNER_TEMP/plan.json"; else npx tsx src/tools/queue.ts fetch "${{ inputs.plan }}" "$RUNNER_TEMP/plan.json"; fi
       - name: Voice it and lay out the scene
         id: prep
         env:
@@ -83,7 +85,8 @@ jobs:
         env:
           DEADLINE: 170   # minutes; whatever is missing then is bridged
         run: |
-          python animate/realistic/render.py prep/scene.json out ${{ vars.REALISTIC_WIDTH || 864 }} ${{ vars.REALISTIC_SAMPLES || 12 }} ${{ matrix.part }}/17 > render.log 2>&1 || RC=$?
+          X=; if jq -e .race prep/scene.json > /dev/null; then X='xvfb-run -a'; fi   # data races draw on a (software) graphics card, which needs a screen
+          $X python animate/realistic/render.py prep/scene.json out ${{ vars.REALISTIC_WIDTH || 864 }} ${{ vars.REALISTIC_SAMPLES || 12 }} ${{ matrix.part }}/17 > render.log 2>&1 || RC=$?
           grep -E "BUILD|FRAME|FAILED|DEADLINE|Error" render.log | tail -n 200
           exit ${RC:-0}
       - uses: actions/upload-artifact@v4
