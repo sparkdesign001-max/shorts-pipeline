@@ -1,101 +1,32 @@
 {
-  "fetchedAt": "2026-12-30T01:28:35.268Z",
+  "fetchedAt": "2026-12-31T01:25:58.806Z",
   "rule": "normal = median views of our newest 20 settled reels (48h+ old); hit = 3x normal or more and 100+ views; flop = a third or less",
-  "normal": 429.5,
-  "advice": "\"Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds\" got 3.14x our normal views. Make the next scripts like it: same kind (?), series (?), style (?), the same kind of idea and hook, with a new topic.",
+  "normal": 237.5,
+  "advice": "\"Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds\" got 5.66x our normal views. Make the next scripts like it: same kind (?), series (?), style (?), the same kind of idea and hook, with a new topic.",
   "hits": [
     {
-      "id": "2026-12-27-harmonic-polyrhythm-orbs",
-      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
-      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
-      "publishedAt": "2026-12-27T20:57:28.583Z",
-      "views": 1347,
-      "ratio": 3.14,
-      "verdict": "hit"
-    }
-  ],
-  "experiments": [
-    {
-      "name": "what-if",
-      "reels": 1,
-      "hits": 0,
-      "avgRatio": 2.51,
-      "verdict": "too early"
-    },
-    {
-      "name": "stick-figure",
-      "reels": 3,
-      "hits": 0,
-      "avgRatio": 1.37,
-      "verdict": "losing"
-    },
-    {
-      "name": "myth-busted",
-      "reels": 2,
-      "hits": 0,
-      "avgRatio": 1.14,
-      "verdict": "too early"
-    }
-  ],
-  "reels": [
-    {
-      "id": "2026-12-27-what-the-test-and-reset-buttons-on-a-bat",
-      "topic": "What the test and reset buttons on a bathroom outlet do (how a GFCI works)",
-      "url": "https://youtube.com/shorts/hswU2w6QGwY",
-      "publishedAt": "2026-12-27T23:54:39.868Z",
-      "views": 265,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How does a GFCI outlet work? #howitworks #shorts",
-      "hook": "What do the 2 little buttons on your bathroom outlet do?",
-      "ratio": 0.62,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-27-harmonic-polyrhythm-orbs",
-      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
-      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
-      "publishedAt": "2026-12-27T20:57:28.583Z",
-      "views": 1347,
-      "ratio": 3.14,
-      "verdict": "hit"
-    },
-    {
-      "id": "2026-12-27-why-you-can-t-tickle-yourself-and-the-ro",
-      "topic": "Why you can't tickle yourself (and the robot that found a loophole)",
-      "url": "https://youtube.com/shorts/n93jzkbuB6M",
-      "publishedAt": "2026-12-27T19:52:33.652Z",
-      "views": 579,
+      "id": "2026-12-28-what-if-a-penny-fell-off-a-skyscraper-on",
+      "topic": "What if a penny fell off a skyscraper onto your head (25 mph, not 200)",
+      "url": "https://youtube.com/shorts/FvqFMF39ZoI",
+      "publishedAt": "2026-12-28T20:05:31.719Z",
+      "views": 1005,
       "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "stick-figure",
-      "title": "Why can't you tickle yourself? #science #shorts",
-      "hook": "Why does a friend's finger tickle you when your own finger never can?",
-      "experiment": "stick-figure",
-      "ratio": 1.35,
-      "verdict": "normal"
+      "series": "What If",
+      "style": "diorama",
+      "title": "Can a penny off a skyscraper kill you? #science #shorts",
+      "hook": "What if a penny fell 1,250 feet and landed on your head?",
+      "experiment": "what-if",
+      "ratio": 4.23,
+      "verdict": "hit"
     },
     {
-      "id": "2026-12-27-america-s-no-1-boy-names-100-years-from-",
-      "topic": "America's No. 1 boy names: 100 years from Robert to Liam, 1925 to 2025",
-      "url": "https://youtube.com/shorts/cGNF4M7kiW0",
-      "publishedAt": "2026-12-27T15:52:54.055Z",
-      "views": 75,
-      "kind": "data-race",
-      "style": "data-race",
-      "title": "Most popular boy names, 1925 to 2025 #names #shorts",
-      "ratio": 0.17,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-27-cheetah-without-skin",
-      "topic": "What is under a cheetah's skin: spine, claws, inner ear, nose and teeth",
-      "url": "https://youtube.com/shorts/9F_iuB4hceg",
-      "publishedAt": "2026-12-27T02:05:01.000Z",
-      "views": 15,
-      "ratio": 0.03,
-      "verdict": "flop"
+      "id": "2026-12-27-harmonic-polyrhythm-orbs",
+      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
+      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
+      "publishedAt": "2026-12-27T20:57:28.583Z",
+      "views": 1345,
+      "ratio": 5.66,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-26-why-the-hook-on-your-tape-measure-is-loo",
@@ -108,35 +39,23 @@
       "style": "diorama",
       "title": "Why does your tape measure hook wiggle? #howitworks #shorts",
       "hook": "Why is the hook on your tape measure always loose?",
-      "ratio": 2.27,
-      "verdict": "normal"
+      "ratio": 4.11,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-26-what-if-you-fell-through-a-hole-in-the-e",
       "topic": "What if you fell through a hole in the Earth (38 minutes to the other side)",
       "url": "https://youtube.com/shorts/k_9BczSIrtg",
       "publishedAt": "2026-12-26T19:58:12.564Z",
-      "views": 1078,
+      "views": 1079,
       "kind": "other",
       "series": "What If",
       "style": "diorama",
       "title": "What if you fell through the Earth? #whatif #shorts",
       "hook": "If you fell into a hole through the Earth, you'd pop out the other side in 38 minutes.",
       "experiment": "what-if",
-      "ratio": 2.51,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-26-how-chicken-beat-beef-american-meat-per-",
-      "topic": "How chicken beat beef: American meat per person, 1909 to 2025",
-      "url": "https://youtube.com/shorts/n_-MkvihDxk",
-      "publishedAt": "2026-12-26T15:51:25.434Z",
-      "views": 7,
-      "kind": "data-race",
-      "style": "data-race",
-      "title": "America's favorite meat, 1909 to 2025 #food #shorts",
-      "ratio": 0.02,
-      "verdict": "flop"
+      "ratio": 4.54,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-25-how-fireworks-draw-hearts-in-the-sky-sta",
@@ -149,49 +68,8 @@
       "style": "diorama",
       "title": "How do fireworks make shapes? #fireworks #shorts",
       "hook": "You light a firework, it explodes. So how does it draw a heart?",
-      "ratio": 2.61,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-25-why-your-foot-falls-asleep-the-squashed-",
-      "topic": "Why your foot falls asleep (the squashed nerve and the pins and needles)",
-      "url": "https://youtube.com/shorts/4SnjH0-v_gA",
-      "publishedAt": "2026-12-25T19:56:29.779Z",
-      "views": 344,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "stick-figure",
-      "title": "Why does your foot fall asleep? #science #shorts",
-      "hook": "Why does your foot go numb when you sit on it, then buzz like TV static?",
-      "experiment": "stick-figure",
-      "ratio": 0.8,
-      "verdict": "normal"
-    },
-    {
-      "id": "2026-12-25-world-s-biggest-countries-by-population-",
-      "topic": "World's biggest countries by population, 1960 to 2025 (India passes China, Nigeria passes Japan)",
-      "url": "https://youtube.com/shorts/HZrXloa_ARs",
-      "publishedAt": "2026-12-25T16:00:24.911Z",
-      "views": 19,
-      "kind": "data-race",
-      "style": "data-race",
-      "title": "Nigeria was half of Japan in 1960 #population #shorts",
-      "ratio": 0.04,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-24-why-trains-don-t-fall-off-curves-cone-sh",
-      "topic": "Why trains don't fall off curves (cone-shaped wheels)",
-      "url": "https://youtube.com/shorts/kpOXjn537Fc",
-      "publishedAt": "2026-12-24T23:56:57.655Z",
-      "views": 129,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why don't trains fall off curves? #howitworks #shorts",
-      "hook": "Why doesn't your train fly off the curve when its wheels can't steer?",
-      "ratio": 0.3,
-      "verdict": "flop"
+      "ratio": 4.72,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
@@ -205,8 +83,332 @@
       "title": "Can quicksand swallow you whole? #science #shorts",
       "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
       "experiment": "myth-busted",
-      "ratio": 2.24,
+      "ratio": 4.06,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-23-why-onions-make-you-cry-and-the-knife-tr",
+      "topic": "Why onions make you cry (and the knife trick that helps)",
+      "url": "https://youtube.com/shorts/39NpxEaQLKI",
+      "publishedAt": "2026-12-23T16:04:31.788Z",
+      "views": 840,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why do onions make you cry? #science #shorts",
+      "hook": "Why does an onion make you cry when it never touches your eyes?",
+      "experiment": "stick-figure",
+      "ratio": 3.54,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-22-why-manhole-covers-are-round-and-can-t-f",
+      "topic": "Why manhole covers are round (and can't fall in)",
+      "url": "https://youtube.com/shorts/eKxBCVXCsYM",
+      "publishedAt": "2026-12-22T16:31:17.061Z",
+      "views": 953,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why are manhole covers round? #engineering #shorts",
+      "hook": "Why are the manhole covers under your feet almost always round?",
+      "ratio": 4.01,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-22-how-a-fire-sprinkler-works-the-glass-bul",
+      "topic": "How a fire sprinkler works (the glass bulb trigger)",
+      "url": "https://youtube.com/shorts/qqPvsESbaMA",
+      "publishedAt": "2026-12-22T13:39:15.757Z",
+      "views": 981,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
+      "hook": "Why doesn't one fire set off every sprinkler in your building?",
+      "ratio": 4.13,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-21-why-soda-cans-have-a-domed-bottom-the-de",
+      "topic": "Why soda cans have a domed bottom (the dent underneath)",
+      "url": "https://youtube.com/shorts/2bPJpI5lQPo",
+      "publishedAt": "2026-12-21T22:11:43.114Z",
+      "views": 777,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why are soda can bottoms curved? #science #shorts",
+      "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
+      "ratio": 3.27,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-21-kinetic-sand-sliced-layer-by-layer-sunse",
+      "topic": "Kinetic sand sliced layer by layer (sunset)",
+      "url": "https://youtube.com/shorts/3bbdx4NB2xU",
+      "publishedAt": "2026-12-21T07:55:54.163Z",
+      "views": 888,
+      "kind": "satisfying",
+      "series": "Oddly Satisfying",
+      "style": "satisfying-slice",
+      "title": "The last slice is the best one #satisfying #shorts",
+      "ratio": 3.74,
+      "verdict": "hit"
+    }
+  ],
+  "experiments": [
+    {
+      "name": "what-if",
+      "reels": 2,
+      "hits": 2,
+      "avgRatio": 4.39,
+      "verdict": "winning"
+    },
+    {
+      "name": "stick-figure",
+      "reels": 3,
+      "hits": 1,
+      "avgRatio": 2.48,
+      "verdict": "winning"
+    },
+    {
+      "name": "myth-busted",
+      "reels": 2,
+      "hits": 1,
+      "avgRatio": 2.06,
+      "verdict": "winning"
+    }
+  ],
+  "reels": [
+    {
+      "id": "2026-12-29-inside-a-hand-pump",
+      "topic": "Inside a hand pump: how it lifts water (realistic 3D remake)",
+      "url": "https://youtube.com/shorts/qsKCVxn0g70",
+      "publishedAt": "2026-12-29T00:35:40.050Z",
+      "views": 395,
+      "ratio": 1.66,
       "verdict": "normal"
+    },
+    {
+      "id": "2026-12-28-how-an-airbag-knows-a-crash-from-a-potho",
+      "topic": "How an airbag knows a crash from a pothole (the steel ball and the magnet)",
+      "url": "https://youtube.com/shorts/A7C4UB21_IA",
+      "publishedAt": "2026-12-29T00:00:40.339Z",
+      "views": 147,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "How does an airbag know you crashed? #howitworks #shorts",
+      "hook": "Why doesn't your airbag go off when you hit a pothole?",
+      "ratio": 0.62,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-28-what-if-a-penny-fell-off-a-skyscraper-on",
+      "topic": "What if a penny fell off a skyscraper onto your head (25 mph, not 200)",
+      "url": "https://youtube.com/shorts/FvqFMF39ZoI",
+      "publishedAt": "2026-12-28T20:05:31.719Z",
+      "views": 1005,
+      "kind": "other",
+      "series": "What If",
+      "style": "diorama",
+      "title": "Can a penny off a skyscraper kill you? #science #shorts",
+      "hook": "What if a penny fell 1,250 feet and landed on your head?",
+      "experiment": "what-if",
+      "ratio": 4.23,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-28-how-the-landline-phone-lost-landline-vs-",
+      "topic": "How the landline phone lost: landline vs cell phone in American homes, 1994 to 2024",
+      "url": "https://youtube.com/shorts/QQE_RZvKoAc",
+      "publishedAt": "2026-12-28T16:07:07.589Z",
+      "views": 9,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "Landline vs cell phone, 1994 to 2024 #tech #shorts",
+      "ratio": 0.04,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-28-glass-marble-run",
+      "topic": "Glass marble run: colored marbles rolling down a spiral tower of wood and brass",
+      "url": "https://youtube.com/shorts/XzOjXz43foA",
+      "publishedAt": "2026-12-28T16:04:45.038Z",
+      "views": 5,
+      "ratio": 0.02,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-27-what-the-test-and-reset-buttons-on-a-bat",
+      "topic": "What the test and reset buttons on a bathroom outlet do (how a GFCI works)",
+      "url": "https://youtube.com/shorts/hswU2w6QGwY",
+      "publishedAt": "2026-12-27T23:54:39.868Z",
+      "views": 266,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "How does a GFCI outlet work? #howitworks #shorts",
+      "hook": "What do the 2 little buttons on your bathroom outlet do?",
+      "ratio": 1.12,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-27-harmonic-polyrhythm-orbs",
+      "topic": "Harmonic polyrhythm: 12 orbs circling at different speeds and lining up every 20 seconds",
+      "url": "https://youtube.com/shorts/1MNwJOsIFdA",
+      "publishedAt": "2026-12-27T20:57:28.583Z",
+      "views": 1345,
+      "ratio": 5.66,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-27-why-you-can-t-tickle-yourself-and-the-ro",
+      "topic": "Why you can't tickle yourself (and the robot that found a loophole)",
+      "url": "https://youtube.com/shorts/n93jzkbuB6M",
+      "publishedAt": "2026-12-27T19:52:33.652Z",
+      "views": 580,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why can't you tickle yourself? #science #shorts",
+      "hook": "Why does a friend's finger tickle you when your own finger never can?",
+      "experiment": "stick-figure",
+      "ratio": 2.44,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-27-america-s-no-1-boy-names-100-years-from-",
+      "topic": "America's No. 1 boy names: 100 years from Robert to Liam, 1925 to 2025",
+      "url": "https://youtube.com/shorts/cGNF4M7kiW0",
+      "publishedAt": "2026-12-27T15:52:54.055Z",
+      "views": 80,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "Most popular boy names, 1925 to 2025 #names #shorts",
+      "ratio": 0.34,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-27-cheetah-without-skin",
+      "topic": "What is under a cheetah's skin: spine, claws, inner ear, nose and teeth",
+      "url": "https://youtube.com/shorts/9F_iuB4hceg",
+      "publishedAt": "2026-12-27T02:05:01.000Z",
+      "views": 16,
+      "ratio": 0.07,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-26-why-the-hook-on-your-tape-measure-is-loo",
+      "topic": "Why the hook on your tape measure is loose (the 1/16-inch slide)",
+      "url": "https://youtube.com/shorts/eEzxRTUe8as",
+      "publishedAt": "2026-12-26T23:54:06.504Z",
+      "views": 976,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why does your tape measure hook wiggle? #howitworks #shorts",
+      "hook": "Why is the hook on your tape measure always loose?",
+      "ratio": 4.11,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-26-what-if-you-fell-through-a-hole-in-the-e",
+      "topic": "What if you fell through a hole in the Earth (38 minutes to the other side)",
+      "url": "https://youtube.com/shorts/k_9BczSIrtg",
+      "publishedAt": "2026-12-26T19:58:12.564Z",
+      "views": 1079,
+      "kind": "other",
+      "series": "What If",
+      "style": "diorama",
+      "title": "What if you fell through the Earth? #whatif #shorts",
+      "hook": "If you fell into a hole through the Earth, you'd pop out the other side in 38 minutes.",
+      "experiment": "what-if",
+      "ratio": 4.54,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-26-how-chicken-beat-beef-american-meat-per-",
+      "topic": "How chicken beat beef: American meat per person, 1909 to 2025",
+      "url": "https://youtube.com/shorts/n_-MkvihDxk",
+      "publishedAt": "2026-12-26T15:51:25.434Z",
+      "views": 7,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "America's favorite meat, 1909 to 2025 #food #shorts",
+      "ratio": 0.03,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-25-how-fireworks-draw-hearts-in-the-sky-sta",
+      "topic": "How fireworks draw hearts in the sky (stars, card and a slow fuse)",
+      "url": "https://youtube.com/shorts/oU40piW-vSQ",
+      "publishedAt": "2026-12-25T23:50:10.287Z",
+      "views": 1122,
+      "kind": "explainer",
+      "series": "How It Works",
+      "style": "diorama",
+      "title": "How do fireworks make shapes? #fireworks #shorts",
+      "hook": "You light a firework, it explodes. So how does it draw a heart?",
+      "ratio": 4.72,
+      "verdict": "hit"
+    },
+    {
+      "id": "2026-12-25-why-your-foot-falls-asleep-the-squashed-",
+      "topic": "Why your foot falls asleep (the squashed nerve and the pins and needles)",
+      "url": "https://youtube.com/shorts/4SnjH0-v_gA",
+      "publishedAt": "2026-12-25T19:56:29.779Z",
+      "views": 344,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "stick-figure",
+      "title": "Why does your foot fall asleep? #science #shorts",
+      "hook": "Why does your foot go numb when you sit on it, then buzz like TV static?",
+      "experiment": "stick-figure",
+      "ratio": 1.45,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-25-world-s-biggest-countries-by-population-",
+      "topic": "World's biggest countries by population, 1960 to 2025 (India passes China, Nigeria passes Japan)",
+      "url": "https://youtube.com/shorts/HZrXloa_ARs",
+      "publishedAt": "2026-12-25T16:00:24.911Z",
+      "views": 19,
+      "kind": "data-race",
+      "style": "data-race",
+      "title": "Nigeria was half of Japan in 1960 #population #shorts",
+      "ratio": 0.08,
+      "verdict": "flop"
+    },
+    {
+      "id": "2026-12-24-why-trains-don-t-fall-off-curves-cone-sh",
+      "topic": "Why trains don't fall off curves (cone-shaped wheels)",
+      "url": "https://youtube.com/shorts/kpOXjn537Fc",
+      "publishedAt": "2026-12-24T23:56:57.655Z",
+      "views": 129,
+      "kind": "other",
+      "series": "Everyday Mysteries",
+      "style": "diorama",
+      "title": "Why don't trains fall off curves? #howitworks #shorts",
+      "hook": "Why doesn't your train fly off the curve when its wheels can't steer?",
+      "ratio": 0.54,
+      "verdict": "normal"
+    },
+    {
+      "id": "2026-12-24-can-quicksand-swallow-you-whole-why-you-",
+      "topic": "Can quicksand swallow you whole? (why you float at your waist)",
+      "url": "https://youtube.com/shorts/Pmr4IRCTHFA",
+      "publishedAt": "2026-12-24T22:30:35.136Z",
+      "views": 964,
+      "kind": "other",
+      "series": "Myth Busted",
+      "style": "diorama",
+      "title": "Can quicksand swallow you whole? #science #shorts",
+      "hook": "You'd stop sinking in quicksand at your waist. Here's why.",
+      "experiment": "myth-busted",
+      "ratio": 4.06,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-24-how-americans-bought-music-1973-to-2024-",
@@ -217,7 +419,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "Vinyl sales crashed 99%, then came back #music #shorts",
-      "ratio": 0.03,
+      "ratio": 0.06,
       "verdict": "flop"
     },
     {
@@ -225,13 +427,13 @@
       "topic": "How traffic lights detect your car (the wire loop in the road)",
       "url": "https://youtube.com/shorts/ZciXz5WGiIY",
       "publishedAt": "2026-12-24T00:03:09.435Z",
-      "views": 208,
+      "views": 209,
       "kind": "explainer",
       "series": "How It Works",
       "style": "diorama",
       "title": "How do traffic lights detect cars? #howitworks #shorts",
       "hook": "How does a red light know your car is waiting at 2 a.m.?",
-      "ratio": 0.48,
+      "ratio": 0.88,
       "verdict": "normal"
     },
     {
@@ -246,8 +448,8 @@
       "title": "Why do onions make you cry? #science #shorts",
       "hook": "Why does an onion make you cry when it never touches your eyes?",
       "experiment": "stick-figure",
-      "ratio": 1.96,
-      "verdict": "normal"
+      "ratio": 3.54,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-22-nuclear-power-by-country-1970-to-2025",
@@ -258,7 +460,7 @@
       "kind": "data-race",
       "style": "data-race",
       "title": "How Japan went from nuclear giant to zero #nuclear #shorts",
-      "ratio": 0,
+      "ratio": 0.01,
       "verdict": "flop"
     },
     {
@@ -272,7 +474,7 @@
       "style": "diorama",
       "title": "How does a seat belt lock? #howitworks #shorts",
       "hook": "Why does your seat belt lock the second you yank it?",
-      "ratio": 1.2,
+      "ratio": 2.17,
       "verdict": "normal"
     },
     {
@@ -286,8 +488,8 @@
       "style": "diorama",
       "title": "Why are manhole covers round? #engineering #shorts",
       "hook": "Why are the manhole covers under your feet almost always round?",
-      "ratio": 2.22,
-      "verdict": "normal"
+      "ratio": 4.01,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-22-how-a-fire-sprinkler-works-the-glass-bul",
@@ -300,8 +502,8 @@
       "style": "diorama",
       "title": "Fire sprinklers don't all go off at once #howitworks #shorts",
       "hook": "Why doesn't one fire set off every sprinkler in your building?",
-      "ratio": 2.28,
-      "verdict": "normal"
+      "ratio": 4.13,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-22-how-a-heatwave-gets-stuck-over-a-city-me",
@@ -314,7 +516,7 @@
       "style": "diorama",
       "title": "What causes a heatwave? Melbourne at 41°C #science #shorts",
       "hook": "How does a city by the sea hit 106°F right before Christmas?",
-      "ratio": 0.15,
+      "ratio": 0.27,
       "verdict": "flop"
     },
     {
@@ -328,7 +530,7 @@
       "style": "diorama",
       "title": "Why do clocks go tick tock? #howitworks #shorts",
       "hook": "Why does your clock go tick, then tock?",
-      "ratio": 0.47,
+      "ratio": 0.85,
       "verdict": "normal"
     },
     {
@@ -342,7 +544,7 @@
       "style": "diorama",
       "title": "How does a gas pump know when to stop? #howitworks #shorts",
       "hook": "The pump can't see inside your tank. So how does it know when to stop?",
-      "ratio": 0.39,
+      "ratio": 0.71,
       "verdict": "normal"
     },
     {
@@ -350,8 +552,8 @@
       "topic": "Inside a woodpecker's head: how it hammers trees",
       "url": "https://youtube.com/shorts/Dbr_1sNkyYA",
       "publishedAt": "2026-12-22T06:16:12.045Z",
-      "views": 39,
-      "ratio": 0.09,
+      "views": 41,
+      "ratio": 0.17,
       "verdict": "flop"
     },
     {
@@ -362,7 +564,7 @@
       "views": 7,
       "kind": "data-race",
       "style": "data-race",
-      "ratio": 0.02,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -376,7 +578,7 @@
       "style": "diorama",
       "title": "Why do bridges have metal teeth? #engineering #shorts",
       "hook": "Why do the bridges you drive over have metal teeth?",
-      "ratio": 0.37,
+      "ratio": 0.68,
       "verdict": "normal"
     },
     {
@@ -390,22 +592,22 @@
       "style": "diorama",
       "title": "Why are soda can bottoms curved? #science #shorts",
       "hook": "Why is your soda can dented underneath, when it holds up to 90 psi?",
-      "ratio": 1.81,
-      "verdict": "normal"
+      "ratio": 3.27,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-21-does-lightning-strike-the-same-place-twi",
       "topic": "Does lightning strike the same place twice? (how lightning picks a target)",
       "url": "https://youtube.com/shorts/zEzvh3LVVVg",
       "publishedAt": "2026-12-21T19:26:06.015Z",
-      "views": 14,
+      "views": 15,
       "kind": "other",
       "series": "Myth Busted",
       "style": "diorama",
       "title": "Why lightning hits the same place twice #science #shorts",
       "hook": "You've heard lightning never strikes the same place twice. Try 8 times in 24 minutes.",
       "experiment": "myth-busted",
-      "ratio": 0.03,
+      "ratio": 0.06,
       "verdict": "flop"
     },
     {
@@ -419,7 +621,7 @@
       "style": "diorama",
       "title": "Why airplane windows have 3 panes #aviation #shorts",
       "hook": "Why does your airplane window have 3 panes, and a tiny hole in the middle one?",
-      "ratio": 1.34,
+      "ratio": 2.42,
       "verdict": "normal"
     },
     {
@@ -427,13 +629,13 @@
       "topic": "Why car batteries die on cold mornings",
       "url": "https://youtube.com/shorts/39IVwdd1Ubo",
       "publishedAt": "2026-12-21T13:38:51.489Z",
-      "views": 45,
+      "views": 47,
       "kind": "other",
       "series": "Everyday Mysteries",
       "style": "diorama",
       "title": "Why does your car battery die when it's cold? #shorts",
       "hook": "Your car battery loses about 60% of its strength at 0°F. Here's why.",
-      "ratio": 0.1,
+      "ratio": 0.2,
       "verdict": "flop"
     },
     {
@@ -447,7 +649,7 @@
       "style": "diorama",
       "title": "What does the gray can on a power pole do? #shorts",
       "hook": "Before that can on your pole: 7,200 volts. After it: 120 at your outlet.",
-      "ratio": 0.13,
+      "ratio": 0.23,
       "verdict": "flop"
     },
     {
@@ -460,8 +662,8 @@
       "series": "Oddly Satisfying",
       "style": "satisfying-slice",
       "title": "The last slice is the best one #satisfying #shorts",
-      "ratio": 2.07,
-      "verdict": "normal"
+      "ratio": 3.74,
+      "verdict": "hit"
     },
     {
       "id": "2026-12-21-quiet-supersonic-jet-nose",
@@ -469,7 +671,7 @@
       "url": "https://youtube.com/shorts/1Y2SetiXl5o",
       "publishedAt": "2026-12-21T07:25:09.458Z",
       "views": 8,
-      "ratio": 0.02,
+      "ratio": 0.03,
       "verdict": "flop"
     },
     {
@@ -483,7 +685,7 @@
       "style": "diorama",
       "title": "How one volcano can chill Earth for centuries #shorts",
       "hook": "You think a volcano cools Earth for a year. Try centuries.",
-      "ratio": 0.17,
+      "ratio": 0.3,
       "verdict": "flop"
     },
     {
@@ -497,76 +699,8 @@
       "style": "diorama",
       "title": "How does an electric motor actually spin? #shorts",
       "hook": "Your fan, your blender and your car's windows all spin with this trick.",
-      "ratio": 1.15,
+      "ratio": 2.08,
       "verdict": "normal"
-    },
-    {
-      "id": "2026-12-20-why-frozen-pipes-burst-where-there-is-no",
-      "topic": "Why frozen pipes burst where there is no ice",
-      "url": "https://youtube.com/shorts/76p36OVknj0",
-      "publishedAt": "2026-12-20T22:13:52.941Z",
-      "views": 4,
-      "kind": "other",
-      "series": "Everyday Mysteries",
-      "style": "diorama",
-      "title": "Why frozen pipes burst where there's no ice #shorts",
-      "hook": "When your pipes freeze, the burst happens where there's no ice. Here's why.",
-      "ratio": 0.01,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-how-a-dishwasher-cleans-with-just-a-few-",
-      "topic": "How a dishwasher cleans with just a few gallons of water",
-      "url": "https://youtube.com/shorts/9dERuTXgaDY",
-      "publishedAt": "2026-12-20T19:26:44.537Z",
-      "views": 13,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "How does a dishwasher clean with 3 gallons? #shorts",
-      "hook": "Your dishwasher never fills up. So how do 3 gallons clean every plate?",
-      "ratio": 0.03,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-forces-near-japan-helped-tear-baja-calif",
-      "topic": "Forces near Japan helped tear Baja California from Mexico (new study)",
-      "url": "https://youtube.com/shorts/RsuX1NQ0KwU",
-      "publishedAt": "2026-12-20T16:08:12.950Z",
-      "views": 11,
-      "kind": "trend",
-      "series": "Explained in 60 Seconds",
-      "style": "diorama",
-      "title": "Japan helped rip Baja California off Mexico? #shorts",
-      "hook": "Look at Baja on your map. Something 5,600 miles away helped tear it off Mexico.",
-      "ratio": 0.03,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-three-balls-race-to-fill-the-circle-nigh",
-      "topic": "Three balls race to fill the circle (night)",
-      "url": "https://youtube.com/shorts/iPvhZDZyMZg",
-      "publishedAt": "2026-12-20T13:22:33.981Z",
-      "views": 1,
-      "kind": "satisfying",
-      "style": "satisfying-ring",
-      "title": "Which ball fills the circle first? #satisfying #shorts",
-      "ratio": 0,
-      "verdict": "flop"
-    },
-    {
-      "id": "2026-12-20-how-a-chimney-pulls-smoke-out-of-your-ho",
-      "topic": "How a chimney pulls smoke out of your house (the stack effect)",
-      "url": "https://youtube.com/shorts/S15hkq5uDu0",
-      "publishedAt": "2026-12-20T10:07:37.072Z",
-      "views": 56,
-      "kind": "explainer",
-      "series": "How It Works",
-      "style": "diorama",
-      "title": "Why does fireplace smoke go UP the chimney? #shorts",
-      "hook": "Why does your fireplace smoke go up the chimney instead of filling your living room?",
-      "ratio": 0.13,
-      "verdict": "flop"
     }
   ]
 }
