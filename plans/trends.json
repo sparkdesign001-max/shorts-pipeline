@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T08:38:13.984Z",
+  "fetchedAt": "2027-01-01T14:37:20.355Z",
   "geos": [
     "US",
     "GB",
@@ -8,23 +8,23 @@
   ],
   "trends": [
     {
-      "title": "kron4",
+      "title": "college football today",
       "traffic": 10000,
       "news": [
         {
-          "title": "Crowds pack San Francisco for a rain-free New Year's Eve after week of hard-hitting storms",
-          "url": "https://abc7news.com/post/crowds-pack-san-francisco-rain-free-new-years-eve-week-hard-hitting-storms/20216239/",
-          "source": "ABC7 Bay Area"
+          "title": "CFP quarters' big spreads, stylistic showdowns and more. Here's how they play out",
+          "url": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+          "source": "ESPN"
         },
         {
-          "title": "How to watch San Francisco New Year’s Eve fireworks on KRON4",
-          "url": "https://www.kron4.com/news/bay-area/how-to-watch-san-francisco-new-years-eve-fireworks-on-kron4/",
-          "source": "KRON4"
+          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
+          "url": "https://www.ncaa.com/news/football/article/2027-01-01/2026-27-college-football-playoff-schedule-dates-tv-channel-sites",
+          "source": "NCAA.com"
         },
         {
-          "title": "Bay Area fireworks: Here is the rain and cloud forecast for tonight",
-          "url": "https://www.sfchronicle.com/weather-forecast/article/fireworks-rain-sf-bay-area-22604609.php",
-          "source": "San Francisco Chronicle"
+          "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for quarterfinal games",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-quarterfinal-round-2026/",
+          "source": "CBS Sports"
         }
       ],
       "geos": [
@@ -32,8 +32,833 @@
       ]
     },
     {
-      "title": "big bash league",
+      "title": "hobart hurricanes vs brisbane heat standings",
       "traffic": 10000,
+      "news": [
+        {
+          "title": "Hurricanes lose another star to injury as rough BBL|16 continues",
+          "url": "https://www.cricket.com.au/news/4629985/hurricanes-lose-another-star-to-injury-as-rough-bbl16-continues-big-bash-nikhil-chaudhary-hobart-gabba-brisbane-heat-match-news-latest",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "New Year's Bash Squad Locked IN",
+          "url": "https://www.brisbaneheat.com.au/news/4629680/new-years-bash-squad-locked-in",
+          "source": "Brisbane Heat"
+        },
+        {
+          "title": "Carlisle returns to Hurricanes squad for New Year’s Day clash",
+          "url": "https://www.hobarthurricanes.com.au/news/4629643/carlisle-returns-to-hurricanes-squad-for-new-years-day-clash",
+          "source": "Hobart Hurricanes"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "middlesbrough vs preston",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Middlesbrough v Preston North End: Championship stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cm4gg762v334t",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Middlesbrough vs Preston North End - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Middlesbrough vs Preston Prediction, Betting Tips, Lineups & Odds | 01 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/middlesbrough-vs-preston-prediction-lineups-odds-2027-01-01/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "winter storm",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "300+ cm: Extreme snow, flash flooding hitting California",
+          "url": "https://www.theweathernetwork.com/en/news/weather/severe/300-cm-extreme-snow-flash-flooding-hitting-los-angeles-san-diego-california",
+          "source": "The Weather Network"
+        },
+        {
+          "title": "California starts new year drenched by powerful winter storm",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Flood, avalanche warnings posted as California braces for year-end storms",
+          "url": "https://www.cbc.ca/news/world/california-storm-snow-flood-9.7477861",
+          "source": "CBC"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "taylor swift surprise message",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Taylor Swift Delivers Surprise Message During ‘New Year’s Rockin’ Eve’",
+          "url": "https://www.rollingstone.com/music/music-news/taylor-swift-surprise-message-new-years-rockin-eve-1235685995/",
+          "source": "Rolling Stone"
+        },
+        {
+          "title": "Taylor Swift Makes Surprise 'New Year's Rockin' Eve' Appearance Amid Pregnancy Rumors",
+          "url": "https://www.tmz.com/2027/01/01/taylor-swift-new-years-eve-appearance-amid-pregnancy-rumors/",
+          "source": "TMZ"
+        },
+        {
+          "title": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance",
+          "url": "https://pagesix.com/2027/01/01/entertainment/taylor-swift-breaks-cover-in-surprise-new-years-eve-2027-appearance/",
+          "source": "Page Six"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "jerome kym",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "United Cup Day 1 Predictions Including Maja Chwalinska vs Belinda Bencic",
+          "url": "https://lastwordonsports.com/tennis/2026/12/31/united-cup-day-1-predictions-chwalinska-bencic/",
+          "source": "Last Word On Sports"
+        },
+        {
+          "title": "January 2, 2027: Yannick Hanfmann vs Jerome Kym: Set 1 Winner Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/yannick-hanfmann-vs-jerome-kym-set-1-winner-jan-02-2027/",
+          "source": "Robinhood"
+        },
+        {
+          "title": "January 1, 2027: Guiomar Maristany Zuleta de Reales vs Elyse Tse: Set 1 Winner Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/guiomar-maristany-zuleta-de-reales-vs-elyse-tse-set-1-winner-jan-01-2027/",
+          "source": "Robinhood"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "football on tv today",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "College Football Picks Today: 3 Predictions and Best Bets for Thursday, Dec. 30",
+          "url": "https://www.fanduel.com/research/college-football-picks-todaypredictions-thursday-dec-30",
+          "source": "FanDuel"
+        },
+        {
+          "title": "New Year's Eve College Football Schedule 2026: Kickoff Times and TV Channels",
+          "url": "https://www.si.com/fannation/college/cfb-hq/schedules/new-years-eve-college-football-schedule-2026",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "New Year's Eve Bowl DFS Picks: DraftKings & FanDuel Lineups",
+          "url": "https://www.rotowire.com/cfootball/article/new-years-eve-bowl-dfs-picks-draftkings-fanduel-december-31-154873",
+          "source": "RotoWire"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "agression",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Montréal | Un homme de 59 ans se trouve dans un état critique après une agression",
+          "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/montreal/un-homme-de-59-ans-se-trouve-dans-un-etat-critique-apres-une-agression.php",
+          "source": "La Presse"
+        },
+        {
+          "title": "Un homme dans un état critique après une agression à Montréal",
+          "url": "https://www.journaldemontreal.com/2027/01/01/un-homme-dans-un-etat-critique-apres-une-agression-a-montreal",
+          "source": "Le Journal de Montréal"
+        },
+        {
+          "title": "Un homme tué à l’arme blanche dans les rues de Montréal le soir de Noël",
+          "url": "https://ici.radio-canada.ca/article/info/2309552/agression-armee-reveillon-montreal",
+          "source": "Radio-Canada"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "carole pope",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Frank McKenna promoted to highest level of Order of Canada",
+          "url": "https://www.cbc.ca/news/canada/new-brunswick/frank-mckenna-order-of-canada-9.7478492",
+          "source": "CBC"
+        },
+        {
+          "title": "Marie-Philip Poulin named to Order of Canada",
+          "url": "https://www.dailyfaceoff.com/news/marie-philip-poulin-named-appointed-order-of-canada-hockey-companion-olympics-gold-pwhl-montreal-victoire",
+          "source": "Daily Faceoff"
+        },
+        {
+          "title": "‘I am just so overwhelmed’: Calgary entrepreneur appointed Officer Order of Canada",
+          "url": "https://www.ctvnews.ca/calgary/article/i-am-just-so-overwhelmed-calgary-entrepreneur-appointed-officer-order-of-canada/",
+          "source": "CTV News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "playstation plus games",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "PlayStation Plus Monthly Games for January: Ghost of Yōtei Legends, Kena: Bridge of Spirits, Party Animals, Tails of Iron 2: Whiskers of Winter",
+          "url": "https://blog.playstation.com/2026/12/30/playstation-plus-monthly-games-for-january-ghost-of-yotei-legends-kena-bridge-of-spirits-party-animals-tails-of-iron-2-whiskers-of-winter/",
+          "source": "PlayStation.Blog"
+        },
+        {
+          "title": "PS Plus January 2027 Free Games: Full List and ‘Ghost of Yotei’ Info",
+          "url": "https://www.forbes.com/sites/brianmazique/2026/12/30/sony-is-giving-ps-plus-members-part-of-ghost-of-yotei-in-january-but-not-the-part-most-fans-expect/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Ghost of Yotei Legends Getting Standalone PS5 Release for PS Plus",
+          "url": "https://www.pushsquare.com/news/2026/12/ghost-of-yotei-legends-getting-standalone-ps5-release-for-ps-plus",
+          "source": "Push Square"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "millwall vs wolves",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Championship: Servais' double puts Millwall 2-0 up against Wolves",
+          "url": "https://www.bbc.com/sport/football/live/cqvg2ye4ydx4t",
+          "source": "BBC"
+        },
+        {
+          "title": "Millwall v Wolves, transfer window opens, Gabriel ‘fulfilling dream’ at Madrid: football news – live",
+          "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live?page=with:block-6b37aad38f080826ee1d84da",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Millwall boss gives update on Doughty and Osei-Tutu ahead of potential left-back problem against Wolves",
+          "url": "https://southwarknews.co.uk/sport/football/millwall/milwall-boss-gives-update-on-doughty-and-osei-tutu-ahead-of-potential-left-back-problem-against-wolves/",
+          "source": "Southwark News"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "nyck harbor",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Gamecocks losing another starting wide receiver to transfer portal",
+          "url": "https://www.thestate.com/sports/college/university-of-south-carolina/usc-football/article318819660.html",
+          "source": "The State"
+        },
+        {
+          "title": "South Carolina WR Nyck Harbor plans to enter the NCAA Transfer Portal",
+          "url": "https://sports.yahoo.com/college-football/articles/south-carolina-wr-nyck-harbor-140208565.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Donovan Murph to enter NCAA Transfer Portal",
+          "url": "https://247sports.com/college/south-carolina/article/south-carolina-gamecocks-football-donovan-murph-transfer-portal-entry-295086903/",
+          "source": "247Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "bristol city vs west ham",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Bristol City v West Ham United: Championship stats & head-to-head",
+          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Bristol City vs West Ham United - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/bristol-city/preview/bristol-city-vs-west-ham-prediction-team-news-lineups_612092.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Starting XI | Hammers make one change to start the New Year",
+          "url": "https://www.whufc.com/en/news/starting-xi-or-hammers-make-one-change-to-start-the-new-year",
+          "source": "West Ham United"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "wrexham vs bolton",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Ben Whiteman: Always available midfielder loving life at Wrexham",
+          "url": "https://www.bbc.com/sport/football/articles/cqgmm8ljjz2xo",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Wrexham vs Bolton Wanderers - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/wrexham/preview/wrexham-vs-bolton-prediction-team-news-lineups_612130.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Wrexham boss Phil Parkinson on Bolton Wanderers rematch and suspension blow",
+          "url": "https://www.theboltonnews.co.uk/sport/26857315.parkinson-eyes-wrexham-response-bolton-wanderers/",
+          "source": "The Bolton News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "browns jaguars trade travis hunter",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Browns still won the Travis Hunter trade despite his Pro Bowl breakthrough",
+          "url": "https://dawgpounddaily.com/browns-still-won-the-travis-hunter-trade-despite-his-pro-bowl-breakthrough-01mb6dmf63tk",
+          "source": "Dawg Pound Daily"
+        },
+        {
+          "title": "Regrading the Browns-Jaguars Travis Hunter trade: Both teams came out a winner",
+          "url": "https://fansided.com/nfl/regrading-the-browns-jaguars-travis-hunter-trade-both-teams-came-out-a-winner-01mayzbjh1qf",
+          "source": "FanSided"
+        },
+        {
+          "title": "Shedeur Sanders and Travis Hunter Reunite in the NFL: No. 8 Colorado Football story in 2026",
+          "url": "https://sports.yahoo.com/college-football/articles/shedeur-sanders-travis-hunter-reunite-043026852.html",
+          "source": "Yahoo Sports"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "skyblivion march 20 2027 release",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
+          "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
+          "source": "Wccftech"
+        },
+        {
+          "title": "Skyblivion: Fan-made Oblivion remake gets March 2027 release date after 13 years of development",
+          "url": "https://www.notebookcheck.net/Skyblivion-Fan-made-Oblivion-remake-gets-March-2027-release-date-after-13-years-of-development.1493541.0.html",
+          "source": "Notebookcheck"
+        },
+        {
+          "title": "Skyblivion Release Date and PC Requirements: What You Need",
+          "url": "https://tbreak.com/skyblivion-release-date-pc-requirements/",
+          "source": "tbreak.com"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "new years parade",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Pasadena Tournament of Roses announces livestream hosts, streaming partners and new production company for the 138th Rose Parade presented by Honda",
+          "url": "https://tournamentofroses.com/pasadena-tournament-of-roses-announces-livestream-hosts-streaming-partners-and-new-production-company-for-the-138th-rose-parade-presented-by-honda/",
+          "source": "Tournament of Roses"
+        },
+        {
+          "title": "6 things you need to know about driving to the Rose Parade",
+          "url": "https://laist.com/news/transportation/driving-to-the-rose-parade-what-to-know",
+          "source": "LAist"
+        },
+        {
+          "title": "Public invited to watch Rose Parade floats take shape in Pasadena",
+          "url": "https://www.nbclosangeles.com/news/local/public-invited-to-watch-rose-parade-floats-take-shape-in-pasadena/3986807/",
+          "source": "NBC Los Angeles"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "uga game",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Roundtable: Analyzing, grading Glenn Schumann’s inaugural FSU coaching staff",
+          "url": "https://www.tomahawknation.com/florida-state-football/142730/roundtable-analyzing-grading-glen-schumann-inaugural-coaching-staff-nagle-guerrieri-sims-weinke-wiggins-stewart",
+          "source": "Tomahawk Nation"
+        },
+        {
+          "title": "Is Glenn Schumann coaching in the Peach Bowl? Latest on new FSU coach",
+          "url": "https://sports.yahoo.com/college-football/articles/glenn-schumann-coaching-peach-bowl-122626698.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Raylen Wilson wants to get the ending right as Glenn Schumann heads to Tallahassee",
+          "url": "https://www.dawgnation.com/football/raylen-wilson-hopes-he-can-send-glenn-schumann-tallahassee-with-happy-ending/WLBTTYU3NZFCPGDI4JX3CFTRO4/",
+          "source": "DawgNation"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "york city vs salford city",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "York City v Salford City: League Two stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cmz99e4kv2k3t",
+          "source": "BBC"
+        },
+        {
+          "title": "Match Preview | Salford City (H) | Friday 1st January",
+          "url": "https://www.yorkcityfootballclub.co.uk/news/2026/december/31/match-preview-salford-city-h-friday-1st-january/",
+          "source": "York City FC"
+        },
+        {
+          "title": "York City vs Salford City Fc: Lineups, Prediction, Betting Tips & Odds",
+          "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20270101-york-city-vs-salford-city-fc-predictions-bet-builder-tips-lineups-odds",
+          "source": "Oddschecker"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "rochdale vs chesterfield",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Rochdale v Chesterfield: League Two stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cqy77gvnm2jjt",
+          "source": "BBC"
+        },
+        {
+          "title": "Rochdale vs Chesterfield: Lineups, Prediction, Betting Tips & Odds",
+          "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20270101-rochdale-vs-chesterfield-predictions-bet-builder-tips-lineups-odds",
+          "source": "Oddschecker"
+        },
+        {
+          "title": "Refwatch - Rochdale v Chesterfield",
+          "url": "https://www.fansnetwork.co.uk/members/rochdale/news/67559/",
+          "source": "FansNetwork.co.uk"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "wigan athletic vs bradford city",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Wigan Athletic v Bradford City: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cv5yye974zg2t",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Wigan Athletic vs Bradford City - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/wigan-athletic/league-one-promotion-race/preview/wigan-vs-bradford-prediction-team-news-lineups_612100.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Wigan vs Bradford Prediction, Betting Tips, Lineups & Odds | 01 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/wigan-vs-bradford-prediction-lineups-odds-2027-01-01/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "accrington stanley vs shrewsbury",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Accrington Stanley v Shrewsbury Town: League Two stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/crjeexzl1pvpt",
+          "source": "BBC"
+        },
+        {
+          "title": "Accrington vs Shrewsbury: Lineups, Prediction, Betting Tips & Odds",
+          "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20270101-accrington-vs-shrewsbury-predictions-bet-builder-tips-lineups-odds",
+          "source": "Oddschecker"
+        },
+        {
+          "title": "What channel is Accrington v Shrewsbury League Two match on? TV coverage, live stream and kick-off time",
+          "url": "https://www.radiotimes.com/tv/sport/football/accrington-shrewsbury-league-two-2026-27-preview/",
+          "source": "Radio Times"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "reading vs mk dons",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Reading v MK Dons: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cvn00y9zkp7dt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Reading vs MK Dons - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/reading/preview/reading-vs-mk-dons-prediction-team-news-lineups_612107.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Reading - Milton Keynes Dons Live - League One: Football Scores & Highlights - 01/01/2027",
+          "url": "https://www.tntsports.co.uk/football/league-one/2026-2027/reading-milton-keynes-dons_mtc21886672/live.shtml",
+          "source": "TNT Sports"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "barnsley vs notts county",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Barnsley v Notts County: League One stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c64ggxe8475nt",
+          "source": "BBC"
+        },
+        {
+          "title": "Preview: Barnsley vs Notts County - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/barnsley/preview/barnsley-vs-notts-county-prediction-team-news-lineups_612094.html",
+          "source": "Sports Mole"
+        },
+        {
+          "title": "Barnsley FC v Notts County: Boss eyes hat-trick as transfer window speculation starts",
+          "url": "https://www.yorkshirepost.co.uk/sport/football/barnsley-fc-v-notts-county-daniel-stendel-eyes-hat-trick-as-january-transfer-window-speculation-starts-9534433",
+          "source": "Yorkshire Post"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "walsall vs cheltenham",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Walsall v Cheltenham Town: League Two stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/c6wyy7wq1zd8t",
+          "source": "BBC"
+        },
+        {
+          "title": "Walsall vs Cheltenham: Lineups, Prediction, Betting Tips & Odds",
+          "url": "https://www.oddschecker.com/tips/football/english-league-two/cng101-20270101-walsall-vs-cheltenham-predictions-bet-builder-tips-lineups-odds",
+          "source": "Oddschecker"
+        },
+        {
+          "title": "Match Preview: v Cheltenham Town (H)",
+          "url": "https://www.bescotbanter.net/2026/12/match-preview-v-cheltenham-town-h.html",
+          "source": "Bescot Banter"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "newport county vs barnet",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Newport County v Barnet: League Two stats & head-to-head",
+          "url": "https://www.bbc.co.uk/sport/football/live/cmlyyek8nznlt",
+          "source": "BBC"
+        },
+        {
+          "title": "Hayden Mullins | “Hopefully we can exploit some areas and some gaps that they leave open.”",
+          "url": "https://www.newport-county.co.uk/news/hayden-mullins-hopefully-we-can-exploit-some-areas-and-some-gaps-they-leave-open",
+          "source": "Newport County"
+        },
+        {
+          "title": "Newport County news: Exiles ready for League Two leaders Barnet",
+          "url": "https://www.bbc.com/sport/football/articles/cmqxx4ye89qlo",
+          "source": "BBC"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "league 2",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "League Two table forecasted with York City, Rotherham United, Chesterfield, Salford City & Gillingham verdicts",
+          "url": "https://www.yorkshirepost.co.uk/sport/football/league-two-table-forecasted-york-city-rotherham-united-chesterfield-salford-city-gillingham-9532922",
+          "source": "Yorkshire Post"
+        },
+        {
+          "title": "Sky Bet League Two results, table & stats",
+          "url": "https://www.efl.com/news/2026/december/30/sky-bet-league-two-results--table---stats/",
+          "source": "EFL"
+        },
+        {
+          "title": "League Two round-up - York City drop one place following Fleetwood draw",
+          "url": "https://www.yorkpress.co.uk/sport/26853292.league-two-round-up-late-drama-division-table-hots/",
+          "source": "The York Press"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "john goodman",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "John Goodman, 74, Lost 200 Pounds on an Ancient Diet Tied to 23% Lower Dementia Risk",
+          "url": "https://www.mensjournal.com/news/john-goodman-74-lost-200-pounds-on-an-ancient-diet-tied-to-23-lower-dementia-risk",
+          "source": "Men's Journal"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "british royal family 2027 challenges",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "The Royal Family Face a Big Danger in 2027, Per Royal Author",
+          "url": "https://www.marieclaire.com/celebrity/royals/royal-family-biggest-danger-2027-princess-kate-prince-william-king-charles/",
+          "source": "Marie Claire"
+        },
+        {
+          "title": "What It Means for the Royal Family That Princess Diana’s Story Will Take Center Stage in 2027",
+          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/means-royal-family-princess-diana-120000578.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Let’s Survey All the Royal Jewels That Will Be Sparkling in 2027",
+          "url": "https://www.thecourtjeweller.com/2027/01/lets-survey-all-the-royal-jewels-that-will-be-sparkling-in-2027.html",
+          "source": "The Court Jeweller"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "robinio vaz",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+          "url": "https://www.espn.com.au/football/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+          "source": "ESPN"
+        },
+        {
+          "title": "\"I don't know where he is\" - Hull City boss Sergej Jakirovic slams AWOL striker after 13-DAYS disappearance",
+          "url": "https://www.goal.com/en-au/news/hull-city-sergej-jakirovic-robinio-vaz-awol-13-days/blt71c314f54daac08a",
+          "source": "Goal.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "ashley judd",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Ashley Judd Marks 20 Years of Sobriety: ‘Recovery from the Family Disease of Alcoholism’",
+          "url": "https://people.com/ashley-judd-celebrates-20-years-recovery-from-family-disease-alcoholism-12432049",
+          "source": "People.com"
+        },
+        {
+          "title": "Ashley Judd celebrates 20 years of sobriety: ‘What a gift it is’",
+          "url": "https://ew.com/ashley-judd-celebrates-20-years-of-sobriety-12432083",
+          "source": "Entertainment Weekly"
+        },
+        {
+          "title": "Ashley Judd Marks 20 Years of Sobriety, Recovery From \"Family Disease\" of Alcoholism",
+          "url": "https://www.eonline.com/news/1439179/ashley-judd-sober-20-years-from-family-disease-of-alcoholism",
+          "source": "E! News"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "bevon jacobs",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "PSL 12: Quetta Gladiators Retain Bevon Jacobs, Who Scored Two-Thirds of Last Season’s Runs in Boundaries",
+          "url": "https://www.urdupoint.com/en/sports/quetta-gladiators-retain-bevon-jacobs-psl-12-2324499.html",
+          "source": "UrduPoint"
+        },
+        {
+          "title": "Quetta Gladiators land Ferguson, Hasaranga and Sutherland for PSL 12",
+          "url": "https://en.dailypakistan.com.pk/30-Dec-2026/quetta-gladiators-land-ferguson-hasaranga-and-sutherland-for-psl-12",
+          "source": "Daily Pakistan"
+        },
+        {
+          "title": "PSL 12: Quetta Gladiators retain Bevon Jacobs",
+          "url": "https://dailyausaf.com/en/sports/psl-12-quetta-gladiators-retain-bevon-jacobs/",
+          "source": "Daily Ausaf"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "fireworks perth tonight",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Perth New Year’s Eve 2027: Fireworks draw thousands to CBD as revellers celebrate",
+          "url": "https://thewest.com.au/news/perth/perth-new-years-eve-2027-fireworks-draw-thousands-to-cbd-as-revellers-celebrate-c-23356357",
+          "source": "The West Australian"
+        },
+        {
+          "title": "Perth Fireworks Tonight: New Year’s Eve 2026 Times & Locations",
+          "url": "https://soperth.com.au/perthnews/perth-new-years-eve-fireworks-2026-2027-139899",
+          "source": "So Perth"
+        },
+        {
+          "title": "Perth counting down to 2027",
+          "url": "https://www.theage.com.au/national/perth-counting-down-to-2027-20261231-p61pl1.html",
+          "source": "The Age"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "coronation street coronation street",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Coronation Street lines up emotional 2027 scenes for Kit and Sally",
+          "url": "https://www.digitalspy.com/soaps/coronation-street/a74752960/coronation-street-spoilers-kit-sally-2027-scenes/",
+          "source": "Digital Spy"
+        },
+        {
+          "title": "Coronation Street boss reveals how long you have to wait to see the end of Ross",
+          "url": "https://metro.co.uk/2027/01/01/coronation-street-boss-reveals-long-wait-see-end-ross-29865354/",
+          "source": "Metro.co.uk"
+        },
+        {
+          "title": "Coronation Street reveals details of Ross Wilkes' downfall as characters team up and comeback confirmed",
+          "url": "https://www.manchestereveningnews.co.uk/news/tv/coronation-street-reveals-details-ross-35120273",
+          "source": "Manchester Evening News"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "stellantis",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Stellantis reassures Kaulig Racing of commitment to NASCAR",
+          "url": "https://www.jayski.com/2027/01/01/stellantis-reassures-kaulig-racing-of-commitment-to-nascar/",
+          "source": "Jayski"
+        },
+        {
+          "title": "Dodge’s NASCAR Future Gets Major Update Amid Stellantis Motorsports Cuts",
+          "url": "https://sports.yahoo.com/nascar/articles/dodge-nascar-future-gets-major-120000780.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "\"Nothing to Do With NASCAR\": Matt Kaulig Addresses Stellantis' Cuts Amid Dodge's Cup Return",
+          "url": "https://www.newsbreak.com/essentially-sports-363861119/5101570894882-nothing-to-do-with-nascar-matt-kaulig-addresses-stellantis-cuts-amid-dodge-s-cup-return",
+          "source": "NewsBreak: Local News & Alerts"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "howard lutnick",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Howard Lutnick now says TikTok ‘inadvertently’ tried to send cash to his agency after scrutiny into Trump’s DC projects",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/lutnick-tiktok-settlement-trump-construction-projects-b3110828.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Lutnick says Commerce Department never received TikTok settlement funds",
+          "url": "https://thehill.com/homenews/administration/6309811-lutnick-denies-tiktok-settlement-funds-received/",
+          "source": "The Hill"
+        },
+        {
+          "title": "Senate Democrats press Lutnick for details on TikTok settlement",
+          "url": "https://www.ms.now/news/news-analysis/lutnick-tiktok-settlement-musk-spacex-cuba-polymarket",
+          "source": "MS NOW"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "bbl table",
+      "traffic": 100,
       "news": [
         {
           "title": "Stokes' all-round show takes Adelaide Strikers to the top",
@@ -41,14 +866,14 @@
           "source": "Cricinfo"
         },
         {
-          "title": "Adelaide Strikers name squad for New Year's Eve blockbuster",
-          "url": "https://www.adelaidestrikers.com.au/news/4629371/adelaide-strikers-name-squad-for-new-years-eve-blockbuster",
-          "source": "Adelaide Strikers"
+          "title": "Superstar Stokes jumps into 'best-ever' BBL buy contention with Stars demolition",
+          "url": "https://www.foxsports.com.au/en-AU/news/cricket/strikers-vs-stars-big-bash-league-new-years-eve-kerry-okeeffe-commentary-scores-match-report-live-blog-news/1fxi87662e3ws1djfopwqyu5it",
+          "source": "Fox Sports"
         },
         {
-          "title": "Stokes shines in NYE masterclass",
-          "url": "https://www.theaustralian.com.au/sport/cricket/stokes-shines-in-nye-masterclass/video/e940b3aaebc1dcc348423bd1e6e4792c",
-          "source": "The Australian"
+          "title": "Ben Stokes slams 1st BBL half-century in nearly 12 years | Stokes' innings included 5 fours & 1 six | Inshorts",
+          "url": "https://inshorts.com/en/news/ben-stokes-slams-1st-bbl-half-century-in-nearly-12-years-1798716500363",
+          "source": "Inshorts"
         }
       ],
       "geos": [
@@ -56,764 +881,17 @@
       ]
     },
     {
-      "title": "western sydney wanderers fc vs macarthur",
-      "traffic": 2000,
+      "title": "tim robinson cricket",
+      "traffic": 100,
       "news": [
         {
-          "title": "Western Sydney Wanderers vs Macarthur Prediction, Betting Tips, Lineups & Odds | 01 Jan 2027",
-          "url": "https://www.sportsgambler.com/betting-tips/football/western-sydney-wanderers-vs-macarthur-prediction-lineups-odds-2027-01-01/",
-          "source": "Sportsgambler"
-        },
-        {
-          "title": "Ins and Outs MW 10: Teams are in for Monday night clash at Allianz",
-          "url": "https://aleagues.com.au/news/ins-and-outs-mw-10-teams-are-in-for-monday-night-clash-at-allianz/",
-          "source": "A-Leagues"
-        },
-        {
-          "title": "Bulls End 2026 With a Point",
-          "url": "https://macarthurfc.com.au/news/bulls-end-2026-with-a-point/",
-          "source": "Macarthur FC"
+          "title": "Watch: Tim Robinson flies through the air to pull off an incredible one-handed diving catch in BBL",
+          "url": "https://m.dailyhunt.in/news/india/english/cricket+addictor+english-epaper-cricaden/watch+tim+robinson+flies+through+the+air+to+pull+off+an+incredible+onehanded+diving+catch+in+bbl-newsid-n738321021",
+          "source": "Dailyhunt"
         }
       ],
       "geos": [
         "AU"
-      ]
-    },
-    {
-      "title": "west coast new years countdown",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Where to watch the California New Year's countdown live, and which midnight shows the storm canceled",
-          "url": "https://www.nacionale.com/en/articles/california-new-years-countdown-live-where-to-watch-pacific-midnight-2027-la-sf-fireworks",
-          "source": "Nacionale"
-        },
-        {
-          "title": "WATCH LIVE: Ring in '27 on the Las Vegas Strip with Channel 13",
-          "url": "https://www.ktnv.com/news/watch-live-ring-in-27-on-the-las-vegas-strip-with-channel-13",
-          "source": "KTNV Las Vegas"
-        },
-        {
-          "title": "New Year’s Eve in Las Vegas: Know before you go",
-          "url": "https://www.fox5vegas.com/2026/12/30/new-years-eve-las-vegas-know-before-you-go/",
-          "source": "FOX5 Vegas"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "january",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "The men's footballers who could be on the move in January",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
-          "source": "BBC"
-        },
-        {
-          "title": "Men’s transfer window January 2027: all deals from Europe’s top five leagues",
-          "url": "https://www.theguardian.com/football/ng-interactive/2026/dec/28/mens-transfer-window-january-2027-all-deals-from-europes-top-five-leagues",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Ten transfers to look out for in January",
-          "url": "https://www.telegraph.co.uk/football/2026/12/31/ten-transfers-to-look-out-for-in-january/",
-          "source": "The Telegraph"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "hur vs hea",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Brisbane Heat v Hobart Hurricanes: match preview",
-          "url": "https://www.cricket.com.au/news/4629640/big-bash-league-bbl16-match-preview-brisbane-heat-hobart-hurricanes-the-gabba-team-news-how-to-watch-broadcast-get-tickets-predicted-xi",
-          "source": "cricket.com.au"
-        },
-        {
-          "title": "New Year’s Day squads, Lynn out, Khawaja returns, AT backs Donald",
-          "url": "https://honeyball.com.au/2026/12/31/new-years-day-squads-lynn-out-khawaja-returns-at-backs-donald/",
-          "source": "Honeyball"
-        },
-        {
-          "title": "HEA vs HUR Dream11 Prediction, Match 20, Big Bash League 2026-27 Fantasy Cricket Tips, Playing XI, Pitch Report & Injury Updates",
-          "url": "https://www.crictracker.com/fantasy-cricket-tips/dream11-hea-vs-hur-dream11-prediction-match-20-big-bash-league-2026-27-fantasy-cricket-tips-playing-xi-pitch-report-injury-updates/",
-          "source": "CricTracker"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "saving challenge 2027",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "€2,600 by next Christmas? Seven money-saving challenges to try in 2027",
-          "url": "https://www.independent.ie/business/money/2600-by-next-christmas-seven-money-saving-challenges-to-try-in-2027/a/166620590.html",
-          "source": "Irish Independent"
-        },
-        {
-          "title": "Popular Martin Lewis-backed 1p savings challenge returns with 2027 rule change",
-          "url": "https://www.independent.co.uk/news/uk/home-news/monzo-1p-savings-challenge-2027-martin-lewis-b3108084.html",
-          "source": "The Independent"
-        },
-        {
-          "title": "Four simple ways to boost your bank balance and max out your money in 2027",
-          "url": "https://www.thesun.co.uk/money/41575585/sun-savers-boost-bank-balance-money-2027/",
-          "source": "The Sun"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "matt richardson",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Comedian claims David Walliams chatted his wife up right beside him",
-          "url": "https://metro.co.uk/2026/12/31/comedian-claims-david-walliams-chatted-up-wife-right-beside-29867880/",
-          "source": "Metro.co.uk"
-        },
-        {
-          "title": "Comedian claims David Walliams tried to chat up his now-wife - after dating his ex",
-          "url": "https://www.mirror.co.uk/3am/celebrity-news/matt-richardson-david-walliams-wife-38023938",
-          "source": "The Mirror"
-        },
-        {
-          "title": "Matt Richardson Says David Walliams Approached His Wife at Dinner",
-          "url": "https://beritajejaring.co.id/en/richardson-walliams-dinner-incident",
-          "source": "BeritaJejaring.co.id"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "uk visa policy shifts 2027",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Brits visiting Portugal to pay €20 for new EU travel permit",
-          "url": "https://www.theportugalnews.com/news/2026-12-29/brits-visiting-portugal-to-pay-20-for-new-eu-travel-permit/1137517",
-          "source": "The Portugal News"
-        },
-        {
-          "title": "ETIAS update: EU travel authorisation scheme set to launch spring 2027",
-          "url": "https://www.connexionfrance.com/transport/etias-update-eu-travel-authorisation-scheme-set-to-launch-spring-2027/837708",
-          "source": "The Connexion"
-        },
-        {
-          "title": "All Brits to need new £17 travel document to visit Europe next year - or face being BANNED from flights",
-          "url": "https://www.thesun.co.uk/travel/41558241/brits-new-eu-travel-requirement-etias-europe/",
-          "source": "The Sun"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "edmonton weather",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Alberta drivers prepare for a coating of snow to end the year",
-          "url": "https://www.theweathernetwork.com/en/news/weather/forecasts/alberta-drivers-prepare-for-a-coating-of-snow-to-end-the-year",
-          "source": "The Weather Network"
-        },
-        {
-          "title": "New Year’s forecast: What to expect in Canada’s major cities",
-          "url": "https://www.ctvnews.ca/climate-and-environment/article/new-years-forecast-what-to-expect-in-canadas-major-cities/",
-          "source": "CTV News"
-        },
-        {
-          "title": "Auld Lang Snow: Edmonton’s New Year’s Eve snowfall to be followed by sun, wind",
-          "url": "https://edmontonjournal.com/news/edmonton-new-year-snowfall/",
-          "source": "Edmonton Journal"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "hometown heroes",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Hometown Heroes go 'above and beyond'",
-          "url": "https://www.newbernsj.com/news/business/hometown-heroes-go-above-and-beyond/article_fefd927b-7d02-5e47-9a1f-0639977c0bc5.html",
-          "source": "New Bern Sun Journal"
-        },
-        {
-          "title": "Pine Knoll Shores cop recognized for stopping cross-country theft",
-          "url": "https://www.yahoo.com/news/articles/pine-knoll-shores-cop-recognized-140235769.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Hackensack Resident Sylvia Brown Awarded as Fifth District Hometown Hero",
-          "url": "https://www.tapinto.net/towns/hackensack/sections/citizen-spotlight/articles/hackensack-resident-sylvia-brown-awarded-as-fifth-district-hometown-hero",
-          "source": "TAPinto"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "alicia keys",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Alicia Keys to Return as Host for the Third Time at the 2027 Grammys",
-          "url": "https://people.com/alicia-keys-to-host-2027-grammys-12434963",
-          "source": "People.com"
-        },
-        {
-          "title": "Alicia Keys Returns To Host 2027 Grammys On ABC",
-          "url": "https://deadline.com/2026/12/alicia-keys-host-2027-grammys-1237260894/",
-          "source": "Deadline"
-        },
-        {
-          "title": "Third time's the charm: Alicia Keys to return to host Grammys",
-          "url": "https://www.10tv.com/article/news/nation-world/alicia-keys-return-host-grammys/507-6badfed3-7fbc-48b2-917c-31f6318a106d",
-          "source": "10TV"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "what day is it",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "'Twixmas' phenomenon: Details behind the post-holiday slump",
-          "url": "https://www.foxnews.com/video/6410311311112",
-          "source": "Fox News"
-        },
-        {
-          "title": "70 Hilarious Tweets For Anyone Stuck In Purgatory Between Christmas And New Year",
-          "url": "https://www.aol.com/articles/70-hilarious-tweets-anyone-stuck-170302000.html",
-          "source": "AOL.com"
-        },
-        {
-          "title": "Why the period between Christmas and New Year leaves you confused",
-          "url": "https://www.dailymail.com/sciencetech/article-16399457/Christmas-New-Year-feeling-sorts-science.html",
-          "source": "Daily Mail"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "jackjumpers vs wildcats",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "JackJumpers vs Wildcats Prediction & Tips: NBL27 Round 15",
-          "url": "https://www.beforeyoubet.com.au/jackjumpers-vs-wildcats-prediction-tips-nbl27-round-15",
-          "source": "Before You Bet"
-        },
-        {
-          "title": "Perth Wildcats Team Update | 31 December",
-          "url": "https://www.wildcats.com.au/news/perth-wildcats-team-update-31-december",
-          "source": "Perth Wildcats"
-        },
-        {
-          "title": "Rillie forced into yet another Wildcats shake-up",
-          "url": "https://nbl.com.au/news/perth-wildcats-brandon-knight-injury-jackjumpers-slow-starts",
-          "source": "NBL Australia"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "big bash tonight",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Which Country Stars Are Performing During CBS’ ‘Nashville’s Big Bash’ 2027? The Full Lineup",
-          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/which-country-stars-are-performing-during-cbs-nashvilles-big-bash-2027-see-the-lineup/",
-          "source": "Forbes"
-        },
-        {
-          "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-new-years-eve-live-nashvilles-big-bash-2027-cbs-free-1236787515/",
-          "source": "The Hollywood Reporter"
-        },
-        {
-          "title": "LIVE🔴 Watch Nashville ring in 2027 at the Big Bash",
-          "url": "https://www.wsmv.com/2027/01/01/live-watch-nashville-ring-2027-big-bash/",
-          "source": "WSMV"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "fine",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Caravanners and homeowners who ignore new rules could be hit with $863 fine",
-          "url": "https://au.news.yahoo.com/caravanners-and-homeowners-who-ignore-new-rules-could-be-hit-with-863-fine-042200217.html",
-          "source": "Yahoo News Australia"
-        },
-        {
-          "title": "Every Queensland home must meet new smoke alarm rules from Friday",
-          "url": "https://gcnews.com.au/every-queensland-home-must-meet-new-smoke-alarm-rules-from-friday/",
-          "source": "Glasshouse Country & Maleny News"
-        },
-        {
-          "title": "Coca-Cola Europacific worker loses unfair dismissal claim after ‘corporate fictions’ fine refusal",
-          "url": "https://onnotice.com.au/news/coca-cola-europacific-worker-loses-unfair-dismissal-claim/",
-          "source": "onnotice.com.au"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "samsung galaxy s27 ultra",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Report: Samsung will unveil the Galaxy S27 series on February 17 - GSMArena.com news",
-          "url": "https://www.gsmarena.com/report_samsung_will_unveil_the_galaxy_s27_series_on_february_17_-news-76116.php",
-          "source": "GSMArena.com"
-        },
-        {
-          "title": "Galaxy S27 Ultra vs S25 Ultra: Here’s Everything That’s Changing",
-          "url": "https://sammyguru.com/galaxy-s27-ultra-vs-galaxy-s25-ultra/",
-          "source": "SammyGuru"
-        },
-        {
-          "title": "New leak confirms Galaxy S27, S27+, S27 Pro, and S27 Ultra specs - GSMArena.com news",
-          "url": "https://www.gsmarena.com/new_leak_confirms_galaxy_s27_s27_s27_pro_and_s27_ultra_specs-news-76060.php",
-          "source": "GSMArena.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "the walking dead",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Walking Dead spin-off hailed as \"rather excellent\" is coming to Netflix in the UK",
-          "url": "https://www.digitalspy.com/tv/ustv/a74816438/fear-the-walking-dead-coming-netflix-uk/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "AMC Plus Adds All 11 Seasons of The Walking Dead",
-          "url": "https://cwibc.co.id/en/walking-dead-amc-plus-library",
-          "source": "cwibc.co.id"
-        },
-        {
-          "title": "January Is Going to be a Good Month for Walking Dead Fans With Netflix",
-          "url": "https://comicbook.com/the-walking-dead/news/january-is-going-to-be-a-good-month-for-walking-dead-fans-with-netflix/",
-          "source": "ComicBook.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "adam sandler",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Third Eye Blind’s Stephan Jenkins recalls a wild 1999 Hollywood Hills party that might have been at Adam...",
-          "url": "https://www.miamiherald.com/entertainment/article318799530.html",
-          "source": "Miami Herald"
-        },
-        {
-          "title": "Third Eye Blind Gives 90s Kids a Dose of Nostalgia on New Year’s Eve",
-          "url": "https://www.vice.com/en/article/third-eye-blind-gives-90s-kids-a-dose-of-nostalgia-on-new-years-eve/",
-          "source": "VICE"
-        },
-        {
-          "title": "Third Eye Blind Rings in 2027 Like It’s 1997 With a Nostalgic New Year’s Eve Performance",
-          "url": "https://americansongwriter.com/third-eye-blind-rings-in-2027-like-its-1997-with-a-nostalgic-new-years-eve-performance/",
-          "source": "American Songwriter"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "new home",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "BBC launches BBC Thrive - your new home for fitness, nutrition and wellbeing content",
-          "url": "https://www.bbc.com/sport/articles/cmd77vznd8eeo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-          "source": "BBC"
-        },
-        {
-          "title": "A new home for Rim Country seniors is almost ready",
-          "url": "https://www.paysonroundup.com/news/a-new-home-for-rim-country-seniors-is-almost-ready/article_be1e6f46-696f-45d2-a295-e66e64e35954.html",
-          "source": "paysonroundup.com"
-        },
-        {
-          "title": "Braves Sign Robinson Pina To Minor League Deal",
-          "url": "https://www.mlbtraderumors.com/2026/12/braves-sign-robinson-pina-to-minor-league-deal.html",
-          "source": "MLB Trade Rumors"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "καιρόσ",
-      "traffic": 200,
-      "news": [],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "super bowl 2027",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Ranking Super Bowl LXI Contenders In Tiers Approaching End of 2026 NFL Regular Season",
-          "url": "https://bleacherreport.com/articles/25549916-ranking-super-bowl-lxi-contenders-tiers-approaching-end-2026-nfl-regular-season",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "Supercomputer predicts who will win 2027 Super Bowl ahead of Week 17",
-          "url": "https://uk.sports.yahoo.com/news/supercomputer-predicts-win-2027-super-101500043.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Updated Super Bowl odds before Week 17: Who to buy, who to sell and what Week 16 changed",
-          "url": "https://www.foxnews.com/outkick-betting/updated-super-bowl-odds-week-17-who-buy-who-sell-what-week-16-changed",
-          "source": "Fox News"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "the twin netflix",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "The Twin review – double Jamie Dornan makes for irresistible fun",
-          "url": "https://www.theguardian.com/tv-and-radio/2027/jan/01/the-twin-review-double-jamie-dornan-makes-for-irresistible-fun",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Jamie Dornan’s (Very) R-Rated 6-Part Thriller Officially Hits Netflix Tomorrow",
-          "url": "https://collider.com/jamie-dornan-the-twin-netflix-premiere-date/",
-          "source": "Collider"
-        },
-        {
-          "title": "San Junipero Star Mackenzie Davis Faces A Dangerous Love Triangle In Netflix’s The Twin",
-          "url": "https://soaplandtv.co.uk/article/san-junipero-star-mackenzie-davis-faces-a-dangerous-love-triangle-in-netflixs-the-twin",
-          "source": "SoaplandTV"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "encryption",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms",
-          "url": "https://www.afr.com/politics/federal/top-cyber-spy-agency-issues-rare-ai-threat-warning-to-business-20270101-p61pmb",
-          "source": "AFR"
-        },
-        {
-          "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
-          "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
-          "source": "The Register"
-        },
-        {
-          "title": "NSA identifies vulnerable cryptographic algorithms",
-          "url": "https://www.itnews.com.au/news/nsa-identifies-vulnerablecryptographic-algorithms-631301",
-          "source": "iTnews"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "josh brown",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "Palantir Stock Is Roaring. Here’s How High It Can Go in 2027.",
-          "url": "https://www.barchart.com/story/news/9384145/palantir-stock-is-roaring-heres-how-high-it-can-go-in-2027",
-          "source": "Barchart.com"
-        },
-        {
-          "title": "Palantir (PLTR) Stock Could Be 30% Overvalued Despite Pentagon Drone AI Win",
-          "url": "https://simplywall.st/stocks/us/software/nasdaq-pltr/palantir-technologies/news/palantir-pltr-stock-could-be-30-overvalued-despite-pentagon",
-          "source": "Simply Wall St"
-        },
-        {
-          "title": "Palantir's Stock Is Back Where It Started 2026. Its Business Isn't.",
-          "url": "https://www.fool.com/investing/2026/12/19/palantir-stock-back-where-it-started-2026-business-isnt/",
-          "source": "The Motley Fool"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "canelo",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "From Canelo Alvarez to Jaime Munguia, who are the big super-middleweight winners from 2026?",
-          "url": "https://www.dazn.com/en-US/news/boxing/2026-super-middleweight-winners-canelo-munguia-iglesias-sheeraz-martinez/1ueb7yntnjc5q1gzd7v6893615",
-          "source": "DAZN"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "dui checkpoints",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Huntsville police announce possible New Year’s Eve DUI checkpoint locations",
-          "url": "https://www.waff.com/2026/12/31/huntsville-police-announce-possible-new-years-eve-dui-checkpoint-locations/",
-          "source": "WAFF"
-        },
-        {
-          "title": "Huntsville police step up New Year’s Eve DUI checkpoints",
-          "url": "https://whnt.com/news/huntsville/huntsville-police-new-years-eve-dui-checkpoints/",
-          "source": "WHNT.com"
-        },
-        {
-          "title": "HPD Encourages Safe Driving on New Years | Dec. 31, 2026 | News 19 at 6 p.m.",
-          "url": "https://www.yahoo.com/news/videos/hpd-encourages-safe-driving-years-001231541.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "non emergency number",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Here’s where to call on New Year’s Eve if you have complaints about fireworks, noise",
-          "url": "https://www.yahoo.com/news/articles/where-call-eve-complaints-fireworks-220534213.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Sedgwick County to activate non-emergency line for New Year’s Eve",
-          "url": "https://www.kwch.com/video/2026/12/31/sedgwick-county-activate-non-emergency-line-new-years-eve/",
-          "source": "KWCH"
-        },
-        {
-          "title": "Sedgwick County to activate non-emergency line on New Year’s Eve",
-          "url": "https://www.ksn.com/news/local/sedgwick-county-to-activate-non-emergency-line-on-new-years-eve/",
-          "source": "KSN-TV"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "time count down",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "New Year travels around the world in 26 hours: Some countries have not yet transitioned to 2027",
-          "url": "https://modern.az/en/world/863424/new-year-travels-around-the-world-in-26-hours-some-countries-have-not-yet-transitioned-to-2027/",
-          "source": "Modern.az"
-        },
-        {
-          "title": "2026 Countdown to 2027 - When US Cities Reach Midnight and Who Celebrates Last",
-          "url": "https://aktualita.co/en/world/2026-countdown-to-2027-us-time-zones",
-          "source": "Aktualita.co"
-        },
-        {
-          "title": "The last places in the world to welcome the new year 2027.",
-          "url": "https://www.vietnam.vn/en/nhung-vung-dat-cuoi-cung-tren-the-gioi-don-nam-moi-2027",
-          "source": "Vietnam.vn"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "p valley season 3",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "P-Valley Cast: Who Plays Who in Season 3 on Starz",
-          "url": "https://adigitalboom.com/culture/p-valley-cast/",
-          "source": "Digital Boom"
-        },
-        {
-          "title": "P-Valley Season 3: Episodes, Finale and Where to Watch",
-          "url": "https://adigitalboom.com/culture/p-valley-season-3/",
-          "source": "Digital Boom"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "what not to do on new years day",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "13 Unlucky Foods You Should Avoid Eating on New Year's Day",
-          "url": "https://www.mentalfloss.com/food/unlucky-foods-avoid-eating-new-year-s-day",
-          "source": "Mental Floss"
-        },
-        {
-          "title": "‘Bad luck’ may be coming if you do these six common things on January 1",
-          "url": "https://www.express.co.uk/life-style/life/2278233/new-years-day-superstitions",
-          "source": "Daily Express"
-        },
-        {
-          "title": "Avoid lobster, wear yellow panties on Jan. 1 for a lucky 2027",
-          "url": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
-          "source": "USA Today"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "ttc",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "The TTC is discovering the high cost of firing a CEO",
-          "url": "https://financialpost.com/work/ttc-discovering-high-cost-firing-ceo/",
-          "source": "Financial Post"
-        },
-        {
-          "title": "The TTC is discovering the high cost of firing a CEO",
-          "url": "https://ca.finance.yahoo.com/news/ttc-discovering-high-cost-firing-110000984.html",
-          "source": "Yahoo! Finance Canada"
-        },
-        {
-          "title": "Free New Year’s Eve rides being offered on GO, TTC, UP Express",
-          "url": "https://www.cp24.com/local/toronto/2026/12/29/free-new-years-eve-rides-being-offered-on-go-ttc-up-express/",
-          "source": "CP24"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "cryptography",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-          "source": "National Security Agency (NSA) (.gov)"
-        },
-        {
-          "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-          "url": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
-          "url": "https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/",
-          "source": "Reuters"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "time zones",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Photos: Celebrating the countdown to 2027 from across the country",
-          "url": "https://www.8newsnow.com/nyecoasttocoast/photos-celebrating-the-countdown-to-2027-from-across-the-country/",
-          "source": "KLAS 8 News Now"
-        },
-        {
-          "title": "New Year’s Eve 2027: NewsNation celebrates across 4 time zones",
-          "url": "https://www.newsnationnow.com/entertainment-news/new-years-eve-2027-newsnation-celebrates/",
-          "source": "NewsNation"
-        },
-        {
-          "title": "Join Mario Lopez in the New Year’s Eve speakeasy during Coast-to-Coast Countdown to 2027",
-          "url": "https://ktla.com/nyecoasttocoast/join-mario-lopez-in-the-new-years-eve-speakeasy-during-coast-to-coast-countdown-to-2027/",
-          "source": "KTLA"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "cher",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Cher's Revenge Dress At The 1986 Oscars Stunned The World, But Her Confidence Made It Iconic",
-          "url": "https://www.glam.com/2360493/cher-revenge-dress-1986-oscars-confidence-iconic/",
-          "source": "Glam"
-        },
-        {
-          "title": "Cher Defies Oscar Critics With Her Iconic 1986 Bob Mackie Look",
-          "url": "https://www.limapagi.id/en/cher-1986-oscar-revenge-dress",
-          "source": "Limapagi"
-        },
-        {
-          "title": "Cher Challenges Oscar Critics With Bob Mackie Outfit",
-          "url": "https://cwibc.co.id/en/cher-bob-mackie-oscar-outfit",
-          "source": "cwibc.co.id"
-        }
-      ],
-      "geos": [
-        "CA"
       ]
     }
   ]
