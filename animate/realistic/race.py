@@ -3,7 +3,7 @@ render.py hands it a scene.json with a "race" (made by src/datarace.ts):
   {"fps", "frames", "items": [{"id", "color", "look"}], "values": [[one per item] per frame], "max": the tallest number}
 A value from -1 to 0 is a tower that is still coming up through the slab, before its first real number.
 The camera never moves, so each frame is only the band of the picture the towers can reach (BAND), and one whole picture
-(01-0000.jpg) gives the rest. race-info.json says where the labels go. How to describe a tower: animate/data-race/SKILL.md."""
+(01-0000.jpg, with a spare from a second machine in 02-0000.jpg) gives the rest. race-info.json says where the labels go. How to describe a tower: animate/data-race/SKILL.md."""
 import sys,os,json,time
 from kit import *
 from world import World
@@ -256,7 +256,7 @@ def main(J,out,w,spp,fr):
     print('BUILD',round(time.time()-T0,1),'s',len(D.objects),'objects',flush=True); bad=0
     def shoot(name): t=time.time(); q.filepath=os.path.abspath(f'{out}/{name}.jpg'); bpy.ops.render.render(write_still=True); print('FRAME',name,round(time.time()-t,1),flush=True)
     if not os.environ.get('WHOLE'):
-        if part<2: r.frame(0); shoot('01-0000')
+        if part<2: r.frame(0); shoot(f'0{part+1}-0000')      # never one name for both: the downloads would mix into one broken picture
         q.use_border=q.use_crop_to_border=True; q.border_min_x,q.border_max_x=0,1; q.border_min_y,q.border_max_y=1-BAND[1]/1920,1-BAND[0]/1920
         for o in D.objects:      # grass in front of the band
             if o.type=='MESH' and o.parent is None and o.data.name[:2] in('np','nf') and o.location.y<-6.5: o.hide_render=True

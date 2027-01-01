@@ -89,9 +89,10 @@ export async function racePhotos(dir: string | undefined, frames: number): Promi
   for (const f of files) { const m = f.match(/^00-(\d+)\.jpg$/); if (m) have.add(Number(m[1])); }
   const pick = bridge(have, frames);
   const info = await readFile(path.join(dir, 'race-info.json'), 'utf8').then((s) => JSON.parse(s) as Record<string, unknown>).catch(() => null);
-  if (!pick || !info || !files.includes('01-0000.jpg')) { console.warn(`Tower race: ${have.size} of ${frames} frames${info ? '' : ', no label positions'}. Making the older chart instead.`); return null; }
+  const base = ['01-0000.jpg', '02-0000.jpg'].find((f) => files.includes(f));   // the whole first picture, or its spare
+  if (!pick || !info || !base) { console.warn(`Tower race: ${have.size} of ${frames} frames${info ? '' : ', no label positions'}. Making the older chart instead.`); return null; }
   if (have.size < frames) console.log(`Tower race: ${have.size} of ${frames} frames, bridging the rest.`);
-  return { base: '/photo/01-0000.jpg', urls: pick.map((f) => `/photo/00-${String(f).padStart(4, '0')}.jpg`), info };
+  return { base: `/photo/${base}`, urls: pick.map((f) => `/photo/00-${String(f).padStart(4, '0')}.jpg`), info };
 }
 
 const run = (args: string[]) => new Promise<void>((res, rej) => {
