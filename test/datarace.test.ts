@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { parseAnyPlan } from '../src/plans.ts';
@@ -85,5 +85,10 @@ test('missing frames are bridged, too many send the race back to the chart', asy
   put('race-info.json', '{}');
   assert.equal((await racePhotos(dir, 30))!.urls[7], '/photo/00-0006.jpg');
   assert.equal(await racePhotos(dir, 60), null);
+  assert.equal((await racePhotos(dir, 30))!.base, '/photo/01-0000.jpg');
+  put('02-0000.jpg');
+  assert.equal((await racePhotos(dir, 30))!.base, '/photo/01-0000.jpg', 'the spare is only a spare');
+  rmSync(path.join(dir, '01-0000.jpg'));
+  assert.equal((await racePhotos(dir, 30))!.base, '/photo/02-0000.jpg');
   assert.equal(await racePhotos(undefined, 30), null);
 });
