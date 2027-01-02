@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T02:31:36.827Z",
+  "fetchedAt": "2027-01-02T08:29:20.086Z",
   "geos": [
     "US",
     "GB",
@@ -8,74 +8,47 @@
   ],
   "trends": [
     {
-      "title": "سعید جلیلی",
-      "traffic": 1200,
+      "title": "world darts championship luke littler",
+      "traffic": 100000,
       "news": [
         {
-          "title": "حملات آمریکا و اسرائیل به ایران؛ گزارش‌ها از کشته شدن سعید جلیلی",
-          "url": "https://www.bbc.com/persian/live/cqkggrwr54nwt",
+          "title": "'We threw everything at each other' - Littler overcomes Cross in quality quarter-final",
+          "url": "https://www.bbc.co.uk/sport/darts/live/cjvg2v5dypyxt",
           "source": "BBC"
         },
         {
-          "title": "آنچه امروز ملت ایران را التیام می‌بخشد، انتقام است",
-          "url": "https://www.iribnews.ir/fa/news/6008436/%D8%A2%D9%86%DA%86%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%DB%8C%D8%A7%D9%85-%D9%85%DB%8C-%D8%A8%D8%AE%D8%B4%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA",
-          "source": "خبرگزاری صدا و سیما"
+          "title": "Luke Littler eyes 'revenge' over Luke Humphries in World Darts Championship semi-final showdown",
+          "url": "https://www.skysports.com/darts/news/13629114/luke-littler-eyes-revenge-over-luke-humphries-in-world-darts-championship-semi-final-showdown",
+          "source": "Sky Sports"
         },
         {
-          "title": "شهادت سعید جلیلی؛ نماینده رهبر انقلاب در حملات نظامی تایید شد",
-          "url": "https://khabarjadid.com/%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C%D8%9B-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8/",
-          "source": "https://khabarjadid.com/"
+          "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – as it happened",
+          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+          "source": "The Guardian"
         }
       ],
       "geos": [
-        "US",
-        "GB",
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "fentanyl",
-      "traffic": 300,
+      "title": "how many episodes in season 3 of p valley",
+      "traffic": 10000,
       "news": [
         {
-          "title": "US drug prosecutions fall sharply in state hit hardest by fentanyl and meth",
-          "url": "https://www.reuters.com/legal/government/us-drug-prosecutions-fall-sharply-state-hit-hardest-by-fentanyl-meth-2026-12-29/",
-          "source": "Reuters"
+          "title": "P-Valley Season 3 Episode 7 Preview: Release Date, Time & Where To Watch",
+          "url": "https://www.thereviewgeek.com/pvalley-s3e7releasedate/",
+          "source": "The Review Geek"
         },
         {
-          "title": "US drug prosecutions fall in state hit hardest by fentanyl, meth",
-          "url": "https://theindependent.com/news/nation-world/crime-courts/article_a431b18f-6bc9-53e4-8755-88d38c677244.html",
-          "source": "The Grand Island Independent"
+          "title": "When is the P-Valley finale? Season 3 schedule and why there’s no episode next week",
+          "url": "https://www.thepinknews.com/2027/01/01/p-valley-season-3-schedule-finale-date/",
+          "source": "PinkNews"
         },
         {
-          "title": "West Virginia federal drug prosecutions fall by one-third",
-          "url": "https://www.wvnews.com/article/west-virginia-federal-drug-prosecutions-fall-one-third",
-          "source": "WV News"
-        }
-      ],
-      "geos": [
-        "US",
-        "AU"
-      ]
-    },
-    {
-      "title": "the hunger games",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "The Hunger Games: Sunrise on the Reaping 4K Blu-ray",
-          "url": "https://www.blu-ray.com/news/?id=39520",
-          "source": "Blu-ray.com"
-        },
-        {
-          "title": "‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters",
-          "url": "https://www.imdb.com/news/ni66172208/?ref_=nmnw_art_perm",
-          "source": "IMDb"
-        },
-        {
-          "title": "‘The Hunger Games: Sunrise on the Reaping’ Comes to Streaming",
-          "url": "https://www.mensjournal.com/news/the-hunger-games-sunrise-on-the-reaping-comes-to-streaming",
-          "source": "Men's Journal"
+          "title": "P-Valley Releases Final Season With Nine Episodes on Starz",
+          "url": "https://cwibc.co.id/en/p-valley-final-season-release",
+          "source": "cwibc.co.id"
         }
       ],
       "geos": [
@@ -83,23 +56,47 @@
       ]
     },
     {
-      "title": "john gibson red wings",
-      "traffic": 2000,
+      "title": "tobacco",
+      "traffic": 5000,
       "news": [
         {
-          "title": "Gibson placed on waivers by Red Wings",
-          "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings",
+          "title": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+          "url": "https://www.cnn.com/2027/01/01/uk/uk-generational-smoking-ban-intl",
+          "source": "CNN"
+        },
+        {
+          "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+          "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/britain-becomes-first-europe-enforce-generational-tobacco-sales-ban-2027-01-01/",
+          "source": "Reuters"
+        },
+        {
+          "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+          "url": "https://apnews.com/article/britain-smoking-ban-cigarettes-6822cdaf7dbe5037a5693da2c9b52af3",
+          "source": "AP News"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "nikita kucherov hockey",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Kucherov suspended without pay by Lightning, will be traded",
+          "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
           "source": "NHL.com"
         },
         {
-          "title": "Red Wings recall goaltender Sam Montembeault from AHL",
-          "url": "https://www.sportsnet.ca/nhl/article/red-wings-recall-goaltender-sam-montembeault-from-ahl/",
-          "source": "Sportsnet.ca"
+          "title": "Which 10 NHL teams could be a good fit for a Nikita Kucherov trade? - The Athletic",
+          "url": "https://www.nytimes.com/athletic/7899770/2026/12/31/nikita-kucherov-lightning-trade-nhl-fits/",
+          "source": "The New York Times"
         },
         {
-          "title": "Report: Red Wings waive veteran G Gibson",
-          "url": "https://www.tsn.ca/nhl/article/report-red-wings-waive-veteran-g-gibson/",
-          "source": "TSN"
+          "title": "What impact could the NHLPA’s grievance have on Kucherov’s situation?",
+          "url": "https://www.sportsnet.ca/nhl/video/what-impact-could-the-nhlpas-grievance-have-on-kucherovs-situation/",
+          "source": "Sportsnet.ca"
         }
       ],
       "geos": [
@@ -107,22 +104,166 @@
       ]
     },
     {
-      "title": "united cup schedule",
+      "title": "paul george",
+      "traffic": 5000,
+      "news": [
+        {
+          "title": "Paul George scores 33 points as Celtics top Jazz without Tatum for 14th straight win",
+          "url": "https://www.sportsnet.ca/nba/article/paul-george-scores-33-points-as-celtics-top-jazz-without-tatum-for-14th-straight-win/",
+          "source": "Sportsnet.ca"
+        },
+        {
+          "title": "Boston Celtics: Two Key Players Listed as Questionable For Friday Game vs. Jazz",
+          "url": "https://ca.sports.yahoo.com/news/boston-celtics-two-key-players-002827450.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Boston Celtics vs Utah Jazz Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/boston-celtics-vs-utah-jazz-prediction-odds-6020084/",
+          "source": "Sportsgambler"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "mortgage loan rates today",
       "traffic": 2000,
       "news": [
         {
-          "title": "Poland Switzerland United Cup 2027 Friday | United Cup | Tennis",
-          "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
-          "source": "United Cup"
+          "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks",
+          "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+          "source": "ABC News - Breaking News, Latest News and Videos"
         },
         {
-          "title": "Tennis live RECAP: Switzerland take shock victory to keep hopes alive",
-          "url": "https://www.nine.com.au/sport/tennis/united-cup-live-results-croatia-kazakhstan-poland-switzerland-brisbane-international-20270101-p61pn0.html",
-          "source": "Nine.com.au"
+          "title": "Highest Rates in Over a Month",
+          "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12312026",
+          "source": "Mortgage News Daily"
         },
         {
-          "title": "Switzerland, Croatia kickstart United Cup with wins",
-          "url": "https://www.canberratimes.com.au/story/9416255/switzerland-croatia-kickstart-united-cup-with-wins/",
+          "title": "Mortgage rates rise to close out 2026",
+          "url": "https://thehill.com/newsletters/business-economy/6311030-mortgage-rates-rise-to-close-out-2026/",
+          "source": "The Hill"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "liverpool lamine camara transfer agreement",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Liverpool hopes of Lamine Camara deal revealed as Monaco confirm transfer latest",
+          "url": "https://www.liverpoolfc.com/news/liverpool-hopes-of-lamine-camara-deal-revealed-as-monaco-confirm-transfer-latest",
+          "source": "Liverpool FC"
+        },
+        {
+          "title": "Liverpool duo the casualties of winter deal at Anfield",
+          "url": "https://www.goal.com/en/news/liverpool-duo-the-casualties-of-winter-deal-at-anfield/blt9f76b48b556b7f7f",
+          "source": "Goal.com"
+        },
+        {
+          "title": "Liverpool win Camara battle with Chelsea as ace tells Monaco he wants £47m move",
+          "url": "https://www.thesun.co.uk/sport/41590272/liverpool-win-lamine-camara-transfer-battle-chelsea/",
+          "source": "The Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "van gogh starry night painting",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
+          "url": "https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html",
+          "source": "The New York Times"
+        },
+        {
+          "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police",
+          "url": "https://pix11.com/news/local-news/vincent-van-gogh-masterpiece-vandalized-at-moma-police/",
+          "source": "PIX11"
+        },
+        {
+          "title": "Anti-Israel protester arrested in NYC for throwing red paint at Van Gogh’s ‘The Starry Night’",
+          "url": "https://www.timesofisrael.com/liveblog_entry/anti-israel-protester-arrested-in-nyc-for-throwing-red-paint-at-van-goghs-the-starry-night/",
+          "source": "The Times of Israel"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "samsung galaxy s27 ultra",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design - GSMArena.com news",
+          "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
+          "source": "GSMArena.com"
+        },
+        {
+          "title": "Galaxy S27 Ultra Release Date: Leaker Says 3x Zoom Looks 'Even Worse'",
+          "url": "https://www.forbes.com/sites/paulmonckton/2026/12/30/samsung-galaxy-s27-ultra-3x-zoom-leak/",
+          "source": "Forbes"
+        },
+        {
+          "title": "Galaxy S27 Ultra vs Galaxy S26 Ultra: Should You Upgrade?",
+          "url": "https://sammyguru.com/galaxy-s27-ultra-vs-galaxy-s26-ultra/",
+          "source": "SammyGuru"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "thu vs sco",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Sydney Thunder v Perth Scorchers: match preview",
+          "url": "https://www.cricket.com.au/news/4629844/big-bash-league-bbl16-match-preview-sydney-thunder-v-perth-scorchers-engie-stadium-team-news-how-to-watch-broadcast-get-tickets-final-xi-morris-sams-beardman-warner",
+          "source": "cricket.com.au"
+        },
+        {
+          "title": "Big Bash Tips Matches 21 and 22: Big runs at Showground and keep on with Short",
+          "url": "https://betting.betfair.com/cricket/big-bash/big-bash-tips-matches-21-and-22-big-runs-at-showground-and-keep-on-with-short-010127-194.html",
+          "source": "Betfair"
+        },
+        {
+          "title": "BBL 2026-27: Match 21, THU vs SCO Match Prediction – Who will win today’s BBL match between Sydney Thunder vs Perth Scorchers?",
+          "url": "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-21-thu-vs-sco-match-prediction-who-will-win-todays-bbl-match-between-sydney-thunder-vs-perth-scorchers-7154/",
+          "source": "CricTracker"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "hewitt tennis australian open",
+      "traffic": 2000,
+      "news": [
+        {
+          "title": "Hewitt suffers blow ahead of first Australian Open campaign",
+          "url": "https://www.foxsports.com.au/en-AU/news/tennis/tennis-cruz-hewitt-fails-to-qualify-brisbane-international-australian-open-lleyton-hewitt/13s1k437i2fhpzxtl7pwvbwrs",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Alex de Minaur begins 2027 against Argentine in Brisbane International",
+          "url": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+        },
+        {
+          "title": "Demon recruits star power to achieve major breakthrough",
+          "url": "https://www.canberratimes.com.au/story/9416336/demon-recruits-star-power-to-achieve-major-breakthrough/",
           "source": "The Canberra Times"
         }
       ],
@@ -131,191 +272,23 @@
       ]
     },
     {
-      "title": "bad monkey season 2",
+      "title": "sydney fc vs brisbane roar",
       "traffic": 1000,
       "news": [
         {
-          "title": "Bad Monkey Star Vince Vaughn And EP Break Down How This Week's Heartbreaking Twist Will Affect Yancy",
-          "url": "https://www.tvline.com/2360363/bad-monkey-season-2-episode-5-jim-death-vince-vaughn-interview/",
-          "source": "TVLine"
+          "title": "Sydney FC defender earns move to 'famous' Asian club",
+          "url": "https://www.canberratimes.com.au/story/9416175/sydney-fc-defender-earns-move-to-famous-asian-club/",
+          "source": "The Canberra Times"
         },
         {
-          "title": "‘Bad Monkey’ Season 2 Episode 5 Recap & Ending Explained: Who Did Ya-Ya Warn Yancy About?",
-          "url": "https://www.imdb.com/news/ni66172692/?ref_=int_nwr_1",
-          "source": "IMDb"
+          "title": "Courtney-Perkins Secures Transfer To Asian Giants",
+          "url": "https://sydneyfc.com/news/courtney-perkins-secures-transfer-to-asian-giants/",
+          "source": "Sydney FC"
         },
         {
-          "title": "Bad Monkey season 2 on Apple TV: Episode release schedule and times by country",
-          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362530-bad-monkey-season-2-on-apple-tv-episode-release-schedule-and-times-by-country",
-          "source": "Sortir à Paris"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "shiloh hill",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Shiloh Hill makes his SmackDown debut against Kit Wilson",
-          "url": "https://www.wwe.com/shows/smackdown/2027-01-01/shiloh-hill-kit-wilson",
-          "source": "WWE"
-        },
-        {
-          "title": "WWE SmackDown Live Updates, Results and Highlights From 2027 Debut",
-          "url": "https://bleacherreport.com/liveblogs/25551956-wwe-smackdown-live-updates-results-and-highlights-2027-debut",
-          "source": "Bleacher Report"
-        },
-        {
-          "title": "WWE's Breakout Star of 2027",
-          "url": "https://www.thesportster.com/wwe-shiloh-hill-breakout-star-2027/",
-          "source": "TheSportster"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "scarlett johansson thriller streaming free",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Is Officially Streaming Free",
-          "url": "https://movieweb.com/under-the-skin-scarlett-johansson-stream-free-january-2027/",
-          "source": "MovieWeb"
-        },
-        {
-          "title": "Scarlett Johansson's Hard R-Rated 108-Minute Sci-Fi Thriller Is Free To Stream Again",
-          "url": "https://screenrant.com/scarlett-johansson-under-the-skin-movie-stream-free/",
-          "source": "ScreenRant"
-        },
-        {
-          "title": "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
-          "url": "https://collider.com/scarlett-johansson-under-the-skin-streaming-tubi-december-2026/",
-          "source": "Collider"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "ben stiller",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Ben Stiller to ‘forget’ Knicks’ ugly Suns loss in reflective New Year’s post",
-          "url": "https://sports.yahoo.com/nba/articles/ben-stiller-forget-knicks-ugly-125225053.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Ben Stiller chooses to ‘forget’ Knicks’ blowout loss to end 2026",
-          "url": "https://www.hitc.com/ben-stiller-chooses-to-forget-knicks-blowout-loss-to-end-2026/",
-          "source": "HITC"
-        },
-        {
-          "title": "\"I Choose To Forget This\" - Ben Stiller Doesn't Dwell on Loss to Suns, Vows to Remember Knicks For 2026 Championship",
-          "url": "https://www.sportskeeda.com/basketball/news-i-choose-to-forget-this-ben-stiller-visibly-upset-he-vows-remember-knicks-for-2026-championship-only-after-loss-suns",
-          "source": "Sportskeeda"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "park bo young",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Park Boyoung and Gong Myoung reportedly date as old Kim Hie-won rumor resurfaces",
-          "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/XY6AZPZQBFENLDYKQDFTIOMLSM/",
-          "source": "Chosunbiz"
-        },
-        {
-          "title": "Park Bo-young, Gong Myung Reportedly Become 2027's First Celebrity Couple With Four-Year Age Gap",
-          "url": "https://www.sportschosun.com/en/celebrity/2027-01-02/202701020100006080000303",
-          "source": "스포츠조선"
-        },
-        {
-          "title": "Park Bo-young Linked to Gong Myung in New Year Dating Rumor",
-          "url": "https://www.mk.co.kr/en/entertain/12247970",
-          "source": "매일경제"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "severance",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Apple TV's 4-Season Sitcom Is Officially 2026's Most-Watched Comedy After a 3-Year Hiatus",
-          "url": "https://www.cbr.com/apple-tv-ted-lasso-officially-2026-most-watched-comedy/",
-          "source": "Comic Book Resources"
-        },
-        {
-          "title": "'Severance' & 'Slow Horses' Are Good, But Apple's 2-Part Crime Thriller Is One of 2026's Biggest Shows",
-          "url": "https://movieweb.com/your-friends-and-neighbors-stream-apple-january-2026/",
-          "source": "MovieWeb"
-        },
-        {
-          "title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-013021138.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "bucks vs 76ers",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
-          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
-          "source": "NBC Sports Philadelphia"
-        },
-        {
-          "title": "76ers vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (53-51)",
-          "url": "https://www.vavel.com/en-us/nba/2027/01/01/1285753-76ers-vs-bucks-live-score-updates-stats-and-nba-play-by-play.html",
-          "source": "VAVEL.com"
-        },
-        {
-          "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
-          "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
-          "source": "NBA.com"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "nyt connections hints",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301",
-          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/",
-          "source": "CNET"
-        },
-        {
-          "title": "NYT Connections hints today: Meanings for each word for Jan. 1, 2027",
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-january-1-2027",
-          "source": "Mashable"
-        },
-        {
-          "title": "Today's NYT Connections Hints (and Answer) for Friday, January 1, 2027",
-          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-january-1-2027",
-          "source": "Lifehacker"
+          "title": "Sydney FC announce four January exits including six-figure transfer to Asian ‘powerhouse’",
+          "url": "https://football360.com.au/sydney-fc-courtney-perkins-transfer/",
+          "source": "football360.com.au"
         }
       ],
       "geos": [
@@ -323,47 +296,23 @@
       ]
     },
     {
-      "title": "jazz vs celtics",
+      "title": "floyd mayweather",
       "traffic": 500,
       "news": [
         {
-          "title": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?",
-          "url": "https://www.bostonglobe.com/2027/01/01/sports/celtics-jazz-january-1-preview/",
-          "source": "The Boston Globe"
+          "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+          "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight",
+          "source": "ESPN"
         },
         {
-          "title": "Celtics Make Jayson Tatum Announcement Ahead of New Year’s Day Game",
-          "url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-announcement-ahead-050556580.html",
-          "source": "Yahoo Sports"
+          "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+          "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/",
+          "source": "Forbes"
         },
         {
-          "title": "Boston Celtics at Utah Jazz odds, picks and predictions",
-          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2027/01/01/celtics-at-jazz-odds-picks-and-predictions/93447024007/",
-          "source": "Sportsbook Wire"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "jamie dimon",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-ceo-jamie-dimon-warns-030300408.html",
-          "source": "Yahoo Finance"
-        },
-        {
-          "title": "Jamie Dimon Warns AI Data-Center Debt Could Hurt Retirement Investors",
-          "url": "https://gadget.qoo10.co.id/en/news/jamie-dimon-warns-ai-data-center-debt-could-hurt-investors/",
-          "source": "gadget.qoo10.co.id"
-        },
-        {
-          "title": "JPMorgan CEO Jamie Dimon sends timely advice to American workers",
-          "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-ceo-jamie-dimon-sends-193300116.html",
-          "source": "Yahoo Finance"
+          "title": "Why Floyd Mayweather Jr. can't win with boxing exhibition Saturday",
+          "url": "https://www.usatoday.com/story/sports/boxing/2027/01/01/floyd-mayweather-matty-floyd-fight-boxing-legacy/93420393007/",
+          "source": "USA Today"
         }
       ],
       "geos": [
@@ -371,23 +320,23 @@
       ]
     },
     {
-      "title": "rockets vs mavericks",
-      "traffic": 200,
+      "title": "ns&i",
+      "traffic": 500,
       "news": [
         {
-          "title": "Dallas Mavericks vs Houston Rockets Prediction, Picks & Odds | NBA Friday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/dallas-mavericks-vs-houston-rockets-prediction-odds-6020083/",
-          "source": "Sportsgambler"
+          "title": "Premium Bonds prize checker: When is January’s NS&I draw and have I won?",
+          "url": "https://www.independent.co.uk/news/uk/home-news/premium-bonds-checker-ns-and-i-january-2027-b3110996.html",
+          "source": "The Independent"
         },
         {
-          "title": "Mavs have Flagg on Injury Report as they visit Durant, Rockets: Preview, Starters, How to Watch",
-          "url": "https://www.si.com/nba/rockets/onsi/mavs-have-flagg-on-injury-report-as-they-visit-durant-rockets-preview-starters-how-to-watch-01mb9t1yfgnt",
-          "source": "Sports Illustrated"
+          "title": "Lucky saver wins £25,000 on Premium Bonds",
+          "url": "https://www.lincsonline.co.uk/spalding/news/lucky-saver-wins-25-000-on-premium-bonds-9497621/",
+          "source": "LincsOnline"
         },
         {
-          "title": "Polymarket Promo Code WCPVIP: Get $25 Bonus for Mavericks vs. Rockets (Jan. 1)",
-          "url": "https://washingtoncitypaper.com/article/801262/polymarket-promo-code-wcpvip-25-bonus-mavericks-vs-rockets-january-1-2027/",
-          "source": "Washington City Paper"
+          "title": "Lucky Devon resident wins £50,000 on Premium Bonds with just £100 saved",
+          "url": "https://www.devonlive.com/news/devon-news/lucky-devon-resident-wins-50000-11298114",
+          "source": "Devon Live"
         }
       ],
       "geos": [
@@ -395,23 +344,239 @@
       ]
     },
     {
-      "title": "claude ai",
-      "traffic": 200,
+      "title": "white",
+      "traffic": 500,
       "news": [
         {
-          "title": "Anthropic's data scandal grows as more tracking tools surface",
-          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
-          "source": "Axios"
-        },
-        {
-          "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+          "title": "Trump lashes out with madness and fire in Iran as his power grows weaker at home",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
           "source": "The Guardian"
         },
         {
-          "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
-          "url": "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/",
+          "title": "What Is Aerosolized Fentanyl?",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/what-is-aerosolized-fentanyl--qpGk2vn81VcCvphiDuOs",
+          "source": "WSJ"
+        },
+        {
+          "title": "Iran is developing chemical weapons and wants to use them against US targets, but intel shows no imminent threat, sources say",
+          "url": "https://www.cnn.com/2027/01/01/politics/us-intel-iran-chemical-weapons",
+          "source": "CNN"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "qatar airways",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (With A Catch)",
+          "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/",
+          "source": "Simple Flying"
+        },
+        {
+          "title": "Qatar Airways Returns Airbus A380 Superjumbo to Storage As It Hasn't Carried Any Passengers Since February",
+          "url": "https://www.paddleyourownkanoo.com/2026/12/30/qatar-airways-returns-airbus-a380-superjumbo-to-storage-as-it-hasnt-carried-any-passengers-since-february/",
+          "source": "PYOK"
+        },
+        {
+          "title": "A twelve-year-old Qatar Airways A380 is leaving Doha for Tarbes, ahead of its possible scrapping in Occitanie",
+          "url": "https://www.air-journal.fr/en/2026-12-31-a-twelve-year-old-qatar-airways-a380-is-leaving-doha-for-tarbes-ahead-of-its-possible-scrapping-in-occitanie-5286331.html",
+          "source": "Air Journal"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "saturday lotto",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "As mystery surrounds who won the Powerball Division One prize, what would you do with $22 million?",
+          "url": "https://thewest.com.au/lifestyle/as-mystery-surrounds-who-won-the-powerball-division-one-prize-what-would-you-do-with-22-million-c-23357372",
+          "source": "The West Australian"
+        },
+        {
+          "title": "One state celebrates as winners wake up $22m richer after New Year’s Eve jackpot",
+          "url": "https://www.news24.com.au/news/australia/western-australia-celebrates-as-two-winners-wake-up-22m-richer-after-new-years-eve-jackpot/news-story/3bcca66df4cb78e50bdf13f4d0c9aed2",
+          "source": "News24"
+        },
+        {
+          "title": "‘Exciting’: Powerball’s 2 NYE millionaires",
+          "url": "https://www.news.com.au/finance/money/wealth/aussies-eye-80m-across-powerball-and-megadraw-after-couples-30m-win/news-story/21542476b5726d66040e050eeb6e0632",
+          "source": "News.com.au"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "tsitsipas",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "United Cup 2027 Sydney Media Day 1 | United Cup | Tennis",
+          "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-sydney-media-day-1",
+          "source": "United Cup"
+        },
+        {
+          "title": "Tsitsipas and Sakkari banking on vibrant Greek support ahead of United Cup opener against Czechia",
+          "url": "https://www.news.com.au/sport/tsitsipas-and-sakkari-banking-on-vibrant-greek-support-ahead-of-united-cup-opener-against-czechia/video/572b73492dcc7c10c157b5afc3ead0af",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Team Greece Raises the Greek Flag at Sydney Harbour Ahead of United Cup",
+          "url": "https://greekreporter.com/2026/12/31/greek-flag-united-cup-team-greece/",
+          "source": "GreekReporter.com"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "big bash tonight",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Which Country Stars Are Performing During CBS’ ‘Nashville’s Big Bash’ 2027? The Full Lineup",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/which-country-stars-are-performing-during-cbs-nashvilles-big-bash-2027-see-the-lineup/",
           "source": "Forbes"
+        },
+        {
+          "title": "Haley Baylee and Carly Pearce preview \"New Year's Eve Live: Nashville's Big Bash\"",
+          "url": "https://www.cbsnews.com/video/haley-baylee-and-carly-pearce-preview-new-years-eve-live-nashvilles-big-bash/",
+          "source": "CBS News"
+        },
+        {
+          "title": "Hardy, Little Big Town ring in 2027 at Nashville's Bash",
+          "url": "https://www.tennessean.com/story/entertainment/music/2027/01/01/nashvilles-big-bash-2027-new-year/93424297007/",
+          "source": "The Tennessean"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "maria sakkari",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson",
+          "url": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson",
+          "source": "WTA Tennis"
+        },
+        {
+          "title": "The Wimbledon champ is in Australia, and most locals don't know her name. She's fine with that",
+          "url": "https://www.foxsports.com.au/en-AU/news/tennis/tennis-2027-linda-noskova-wimbledon-champion-australian-open-preview/18r6kdkw9bcm71ne1wvg1oa8at",
+          "source": "Fox Sports"
+        },
+        {
+          "title": "Maria Sakkari vs Linda Noskova Prediction & Odds - Tennis",
+          "url": "https://og.com/markets/maria-sakkari-vs-linda-noskova-2027-01-02-oq05ut",
+          "source": "OG Prediction Markets"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "lil durk",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Lil Durk Moves Closer to Potential Release as He Submits Bond Proposal",
+          "url": "https://www.xxlmag.com/lil-durk-jail-release-bond-package/",
+          "source": "XXL Mag"
+        },
+        {
+          "title": "Lil Durk Now One Step Closer To Being Released On Bond",
+          "url": "https://www.hotnewhiphop.com/1019217-lil-durk-bond-update",
+          "source": "HotNewHipHop"
+        },
+        {
+          "title": "Lil Durk Submits Bond Proposal in Latest Bid for Release From Jail",
+          "url": "https://www.dancehallmag.com/2027/01/01/news/lil-durk-submits-bond-proposal-in-latest-bid-for-release-from-jail.html",
+          "source": "DancehallMag"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "cairns taipans",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+          "url": "https://www.bbc.com/sport/basketball/articles/cm7006wplwjyo",
+          "source": "BBC"
+        },
+        {
+          "title": "‘Completely and totally inappropriate’: Taipans NBL coach facing ban after foul-mouthed rant at official",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Cairns Taipans stand down head coach Adam Forde after verbal assault on ref",
+          "url": "https://www.espn.com.au/nbl/story/_/id/50933920/cairns-taipans-stand-coach-adam-forde",
+          "source": "ESPN"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "joseph baena",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Katherine Schwarzenegger Shares Family Christmas Photos With Parents Maria Shriver and Arnold",
+          "url": "https://people.com/katherine-schwarzenegger-shares-family-christmas-photos-with-parents-maria-shriver-arnold-12433033",
+          "source": "People.com"
+        },
+        {
+          "title": "Katherine Schwarzenegger shares Christmas photos with Arnold Schwarzenegger and Maria Shriver",
+          "url": "https://abcnews.com/GMA/Culture/katherine-arnold-schwarzenegger-maria-shriver-christmas-photos/story?id=139283978",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        },
+        {
+          "title": "Arnold Schwarzenegger and ex-wife Maria Shriver reunite for family Christmas celebration",
+          "url": "https://ew.com/arnold-schwarzenegger-maria-shriver-reunite-for-family-christmas-photo-12433994",
+          "source": "Entertainment Weekly"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "bbc world news",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Britain will struggle to cope when the next energy crisis hits homes and businesses",
+          "url": "https://www.telegraph.co.uk/opinion/2027/01/01/letters-next-energy-crisis-homes-business/",
+          "source": "The Telegraph"
+        },
+        {
+          "title": "Mass power cuts could destroy Andy Burnham’s 10-year plan – union leaders",
+          "url": "https://www.independent.co.uk/bulletin/news/burnham-power-cuts-black-wednesday-unison-b3110620.html",
+          "source": "The Independent"
+        },
+        {
+          "title": "Winter energy blackouts ‘could be Andy Burnham’s Black Wednesday moment’",
+          "url": "https://www.thetimes.com/uk/politics/article/andy-burnham-risk-winter-energy-blackouts-chqmh9hjg",
+          "source": "The Times"
         }
       ],
       "geos": [
@@ -419,22 +584,46 @@
       ]
     },
     {
-      "title": "dubai airport",
+      "title": "cyprus",
       "traffic": 200,
       "news": [
         {
-          "title": "US, Israel Strike Iran: Is Dubai Airport Closed? Here's What We Know So Far",
-          "url": "https://www.ndtvprofit.com/business/us-israel-strike-iran-is-dubai-airport-closed-heres-what-we-know-so-far-12540371",
-          "source": "NDTV Profit"
+          "title": "Aerial threat to Cyprus ends after CY-Alert warning in Limassol",
+          "url": "https://en.philenews.com/local/cyprus-aerial-threat-cy-alert-limassol-security-incident/",
+          "source": "Philenews"
         },
         {
-          "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
-          "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t",
+          "title": "Letymbiotis: ‘All necessary measures’ being taken after Limassol ‘threats’",
+          "url": "https://cyprus-mail.com/2027/01/02/letymbiotis-all-necessary-measures-being-taken-after-limassol-security-threat",
+          "source": "Cyprus Mail"
+        },
+        {
+          "title": "Iranian missiles ‘fired towards Cyprus spark emergency alerts near RAF base’ months after military site hit by drones",
+          "url": "https://www.thesun.co.uk/news/41592775/iran-missiles-cyprus-raf-base/",
+          "source": "The Sun"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "brent crude oil price",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
           "source": "BBC"
         },
         {
-          "title": "US jets take off for Iran strikes - as 'mother of all bombs' used",
-          "url": "https://news.sky.com/story/us-jets-take-off-for-iran-strikes-as-mother-of-all-bombs-used-13629265",
+          "title": "Burnham urged Trump to consider ‘alternatives’ to Iran attacks in call",
+          "url": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+          "source": "The Guardian"
+        },
+        {
+          "title": "Iran latest: US and Israel launch major strikes - as Trump warns they're not finished 'by a long shot'",
+          "url": "https://news.sky.com/story/iran-latest-explosions-reported-in-two-cities-including-tehran-13625558",
           "source": "Sky News"
         }
       ],
@@ -443,23 +632,23 @@
       ]
     },
     {
-      "title": "raptors vs clippers",
+      "title": "the guardian",
       "traffic": 200,
       "news": [
         {
-          "title": "LA Clippers vs Toronto Raptors Prediction, Picks & Odds | NBA Friday",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/la-clippers-vs-toronto-raptors-prediction-odds-6020080/",
-          "source": "Sportsgambler"
+          "title": "Guardian Footballer of the Year Vozinha: ‘I always felt I would make it one day’",
+          "url": "https://www.theguardian.com/football/2027/jan/01/guardian-footballer-of-the-year-vozinha-cape-verde-colo-colo-interview",
+          "source": "The Guardian"
         },
         {
-          "title": "Darius Garland (ankle) ruled out Friday",
-          "url": "https://www.fantasypros.com/nba/news/630387/darius-garland-ankle-ruled-out-friday.php",
-          "source": "FantasyPros"
+          "title": "'I always fought hard': Guardian Footballer of the Year Vozinha on his journey – video",
+          "url": "https://www.theguardian.com/football/video/2027/jan/01/i-always-fought-hard-guardian-footballer-of-the-year-vozinha-on-his-journey-video",
+          "source": "The Guardian"
         },
         {
-          "title": "Toronto takes home win streak into matchup with Los Angeles",
-          "url": "https://abcnews.com/Sports/wireStory/toronto-takes-home-win-streak-matchup-los-angeles-139295902",
-          "source": "ABC News - Breaking News, Latest News and Videos"
+          "title": "‘You’d think I’m some kind of monster’: Green party’s Mothin Ali on being a rightwing target",
+          "url": "https://www.theguardian.com/politics/2027/jan/01/green-party-mothin-ali-rightwing-target",
+          "source": "The Guardian"
         }
       ],
       "geos": [
@@ -467,23 +656,23 @@
       ]
     },
     {
-      "title": "cbp denies canadian road trip",
+      "title": "yellowjackets",
       "traffic": 200,
       "news": [
         {
-          "title": "U.S. customs refusal: The overlooked reasons Canadians could be denied entry at the border",
-          "url": "https://ca.news.yahoo.com/us-customs-refusal-the-overlooked-reasons-canadians-could-be-denied-entry-at-the-border-130000336.html",
-          "source": "Yahoo News Canada"
+          "title": "Christina Ricci Says Her “Lack Of Shame” Made People “Uncomfortable” During Topless ‘Yellowjackets’ Scene",
+          "url": "https://deadline.com/2027/01/christina-ricci-uncomfortable-topless-yellowjackets-scene-1237261037/",
+          "source": "Deadline"
         },
         {
-          "title": "U.S. Customs And Border Protection Denies Canadian Traveler's 3,000-Mile Road Trip To Mexico Despite Typical Snowbird Plans",
-          "url": "https://www.thetravel.com/us-customs-and-border-protection-denies-canadian-travelers-3000-mile-mexico-road-trip-snowbird-plans/",
-          "source": "TheTravel"
+          "title": "Christina Ricci stayed naked between takes on Yellowjackets – and was told it made people uneasy",
+          "url": "https://www.thepinknews.com/2027/01/01/christina-ricci-yellowjackets-topless-scene-uncomfortable/",
+          "source": "PinkNews"
         },
         {
-          "title": "Canadian Woman Denied U.S. Entry Over One-Way Hawaii Ticket at Vancouver Airport",
-          "url": "https://canadiantravelnews.ca/canadian-traveller-us-entry-refusal/",
-          "source": "Canadian Travel News"
+          "title": "Christina Ricci Recalls Her ‘Lack of Shame’ During Topless ‘Yellowjackets’ Scene",
+          "url": "https://people.com/christina-ricci-lack-of-shame-topless-yellowjackets-scene-12437047",
+          "source": "People.com"
         }
       ],
       "geos": [
@@ -491,167 +680,114 @@
       ]
     },
     {
-      "title": "michelle randolph",
+      "title": "van gogh starry night",
       "traffic": 200,
       "news": [
         {
-          "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
-          "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
-          "source": "Fox News"
+          "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police",
+          "url": "https://pix11.com/news/local-news/vincent-van-gogh-masterpiece-vandalized-at-moma-police/",
+          "source": "PIX11"
         },
         {
-          "title": "Michelle Randolph Marks 2027 With Bikini Photo at Sea",
-          "url": "https://bsinews.id/en/michelle-randolph-new-year-bikini-photo",
-          "source": "bsinews.id"
+          "title": "Van Gogh’s ‘Starry Night’ at MoMA Splashed with Paint in Protest Against US Support of Israel",
+          "url": "https://www.artnews.com/art-news/news/van-gogh-starry-night-moma-splashed-paint-protest-1234812442/",
+          "source": "ARTnews.com"
         },
         {
-          "title": "Michelle Randolph Shares Bikini Photo to Welcome 2027",
-          "url": "https://www.limapagi.id/en/randolph-bikini-photo-new-year",
-          "source": "Limapagi"
+          "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA",
+          "url": "https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/",
+          "source": "New York Post"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "celtics vs jazz",
+      "title": "sydney fc",
       "traffic": 200,
       "news": [
         {
-          "title": "Boston Celtics: Two Key Players Listed as Questionable For Friday Game vs. Jazz",
-          "url": "https://ca.sports.yahoo.com/news/boston-celtics-two-key-players-002827450.html",
-          "source": "Yahoo"
+          "title": "Sydney FC vs Brisbane Roar Prediction, Betting Tips, Lineups & Odds | 02 Jan 2027",
+          "url": "https://www.sportsgambler.com/betting-tips/football/sydney-fc-vs-brisbane-roar-prediction-lineups-odds-2027-01-02/",
+          "source": "Sportsgambler"
         },
         {
-          "title": "Celtics vs Jazz Prediction, Picks & Best Bet for Tonight’s NBA Game",
-          "url": "https://www.covers.com/nba/celtics-vs-jazz-prediction-picks-jan-1-2027",
-          "source": "Covers.com"
+          "title": "Ins and Outs: Price Returns and Whyman in Contention for Double Header",
+          "url": "https://sydneyfc.com/news/ins-and-outs-price-returns-and-whyman-in-contention-for-double-header/",
+          "source": "Sydney FC"
         },
         {
-          "title": "Philadelphia 76ers vs Milwaukee Bucks Live Score & Box Score — January 1, 2027 | SI",
-          "url": "https://www.si.com/nba/scoreboard/76ers-vs-bucks-1-1-2027-1969",
-          "source": "Sports Illustrated"
+          "title": "Sky Blues goalkeeper on track for ALW return",
+          "url": "https://www.canberratimes.com.au/story/9415258/sky-blues-goalkeeper-on-track-for-alw-return/",
+          "source": "The Canberra Times"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "keaton wagler",
-      "traffic": 200,
+      "title": "maria timofeeva",
+      "traffic": 100,
       "news": [
         {
-          "title": "LAC starts Wagler, Ingram, Gordon, Jackson, Lopez",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/lac-starts-wagler-ingram-gordon-jackson-lopez",
-          "source": "NBC Sports"
+          "title": "January 2, 2027: Caroline Dolehide vs Oksana Selekhmeteva Tennis Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/5c08389f-92f4-4ae4-bddd-f8c651e6e730/",
+          "source": "Robinhood"
         },
         {
-          "title": "Clippers' Keaton Wagler: Good to go Thursday",
-          "url": "https://www.cbssports.com/fantasy/basketball/news/clippers-keaton-wagler-good-to-go-thursday/",
-          "source": "CBS Sports"
+          "title": "January 1, 2027: Casey Hoole vs Ethan Quinn Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/018e5f2e-7642-4d67-8742-41a20111ad36/",
+          "source": "Robinhood"
         },
         {
-          "title": "Keaton Wagler looking better and better! #laclippers #clippers #clippernation #losangelesclippers #intuitdome",
-          "url": "https://www.newsbreak.com/kawhil0ver-363809326/5099562577245-keaton-wagler-looking-better-and-better-laclippers-clippers-clippernation-losangelesclippers-intuitdome",
+          "title": "January 1, 2027: Benjamin Bonzi vs Aidan Mayo Prediction Market",
+          "url": "https://robinhood.com/us/en/prediction-markets/tennis/events/6e7af1cb-2ecc-4462-ae07-ddf40180b1e8/",
+          "source": "Robinhood"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "heating oil prices",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "SM Web Solutions LLC Issues Winter Energy Bill Assistance Advisory",
+          "url": "https://www.detroitnews.com/press-release/story/214246/sm-web-solutions-llc-issues-winter-energy-bill-assistance-advisory/",
+          "source": "The Detroit News"
+        },
+        {
+          "title": "7 Winter Heating Costs by Fuel Type, According to EIA",
+          "url": "https://www.newsbreak.com/easy-everyday-recipes-380399510/5099726146119-7-winter-heating-costs-by-fuel-type-according-to-eia",
           "source": "NewsBreak: Local News & Alerts"
         }
       ],
       "geos": [
-        "CA"
+        "GB"
       ]
     },
     {
-      "title": "rj barrett",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "NBA: Heat 109, Thunder 114",
-          "url": "https://www.tsn.ca/nba/video/2027/01/01/nba-heat-109-thunder-114/",
-          "source": "TSN"
-        },
-        {
-          "title": "RJ Barrett scores season-high 35 points as Raptors beat Wizards",
-          "url": "https://www.sportsnet.ca/nba/article/rj-barrett-scores-season-high-35-points-as-raptors-beat-wizards/",
-          "source": "Sportsnet.ca"
-        },
-        {
-          "title": "Barrett brings the fireworks as raptors close out 2026 with a bang",
-          "url": "https://raptorsrepublic.com/2026/12/31/barrett-brings-the-fireworks-as-raptors-close-out-2026-with-a-bang/",
-          "source": "Raptors Republic"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "thunderstorm",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "San Diego Noon Weather Update | Tornado Warning expires as rain, strong winds continue countywide",
-          "url": "https://www.cbs8.com/video/weather/weather-impact/san-diego-noon-weather-update-tornado-warning-expires-as-rain-strong-winds-continue-countywide/509-85b5c5c4-d9c0-4be3-b6ca-7bcc043a65bb",
-          "source": "cbs8.com"
-        },
-        {
-          "title": "NWS: Tornado warning, severe thunder storm watch for San Diego County",
-          "url": "https://fox5sandiego.com/weather/san-diego-tornado-warning/",
-          "source": "FOX 5 San Diego & KUSI News"
-        },
-        {
-          "title": "Tornado warning issued for Irvine, Emerald Bay",
-          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20218645",
-          "source": "ABC7 Los Angeles"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "christian horner ferrari",
-      "traffic": 200,
-      "news": [
-        {
-          "title": "F1: Christian Horner in the running to be Ferrari team boss",
-          "url": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
-          "source": "BBC"
-        },
-        {
-          "title": "Ferrari signs Christian Horner, Lewis Hamilton retires and more ridiculously early predictions for F1 2027",
-          "url": "https://www.planetf1.com/news/f1-2027-predictions",
-          "source": "PlanetF1"
-        },
-        {
-          "title": "Juan Pablo Montoya urges Ferrari rival to sign Christian Horner ‘right now’ before it’s too late",
-          "url": "https://www.f1oversteer.com/news/juan-pablo-montoya-urges-ferrari-rival-to-sign-christian-horner-right-now-before-its-too-late/",
-          "source": "F1 Oversteer"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "emirates",
+      "title": "bbc bews",
       "traffic": 100,
       "news": [
         {
-          "title": "How To Win Child Custody For Mothers For Indian Nationals In The UAE?",
-          "url": "https://www.legal500.com/intelligence/united-arab-emirates/family-and-matrimonial/how-to-win-child-custody-for-mothers-for-indian-nationals-in-the-uae",
-          "source": "Legal 500"
+          "title": "Can stalled station plan get back on track in 2027?",
+          "url": "https://www.bbc.co.uk/news/articles/ck8ddjem48neo",
+          "source": "BBC"
         },
         {
-          "title": "'Emirates Scholar Centre' strengthens regional, international research presence",
-          "url": "https://www.wam.ae/en/article/18nkk49-emirates-scholar-centre-strengthens-regional",
-          "source": "www.wam.ae"
+          "title": "What to Know About the ‘Mother of All Bombs’",
+          "url": "https://www.nytimes.com/2027/01/02/world/middleeast/iran-war-us-moab-mother-of-all-bombs.html",
+          "source": "The New York Times"
         },
         {
-          "title": "Russian S-400 Long Range Air Defence Systems Arrive in the United Arab Emirates: Can They Turn the Tide Against Iran?",
-          "url": "https://militarywatchmagazine.com/article/russian-s400-united-arab-emirates-iran",
-          "source": "Military Watch Magazine"
+          "title": "New US-Israeli attacks target Iran’s top leaders and suspected chemical weapons sites: Live updates",
+          "url": "https://edition.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+          "source": "CNN"
         }
       ],
       "geos": [
@@ -659,23 +795,23 @@
       ]
     },
     {
-      "title": "crunchyroll",
+      "title": "nigella lawson turns down honour",
       "traffic": 100,
       "news": [
         {
-          "title": "Major Crunchyroll Fantasy Wraps Up Season 1 With No Hope for Anime’s Future",
-          "url": "https://comicbook.com/anime/feature/major-crunchyroll-fantasy-wraps-up-season-1-with-no-hope-for-animes-future/",
-          "source": "ComicBook.com"
+          "title": "‘It felt fake’: All the celebrities who rejected New Year Honours",
+          "url": "https://www.standard.co.uk/showbiz/new-year-honours-celebrities-rejected-b1310669.html",
+          "source": "London Evening Standard"
         },
         {
-          "title": "10 Greatest Isekai Anime of All Time, Ranked Once and For All",
-          "url": "https://www.cbr.com/greatest-isekai-anime-all-time-ranked-once-for-all/",
-          "source": "Comic Book Resources"
+          "title": "Huge star turned down OBE in New Year's Honours list with brutal snub",
+          "url": "https://www.express.co.uk/news/royal/2278424/obe-new-years-honours-king-celebrity",
+          "source": "Daily Express"
         },
         {
-          "title": "40 Best Isekai Anime Of All Time, Ranked",
-          "url": "https://www.yahoo.com/entertainment/articles/40-best-isekai-anime-time-111514344.html",
-          "source": "Yahoo"
+          "title": "King Charles makes heartbreaking admission after soaring rejections",
+          "url": "https://www.geo.tv/latest/697295-king-charles-makes-heartbreaking-admission-after-soaring-rejections",
+          "source": "Geo News"
         }
       ],
       "geos": [
@@ -687,43 +823,19 @@
       "traffic": 100,
       "news": [
         {
-          "title": "Gold price in India: Rates on December 31",
-          "url": "https://www.fxstreet.com/news/india-gold-price-today-gold-rises-according-to-fxstreet-data-202612310432",
-          "source": "FXStreet"
+          "title": "Gold and Silver Suffer Worst Years on Record",
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-31-2026/card/gold-and-silver-suffer-worst-years-on-record-oPjOkU9Dqhe1KTux2PSl",
+          "source": "WSJ"
         },
         {
-          "title": "Telecom Operators Free to Set Tariffs, Mandates Voice-SMS-only Plans: Govt",
-          "url": "https://apacnewsnetwork.com/2026/12/telecom-operators-free-to-set-tariffs-voice-sms-only-plans-govt/website-image-4-5/",
-          "source": "APAC Media"
+          "title": "Gold Had a Terrible 2026. Can It Rebound in the New Year?",
+          "url": "https://www.theglobeandmail.com/investing/markets/stocks/NVDA/pressreleases/9507150/gold-had-a-terrible-2026-can-it-rebound-in-the-new-year/",
+          "source": "The Globe and Mail"
         },
         {
-          "title": "Gold, Silver Rate Today Highlights (January 1, 2026): Gold and silver face a crucial 2027 as investors await a recovery after a bruising year",
-          "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/137214206.cms",
-          "source": "The Times of India"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "meg ryan",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "In 1989, 'When Harry Met Sally…' Was Supposed to End with Meg Ryan and Billy Crystal Walking Away from Each Other; 37 Years Later, 1 Person Rob Reiner Met During Filming Is the Reason Some Fans Watch It at Midnight on New Year's Eve",
-          "url": "https://parade.com/entertainment/1989-when-harry-met-sally-original-ending-new-years-eve-midnight-tradition",
-          "source": "Parade Magazine"
-        },
-        {
-          "title": "When to play ‘When Harry Met Sally’ just in time for ‘NYE’ scene — and where to watch",
-          "url": "https://decider.com/2026/12/31/when-to-play-when-harry-met-sally-just-in-time-for-nye-scene-where-to-watch/",
-          "source": "Decider"
-        },
-        {
-          "title": "37 Years Later, When Harry Met Sally's Line Remains The Greatest New Year's Eve Quote",
-          "url": "https://www.slashfilm.com/2351056/when-harry-met-sally-line-greatest-new-years-eve-quote/",
-          "source": "SlashFilm"
+          "title": "Top bank resets gold price target for 2027",
+          "url": "https://www.thestreet.com/investing/top-bank-resets-gold-price-target-2027",
+          "source": "TheStreet"
         }
       ],
       "geos": [
@@ -731,71 +843,47 @@
       ]
     },
     {
-      "title": "arthur fils",
+      "title": "lauri markkanen",
       "traffic": 100,
       "news": [
         {
-          "title": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
-          "url": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965",
-          "source": "L'Équipe"
+          "title": "Lauri Markkanen Reaches Historic Milestone in Jazz Loss to Knicks",
+          "url": "https://www.si.com/nba/jazz/onsi/lauri-markkanen-reaches-historic-milestone-in-jazz-loss-to-knicks",
+          "source": "Sports Illustrated"
         },
         {
-          "title": "ATP, France > Richard Gasquet sur Arthur Fils : \"Il a plus de leviers que moi à l'époque, où il y avait déjà Nadal et Federer, puis Djokovic qui arrivait\"",
-          "url": "https://www.welovetennis.fr/atp/richard-gasquet-sur-arthur-fils-il-a-plus-de-leviers-que-moi-a-lepoque-ou-il-y-avait-deja-nadal-et-federer-puis-djokovic-qui-arrivait",
-          "source": "We Love Tennis"
+          "title": "Lauri Markkanen fills stat sheet in Sunday's win over Kings",
+          "url": "https://www.fantasypros.com/nba/news/629731/lauri-markkanen-fills-stat-sheet-sundays-win-over-kings.php",
+          "source": "FantasyPros"
         },
         {
-          "title": "Le calendrier de l'Avent de la FFT, épisode 24 : Fils, dans la cour des grands",
-          "url": "https://www.fft.fr/actualites/calendrier-avent-arthur-fils-saison-atp-classement-titre-masters",
-          "source": "Fédération Française de Tennis"
+          "title": "Jazz's Lauri Markkanen: Connects on three triples in loss",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/jazzs-lauri-markkanen-connects-on-three-triples-in-loss/",
+          "source": "CBS Sports"
         }
       ],
       "geos": [
-        "AU"
+        "CA"
       ]
     },
     {
-      "title": "maria shriver",
+      "title": "glenn mcgrath",
       "traffic": 100,
       "news": [
         {
-          "title": "Fans outraged by detail in star’s Xmas photo",
-          "url": "https://www.news.com.au/entertainment/katherine-schwarzeneggers-holiday-photos-with-arnold-and-maria-shriver-stir-up-major-family-controversy/news-story/641694cae9c9019a2bcf864d8d271635",
-          "source": "News.com.au"
+          "title": "‘Imagine the meltdown’: How Nine broke Australian cricket’s biggest retirement scoop",
+          "url": "https://www.smh.com.au/sport/cricket/imagine-the-meltdown-how-nine-broke-australian-cricket-s-biggest-retirement-scoop-20270101-p61p0k.html",
+          "source": "SMH.com.au"
         },
         {
-          "title": "Exclusive | Emotional reason Arnold Schwarzenegger’s children with ex Maria Shriver have refused to embrace his love child Joseph Baena",
-          "url": "https://pagesix.com/2027/01/01/celebrity-news/emotional-reason-arnold-schwarzeneggers-children-with-ex-maria-shriver-have-refused-to-embrace-his-love-child-joseph-baena/",
-          "source": "Page Six"
+          "title": "Nine Reveals How Warne and McGrath Retirement Scoop Broke",
+          "url": "https://www.suaralandak.co.id/en/nine-warne-mcgrath-retirement-scoop",
+          "source": "www.suaralandak.co.id"
         },
         {
-          "title": "Telling sign rift between Arnold Schwarzenegger’s children and his love child Joseph Baena is as frosty as ever",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/telling-sign-rift-between-arnold-155342799.html",
-          "source": "Yahoo"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "dyson daniels nba all-star snub",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Dyson Daniels deserves a spot in the All-Star conversation",
-          "url": "https://www.peachtreehoops.com/opinion/74480/dyson-daniels-deserves-a-spot-in-the-all-star-conversation-atlanta-hawks-opinion",
-          "source": "Peachtree Hoops"
-        },
-        {
-          "title": "Dyson Daniels Is The True Engine Behind Hawks Success",
-          "url": "https://sports.yahoo.com/nba/articles/dyson-daniels-true-engine-behind-194144190.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "“He’s The Best Role Player in the League” – NBA Analyst Boldly Snubs Jalen Brunson From All-Star Team in Favor of $25,000,000 Lockdown Threat",
-          "url": "https://www.newsbreak.com/college-sports-network-302312545/5098373342562-he-s-the-best-role-player-in-the-league-nba-analyst-boldly-snubs-jalen-brunson-from-all-star-team-in-favor-of-25-000-000-lockdown-threat",
-          "source": "NewsBreak: Local News & Alerts"
+          "title": "Watch 9News Latest Stories - Season 2027 - Aussie side ready to take on New Zealand for 2027 Pink Test",
+          "url": "https://www.9now.com.au/9news-latest-news/season-2027/clip-cmye3g3cm003m0gqs4xcdas44",
+          "source": "9Now"
         }
       ],
       "geos": [
