@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T20:23:52.421Z",
+  "fetchedAt": "2027-01-02T02:31:36.827Z",
   "geos": [
     "US",
     "GB",
@@ -8,384 +8,74 @@
   ],
   "trends": [
     {
-      "title": "leeds vs everton",
-      "traffic": 3000,
+      "title": "سعید جلیلی",
+      "traffic": 1200,
       "news": [
         {
-          "title": "Leeds United v Everton: Premier League – live",
-          "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
-          "source": "The Guardian"
+          "title": "حملات آمریکا و اسرائیل به ایران؛ گزارش‌ها از کشته شدن سعید جلیلی",
+          "url": "https://www.bbc.com/persian/live/cqkggrwr54nwt",
+          "source": "BBC"
         },
         {
-          "title": "Leeds vs Everton LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-          "url": "https://www.skysports.com/football/live-blog/13610873/leeds-vs-everton-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-          "source": "Sky Sports"
+          "title": "آنچه امروز ملت ایران را التیام می‌بخشد، انتقام است",
+          "url": "https://www.iribnews.ir/fa/news/6008436/%D8%A2%D9%86%DA%86%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%DB%8C%D8%A7%D9%85-%D9%85%DB%8C-%D8%A8%D8%AE%D8%B4%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA",
+          "source": "خبرگزاری صدا و سیما"
         },
         {
-          "title": "‘Late calls to be made’ admits Daniel Farke ahead of Everton clash",
-          "url": "https://www.leedsunited.com/en/news/late-calls-to-be-made-admits-daniel-farke-ahead-of-everton-clash",
-          "source": "Leeds United | Official Website"
+          "title": "شهادت سعید جلیلی؛ نماینده رهبر انقلاب در حملات نظامی تایید شد",
+          "url": "https://khabarjadid.com/%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C%D8%9B-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8/",
+          "source": "https://khabarjadid.com/"
         }
       ],
       "geos": [
-        "CA",
+        "US",
+        "GB",
+        "CA"
+      ]
+    },
+    {
+      "title": "fentanyl",
+      "traffic": 300,
+      "news": [
+        {
+          "title": "US drug prosecutions fall sharply in state hit hardest by fentanyl and meth",
+          "url": "https://www.reuters.com/legal/government/us-drug-prosecutions-fall-sharply-state-hit-hardest-by-fentanyl-meth-2026-12-29/",
+          "source": "Reuters"
+        },
+        {
+          "title": "US drug prosecutions fall in state hit hardest by fentanyl, meth",
+          "url": "https://theindependent.com/news/nation-world/crime-courts/article_a431b18f-6bc9-53e4-8755-88d38c677244.html",
+          "source": "The Grand Island Independent"
+        },
+        {
+          "title": "West Virginia federal drug prosecutions fall by one-third",
+          "url": "https://www.wvnews.com/article/west-virginia-federal-drug-prosecutions-fall-one-third",
+          "source": "WV News"
+        }
+      ],
+      "geos": [
+        "US",
         "AU"
       ]
     },
     {
-      "title": "eastenders",
-      "traffic": 20000,
-      "news": [
-        {
-          "title": "EastEnders airs surprise return on iPlayer as pregnant woman in Max's bed is finally revealed",
-          "url": "https://www.digitalspy.com/soaps/eastenders/a74822325/eastenders-pregnant-woman-max-revealed/",
-          "source": "Digital Spy"
-        },
-        {
-          "title": "19 EastEnders flashforward questions answered and 10 we need solved as New Year's Day 2027 finally arrives",
-          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-flashforward-questions-answered-unanswered-explained-list-newsupdate/",
-          "source": "Radio Times"
-        },
-        {
-          "title": "Max's New Year end sealed in gun showdown as EastEnders spoilers reveal what happens next",
-          "url": "https://metro.co.uk/2026/12/31/maxs-new-year-end-sealed-gun-showdown-eastenders-spoilers-reveal-happens-next-29867609/",
-          "source": "Metro.co.uk"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "traitors bbc time",
-      "traffic": 20000,
-      "news": [
-        {
-          "title": "BBC New Year's Day 2027 on TV and BBC iPlayer - The Traitors, Doctor Foster, Gladiators, EastEnders and more",
-          "url": "https://www.bbc.co.uk/mediacentre/articles/2027/new-years-day-tv-iplayer",
-          "source": "BBC"
-        },
-        {
-          "title": "“Better than The Fall”: 8 “superb” TV shows to watch on New Year’s Day on ITV, Netflix, the BBC and more",
-          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74749448/what-to-watch-on-new-years-day/",
-          "source": "Good Housekeeping"
-        },
-        {
-          "title": "What's worth watching on New Year's Day 2027? 10 best watches for TV",
-          "url": "https://www.radiotimes.com/tv/drama/new-years-day-2027-schedule-listings/",
-          "source": "Radio Times"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "al-nassr vs al hilal sfc standings",
-      "traffic": 10000,
-      "news": [
-        {
-          "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
-          "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
-          "source": "ESPN"
-        },
-        {
-          "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
-          "source": "BBC"
-        },
-        {
-          "title": "Disallowed goal, injury and an angry Inzaghi: Martinelli's extraordinary half of a half in first derby",
-          "url": "https://www.goal.com/en/news/disallowed-goal-injury-and-an-angry-inzaghi-martinelli-s-extraordinary-half-of-a-half-in-first-derby/bltadc5c812ca6f80f1",
-          "source": "Goal.com"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "sports",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "Myles Garrett ruled out for Week 17 vs. Buccaneers",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-ruled-out-for-week-17-vs-buccaneers",
-          "source": "NBC Sports"
-        },
-        {
-          "title": "Rams defensive star Myles Garrett (knee) will not play Sunday vs. Bucs",
-          "url": "https://www.espn.com/nfl/story/_/id/50939693/rams-star-myles-garrett-knee-not-play-sunday-vs-bucs",
-          "source": "ESPN"
-        },
-        {
-          "title": "Rams’ Myles Garrett has missed more practice than he’s made",
-          "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/158808/rams-myles-garrett-injury-bucs",
-          "source": "Turf Show Times"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "restaurant chain",
-      "traffic": 5000,
-      "news": [
-        {
-          "title": "Restaurant bankruptcies hit record high in 2026",
-          "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-          "source": "CNBC"
-        },
-        {
-          "title": "Restaurant Franchise Owners Are Going Bankrupt Thanks to Inflation, Debt Costs",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
-          "source": "Bloomberg"
-        },
-        {
-          "title": "Refinancing Cliff and Securitization Strains Are Pressuring Restaurants into 2027",
-          "url": "https://www.briefs.co/news/refinancing-cliff-and-securitization-strains-are-pressuring/",
-          "source": "Briefs Finance"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "magistrate",
+      "title": "the hunger games",
       "traffic": 2000,
       "news": [
         {
-          "title": "Magistrate reprimanded after drink-driving conviction",
-          "url": "https://www.bristolpost.co.uk/news/bristol-news/magistrate-reprimanded-after-drink-driving-11299474",
-          "source": "Bristol Live"
+          "title": "The Hunger Games: Sunrise on the Reaping 4K Blu-ray",
+          "url": "https://www.blu-ray.com/news/?id=39520",
+          "source": "Blu-ray.com"
         },
         {
-          "title": "Magistrate reprimanded over drink driving: what did he fail to tell his bench?",
-          "url": "https://solicitornews.co.uk/magistrate-reprimanded-solomon-gilbert/",
-          "source": "Solicitor News"
-        },
-        {
-          "title": "Magistrate convicted of drink driving gets reprimand from watchdog",
-          "url": "https://www.dailymail.com/news/article-16405367/Magistrate-convicted-drink-driving-reprimand-judicial-watchdog.html",
-          "source": "Daily Mail"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "al-nassr vs al-hilal",
-      "traffic": 2000,
-      "news": [
-        {
-          "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
-          "url": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
-          "source": "ESPN"
-        },
-        {
-          "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
-          "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt",
-          "source": "BBC"
-        },
-        {
-          "title": "Disallowed goal, injury and an angry Inzaghi: Martinelli's extraordinary half of a half in first derby",
-          "url": "https://www.goal.com/en/news/disallowed-goal-injury-and-an-angry-inzaghi-martinelli-s-extraordinary-half-of-a-half-in-first-derby/bltadc5c812ca6f80f1",
-          "source": "Goal.com"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "flyers vs sharks",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Flyers at Sharks projected lineups",
-          "url": "https://www.nhl.com/news/philadelphia-flyers-san-jose-sharks-game-preview-january-1-2027",
-          "source": "NHL.com"
-        },
-        {
-          "title": "San Jose Sharks vs Philadelphia Flyers: Projected Lineups",
-          "url": "https://sports.yahoo.com/nhl/articles/san-jose-sharks-vs-philadelphia-185517169.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Philadelphia Flyers vs San Jose Sharks Prediction, Picks & Odds | 01 Jan 2027",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/philadelphia-flyers-vs-san-jose-sharks-prediction-odds-2027-01-01/",
-          "source": "Sportsgambler"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "bruins vs blackhawks",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Need to Know: Bruins at Blackhawks",
-          "url": "https://www.nhl.com/bruins/news/need-to-know-bruins-at-blackhawks-x3647",
-          "source": "NHL.com"
-        },
-        {
-          "title": "Bruins vs. Blackhawks Score, Live Updates, Highlights From NHL Game",
-          "url": "https://ca.sports.yahoo.com/news/bruins-vs-blackhawks-score-live-191000441.html",
-          "source": "Yahoo"
-        },
-        {
-          "title": "Preview: Bruins look to bounce back against Blackhawks",
-          "url": "https://www.stanleycupofchowder.com/26-27-game-coverage/60195/preview-bruins-look-to-bounce-back-against-blackhawks",
-          "source": "Stanley Cup of Chowder"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "donald trump cuban",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
-          "url": "https://www.bbc.com/news/articles/c94ggked2rzjo",
-          "source": "BBC"
-        },
-        {
-          "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-          "url": "https://www.axios.com/2027/01/01/us-intelligence-chiefs-warn-cubas-drone-capabilities",
-          "source": "Axios"
-        },
-        {
-          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-          "url": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
-          "source": "CNBC"
-        }
-      ],
-      "geos": [
-        "CA"
-      ]
-    },
-    {
-      "title": "lotto powerball winner",
-      "traffic": 1000,
-      "news": [
-        {
-          "title": "Two West Aussies score eye-watering $22m NYE lotto win",
-          "url": "https://www.perthnow.com.au/lifestyle/lotto/powerball-draw-1598-two-west-aussies-score-eye-watering-22m-each-in-epic-lotto-win-c-23356828",
-          "source": "PerthNow"
-        },
-        {
-          "title": "‘Exciting’: Powerball’s 2 NYE millionaires",
-          "url": "https://www.news.com.au/finance/money/wealth/aussies-eye-80m-across-powerball-and-megadraw-after-couples-30m-win/news-story/21542476b5726d66040e050eeb6e0632",
-          "source": "News.com.au"
-        },
-        {
-          "title": "Hurstville couple’s $30 million Oz Lotto wake-up call after sleeping through life-changing news",
-          "url": "https://www.thelott.com/real-winners/oz-lotto/hurstville-couple-30-million-oz-lotto-wake-up-call.html",
-          "source": "The Lott"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "devils vs ducks",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Devils at Ducks projected lineups",
-          "url": "https://www.nhl.com/news/new-jersey-devils-anaheim-ducks-game-preview-january-1-2027",
-          "source": "NHL.com"
-        },
-        {
-          "title": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
-          "url": "https://sports.yahoo.com/nhl/articles/2026-27-gamethread-42-jersey-200000652.html",
-          "source": "Yahoo Sports"
-        },
-        {
-          "title": "Devils vs Ducks Prediction, Picks & Odds for Tonight's NHL Game",
-          "url": "https://www.covers.com/nhl/devils-vs-ducks-prediction-picks-jan-1-2027",
-          "source": "Covers.com"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "the debut movie",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "A Breakout the Very First Time He Stepped on Set",
-          "url": "https://www.nytimes.com/2026/12/30/movies/eldar-isgandarov-the-debut-club-kid.html",
-          "source": "The New York Times"
-        },
-        {
-          "title": "Meet Eldar Isgandarov, Breakout Star of ‘Club Kid’ and ‘The Debut’ (Exclusive)",
-          "url": "https://people.com/meet-eldar-isgandarov-breakout-star-club-kid-the-debut-exclusive-12382935",
-          "source": "People.com"
-        },
-        {
-          "title": "Eldar Isgandarov's Performance Review",
-          "url": "https://www.nbcnewyork.com/video/on-air/as-seen-on/eldar-isgandarovs-performance-review/6590216/",
-          "source": "NBC New York"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "amanda serrano",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Serrano vs. Falzon Prelims LIVE! — MVP",
-          "url": "https://mostvaluablepromotions.com/videos/serrano-vs-falzon-prelims-live-dw7ea",
-          "source": "Most Valuable Promotions"
-        },
-        {
-          "title": "Serrano v Falzon fight week: schedule and UK times",
-          "url": "https://dave.sport/news/serrano-v-falzon-fight-week/",
-          "source": "Dave.Sport"
-        },
-        {
-          "title": "Serrano vs Falzon: full card, UK start time, and how to watch",
-          "url": "https://britishboxingnews.co.uk/blogs/serrano-vs-falzon-full-card-uk-start-time-and-how-to-watch/",
-          "source": "British Boxing News"
-        }
-      ],
-      "geos": [
-        "US"
-      ]
-    },
-    {
-      "title": "robert downey jr.",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Robert Downey Jr. Says “Avengers: Doomsday” Helped Him Emerge from ‘a Bit of a 7-Year Depression’",
-          "url": "https://uk.news.yahoo.com/robert-downey-jr-says-avengers-190000261.html",
-          "source": "Yahoo News UK"
-        },
-        {
-          "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
-          "url": "https://www.imdb.com/news/ni66173279/?ref_=int_nwr_1",
+          "title": "‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters",
+          "url": "https://www.imdb.com/news/ni66172208/?ref_=nmnw_art_perm",
           "source": "IMDb"
         },
         {
-          "title": "Robert Downey Jr. Had Doubts About His ‘Avengers’ Return",
-          "url": "https://www.hollywoodoutbreak.com/2026/12/31/robert-downey-jr-had-doubts-about-his-avengers-return/",
-          "source": "Hollywood Outbreak"
+          "title": "‘The Hunger Games: Sunrise on the Reaping’ Comes to Streaming",
+          "url": "https://www.mensjournal.com/news/the-hunger-games-sunrise-on-the-reaping-comes-to-streaming",
+          "source": "Men's Journal"
         }
       ],
       "geos": [
@@ -393,95 +83,23 @@
       ]
     },
     {
-      "title": "daniel farke",
-      "traffic": 500,
+      "title": "john gibson red wings",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Daniel Farke: The Leeds United story so far...",
-          "url": "https://www.leedsunited.com/en/news/daniel-farke-the-leeds-united-story-so-far",
-          "source": "Leeds United | Official Website"
+          "title": "Gibson placed on waivers by Red Wings",
+          "url": "https://www.nhl.com/news/john-gibson-placed-on-waivers-by-detroit-red-wings",
+          "source": "NHL.com"
         },
         {
-          "title": "Daniel Farke: Leeds manager signs new contract until the summer of 2029",
-          "url": "https://www.skysports.com/football/news/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
-          "source": "Sky Sports"
+          "title": "Red Wings recall goaltender Sam Montembeault from AHL",
+          "url": "https://www.sportsnet.ca/nhl/article/red-wings-recall-goaltender-sam-montembeault-from-ahl/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "Daniel Farke opens up on contract relief, Thorp Arch relationships and 2029 hopes",
-          "url": "https://www.leedsunited.com/en/news/daniel-farke-opens-up-on-contract-relief-thorp-arch-relationships-and-2029-hopes",
-          "source": "Leeds United | Official Website"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "dominic calvert-lewin",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-          "url": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-          "source": "The Guardian"
-        },
-        {
-          "title": "Dominic Calvert-Lewin issued with fresh challenge ahead of Everton reunion",
-          "url": "https://www.liverpoolecho.co.uk/sport/football/football-news/everton-leeds-dominic-calvert-lewin-35120500",
-          "source": "Liverpool Echo"
-        },
-        {
-          "title": "The second human behind the cyborg",
-          "url": "https://www.besoccer.com/new/the-second-human-behind-the-cyborg-1450496",
-          "source": "BeSoccer Livescore"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "james trafford",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Jordan Pickford or James Trafford? Delicate goalkeeper truce cannot last",
-          "url": "https://www.thetimes.com/sport/football/article/jordan-pickford-james-trafford-thomas-tuchel-england-9s9rxf2cx",
-          "source": "The Times"
-        },
-        {
-          "title": "James Trafford will take over as England’s number one in 2027, these numbers prove why",
-          "url": "https://talksport.com/football/4796211/james-trafford-england-jordan-pickford-manchester-city/",
-          "source": "talkSPORT"
-        },
-        {
-          "title": "talkSPORT: Trafford set to be England No.1, selling him a huge error by Man City",
-          "url": "https://m.dongqiudi.com/en/article/100114858",
-          "source": "懂球帝"
-        }
-      ],
-      "geos": [
-        "GB"
-      ]
-    },
-    {
-      "title": "classement al nassr – al-hilal",
-      "traffic": 500,
-      "news": [
-        {
-          "title": "Le bus d'Al Nasr Riyadh en retard au stade, risquant une sanction pour infraction au règlement de la ligue",
-          "url": "https://www.allfootballapp.com/fr/articles/6404525-le-bus-dal-nasr-riyadh-en",
-          "source": "AllFootball"
-        },
-        {
-          "title": "Watkins aborde son premier derby de Riyad avec sept buts",
-          "url": "https://jadwallive.com/fr/news/23952",
-          "source": "jadwallive.com"
-        },
-        {
-          "title": "Cristiano Ronaldo à quelques centimètres d’un but splendide lors d’une soirée douloureuse pour Al-Nassr",
-          "url": "https://www.goal.com/fr/news/cristiano-ronaldo-a-quelques-centimetres-d-un-but-splendide-lors-d-une-soiree-douloureuse-pour-al-nassr/blt2e399fc6e8179159",
-          "source": "Goal.com"
+          "title": "Report: Red Wings waive veteran G Gibson",
+          "url": "https://www.tsn.ca/nhl/article/report-red-wings-waive-veteran-g-gibson/",
+          "source": "TSN"
         }
       ],
       "geos": [
@@ -489,23 +107,47 @@
       ]
     },
     {
-      "title": "kyngstonn viliamu-asa",
-      "traffic": 200,
+      "title": "united cup schedule",
+      "traffic": 2000,
       "news": [
         {
-          "title": "Notre Dame Defense Bolstered with the Return of Kyngstonn Viliamu-Asa in Cotton Bowl",
-          "url": "https://247sports.com/college/notre-dame/article/notre-dame-fighting-irish-defense-bolstered-with-the-return-of-star-linebacker-kyngstonn-viliamu-asa-in-cotton-bowl-against-iowa-hawkeyes-295005841/",
-          "source": "247Sports"
+          "title": "Poland Switzerland United Cup 2027 Friday | United Cup | Tennis",
+          "url": "https://www.unitedcup.com/en/media/news/poland-switzerland-united-cup-2027-friday",
+          "source": "United Cup"
         },
         {
-          "title": "Notre Dame’s Former 5-Star Reveals Injury Adversity",
-          "url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/notre-dame-kyngstonn-viliamu-asa-injuries-cfp/",
-          "source": "Heavy.com"
+          "title": "Tennis live RECAP: Switzerland take shock victory to keep hopes alive",
+          "url": "https://www.nine.com.au/sport/tennis/united-cup-live-results-croatia-kazakhstan-poland-switzerland-brisbane-international-20270101-p61pn0.html",
+          "source": "Nine.com.au"
         },
         {
-          "title": "Notre Dame Linebacker Kyngstonn Viliamu-Asa's Return To Health Has Been A Collective Effort",
-          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-linebacker-kyngstonn-viliamu-160037571.html",
-          "source": "Yahoo Sports"
+          "title": "Switzerland, Croatia kickstart United Cup with wins",
+          "url": "https://www.canberratimes.com.au/story/9416255/switzerland-croatia-kickstart-united-cup-with-wins/",
+          "source": "The Canberra Times"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "bad monkey season 2",
+      "traffic": 1000,
+      "news": [
+        {
+          "title": "Bad Monkey Star Vince Vaughn And EP Break Down How This Week's Heartbreaking Twist Will Affect Yancy",
+          "url": "https://www.tvline.com/2360363/bad-monkey-season-2-episode-5-jim-death-vince-vaughn-interview/",
+          "source": "TVLine"
+        },
+        {
+          "title": "‘Bad Monkey’ Season 2 Episode 5 Recap & Ending Explained: Who Did Ya-Ya Warn Yancy About?",
+          "url": "https://www.imdb.com/news/ni66172692/?ref_=int_nwr_1",
+          "source": "IMDb"
+        },
+        {
+          "title": "Bad Monkey season 2 on Apple TV: Episode release schedule and times by country",
+          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362530-bad-monkey-season-2-on-apple-tv-episode-release-schedule-and-times-by-country",
+          "source": "Sortir à Paris"
         }
       ],
       "geos": [
@@ -513,23 +155,47 @@
       ]
     },
     {
-      "title": "ryan gosling russell crowe movie",
-      "traffic": 200,
+      "title": "shiloh hill",
+      "traffic": 1000,
       "news": [
         {
-          "title": "Ryan Gosling & Russell Crowe's Near-Perfect 116-Minute Action Movie Shoots Onto New Streaming Home",
-          "url": "https://movieweb.com/the-nice-guys-ryan-gosling-russell-crowe-streaming-january-2027/",
+          "title": "Shiloh Hill makes his SmackDown debut against Kit Wilson",
+          "url": "https://www.wwe.com/shows/smackdown/2027-01-01/shiloh-hill-kit-wilson",
+          "source": "WWE"
+        },
+        {
+          "title": "WWE SmackDown Live Updates, Results and Highlights From 2027 Debut",
+          "url": "https://bleacherreport.com/liveblogs/25551956-wwe-smackdown-live-updates-results-and-highlights-2027-debut",
+          "source": "Bleacher Report"
+        },
+        {
+          "title": "WWE's Breakout Star of 2027",
+          "url": "https://www.thesportster.com/wwe-shiloh-hill-breakout-star-2027/",
+          "source": "TheSportster"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "scarlett johansson thriller streaming free",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Is Officially Streaming Free",
+          "url": "https://movieweb.com/under-the-skin-scarlett-johansson-stream-free-january-2027/",
           "source": "MovieWeb"
         },
         {
-          "title": "Ryan Gosling and Margaret Qualley’s (Very) R-Rated Crime Movie Is Officially a Streaming Hit Again",
-          "url": "https://collider.com/ryan-gosling-the-nice-guys-streaming-success-december-2026/",
-          "source": "Collider"
+          "title": "Scarlett Johansson's Hard R-Rated 108-Minute Sci-Fi Thriller Is Free To Stream Again",
+          "url": "https://screenrant.com/scarlett-johansson-under-the-skin-movie-stream-free/",
+          "source": "ScreenRant"
         },
         {
-          "title": "Ryan Gosling's 116-Minute R-Rated Neo-Noir Action Classic Finds New Streaming Home",
-          "url": "https://www.cbr.com/ryan-gosling-the-nice-guys-paramount-plus-january-2026/",
-          "source": "Comic Book Resources"
+          "title": "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
+          "url": "https://collider.com/scarlett-johansson-under-the-skin-streaming-tubi-december-2026/",
+          "source": "Collider"
         }
       ],
       "geos": [
@@ -537,23 +203,95 @@
       ]
     },
     {
-      "title": "the big boy baller",
-      "traffic": 200,
+      "title": "ben stiller",
+      "traffic": 500,
       "news": [
         {
-          "title": "The Traitors star Taylor's secret side as 'Big Boy Baller' in wrestling ring",
-          "url": "https://www.mirror.co.uk/tv/tv-news/traitors-star-taylors-secret-side-38029299",
-          "source": "The Mirror"
+          "title": "Ben Stiller to ‘forget’ Knicks’ ugly Suns loss in reflective New Year’s post",
+          "url": "https://sports.yahoo.com/nba/articles/ben-stiller-forget-knicks-ugly-125225053.html",
+          "source": "Yahoo Sports"
         },
         {
-          "title": "Who is Taylor? Meet The Traitors season 5 contestant and wrestler",
-          "url": "https://www.radiotimes.com/tv/entertainment/reality-tv/the-traitors-season-5-contestant-taylor/",
-          "source": "Radio Times"
+          "title": "Ben Stiller chooses to ‘forget’ Knicks’ blowout loss to end 2026",
+          "url": "https://www.hitc.com/ben-stiller-chooses-to-forget-knicks-blowout-loss-to-end-2026/",
+          "source": "HITC"
         },
         {
-          "title": "Who is Taylor from The Traitors? Meet the wrestler known as Big Boy Baller",
-          "url": "https://www.thepinknews.com/2027/01/01/who-is-taylor-the-traitors-wrestler-big-boy-baller/",
-          "source": "PinkNews"
+          "title": "\"I Choose To Forget This\" - Ben Stiller Doesn't Dwell on Loss to Suns, Vows to Remember Knicks For 2026 Championship",
+          "url": "https://www.sportskeeda.com/basketball/news-i-choose-to-forget-this-ben-stiller-visibly-upset-he-vows-remember-knicks-for-2026-championship-only-after-loss-suns",
+          "source": "Sportskeeda"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "park bo young",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Park Boyoung and Gong Myoung reportedly date as old Kim Hie-won rumor resurfaces",
+          "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/XY6AZPZQBFENLDYKQDFTIOMLSM/",
+          "source": "Chosunbiz"
+        },
+        {
+          "title": "Park Bo-young, Gong Myung Reportedly Become 2027's First Celebrity Couple With Four-Year Age Gap",
+          "url": "https://www.sportschosun.com/en/celebrity/2027-01-02/202701020100006080000303",
+          "source": "스포츠조선"
+        },
+        {
+          "title": "Park Bo-young Linked to Gong Myung in New Year Dating Rumor",
+          "url": "https://www.mk.co.kr/en/entertain/12247970",
+          "source": "매일경제"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "severance",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Apple TV's 4-Season Sitcom Is Officially 2026's Most-Watched Comedy After a 3-Year Hiatus",
+          "url": "https://www.cbr.com/apple-tv-ted-lasso-officially-2026-most-watched-comedy/",
+          "source": "Comic Book Resources"
+        },
+        {
+          "title": "'Severance' & 'Slow Horses' Are Good, But Apple's 2-Part Crime Thriller Is One of 2026's Biggest Shows",
+          "url": "https://movieweb.com/your-friends-and-neighbors-stream-apple-january-2026/",
+          "source": "MovieWeb"
+        },
+        {
+          "title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-013021138.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "bucks vs 76ers",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Edgeceombe out for Sixers-Bucks following Booker's flagrant foul",
+          "url": "https://www.nbcsportsphiladelphia.com/nba/philadelphia-76ers/vj-edgecombe-injury-update-devin-booker-flagrant-foul-sixers-vs-bucks/777981/",
+          "source": "NBC Sports Philadelphia"
+        },
+        {
+          "title": "76ers vs Bucks LIVE, Score Updates, Stats and NBA Play-by-Play (53-51)",
+          "url": "https://www.vavel.com/en-us/nba/2027/01/01/1285753-76ers-vs-bucks-live-score-updates-stats-and-nba-play-by-play.html",
+          "source": "VAVEL.com"
+        },
+        {
+          "title": "76ers at Bucks: New Year's Day Game Preview and Injury Report",
+          "url": "https://sixers.com/news/sixers-at-bucks-game-preview-injury-report-and-how-to-watch-01-01-27",
+          "source": "NBA.com"
         }
       ],
       "geos": [
@@ -561,23 +299,119 @@
       ]
     },
     {
-      "title": "james tarkowski",
+      "title": "nyt connections hints",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Today’s NYT Connections Hints and Answers for Saturday, Jan. 2, #1301",
+          "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-january-2-puzzle-1301/",
+          "source": "CNET"
+        },
+        {
+          "title": "NYT Connections hints today: Meanings for each word for Jan. 1, 2027",
+          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-january-1-2027",
+          "source": "Mashable"
+        },
+        {
+          "title": "Today's NYT Connections Hints (and Answer) for Friday, January 1, 2027",
+          "url": "https://lifehacker.com/entertainment/nyt-connections-answer-today-january-1-2027",
+          "source": "Lifehacker"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "jazz vs celtics",
+      "traffic": 500,
+      "news": [
+        {
+          "title": "Celtics at Jazz preview: After red-hot end to 2026, can Boston start New Year in similar form?",
+          "url": "https://www.bostonglobe.com/2027/01/01/sports/celtics-jazz-january-1-preview/",
+          "source": "The Boston Globe"
+        },
+        {
+          "title": "Celtics Make Jayson Tatum Announcement Ahead of New Year’s Day Game",
+          "url": "https://sports.yahoo.com/nba/articles/celtics-jayson-tatum-announcement-ahead-050556580.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "Boston Celtics at Utah Jazz odds, picks and predictions",
+          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2027/01/01/celtics-at-jazz-odds-picks-and-predictions/93447024007/",
+          "source": "Sportsbook Wire"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "jamie dimon",
       "traffic": 200,
       "news": [
         {
-          "title": "Premier League news: Maresca to make late keeper call, Alonso on fantasy football ban",
-          "url": "https://www.theguardian.com/football/2027/jan/01/premier-league-news-enzo-maresca-goalkeeper-manchester-city-xabi-alonso-fantasy-football-ban-chelsea",
+          "title": "JPMorgan CEO Jamie Dimon warns ‘someone’s gonna get hurt’ as one debt triggers big risk for retirees",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-ceo-jamie-dimon-warns-030300408.html",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Jamie Dimon Warns AI Data-Center Debt Could Hurt Retirement Investors",
+          "url": "https://gadget.qoo10.co.id/en/news/jamie-dimon-warns-ai-data-center-debt-could-hurt-investors/",
+          "source": "gadget.qoo10.co.id"
+        },
+        {
+          "title": "JPMorgan CEO Jamie Dimon sends timely advice to American workers",
+          "url": "https://finance.yahoo.com/technology/ai/articles/jpmorgan-ceo-jamie-dimon-sends-193300116.html",
+          "source": "Yahoo Finance"
+        }
+      ],
+      "geos": [
+        "US"
+      ]
+    },
+    {
+      "title": "rockets vs mavericks",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Dallas Mavericks vs Houston Rockets Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/dallas-mavericks-vs-houston-rockets-prediction-odds-6020083/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Mavs have Flagg on Injury Report as they visit Durant, Rockets: Preview, Starters, How to Watch",
+          "url": "https://www.si.com/nba/rockets/onsi/mavs-have-flagg-on-injury-report-as-they-visit-durant-rockets-preview-starters-how-to-watch-01mb9t1yfgnt",
+          "source": "Sports Illustrated"
+        },
+        {
+          "title": "Polymarket Promo Code WCPVIP: Get $25 Bonus for Mavericks vs. Rockets (Jan. 1)",
+          "url": "https://washingtoncitypaper.com/article/801262/polymarket-promo-code-wcpvip-25-bonus-mavericks-vs-rockets-january-1-2027/",
+          "source": "Washington City Paper"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "claude ai",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Anthropic's data scandal grows as more tracking tools surface",
+          "url": "https://www.axios.com/2027/01/01/anthropics-data-tracking-scandal-claude",
+          "source": "Axios"
+        },
+        {
+          "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+          "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
           "source": "The Guardian"
         },
         {
-          "title": "Where To Go For Leeds United v Everton Coverage And Highlights",
-          "url": "https://www.evertonfc.com/news/2026/december/31/where-to-go-for-leeds-united-v-everton-coverage-and-highlights/",
-          "source": "Everton FC"
-        },
-        {
-          "title": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
-          "url": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point",
-          "source": "Sky Sports"
+          "title": "Anthropic Says It Sent Chat Titles, Other Data To Fraud Vendor Sift",
+          "url": "https://www.forbes.com/sites/joetoscano1/2027/01/01/anthropic-says-it-sent-chat-titles-other-data-to-fraud-vendor-sift/",
+          "source": "Forbes"
         }
       ],
       "geos": [
@@ -585,23 +419,71 @@
       ]
     },
     {
-      "title": "michael reinstein",
+      "title": "dubai airport",
       "traffic": 200,
       "news": [
         {
-          "title": "Nicole Kidman rings in the New Year with rumoured new boyfriend Michael Reinstein",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16404805/Nicole-Kidman-rings-New-Year-boyfriend-Michael-Reinstein.html",
-          "source": "Daily Mail"
+          "title": "US, Israel Strike Iran: Is Dubai Airport Closed? Here's What We Know So Far",
+          "url": "https://www.ndtvprofit.com/business/us-israel-strike-iran-is-dubai-airport-closed-heres-what-we-know-so-far-12540371",
+          "source": "NDTV Profit"
         },
         {
-          "title": "Nicole Kidman Showed Off Natural Hair With Daughters for New Year’s Eve",
-          "url": "https://www.instyle.com/nicole-kidman-natural-hair-daughters-first-new-years-eve-after-keith-urban-split-12386520",
-          "source": "InStyle"
+          "title": "US and Israel launch strikes on Iran with explosions heard in Tehran and across country",
+          "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t",
+          "source": "BBC"
         },
         {
-          "title": "Nicole Kidman and rumored banker boyfriend ring in 2027 together at her luxury Sydney penthouse alongside her two daughters",
-          "url": "https://pagesix.com/2027/01/01/celebrity-news/nicole-kidman-and-rumored-banker-boyfriend-ring-in-2027-together-at-her-luxury-sydney-penthouse-alongside-her-two-daughters/",
-          "source": "Page Six"
+          "title": "US jets take off for Iran strikes - as 'mother of all bombs' used",
+          "url": "https://news.sky.com/story/us-jets-take-off-for-iran-strikes-as-mother-of-all-bombs-used-13629265",
+          "source": "Sky News"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "raptors vs clippers",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "LA Clippers vs Toronto Raptors Prediction, Picks & Odds | NBA Friday",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/la-clippers-vs-toronto-raptors-prediction-odds-6020080/",
+          "source": "Sportsgambler"
+        },
+        {
+          "title": "Darius Garland (ankle) ruled out Friday",
+          "url": "https://www.fantasypros.com/nba/news/630387/darius-garland-ankle-ruled-out-friday.php",
+          "source": "FantasyPros"
+        },
+        {
+          "title": "Toronto takes home win streak into matchup with Los Angeles",
+          "url": "https://abcnews.com/Sports/wireStory/toronto-takes-home-win-streak-matchup-los-angeles-139295902",
+          "source": "ABC News - Breaking News, Latest News and Videos"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "cbp denies canadian road trip",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "U.S. customs refusal: The overlooked reasons Canadians could be denied entry at the border",
+          "url": "https://ca.news.yahoo.com/us-customs-refusal-the-overlooked-reasons-canadians-could-be-denied-entry-at-the-border-130000336.html",
+          "source": "Yahoo News Canada"
+        },
+        {
+          "title": "U.S. Customs And Border Protection Denies Canadian Traveler's 3,000-Mile Road Trip To Mexico Despite Typical Snowbird Plans",
+          "url": "https://www.thetravel.com/us-customs-and-border-protection-denies-canadian-travelers-3000-mile-mexico-road-trip-snowbird-plans/",
+          "source": "TheTravel"
+        },
+        {
+          "title": "Canadian Woman Denied U.S. Entry Over One-Way Hawaii Ticket at Vancouver Airport",
+          "url": "https://canadiantravelnews.ca/canadian-traveller-us-entry-refusal/",
+          "source": "Canadian Travel News"
         }
       ],
       "geos": [
@@ -609,23 +491,71 @@
       ]
     },
     {
-      "title": "jesse palmer",
+      "title": "michelle randolph",
       "traffic": 200,
       "news": [
         {
-          "title": "What happens to 'The Bachelor' filming if Sam Hartman and Commanders reach Payoffs?",
-          "url": "https://www.geo.tv/latest/697288-what-happens-to-the-bachelor-filming-if-sam-hartman-team-reach-payoffs",
-          "source": "Geo News"
+          "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+          "url": "https://www.foxnews.com/entertainment/landman-star-michelle-randolph-welcomes-new-year-new-bikini-photo",
+          "source": "Fox News"
         },
         {
-          "title": "Jesse Palmer teases ‘unbelievable’ new Bachelor season after 2026 franchise hiatus",
-          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5095338121612-jesse-palmer-teases-unbelievable-new-bachelor-season-after-2026-franchise-hiatus",
+          "title": "Michelle Randolph Marks 2027 With Bikini Photo at Sea",
+          "url": "https://bsinews.id/en/michelle-randolph-new-year-bikini-photo",
+          "source": "bsinews.id"
+        },
+        {
+          "title": "Michelle Randolph Shares Bikini Photo to Welcome 2027",
+          "url": "https://www.limapagi.id/en/randolph-bikini-photo-new-year",
+          "source": "Limapagi"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "celtics vs jazz",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "Boston Celtics: Two Key Players Listed as Questionable For Friday Game vs. Jazz",
+          "url": "https://ca.sports.yahoo.com/news/boston-celtics-two-key-players-002827450.html",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Celtics vs Jazz Prediction, Picks & Best Bet for Tonight’s NBA Game",
+          "url": "https://www.covers.com/nba/celtics-vs-jazz-prediction-picks-jan-1-2027",
+          "source": "Covers.com"
+        },
+        {
+          "title": "Philadelphia 76ers vs Milwaukee Bucks Live Score & Box Score — January 1, 2027 | SI",
+          "url": "https://www.si.com/nba/scoreboard/76ers-vs-bucks-1-1-2027-1969",
+          "source": "Sports Illustrated"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "keaton wagler",
+      "traffic": 200,
+      "news": [
+        {
+          "title": "LAC starts Wagler, Ingram, Gordon, Jackson, Lopez",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/lac-starts-wagler-ingram-gordon-jackson-lopez",
+          "source": "NBC Sports"
+        },
+        {
+          "title": "Clippers' Keaton Wagler: Good to go Thursday",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/clippers-keaton-wagler-good-to-go-thursday/",
+          "source": "CBS Sports"
+        },
+        {
+          "title": "Keaton Wagler looking better and better! #laclippers #clippers #clippernation #losangelesclippers #intuitdome",
+          "url": "https://www.newsbreak.com/kawhil0ver-363809326/5099562577245-keaton-wagler-looking-better-and-better-laclippers-clippers-clippernation-losangelesclippers-intuitdome",
           "source": "NewsBreak: Local News & Alerts"
-        },
-        {
-          "title": "Jesse Palmer Predicts NFL Teammates Will Roast Sam Hartman",
-          "url": "https://cwibc.co.id/en/palmer-predicts-hartman-teammate-reaction",
-          "source": "cwibc.co.id"
         }
       ],
       "geos": [
@@ -633,47 +563,23 @@
       ]
     },
     {
-      "title": "college football",
+      "title": "rj barrett",
       "traffic": 200,
       "news": [
         {
-          "title": "Weather Updates",
-          "url": "https://tournamentofroses.com/weather-updates/",
-          "source": "Tournament of Roses"
+          "title": "NBA: Heat 109, Thunder 114",
+          "url": "https://www.tsn.ca/nba/video/2027/01/01/nba-heat-109-thunder-114/",
+          "source": "TSN"
         },
         {
-          "title": "Rose Bowl postponed to Saturday as severe storms batter California",
-          "url": "https://www.nbcnews.com/weather/storms/new-year-starts-california-drenching-rains-blizzard-conditions-mountai-rcna617347",
-          "source": "NBC News"
+          "title": "RJ Barrett scores season-high 35 points as Raptors beat Wizards",
+          "url": "https://www.sportsnet.ca/nba/article/rj-barrett-scores-season-high-35-points-as-raptors-beat-wizards/",
+          "source": "Sportsnet.ca"
         },
         {
-          "title": "Rose Parade will go ahead Saturday after historic delay, officials say",
-          "url": "https://apnews.com/article/rose-parade-postponed-new-date-2027-8da10e78dab5c754391c545eeb92b7a8",
-          "source": "AP News"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "oscar hemming",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "2027 World Juniors: Hemming, Vanhanen highlight top standouts from Finland vs. Slovakia",
-          "url": "https://www.dailyfaceoff.com/news/2027-world-juniors-finland-beats-slovakia-6-2-top-performers-hemming-suvanto-vanhane",
-          "source": "Daily Faceoff"
-        },
-        {
-          "title": "Finns end with win, Slovakia 4th",
-          "url": "https://www.iihf.com/news-press-releases/finns-end-with-win-slovakia-4th",
-          "source": "IIHF"
-        },
-        {
-          "title": "Oliver Suvanto scores fourth goal in four games, adds assist in Finland’s win over Slovakia at World Juniors",
-          "url": "https://russianmachineneverbreaks.com/2026/12/31/oliver-suvanto-scores-fourth-goal-four-games-assists-finland-win-slovakia-world-juniors/",
-          "source": "RMNB"
+          "title": "Barrett brings the fireworks as raptors close out 2026 with a bang",
+          "url": "https://raptorsrepublic.com/2026/12/31/barrett-brings-the-fireworks-as-raptors-close-out-2026-with-a-bang/",
+          "source": "Raptors Republic"
         }
       ],
       "geos": [
@@ -681,47 +587,47 @@
       ]
     },
     {
-      "title": "петиция",
-      "traffic": 100,
+      "title": "thunderstorm",
+      "traffic": 200,
       "news": [
         {
-          "title": "В Канаде депутат подала петицию с призывом не помогать \"коррумпированной Украине\"",
-          "url": "https://www.pravda.com.ua/rus/news/2027/01/01/8070336/",
-          "source": "Українська правда"
+          "title": "San Diego Noon Weather Update | Tornado Warning expires as rain, strong winds continue countywide",
+          "url": "https://www.cbs8.com/video/weather/weather-impact/san-diego-noon-weather-update-tornado-warning-expires-as-rain-strong-winds-continue-countywide/509-85b5c5c4-d9c0-4be3-b6ca-7bcc043a65bb",
+          "source": "cbs8.com"
         },
         {
-          "title": "Канадский парламентарий внес петицию об отказе от помощи Украине",
-          "url": "https://vfokuse.mail.ru/news/69658650-kanadskij-parlamentarij-vnes-peticiyu-ob-otkaze-ot-pomoshi-ukraine/",
-          "source": "ВФокусе Mail"
+          "title": "NWS: Tornado warning, severe thunder storm watch for San Diego County",
+          "url": "https://fox5sandiego.com/weather/san-diego-tornado-warning/",
+          "source": "FOX 5 San Diego & KUSI News"
         },
         {
-          "title": "В Канаде представили петицию с призывом прекратить помощь Украине",
-          "url": "https://www.unian.net/world/v-kanade-predstavili-peticiyu-s-prizyvom-prekratit-pomoshch-ukraine-13609038.html",
-          "source": "УНИАН"
+          "title": "Tornado warning issued for Irvine, Emerald Bay",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/entry/20218645",
+          "source": "ABC7 Los Angeles"
         }
       ],
       "geos": [
-        "CA"
+        "AU"
       ]
     },
     {
-      "title": "bbc sport",
-      "traffic": 100,
+      "title": "christian horner ferrari",
+      "traffic": 200,
       "news": [
         {
-          "title": "Newport County 2-0 Barnet: Exiles stun League Two leaders",
-          "url": "https://www.bbc.com/sport/football/live/cmlyyek8nznlt",
+          "title": "F1: Christian Horner in the running to be Ferrari team boss",
+          "url": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
           "source": "BBC"
         },
         {
-          "title": "Hayden Mullins | “Hopefully we can exploit some areas and some gaps that they leave open.”",
-          "url": "https://www.newport-county.co.uk/news/hayden-mullins-hopefully-we-can-exploit-some-areas-and-some-gaps-they-leave-open",
-          "source": "Newport County"
+          "title": "Ferrari signs Christian Horner, Lewis Hamilton retires and more ridiculously early predictions for F1 2027",
+          "url": "https://www.planetf1.com/news/f1-2027-predictions",
+          "source": "PlanetF1"
         },
         {
-          "title": "Barnet lose top spot in League Two after defeat at Newport",
-          "url": "https://www.helensburghadvertiser.co.uk/sport/national/26859879.barnet-lose-top-spot-league-two-defeat-newport/",
-          "source": "Helensburgh Advertiser"
+          "title": "Juan Pablo Montoya urges Ferrari rival to sign Christian Horner ‘right now’ before it’s too late",
+          "url": "https://www.f1oversteer.com/news/juan-pablo-montoya-urges-ferrari-rival-to-sign-christian-horner-right-now-before-its-too-late/",
+          "source": "F1 Oversteer"
         }
       ],
       "geos": [
@@ -729,95 +635,167 @@
       ]
     },
     {
-      "title": "efl championship",
+      "title": "emirates",
       "traffic": 100,
       "news": [
         {
-          "title": "Watford 0-1 QPR: Ilias Chair's goal gives R's victory",
-          "url": "https://www.bbc.com/sport/football/live/cklyynx8wq95t",
-          "source": "BBC"
+          "title": "How To Win Child Custody For Mothers For Indian Nationals In The UAE?",
+          "url": "https://www.legal500.com/intelligence/united-arab-emirates/family-and-matrimonial/how-to-win-child-custody-for-mothers-for-indian-nationals-in-the-uae",
+          "source": "Legal 500"
         },
         {
-          "title": "Watford 0-1 Queens Park Rangers: Ilias Chair nets early QPR winner",
-          "url": "https://www.skysports.com/football/news/13628874/watford-0-1-queens-park-rangers-ilias-chair-nets-early-qpr-winner",
-          "source": "Sky Sports"
+          "title": "'Emirates Scholar Centre' strengthens regional, international research presence",
+          "url": "https://www.wam.ae/en/article/18nkk49-emirates-scholar-centre-strengthens-regional",
+          "source": "www.wam.ae"
         },
         {
-          "title": "Watford vs QPR - Prediction, where to watch, kick-off time and line-ups 01-01-2027",
-          "url": "https://onefootball.com/en/betting/predictions/watford-vs-qpr-01-01-2027",
-          "source": "OneFootball"
+          "title": "Russian S-400 Long Range Air Defence Systems Arrive in the United Arab Emirates: Can They Turn the Tide Against Iran?",
+          "url": "https://militarywatchmagazine.com/article/russian-s400-united-arab-emirates-iran",
+          "source": "Military Watch Magazine"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "burnley vs sheffield united",
+      "title": "crunchyroll",
       "traffic": 100,
       "news": [
         {
-          "title": "Burnley v Sheffield United",
-          "url": "https://kayosports.com.au/en-AU/competitor/Competitor:bws31egwjda253q9lvykgnivo/q610qcc1yqup014eaybj8am3kg",
-          "source": "Kayo Sports"
+          "title": "Major Crunchyroll Fantasy Wraps Up Season 1 With No Hope for Anime’s Future",
+          "url": "https://comicbook.com/anime/feature/major-crunchyroll-fantasy-wraps-up-season-1-with-no-hope-for-animes-future/",
+          "source": "ComicBook.com"
         },
         {
-          "title": "HT: Burnley 0-2 Sheff Utd as Donovan and Ayew strike early",
-          "url": "https://m.dongqiudi.com/en/article/100114936",
-          "source": "懂球帝"
+          "title": "10 Greatest Isekai Anime of All Time, Ranked Once and For All",
+          "url": "https://www.cbr.com/greatest-isekai-anime-all-time-ranked-once-for-all/",
+          "source": "Comic Book Resources"
         },
         {
-          "title": "Sheffield United face Burnley on New Year's Day with Walker and Cullen out",
-          "url": "https://m.dongqiudi.com/en/news/564027",
-          "source": "懂球帝"
+          "title": "40 Best Isekai Anime Of All Time, Ranked",
+          "url": "https://www.yahoo.com/entertainment/articles/40-best-isekai-anime-time-111514344.html",
+          "source": "Yahoo"
         }
       ],
       "geos": [
-        "AU"
+        "GB"
       ]
     },
     {
-      "title": "darts world championship 2027",
+      "title": "gold price",
       "traffic": 100,
       "news": [
         {
-          "title": "World Darts Championship 2027 LIVE: Ross Smith beats Gary Anderson in quarter-finals - scores, results & updates",
-          "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
-          "source": "BBC"
+          "title": "Gold price in India: Rates on December 31",
+          "url": "https://www.fxstreet.com/news/india-gold-price-today-gold-rises-according-to-fxstreet-data-202612310432",
+          "source": "FXStreet"
         },
         {
-          "title": "PDC world darts quarter-finals: Luke Humphries v Andrew Gilding, Luke Littler v Rob Cross – live",
-          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-          "source": "The Guardian"
+          "title": "Telecom Operators Free to Set Tariffs, Mandates Voice-SMS-only Plans: Govt",
+          "url": "https://apacnewsnetwork.com/2026/12/telecom-operators-free-to-set-tariffs-voice-sms-only-plans-govt/website-image-4-5/",
+          "source": "APAC Media"
         },
         {
-          "title": "World Darts Championship LIVE RESULTS: Littler and Humphries feature - updates",
-          "url": "https://www.thesun.co.uk/sport/41573022/world-darts-championship-live-results-luke-littler-humphries-updates/",
-          "source": "The Sun"
-        }
-      ],
-      "geos": [
-        "AU"
-      ]
-    },
-    {
-      "title": "twitch",
-      "traffic": 100,
-      "news": [
-        {
-          "title": "Twitch streamers rake in thousands from 24/7 reruns dubbed “free money”",
-          "url": "https://www.dexerto.com/twitch/twitch-streamers-rake-in-thousands-from-24-7-reruns-dubbed-free-money-3440050/",
-          "source": "Dexerto"
-        },
-        {
-          "title": "Old streams, new money",
-          "url": "https://www.tubefilter.com/newsletter/old-streams-new-money/",
-          "source": "Tubefilter"
-        },
-        {
-          "title": "Why does Asmongold want Twitch to ban 24/7 rerun channels? Streamer explains how they are harming the pla",
-          "url": "https://timesofindia.indiatimes.com/world/us-streamers/why-does-asmongold-want-twitch-to-ban-24/7-rerun-channels-streamer-explains-how-they-are-harming-the-platform/articleshow/137204253.cms",
+          "title": "Gold, Silver Rate Today Highlights (January 1, 2026): Gold and silver face a crucial 2027 as investors await a recovery after a bruising year",
+          "url": "https://timesofindia.indiatimes.com/business/india-business/gold-silver-rate-today-live-updates-18k-22-carat-24k-gold-price-10g-silver-cost-per-kg-mcx-comex-etf-stock-precious-metal-gold-prediction-city-wise-cost-latest-gold-news/liveblog/137214206.cms",
           "source": "The Times of India"
+        }
+      ],
+      "geos": [
+        "GB"
+      ]
+    },
+    {
+      "title": "meg ryan",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "In 1989, 'When Harry Met Sally…' Was Supposed to End with Meg Ryan and Billy Crystal Walking Away from Each Other; 37 Years Later, 1 Person Rob Reiner Met During Filming Is the Reason Some Fans Watch It at Midnight on New Year's Eve",
+          "url": "https://parade.com/entertainment/1989-when-harry-met-sally-original-ending-new-years-eve-midnight-tradition",
+          "source": "Parade Magazine"
+        },
+        {
+          "title": "When to play ‘When Harry Met Sally’ just in time for ‘NYE’ scene — and where to watch",
+          "url": "https://decider.com/2026/12/31/when-to-play-when-harry-met-sally-just-in-time-for-nye-scene-where-to-watch/",
+          "source": "Decider"
+        },
+        {
+          "title": "37 Years Later, When Harry Met Sally's Line Remains The Greatest New Year's Eve Quote",
+          "url": "https://www.slashfilm.com/2351056/when-harry-met-sally-line-greatest-new-years-eve-quote/",
+          "source": "SlashFilm"
+        }
+      ],
+      "geos": [
+        "CA"
+      ]
+    },
+    {
+      "title": "arthur fils",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Passer un nouveau cap sans plier sous la pression, le défi d'Arthur Fils pour la saison 2027",
+          "url": "https://www.lequipe.fr/Tennis/Article/Passer-un-nouveau-cap-sans-plier-sous-la-pression-le-defi-d-arthur-fils-pour-la-saison-2027/1753965",
+          "source": "L'Équipe"
+        },
+        {
+          "title": "ATP, France > Richard Gasquet sur Arthur Fils : \"Il a plus de leviers que moi à l'époque, où il y avait déjà Nadal et Federer, puis Djokovic qui arrivait\"",
+          "url": "https://www.welovetennis.fr/atp/richard-gasquet-sur-arthur-fils-il-a-plus-de-leviers-que-moi-a-lepoque-ou-il-y-avait-deja-nadal-et-federer-puis-djokovic-qui-arrivait",
+          "source": "We Love Tennis"
+        },
+        {
+          "title": "Le calendrier de l'Avent de la FFT, épisode 24 : Fils, dans la cour des grands",
+          "url": "https://www.fft.fr/actualites/calendrier-avent-arthur-fils-saison-atp-classement-titre-masters",
+          "source": "Fédération Française de Tennis"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "maria shriver",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Fans outraged by detail in star’s Xmas photo",
+          "url": "https://www.news.com.au/entertainment/katherine-schwarzeneggers-holiday-photos-with-arnold-and-maria-shriver-stir-up-major-family-controversy/news-story/641694cae9c9019a2bcf864d8d271635",
+          "source": "News.com.au"
+        },
+        {
+          "title": "Exclusive | Emotional reason Arnold Schwarzenegger’s children with ex Maria Shriver have refused to embrace his love child Joseph Baena",
+          "url": "https://pagesix.com/2027/01/01/celebrity-news/emotional-reason-arnold-schwarzeneggers-children-with-ex-maria-shriver-have-refused-to-embrace-his-love-child-joseph-baena/",
+          "source": "Page Six"
+        },
+        {
+          "title": "Telling sign rift between Arnold Schwarzenegger’s children and his love child Joseph Baena is as frosty as ever",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/telling-sign-rift-between-arnold-155342799.html",
+          "source": "Yahoo"
+        }
+      ],
+      "geos": [
+        "AU"
+      ]
+    },
+    {
+      "title": "dyson daniels nba all-star snub",
+      "traffic": 100,
+      "news": [
+        {
+          "title": "Dyson Daniels deserves a spot in the All-Star conversation",
+          "url": "https://www.peachtreehoops.com/opinion/74480/dyson-daniels-deserves-a-spot-in-the-all-star-conversation-atlanta-hawks-opinion",
+          "source": "Peachtree Hoops"
+        },
+        {
+          "title": "Dyson Daniels Is The True Engine Behind Hawks Success",
+          "url": "https://sports.yahoo.com/nba/articles/dyson-daniels-true-engine-behind-194144190.html",
+          "source": "Yahoo Sports"
+        },
+        {
+          "title": "“He’s The Best Role Player in the League” – NBA Analyst Boldly Snubs Jalen Brunson From All-Star Team in Favor of $25,000,000 Lockdown Threat",
+          "url": "https://www.newsbreak.com/college-sports-network-302312545/5098373342562-he-s-the-best-role-player-in-the-league-nba-analyst-boldly-snubs-jalen-brunson-from-all-star-team-in-favor-of-25-000-000-lockdown-threat",
+          "source": "NewsBreak: Local News & Alerts"
         }
       ],
       "geos": [
